@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f4ef" id="couleur-theme">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Langues">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<title>Langues</title>
+<link rel="stylesheet" href="app/style.css">
+<script>
+  // Applique le thème avant l'affichage (évite un flash clair).
+  (function () {
+    var t = "auto";
+    try { t = (JSON.parse(localStorage.getItem("langues.etat.v1")) || {}).reglages.theme || "auto"; } catch (e) {}
+    var sombre = t === "sombre" || (t === "auto" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.dataset.theme = sombre ? "sombre" : "clair";
+  })();
+</script>
+</head>
+<body>
+<header class="entete">
+  <a href="#/" class="marque" aria-label="Langues, accueil"><span class="logo" id="logo"></span><span class="nom-app">Langues</span></a>
+  <a href="#/langues" class="choix-langue" id="choix-langue" title="Changer de langue"></a>
+  <nav class="onglets" id="nav" aria-label="Navigation"></nav>
+  <div class="compteurs" id="compteurs"></div>
+  <button type="button" class="bascule-theme" id="bascule-theme" title="Mode clair / sombre" aria-label="Basculer le mode clair / sombre"></button>
+</header>
+<div id="bandeau" class="bandeau" hidden></div>
+<main id="vue"><p class="chargement">Chargement…</p></main>
+<nav class="barre-onglets" id="barre-onglets" aria-label="Navigation"></nav>
+
+<script src="app/noyau.js"></script>
+<script src="app/outils.js"></script>
+<script src="app/ambiance.js"></script>
+<script src="app/correction.js"></script>
+<script src="app/stockage.js"></script>
+<script src="app/srs.js"></script>
+<script src="app/progression.js"></script>
+<script src="app/motivation.js"></script>
+<script src="app/validation.js"></script>
+<script src="app/textes-audio.js"></script>
+<script src="app/audio.js"></script>
+<script src="app/chargeur.js"></script>
+<script src="app/exercices.js"></script>
+<script src="app/web.js"></script>
+<script src="app/vues/accueil.js"></script>
+<script src="app/vues/lecon.js"></script>
+<script src="app/vues/revision.js"></script>
+<script src="app/vues/stats.js"></script>
+<script src="app/vues/langues.js"></script>
+<script src="cours/langues.js"></script>
+<script src="app/main.js"></script>
+</body>
+</html>

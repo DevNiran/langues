@@ -1,0 +1,15 @@
+// Langues proposées. Pour ajouter une langue : docs/priorites/MODELE.md.
+// - dans : « Traduisez en … » ; voix : adjectif pour « voix … indisponible »
+// - codeVoix : voix de Windows en secours ; ecriture : "latine" ou système propre (romanisation acceptée)
+// - bientot : la langue apparaît dans le choix des langues mais n'est pas encore ouvrable
+Cours.langues([
+  { id: "anglais", nom: "Anglais", natif: "English", code: "EN", couleur: "violet", dans: "en anglais", voix: "anglaise", codeVoix: "en-US", ecriture: "latine" },
+  { id: "espagnol", nom: "Espagnol", natif: "Español", code: "ES", couleur: "corail", dans: "en espagnol", voix: "espagnole", codeVoix: "es-ES", ecriture: "latine" },
+  { id: "italien", nom: "Italien", natif: "Italiano", code: "IT", couleur: "vert", dans: "en italien", voix: "italienne", codeVoix: "it-IT", ecriture: "latine" },
+  { id: "allemand", nom: "Allemand", natif: "Deutsch", code: "DE", couleur: "ambre", dans: "en allemand", voix: "allemande", codeVoix: "de-DE", ecriture: "latine" },
+  { id: "neerlandais", nom: "Néerlandais", natif: "Nederlands", code: "NL", couleur: "bleu", dans: "en néerlandais", voix: "néerlandaise", codeVoix: "nl-NL", ecriture: "latine" },
+  { id: "japonais", nom: "Japonais", natif: "日本語", code: "JA", couleur: "rose", dans: "en japonais", voix: "japonaise", codeVoix: "ja-JP", ecriture: "kana et kanji" },
+  { id: "coreen", nom: "Coréen", natif: "한국어", code: "KO", couleur: "sarcelle", dans: "en coréen", voix: "coréenne", codeVoix: "ko-KR", ecriture: "hangul" },
+  { id: "mandarin", nom: "Chinois mandarin", natif: "中文", code: "ZH", couleur: "rouge", dans: "en chinois", voix: "chinoise", codeVoix: "zh-CN", ecriture: "caractères et pinyin" },
+  { id: "thai", nom: "Thaï", natif: "ภาษาไทย", code: "TH", couleur: "ciel", dans: "en thaï", voix: "thaïe", codeVoix: "th-TH", ecriture: "alphabet thaï" },
+]);

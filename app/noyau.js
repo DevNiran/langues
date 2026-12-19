@@ -1,0 +1,25 @@
+// Espace de noms de l'application et registre du contenu des cours.
+window.App = window.App || {};
+App.vues = App.vues || {};
+
+(function () {
+  const langues = [];
+  const parcours = {};
+  const lecons = {};
+  const audios = {};
+
+  window.Cours = {
+    langues(liste) { langues.splice(0, langues.length, ...liste); },
+    parcours(langueId, def) { parcours[langueId] = def; },
+    lecon(langueId, def) {
+      lecons[langueId] = lecons[langueId] || {};
+      lecons[langueId][def.id] = def;
+    },
+    // Enregistrements audio : { texte: fichier }, produits par outils/generer-voix.ps1.
+    audio(langueId, table) { audios[langueId] = table; },
+    obtenirAudio(langueId) { return audios[langueId] || {}; },
+    obtenirLangues() { return langues.slice(); },
+    obtenirParcours(langueId) { return parcours[langueId]; },
+    obtenirLecon(langueId, leconId) { return (lecons[langueId] || {})[leconId]; },
+  };
+})();

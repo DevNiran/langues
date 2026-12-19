@@ -1,0 +1,213 @@
+// Rendu et correction de chaque type d'exercice.
+(function () {
+  const { el, melanger, variantes } = App.outils;
+
+  const CONSIGNES = {
+    qcm: "Que signifie… ?",
+    "traduction-fr-en": () => "Traduisez " + (App.langue ? App.langue() : { dans: "en anglais", voix: "anglaise" }).dans,
+    "traduction-en-fr": "Traduisez en français",
+    ordre: "Remettez les mots dans l'ordre",
+    trous: "Complétez",
+    ecoute: "Qu'avez-vous entendu ?",
+    dictee: "Écrivez ce que vous entendez",
+    paires: "Associez les paires",
+  };
+
+  const BRAVO = ["Bravo !", "Excellent !", "Parfait !", "Bien joué !", "Super !", "Exactement !"];
+
+  function adapter(ex, audioDispo) {
+    if (audioDispo || (ex.type !== "ecoute" && ex.type !== "dictee")) return ex;
+    return { type: "traduction", sens: "en-fr", question: ex.audio, reponses: variantes(ex.traduction), explication: ex.explication, adapte: true };
+  }
+
+  function consigne(ex) {
+    if (ex.consigne) return ex.consigne;
+    const c = ex.type === "traduction" ? CONSIGNES["traduction-" + ex.sens] : CONSIGNES[ex.type];
+    return typeof c === "function" ? c() : c;
+  }
+
+  // Développe chaque réponse acceptée « a / b » en variantes.
+  // Réponses acceptées, y compris leur romanisation (on peut répondre en lettres latines).
+  function acceptees(ex) {
+    const liste = (ex.reponses || []).flatMap(variantes);
+    const rom = App.rom ? liste.flatMap((r) => variantes(App.rom(r) || "")) : [];
+    // « kyō » se tape aussi « kyou » ou « kyoo » ; « Anna-imnida » aussi « annaimnida ».
+    const longues = { "ā": "aa", "ī": "ii", "ū": "uu", "ē": "ee", "ō": "ou" };
+    rom.slice().forEach((r) => {
+      rom.push(r.replace(/[āīūēō]/g, (c) => longues[c]), r.replace(/ō/g, "oo"), r.replace(/-/g, ""), r.replace(/[\s-]/g, ""));
+    });
+    return [...new Set([...liste, ...rom])];
+  }
+
+
+  function afficher(c, ex, surReponse) {
+    let fini = false;
+    // sansRom : exercice de lecture (hiragana…) où la romanisation donnerait la réponse.
+    const cible = (t) => (App.cible && !ex.sansRom ? App.cible(t) : t);
+    const cibleFin = (t) => (App.cible ? App.cible(t) : t);
+    const zone = el("div", { class: "exercice" });
+    const retour = el("div", { class: "retour", "aria-live": "polite" });
+    const actions = el("div", { class: "actions" });
+    const pied = el("div", { class: "pied" }, retour, actions);
+    zone.append(el("p", { class: "consigne" }, consigne(ex)));
+    c.append(zone, pied);
+
+    function conclure(juste, statut, attendue, saisie) {
+      if (fini) return;
+      fini = true;
+      zone.classList.add("termine");
+      zone.querySelectorAll("input, button.option, button.mot").forEach((n) => (n.disabled = true));
+      const ton = statut === "presque" ? "presque" : juste ? "juste" : "faux";
+      pied.className = "pied " + ton;
+      (juste ? App.ambiance.sons.juste : App.ambiance.sons.faux)();
+      const verdict = el("p", { class: "verdict" }, App.ambiance.icone(juste ? "coche" : "croix"),
+        statut === "presque" ? "Presque !" : juste ? melanger(BRAVO)[0] : "Pas tout à fait…");
+      retour.append(verdict);
+      if (statut === "presque") retour.append(el("p", {}, "Attention à l'orthographe : ", el("strong", {}, cibleFin(attendue))));
+      else if (!juste && attendue) retour.append(el("p", {}, "Bonne réponse : ", el("strong", {}, cibleFin(attendue))));
+      if (ex.explication && (!juste || statut === "presque")) retour.append(el("p", { class: "explication" }, ex.explication));
+      let anglais = ex.audio || null;
+      if (ex.type === "traduction") anglais = ex.sens === "en-fr" ? ex.question : attendue;
+      if (anglais) verdict.append(App.audio.bouton(anglais, "petit"));
+      actions.innerHTML = "";
+      const montre = Date.now();
+      const suite = el("button", { class: "principal", onclick: () => { if (Date.now() - montre > 150) surReponse(juste); } }, "Continuer");
+      actions.append(suite);
+      suite.focus();
+    }
+
+    function champTexte(placeholder) {
+      return el("input", { type: "text", class: "saisie", autocomplete: "off", autocapitalize: "off", spellcheck: "false", placeholder: placeholder || "Votre réponse" });
+    }
+
+    function formulaire(champ, verifier) {
+      const f = el("form", { class: "form-reponse", onsubmit: (e) => { e.preventDefault(); if (!fini) verifier(); } }, champ);
+      actions.append(el("button", { class: "principal", onclick: () => !fini && verifier() }, "Valider"));
+      return f;
+    }
+
+    function verifierTexte(champ) {
+      const r = App.correction.comparer(champ.value, acceptees(ex));
+      if (!App.correction.normaliser(champ.value)) { champ.focus(); return; }
+      conclure(r.statut !== "faux", r.statut, r.attendue, champ.value);
+    }
+
+    function options(liste, bonne) {
+      const bloc = el("div", { class: "options" });
+      melanger(liste).forEach((o, i) => {
+        bloc.append(el("button", { class: "option", type: "button", onclick: (e) => {
+          const juste = o === bonne;
+          e.currentTarget.classList.add(juste ? "choix-juste" : "choix-faux");
+          if (!juste) bloc.querySelectorAll("button").forEach((b) => { if (b.dataset.v === bonne) b.classList.add("choix-juste"); });
+          conclure(juste, juste ? "correct" : "faux", bonne);
+        }, "data-v": o }, el("span", { class: "touche" }, String(i + 1)), cible(o)));
+      });
+      document.onkeydown = (e) => {
+        if (fini || e.target.tagName === "INPUT") return;
+        const n = parseInt(e.key, 10);
+        const boutons = bloc.querySelectorAll("button");
+        if (n >= 1 && n <= boutons.length) boutons[n - 1].click();
+      };
+      return bloc;
+    }
+
+    function lecteur(texte) {
+      const b = el("div", { class: "lecteur" },
+        el("button", { type: "button", class: "audio grand", onclick: () => App.audio.parler(texte) }, App.ambiance.icone("son"), "Écouter"),
+        el("button", { type: "button", class: "audio grand lent", onclick: () => App.audio.parler(texte, { lent: true }) }, App.ambiance.icone("tortue"), "Lentement"));
+      setTimeout(() => App.audio.parler(texte), 300);
+      return b;
+    }
+
+    switch (ex.type) {
+      case "qcm":
+        zone.append(el("p", { class: "question" }, cible(ex.question), ex.audio ? " " : "", ex.audio ? App.audio.bouton(ex.audio) : ""));
+        zone.append(options(ex.options, ex.reponse));
+        break;
+
+      case "ecoute":
+        zone.append(lecteur(ex.audio), options(ex.options, ex.reponse));
+        break;
+
+      case "traduction": {
+        const q = el("p", { class: "question" }, ex.sens === "en-fr" ? cible(ex.question) : ex.question);
+        if (ex.sens === "en-fr") { q.append(" ", App.audio.bouton(ex.question)); }
+        zone.append(q);
+        const champ = champTexte(ex.sens === "fr-en" ? (App.langue ? App.langue() : { dans: "en anglais", voix: "anglaise" }).dans.replace(/^e/, "E") + "…" : "En français…");
+        zone.append(formulaire(champ, () => verifierTexte(champ)));
+        setTimeout(() => champ.focus(), 50);
+        break;
+      }
+
+      case "dictee": {
+        zone.append(lecteur(ex.audio));
+        const champ = champTexte("Ce que vous entendez…");
+        zone.append(formulaire(champ, () => verifierTexte(champ)));
+        setTimeout(() => champ.focus(), 50);
+        break;
+      }
+
+      case "trous": {
+        const champ = champTexte("…");
+        champ.classList.add("trou");
+        const morceaux = String(ex.question).split("___");
+        const phrase = el("p", { class: "question" });
+        morceaux.forEach((m, i) => { phrase.append(m); if (i < morceaux.length - 1) phrase.append(champ); });
+        if (ex.indice) zone.append(el("p", { class: "indice" }, App.ambiance.icone("ampoule"), " " + ex.indice));
+        zone.append(formulaire(phrase, () => verifierTexte(champ)));
+        setTimeout(() => champ.focus(), 50);
+        break;
+      }
+
+      case "ordre": {
+        if (ex.question) zone.append(el("p", { class: "question" }, ex.question));
+        const reponse = el("div", { class: "ligne-ordre reponse" });
+        const reserve = el("div", { class: "ligne-ordre reserve" });
+        const deplacer = (b) => { (b.parentNode === reserve ? reponse : reserve).append(b); };
+        melanger(ex.mots).forEach((m) => reserve.append(el("button", { type: "button", class: "mot", "data-m": m, onclick: (e) => !fini && deplacer(e.currentTarget) }, cible(m))));
+        zone.append(reponse, reserve);
+        actions.append(el("button", { class: "principal", onclick: () => {
+          if (fini) return;
+          const texte = [...reponse.children].map((b) => b.dataset.m).join(" ");
+          if (reserve.children.length) { reserve.classList.add("secoue"); setTimeout(() => reserve.classList.remove("secoue"), 400); return; }
+          const r = App.correction.comparer(texte, acceptees(ex));
+          const juste = r.statut === "correct";
+          conclure(juste, juste ? "correct" : "faux", r.attendue);
+        } }, "Valider"));
+        break;
+      }
+
+      case "paires": {
+        let erreurs = 0, choix = null, restantes = ex.paires.length;
+        const gauche = el("div", { class: "colonne" }), droite = el("div", { class: "colonne" });
+        const cliquer = (b, cote) => {
+          if (fini || b.disabled) return;
+          if (!choix || choix.cote === cote) {
+            if (choix) choix.b.classList.remove("selection");
+            choix = { b, cote }; b.classList.add("selection"); return;
+          }
+          const [g, d] = cote === "d" ? [choix.b, b] : [b, choix.b];
+          choix.b.classList.remove("selection"); choix = null;
+          if (g.dataset.i === d.dataset.i) {
+            g.disabled = d.disabled = true; g.classList.add("apparie"); d.classList.add("apparie");
+            if (--restantes === 0) conclure(erreurs === 0, erreurs === 0 ? "correct" : "faux", erreurs ? erreurs + (erreurs > 1 ? " erreurs" : " erreur") + " d'association" : "");
+          } else {
+            erreurs++; g.classList.add("erreur"); d.classList.add("erreur");
+            setTimeout(() => { g.classList.remove("erreur"); d.classList.remove("erreur"); }, 500);
+          }
+        };
+        const items = ex.paires.map((p, i) => ({ g: p[0], d: p[1], i }));
+        melanger(items).forEach((p) => gauche.append(el("button", { type: "button", class: "option", "data-i": p.i, onclick: (e) => cliquer(e.currentTarget, "g") }, cible(p.g))));
+        melanger(items).forEach((p) => droite.append(el("button", { type: "button", class: "option", "data-i": p.i, onclick: (e) => cliquer(e.currentTarget, "d") }, p.d)));
+        zone.append(el("div", { class: "paires" }, gauche, droite));
+        break;
+      }
+
+      default:
+        zone.append(el("p", { class: "erreur" }, "Type d'exercice inconnu : " + ex.type));
+        actions.append(el("button", { class: "principal", onclick: () => surReponse(true) }, "Passer"));
+    }
+  }
+
+  App.exercices = { adapter, afficher, acceptees, consigne };
+})();
