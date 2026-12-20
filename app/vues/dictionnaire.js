@@ -9,6 +9,12 @@
   const NATURES = {
     n: "nom", v: "verbe", adj: "adjectif", adv: "adverbe", pron: "pronom", prep: "préposition",
     conj: "conjonction", num: "nombre", expr: "expression", int: "question", det: "déterminant", part: "particule",
+    sigle: "sigle", abr: "abréviation", fam: "familier", arg: "argot", vulg: "vulgaire",
+  };
+  // Filtres par registre : familier et argot, gros mots, sigles et abréviations.
+  const FILTRES = {
+    tous: () => true, lecons: (e) => e.lecon,
+    familier: (e) => ["fam", "arg", "vulg"].includes(e.nature), sigles: (e) => ["sigle", "abr"].includes(e.nature),
   };
 
   // Articles ignorés pour le classement alphabétique (« das Haus » est rangé à H), propres à chaque langue.
@@ -94,7 +100,7 @@
     const enfants = [
       el("div", { class: "ligne" },
         el("span", { class: "dico-mot" }, App.cible(e.mot, e.rom)),
-        e.nature ? el("span", { class: "nature" }, NATURES[e.nature] || e.nature) : null,
+        e.nature ? el("span", { class: "nature " + e.nature }, NATURES[e.nature] || e.nature) : null,
         e.lecon ? el("span", { class: "vu", title: "Mot vu dans une leçon" }, "leçon") : null,
         App.audio.bouton(ecoute, "petit")),
       el("p", { class: "trad" }, e.fr + (e.frLecon ? " · " + e.frLecon : "")),
@@ -133,14 +139,14 @@
 
       function majChoix() {
         choix.innerHTML = "";
-        for (const [nom, v] of [["Tous les mots", "tous"], ["Vus en leçon", "lecons"]]) {
+        for (const [nom, v] of [["Tous", "tous"], ["Leçons", "lecons"], ["Familier", "familier"], ["Sigles", "sigles"]]) {
           choix.append(el("button", { type: "button", class: filtre === v ? "actif" : "", onclick: () => { filtre = v; majChoix(); afficherListe(); } }, nom));
         }
       }
 
       function afficherListe() {
         const q = normaliser(champ.value);
-        let res = entrees.filter((e) => filtre === "tous" || e.lecon);
+        let res = entrees.filter(FILTRES[filtre]);
         if (q) {
           res = res.map((e) => [e, score(e, q)]).filter(([, s]) => s != null)
             .sort((a, b) => a[1] - b[1] || a[0].tri.localeCompare(b[0].tri, "fr")).map(([e]) => e);

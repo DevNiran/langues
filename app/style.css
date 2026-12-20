@@ -494,6 +494,12 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .mot-dico .dico-mot { font-weight: 700; font-size: 1.08rem; min-width: 0; overflow-wrap: anywhere; }
 .mot-dico .dico-mot .rom { font-weight: 500; }
 .mot-dico .nature { font-size: .72rem; font-weight: 700; color: var(--doux); background: var(--fond); padding: .1rem .45rem; border-radius: 999px; white-space: nowrap; }
+.mot-dico .nature.fam, .mot-dico .nature.arg { color: #9a5b00; background: #fff1d6; }
+.mot-dico .nature.vulg { color: #b3261e; background: #fde4e1; }
+.mot-dico .nature.sigle, .mot-dico .nature.abr { color: #3d4db7; background: #e6e9ff; }
+[data-theme="sombre"] .mot-dico .nature.fam, [data-theme="sombre"] .mot-dico .nature.arg { color: #ffc56b; background: #3d2c10; }
+[data-theme="sombre"] .mot-dico .nature.vulg { color: #ff9b91; background: #43201c; }
+[data-theme="sombre"] .mot-dico .nature.sigle, [data-theme="sombre"] .mot-dico .nature.abr { color: #aab4ff; background: #252a4d; }
 .mot-dico .vu { font-size: .72rem; font-weight: 700; color: var(--u-encre); background: var(--u-clair); padding: .1rem .45rem; border-radius: 999px; white-space: nowrap; }
 .mot-dico .ligne button.audio { margin-left: auto; flex-shrink: 0; }
 .mot-dico .trad { margin: .15rem 0 0; color: var(--texte); }
