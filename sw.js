@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "984919ce5b";
+const VERSION = "15dafb6bf2";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "6c5d503577da",
@@ -15,11 +15,11 @@ const FICHIERS = {
 "app/progression.js": "dea504f653a3",
 "app/srs.js": "8cc704e4a64e",
 "app/stockage.js": "36ac968f70f7",
-"app/style.css": "78723f366d7c",
+"app/style.css": "716cfe15abd3",
 "app/textes-audio.js": "59f9e4ae9093",
 "app/validation.js": "ff2062310e3a",
 "app/vues/accueil.js": "70bc6c18f4c2",
-"app/vues/dictionnaire.js": "2adc5133cb61",
+"app/vues/dictionnaire.js": "e680eb9f24d1",
 "app/vues/langues.js": "3cc812b7358b",
 "app/vues/lecon.js": "8e18ac1bb3b4",
 "app/vues/revision.js": "a23757b9bd78",
@@ -909,7 +909,7 @@ const FICHIERS = {
 "cours/anglais/audio/feb28b3f47e19d.ogg": "bcee59cb7211",
 "cours/anglais/audio/ff7f8462d0404c.ogg": "f01cb2f72052",
 "cours/anglais/audio/index.js": "6e37662031aa",
-"cours/anglais/dictionnaire.js": "ba8499ac90d8",
+"cours/anglais/dictionnaire.js": "e70089976aa3",
 "cours/anglais/parcours.js": "09b72bd84c44",
 "cours/coreen/a1-u01-l01.js": "adaef22a1475",
 "cours/coreen/a1-u01-l02.js": "809b075509b2",

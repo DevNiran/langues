@@ -144,33 +144,56 @@
         }
       }
 
+      // Affichage par tranches : on n'insère que ce qui est proche de l'écran (liste de plus de 5 000 mots).
+      const TRANCHE = 120;
+      let res = [], rendus = 0, groupe = false, lettre = null, bloc = null;
+      const suite = el("div", { class: "dico-suite" });
+      const observateur = "IntersectionObserver" in window
+        ? new IntersectionObserver((xs) => { if (xs.some((x) => x.isIntersecting)) afficherTranche(); }, { rootMargin: "800px" })
+        : null;
+
+      function afficherTranche() {
+        const fin = Math.min(res.length, rendus + TRANCHE);
+        for (; rendus < fin; rendus++) {
+          const e = res[rendus];
+          if (groupe) {
+            const l = (e.tri[0] || "#").toUpperCase();
+            if (l !== lettre) {
+              lettre = l;
+              bloc = el("div", { class: "dico-liste" });
+              liste.append(el("h2", { class: "dico-lettre" }, l), bloc);
+            }
+          }
+          bloc.append(ligne(e));
+        }
+        suite.remove();
+        if (rendus < res.length) {
+          suite.replaceChildren(el("button", { type: "button", class: "dico-plus", onclick: afficherTranche }, "Afficher plus (" + (res.length - rendus) + ")"));
+          liste.append(suite);
+        }
+      }
+
       function afficherListe() {
         const q = normaliser(champ.value);
-        let res = entrees.filter(FILTRES[filtre]);
+        res = entrees.filter(FILTRES[filtre]);
         if (q) {
           res = res.map((e) => [e, score(e, q)]).filter(([, s]) => s != null)
             .sort((a, b) => a[1] - b[1] || a[0].tri.localeCompare(b[0].tri, "fr")).map(([e]) => e);
         }
         compte.textContent = res.length + (res.length > 1 ? " mots" : " mot");
         liste.innerHTML = "";
+        rendus = 0; lettre = null;
         if (!res.length) {
           liste.append(el("p", { class: "dico-vide" }, q ? "Aucun mot ne correspond à « " + champ.value.trim() + " »." : "Aucun mot pour l'instant."));
           return;
         }
-        if (q) { liste.append(el("div", { class: "dico-liste" }, res.map(ligne))); return; }
-        // Sans recherche : groupé par lettre.
-        let lettre = null, bloc = null;
-        for (const e of res) {
-          const l = (e.tri[0] || "#").toUpperCase();
-          if (l !== lettre) {
-            lettre = l;
-            bloc = el("div", { class: "dico-liste" });
-            liste.append(el("h2", { class: "dico-lettre" }, l), bloc);
-          }
-          bloc.append(ligne(e));
-        }
+        // Sans recherche : groupé par lettre ; avec recherche : par pertinence.
+        groupe = !q;
+        if (!groupe) { bloc = el("div", { class: "dico-liste" }); liste.append(bloc); }
+        afficherTranche();
       }
 
+      if (observateur) observateur.observe(suite);
       champ.addEventListener("input", afficherListe);
       champ.addEventListener("keydown", (e) => { if (e.key === "Enter") champ.blur(); });
       majChoix();

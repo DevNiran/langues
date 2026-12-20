@@ -508,4 +508,6 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .mot-dico summary::-webkit-details-marker { display: none; }
 .mot-dico details p { margin: .35rem 0 0; }
 .mot-dico .ex-cible { color: var(--texte); font-weight: 600; }
+.dico-suite { padding: 1rem 0; text-align: center; }
+.dico-suite .dico-plus { width: 100%; }
 .dico-vide { text-align: center; color: var(--doux); padding: 2rem 1rem; }
