@@ -7,34 +7,63 @@
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const installee = window.navigator.standalone === true || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
   const CLE_ASTUCE = "langues.astuce-installation";
-  let pastille = null, aRecharger = false;
+  const CLE_MAJ = "langues.vient-de-se-mettre-a-jour";
+  const INTERVALLE_VERIF = 60 * 1000; // au plus une vérification par minute
+  let pastille = null, aRecharger = false, enregistrement = null, derniereVerif = 0;
 
-  function afficherProgression(pc) {
+  function afficherProgression(pc, maj) {
     if (!pastille) {
       pastille = el("div", { class: "telechargement", role: "status" });
       document.body.append(pastille);
     }
-    pastille.textContent = "Préparation du mode hors ligne… " + pc + " %";
+    pastille.textContent = (maj ? "Mise à jour… " : "Préparation du mode hors ligne… ") + pc + " %";
     if (pc >= 100) setTimeout(() => { pastille && pastille.remove(); pastille = null; }, 600);
+  }
+
+  // Recharge sur la nouvelle version, sauf au milieu d'une leçon ou d'une révision.
+  function rechargerSiPossible() {
+    if (!aRecharger || document.body.classList.contains("concentre")) return;
+    try { sessionStorage.setItem(CLE_MAJ, "1"); } catch (e) {}
+    location.reload();
+  }
+
+  // Demande au navigateur s'il existe une nouvelle version (sw.js a changé sur le site).
+  function verifierMaj(forcer) {
+    if (!enregistrement || !navigator.onLine) return;
+    if (!forcer && Date.now() - derniereVerif < INTERVALLE_VERIF) return;
+    derniereVerif = Date.now();
+    enregistrement.update().catch(() => {});
   }
 
   function enregistrer() {
     if (!enLigne || !("serviceWorker" in navigator)) return;
-    const avait = !!navigator.serviceWorker.controller;
+    let avait = !!navigator.serviceWorker.controller; // une version était déjà installée
     navigator.serviceWorker.addEventListener("message", (e) => {
       const m = e.data || {};
-      if (m.type === "progression" && m.premiere) afficherProgression(m.pc);
+      if (m.type === "progression") afficherProgression(m.pc, !m.premiere);
       if (m.type === "pret") {
-        if (!avait) App.ambiance.toast("Prêt hors ligne : tout le cours fonctionne sans connexion", "coche");
-        else {
+        if (!avait) {
+          avait = true; // les prochaines fois, ce sera une mise à jour
+          App.ambiance.toast("Prêt hors ligne : tout le cours fonctionne sans connexion", "coche");
+        } else {
           // Nouvelle version : on recharge dès que l'on revient à l'accueil (jamais au milieu d'une leçon).
           aRecharger = true;
-          if (!document.body.classList.contains("concentre")) location.reload();
+          rechargerSiPossible();
         }
       }
     });
-    window.addEventListener("hashchange", () => { if (aRecharger && !document.body.classList.contains("concentre")) location.reload(); });
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+    // Après le changement d'écran (le routeur doit d'abord quitter le mode leçon).
+    window.addEventListener("hashchange", () => setTimeout(rechargerSiPossible, 0));
+    // updateViaCache « none » : sw.js est toujours redemandé au site, jamais pris dans le cache du navigateur.
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => {
+      enregistrement = r;
+      verifierMaj(true); // au lancement
+    }).catch(() => {});
+    // L'app de l'écran d'accueil reste en mémoire : on vérifie aussi à chaque retour au premier plan.
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { verifierMaj(); rechargerSiPossible(); } });
+    window.addEventListener("pageshow", (e) => { if (e.persisted) verifierMaj(true); });
+    window.addEventListener("focus", () => verifierMaj());
+    window.addEventListener("online", () => verifierMaj(true));
     // Demande au navigateur de ne pas effacer la progression pour faire de la place.
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   }
@@ -68,6 +97,14 @@
     return "telechargement";
   }
 
-  App.web = { enLigne, ios, installee, enregistrer, encart, partagerFichier };
+  // Après le rechargement d'une mise à jour, on le signale discrètement.
+  function annoncerMaj() {
+    let vient = false;
+    try { vient = sessionStorage.getItem(CLE_MAJ) === "1"; sessionStorage.removeItem(CLE_MAJ); } catch (e) {}
+    if (vient) window.addEventListener("load", () => setTimeout(() => App.ambiance.toast("Langues est à jour", "coche"), 300));
+  }
+
+  App.web = { enLigne, ios, installee, enregistrer, encart, partagerFichier, verifierMaj };
+  annoncerMaj();
   enregistrer();
 })();
