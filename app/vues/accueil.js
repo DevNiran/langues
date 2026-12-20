@@ -123,11 +123,14 @@
           const ecritesU = st.filter((s) => s !== "a-venir").length;
           if (!ecritesU) continue;
           const finie = faites === u.lecons.length;
-          const bloc = el("section", { class: "unite" + (finie ? " finie" : "") },
-            el("div", { class: "tete-unite" },
-              el("div", {}, el("h3", {}, u.titre), el("p", {}, u.description || "")),
-              el("span", { class: "compte" }, finie ? A().icone("coche") : null, faites + " / " + u.lecons.length)),
-            barre(faites, u.lecons.length));
+          const tete = el("div", { class: "tete-unite" },
+            el("div", {}, el("h3", {}, u.titre), el("p", {}, u.description || "")),
+            el("span", { class: "compte" }, finie ? A().icone("coche") : null, faites + " / " + u.lecons.length),
+            niv.replie ? A().icone("bas") : null);
+          // Niveau « replié » (vocabulaire : des centaines de leçons) : chaque unité s'ouvre d'un geste.
+          const bloc = niv.replie
+            ? el("details", { class: "unite repliable" + (finie ? " finie" : ""), open: faites > 0 && !finie }, el("summary", {}, tete), barre(faites, u.lecons.length))
+            : el("section", { class: "unite" + (finie ? " finie" : "") }, tete, barre(faites, u.lecons.length));
           const chemin = el("ol", { class: "chemin" });
           u.lecons.forEach((l, i) => {
             const s = st[i];

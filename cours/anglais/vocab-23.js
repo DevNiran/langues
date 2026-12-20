@@ -1,0 +1,46 @@
+// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("anglais", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : cloud, storm, temperature…"],
+  vocabulaire: [
+    { id: "en.d.cloud", en: "cloud", fr: "nuage" },
+    { id: "en.d.storm", en: "storm", fr: "orage" },
+    { id: "en.d.temperature", en: "temperature", fr: "température" },
+    { id: "en.d.earth-ground", en: "earth / ground", fr: "terre" },
+    { id: "en.d.world", en: "world", fr: "monde" },
+    { id: "en.d.moon", en: "moon", fr: "lune" },
+    { id: "en.d.star", en: "star", fr: "étoile" },
+    { id: "en.d.river", en: "river", fr: "rivière" },
+    { id: "en.d.lake", en: "lake", fr: "lac" },
+    { id: "en.d.forest", en: "forest", fr: "forêt" },
+    { id: "en.d.island", en: "island", fr: "île" },
+    { id: "en.d.plant", en: "plant", fr: "plante" },
+    { id: "en.d.grass", en: "grass", fr: "herbe" },
+    { id: "en.d.leaf", en: "leaf", fr: "feuille" },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : stone, animal, horse…"],
+  vocabulaire: [
+    { id: "en.d.stone", en: "stone", fr: "pierre" },
+    { id: "en.d.animal", en: "animal", fr: "animal" },
+    { id: "en.d.horse", en: "horse", fr: "cheval" },
+    { id: "en.d.cow", en: "cow", fr: "vache" },
+    { id: "en.d.pig", en: "pig", fr: "cochon" },
+    { id: "en.d.sheep", en: "sheep", fr: "mouton" },
+    { id: "en.d.rabbit", en: "rabbit", fr: "lapin" },
+    { id: "en.d.mouse.souris", en: "mouse", fr: "souris" },
+    { id: "en.d.snake", en: "snake", fr: "serpent" },
+    { id: "en.d.insect", en: "insect", fr: "insecte" },
+    { id: "en.d.monkey", en: "monkey", fr: "singe" },
+    { id: "en.d.bear", en: "bear", fr: "ours" },
+    { id: "en.d.elephant", en: "elephant", fr: "éléphant" },
+    { id: "en.d.tiger", en: "tiger", fr: "tigre" },
+  ],
+});

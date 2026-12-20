@@ -1,0 +1,61 @@
+// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (À table) : les exercices sont créés par l'application.
+Cours.lecon("anglais", {
+  id: "voc-u21-l01",
+  titre: "À table 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : food, lunch, soup…"],
+  vocabulaire: [
+    { id: "en.d.food", en: "food", fr: "nourriture" },
+    { id: "en.d.lunch", en: "lunch", fr: "déjeuner" },
+    { id: "en.d.soup", en: "soup", fr: "soupe" },
+    { id: "en.d.salad", en: "salad", fr: "salade" },
+    { id: "en.d.cheese", en: "cheese", fr: "fromage" },
+    { id: "en.d.butter", en: "butter", fr: "beurre" },
+    { id: "en.d.oil", en: "oil", fr: "huile" },
+    { id: "en.d.pepper", en: "pepper", fr: "poivre" },
+    { id: "en.d.sauce", en: "sauce", fr: "sauce" },
+    { id: "en.d.pasta", en: "pasta", fr: "pâtes" },
+    { id: "en.d.noodles", en: "noodles", fr: "nouilles" },
+    { id: "en.d.potato", en: "potato", fr: "pomme de terre" },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u21-l02",
+  titre: "À table 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : tomato, onion, garlic…"],
+  vocabulaire: [
+    { id: "en.d.tomato", en: "tomato", fr: "tomate" },
+    { id: "en.d.onion", en: "onion", fr: "oignon" },
+    { id: "en.d.garlic", en: "garlic", fr: "ail" },
+    { id: "en.d.carrot", en: "carrot", fr: "carotte" },
+    { id: "en.d.mushroom", en: "mushroom", fr: "champignon" },
+    { id: "en.d.banana", en: "banana", fr: "banane" },
+    { id: "en.d.orange.orange-fruit", en: "orange", fr: "orange (fruit)" },
+    { id: "en.d.grapes", en: "grapes", fr: "raisin" },
+    { id: "en.d.strawberry", en: "strawberry", fr: "fraise" },
+    { id: "en.d.lemon", en: "lemon", fr: "citron" },
+    { id: "en.d.cake", en: "cake", fr: "gâteau" },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u21-l03",
+  titre: "À table 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : chocolate, sweet / candy, ice cream…"],
+  vocabulaire: [
+    { id: "en.d.chocolate", en: "chocolate", fr: "chocolat" },
+    { id: "en.d.sweet-candy", en: "sweet / candy", fr: "bonbon" },
+    { id: "en.d.ice-cream", en: "ice cream", fr: "glace (dessert)" },
+    { id: "en.d.juice", en: "juice", fr: "jus" },
+    { id: "en.d.drink", en: "drink", fr: "boisson" },
+    { id: "en.d.pork", en: "pork", fr: "porc" },
+    { id: "en.d.beef", en: "beef", fr: "bœuf" },
+    { id: "en.d.prawn-shrimp", en: "prawn / shrimp", fr: "crevette" },
+    { id: "en.d.menu", en: "menu", fr: "menu / carte" },
+    { id: "en.d.bill-check", en: "bill / check", fr: "addition" },
+    { id: "en.d.hunger", en: "hunger", fr: "faim" },
+    { id: "en.d.thirst", en: "thirst", fr: "soif" },
+  ],
+});

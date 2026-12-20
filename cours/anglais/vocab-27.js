@@ -1,0 +1,47 @@
+// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("anglais", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : sheet, blanket, pillow…"],
+  vocabulaire: [
+    { id: "en.d.sheet", en: "sheet", fr: "drap" },
+    { id: "en.d.blanket", en: "blanket", fr: "couverture" },
+    { id: "en.d.pillow", en: "pillow", fr: "oreiller" },
+    { id: "en.d.curtain", en: "curtain", fr: "rideau" },
+    { id: "en.d.carpet-rug", en: "carpet / rug", fr: "tapis" },
+    { id: "en.d.shelf", en: "shelf", fr: "étagère" },
+    { id: "en.d.desk", en: "desk", fr: "bureau (meuble)" },
+    { id: "en.d.bin-trash-can", en: "bin / trash can", fr: "poubelle" },
+    { id: "en.d.washing-machine", en: "washing machine", fr: "machine à laver" },
+    { id: "en.d.oven", en: "oven", fr: "four" },
+    { id: "en.d.microwave", en: "microwave", fr: "micro-ondes" },
+    { id: "en.d.saucepan", en: "saucepan", fr: "casserole" },
+    { id: "en.d.frying-pan", en: "frying pan", fr: "poêle" },
+    { id: "en.d.tap-faucet", en: "tap / faucet", fr: "robinet" },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : shower, bath / bathtub, socket / outlet…"],
+  vocabulaire: [
+    { id: "en.d.shower", en: "shower", fr: "douche" },
+    { id: "en.d.bath-bathtub", en: "bath / bathtub", fr: "baignoire" },
+    { id: "en.d.socket-outlet", en: "socket / outlet", fr: "prise (électrique)" },
+    { id: "en.d.heating", en: "heating", fr: "chauffage" },
+    { id: "en.d.air-conditioning", en: "air conditioning", fr: "climatisation" },
+    { id: "en.d.fan", en: "fan", fr: "ventilateur" },
+    { id: "en.d.vacuum-cleaner", en: "vacuum cleaner", fr: "aspirateur" },
+    { id: "en.d.housework", en: "housework", fr: "ménage" },
+    { id: "en.d.laundry", en: "laundry", fr: "lessive" },
+    { id: "en.d.the-dishes", en: "the dishes", fr: "vaisselle" },
+    { id: "en.d.rent", en: "rent", fr: "loyer" },
+    { id: "en.d.to-move-house", en: "to move (house)", fr: "déménager" },
+    { id: "en.d.to-tidy-up", en: "to tidy (up)", fr: "ranger" },
+    { id: "en.d.to-switch-on-to-turn-on", en: "to switch on / to turn on", fr: "allumer" },
+    { id: "en.d.to-switch-off-to-turn-off", en: "to switch off / to turn off", fr: "éteindre" },
+  ],
+});

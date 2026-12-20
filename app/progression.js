@@ -19,9 +19,10 @@
     const l = ordre[i];
     if (estAVenir(l, leconExiste)) return "a-venir";
     if (etat.lecons[leconId] && etat.lecons[leconId].terminee) return "terminee";
-    // La leçon précédente qui existe doit être terminée (une leçon prévue mais pas écrite est sautée).
+    if (l.libre) return "disponible";
+    // La leçon précédente qui existe doit être terminée (une leçon prévue mais pas écrite, ou libre, est sautée).
     let j = i - 1;
-    while (j >= 0 && estAVenir(ordre[j], leconExiste)) j--;
+    while (j >= 0 && (estAVenir(ordre[j], leconExiste) || ordre[j].libre)) j--;
     if (j < 0) return "disponible";
     const prec = ordre[j];
     return etat.lecons[prec.id] && etat.lecons[prec.id].terminee ? "disponible" : "verrouillee";
@@ -31,17 +32,28 @@
   function leconPrecedente(parcours, leconId, leconExiste) {
     const ordre = ordreGlobal(parcours);
     let j = ordre.findIndex((l) => l.id === leconId) - 1;
-    while (j >= 0 && estAVenir(ordre[j], leconExiste)) j--;
+    while (j >= 0 && (estAVenir(ordre[j], leconExiste) || ordre[j].libre)) j--;
     return j >= 0 ? ordre[j] : null;
   }
 
-  function leconSuivante(parcours, etat, leconExiste) {
-    for (const l of ordreGlobal(parcours)) {
+  // Prochaine leçon du chemin principal ; une fois celui-ci fini, la première leçon libre pas encore faite.
+  // Avec « apres » (une leçon libre), la leçon libre qui la suit.
+  function leconSuivante(parcours, etat, leconExiste, apres) {
+    const ordre = ordreGlobal(parcours);
+    const libreAFaire = (l) => l.libre && !estAVenir(l, leconExiste) && !(etat.lecons[l.id] && etat.lecons[l.id].terminee);
+    const depuis = apres ? ordre.findIndex((l) => l.id === apres) : -1;
+    if (depuis >= 0 && ordre[depuis].libre) {
+      const l = ordre.slice(depuis + 1).find(libreAFaire) || ordre.find(libreAFaire);
+      return l ? l.id : null;
+    }
+    for (const l of ordre) {
+      if (l.libre) continue;
       const s = statutLecon(parcours, etat, l.id, leconExiste);
       if (s === "disponible") return l.id;
       if (s === "verrouillee") return null;
     }
-    return null;
+    const l = ordre.find(libreAFaire);
+    return l ? l.id : null;
   }
 
   function cartesDeLecon(lecon) {

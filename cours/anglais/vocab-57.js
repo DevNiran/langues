@@ -1,0 +1,62 @@
+// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Gros mots et insultes) : les exercices sont créés par l'application.
+Cours.lecon("anglais", {
+  id: "voc-u57-l01",
+  titre: "Gros mots et insultes 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : fuck, fuck!, fuck off!…"],
+  vocabulaire: [
+    { id: "en.d.fuck", en: "fuck", fr: "putain ; baiser", note: "Gros mots." },
+    { id: "en.d.fuck-2", en: "fuck!", fr: "putain ! merde !", note: "Gros mots." },
+    { id: "en.d.fuck-off", en: "fuck off!", fr: "va te faire foutre ! dégage !", note: "Gros mots." },
+    { id: "en.d.fucking", en: "fucking", fr: "putain de… ; vachement", note: "Gros mots." },
+    { id: "en.d.motherfucker", en: "motherfucker", fr: "enfoiré, fils de pute", note: "Gros mots." },
+    { id: "en.d.shit", en: "shit", fr: "merde", note: "Gros mots." },
+    { id: "en.d.bullshit", en: "bullshit", fr: "conneries", note: "Gros mots." },
+    { id: "en.d.holy-shit", en: "holy shit!", fr: "putain de merde !", note: "Gros mots." },
+    { id: "en.d.damn", en: "damn", fr: "zut, mince ; foutu", note: "Gros mots." },
+    { id: "en.d.goddamn", en: "goddamn", fr: "bon sang ; foutu", note: "Gros mots." },
+    { id: "en.d.hell", en: "hell", fr: "enfer ; bon sang", note: "Gros mots." },
+    { id: "en.d.what-the-hell", en: "what the hell?", fr: "qu'est-ce que c'est que ce bordel ?", note: "Gros mots." },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u57-l02",
+  titre: "Gros mots et insultes 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : bloody, crap, ass / arse…"],
+  vocabulaire: [
+    { id: "en.d.bloody", en: "bloody", fr: "foutu, sacré (UK)", note: "Gros mots." },
+    { id: "en.d.crap", en: "crap", fr: "merde, nul", note: "Gros mots." },
+    { id: "en.d.ass-arse", en: "ass / arse", fr: "cul", note: "Gros mots." },
+    { id: "en.d.asshole-arsehole", en: "asshole / arsehole", fr: "connard, trou du cul", note: "Gros mots." },
+    { id: "en.d.bitch", en: "bitch", fr: "salope, garce", note: "Gros mots." },
+    { id: "en.d.son-of-a-bitch", en: "son of a bitch", fr: "fils de pute", note: "Gros mots." },
+    { id: "en.d.bastard", en: "bastard", fr: "salaud", note: "Gros mots." },
+    { id: "en.d.dick", en: "dick", fr: "bite ; connard", note: "Gros mots." },
+    { id: "en.d.dickhead", en: "dickhead", fr: "tête de nœud, connard", note: "Gros mots." },
+    { id: "en.d.prick", en: "prick", fr: "connard", note: "Gros mots." },
+    { id: "en.d.jerk", en: "jerk", fr: "crétin, abruti", note: "Familier." },
+    { id: "en.d.idiot", en: "idiot", fr: "idiot", note: "Familier." },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u57-l03",
+  titre: "Gros mots et insultes 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : moron, dumbass, loser…"],
+  vocabulaire: [
+    { id: "en.d.moron", en: "moron", fr: "débile, crétin", note: "Familier." },
+    { id: "en.d.dumbass", en: "dumbass", fr: "abruti", note: "Gros mots." },
+    { id: "en.d.loser", en: "loser", fr: "nul, raté", note: "Familier." },
+    { id: "en.d.douchebag", en: "douchebag", fr: "gros con", note: "Gros mots." },
+    { id: "en.d.wanker", en: "wanker", fr: "branleur (UK)", note: "Gros mots." },
+    { id: "en.d.twat", en: "twat", fr: "connard (UK)", note: "Gros mots." },
+    { id: "en.d.piss-off", en: "piss off!", fr: "dégage ! fous le camp !", note: "Gros mots." },
+    { id: "en.d.pissed", en: "pissed", fr: "furax (US) ; bourré (UK)", note: "Gros mots." },
+    { id: "en.d.screw-you", en: "screw you!", fr: "va te faire voir !", note: "Gros mots." },
+    { id: "en.d.shut-up", en: "shut up!", fr: "tais-toi !", note: "Familier." },
+    { id: "en.d.sucks", en: "sucks", fr: "c'est nul", note: "Gros mots." },
+    { id: "en.d.jeez-geez", en: "jeez / geez", fr: "mince, bon sang", note: "Familier." },
+  ],
+});

@@ -511,3 +511,8 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .dico-suite { padding: 1rem 0; text-align: center; }
 .dico-suite .dico-plus { width: 100%; }
 .dico-vide { text-align: center; color: var(--doux); padding: 2rem 1rem; }
+.unite.repliable > summary { list-style: none; cursor: pointer; }
+.unite.repliable > summary::-webkit-details-marker { display: none; }
+.unite.repliable .tete-unite > .ico { color: var(--doux); transition: transform .2s; align-self: center; }
+.unite.repliable[open] .tete-unite > .ico { transform: rotate(180deg); }
+.unite.repliable:not([open]) { padding-bottom: 1rem; }

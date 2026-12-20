@@ -209,5 +209,41 @@
     }
   }
 
-  App.exercices = { adapter, afficher, acceptees, consigne };
+  // Exercices créés à partir du seul vocabulaire (leçons « auto ») : un exercice par mot, de types variés,
+  // plus un exercice d'association. Les mauvaises réponses proposées viennent des autres mots de la leçon.
+  function generer(vocab) {
+    const mots = vocab.filter((v) => v.en && v.fr);
+    const leurres = (v, cle, n) => {
+      // Jamais un mot qui serait aussi une bonne réponse (même traduction, ou même mot anglais).
+      const autre = cle === "en" ? "fr" : "en";
+      const vus = new Set([v[cle]]);
+      return melanger(mots).filter((w) => w[autre] !== v[autre] && !vus.has(w[cle]) && vus.add(w[cle])).slice(0, n).map((w) => w[cle]);
+    };
+    const principal = (v) => variantes(v.en)[0];
+    const types = ["qcm", "inverse", "ecoute", "traduction"];
+    const res = [];
+    melanger(mots).forEach((v, i) => {
+      const type = types[i % types.length];
+      if (type === "qcm") {
+        res.push({ type: "qcm", question: v.en, audio: principal(v), options: [v.fr, ...leurres(v, "fr", 2)], reponse: v.fr });
+      } else if (type === "inverse") {
+        res.push({ type: "qcm", consigne: "Comment dit-on… ?", question: v.fr, options: [v.en, ...leurres(v, "en", 2)], reponse: v.en });
+      } else if (type === "ecoute") {
+        res.push({ type: "ecoute", audio: principal(v), traduction: v.fr, options: [v.en, ...leurres(v, "en", 2)], reponse: v.en });
+      } else {
+        res.push({ type: "traduction", sens: "fr-en", question: v.fr, reponses: [v.en] });
+      }
+    });
+    const paires = [];
+    const g = new Set(), d = new Set();
+    for (const v of melanger(mots)) {
+      if (paires.length >= 5) break;
+      if (g.has(v.en) || d.has(v.fr)) continue;
+      g.add(v.en); d.add(v.fr); paires.push([v.en, v.fr]);
+    }
+    if (paires.length >= 2) res.splice(Math.min(3, res.length), 0, { type: "paires", paires });
+    return res;
+  }
+
+  App.exercices = { adapter, afficher, acceptees, consigne, generer };
 })();

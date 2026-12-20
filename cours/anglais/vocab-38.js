@@ -1,0 +1,46 @@
+// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sports et loisirs) : les exercices sont créés par l'application.
+Cours.lecon("anglais", {
+  id: "voc-u38-l01",
+  titre: "Sports et loisirs 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : football / soccer, tennis, running…"],
+  vocabulaire: [
+    { id: "en.d.football-soccer", en: "football / soccer", fr: "football" },
+    { id: "en.d.tennis", en: "tennis", fr: "tennis" },
+    { id: "en.d.running", en: "running", fr: "course à pied" },
+    { id: "en.d.swimming", en: "swimming", fr: "natation" },
+    { id: "en.d.skiing", en: "skiing", fr: "ski" },
+    { id: "en.d.hiking", en: "hiking", fr: "randonnée" },
+    { id: "en.d.match-game", en: "match / game", fr: "match" },
+    { id: "en.d.player", en: "player", fr: "joueur" },
+    { id: "en.d.concert", en: "concert", fr: "concert" },
+    { id: "en.d.theatre-theater", en: "theatre / theater", fr: "théâtre" },
+    { id: "en.d.exhibition", en: "exhibition", fr: "exposition" },
+    { id: "en.d.show", en: "show", fr: "spectacle" },
+    { id: "en.d.dance", en: "dance", fr: "danse" },
+    { id: "en.d.painting", en: "painting", fr: "peinture" },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u38-l02",
+  titre: "Sports et loisirs 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : drawing, novel, poem…"],
+  vocabulaire: [
+    { id: "en.d.drawing", en: "drawing", fr: "dessin" },
+    { id: "en.d.novel", en: "novel", fr: "roman" },
+    { id: "en.d.poem", en: "poem", fr: "poème" },
+    { id: "en.d.video-game", en: "video game", fr: "jeu vidéo" },
+    { id: "en.d.chess", en: "chess", fr: "échecs" },
+    { id: "en.d.playing-cards", en: "playing cards", fr: "cartes à jouer" },
+    { id: "en.d.guitar", en: "guitar", fr: "guitare" },
+    { id: "en.d.piano", en: "piano", fr: "piano" },
+    { id: "en.d.instrument", en: "instrument", fr: "instrument" },
+    { id: "en.d.hobby", en: "hobby", fr: "loisir" },
+    { id: "en.d.fishing", en: "fishing", fr: "pêche (activité)" },
+    { id: "en.d.to-draw", en: "to draw", fr: "dessiner" },
+    { id: "en.d.to-paint", en: "to paint", fr: "peindre" },
+    { id: "en.d.to-train", en: "to train", fr: "s'entraîner" },
+  ],
+});

@@ -3,14 +3,18 @@
   const enCours = {};
   const invalides = {};
 
+  const scripts = {};
+
   function chargerScript(src) {
-    return new Promise((resolve, reject) => {
+    if (scripts[src]) return scripts[src];
+    scripts[src] = new Promise((resolve, reject) => {
       const s = document.createElement("script");
       s.src = src;
       s.onload = () => resolve();
-      s.onerror = () => reject(new Error("Fichier introuvable : " + src));
+      s.onerror = () => { delete scripts[src]; reject(new Error("Fichier introuvable : " + src)); };
       document.head.appendChild(s);
     });
+    return scripts[src];
   }
 
   function trouver(parcours, leconId) {

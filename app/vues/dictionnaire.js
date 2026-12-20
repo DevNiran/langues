@@ -53,13 +53,15 @@
     for (const l of App.progression.ordreGlobal(parcours)) titres[l.id] = l.titre;
     const entrees = [];
     const parCle = {};
+    const exacts = {}; // « mot|traduction » : pour rattacher chaque homonyme (bat : chauve-souris / batte) à la bonne entrée
     for (const [mot, fr, nature, rom] of Cours.obtenirDictionnaire(langueId) || []) {
       const e = { mot, fr, nature, rom: rom || null };
       entrees.push(e);
+      exacts[mot + "|" + fr] = e;
       for (const v of variantes(mot)) for (const k of cles(v)) parCle[k] = parCle[k] || e;
     }
     for (const v of Object.values(App.vocabulaire())) {
-      let e = variantes(v.en).flatMap(cles).map((k) => parCle[k]).find(Boolean);
+      let e = exacts[v.en + "|" + v.fr] || variantes(v.en).flatMap(cles).map((k) => parCle[k]).find(Boolean);
       if (!e) {
         e = { mot: v.en, fr: v.fr, nature: null, rom: v.rom || null };
         entrees.push(e);

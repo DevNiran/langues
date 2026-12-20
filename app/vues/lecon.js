@@ -37,7 +37,9 @@
       const corps = el("section", { class: "carte corps-lecon" });
       c.append(haut, corps);
       const nbVocab = lecon.vocabulaire.length;
-      const nbEx = (lecon.exercices || []).length;
+      const sansGrammaire = !lecon.grammaire && lecon.auto;
+      const exercicesLecon = () => (lecon.auto && !(lecon.exercices || []).length ? App.exercices.generer(lecon.vocabulaire) : lecon.exercices || []);
+      const nbEx = exercicesLecon().length;
       const total = nbVocab + 1 + nbEx;
 
       function etape(nom, avance) {
@@ -65,7 +67,8 @@
               el("p", {}, v.exemple.fr)) : null));
         setTimeout(() => App.audio.parler(enPrincipal), 200);
         const dernier = i + 1 >= nbVocab;
-        const suite = el("button", { class: "principal", onclick: () => (dernier ? grammaire() : decouverte(i + 1)) }, dernier ? "Voir la grammaire" : "Suivant");
+        const suite = el("button", { class: "principal", onclick: () => (!dernier ? decouverte(i + 1) : sansGrammaire ? pratique() : grammaire()) },
+          !dernier ? "Suivant" : sansGrammaire ? "C'est parti pour les exercices" : "Voir la grammaire");
         corps.append(el("div", { class: "actions" }, i > 0 ? el("button", { onclick: () => decouverte(i - 1) }, "Précédent") : null, suite));
         suite.focus();
       }
@@ -82,7 +85,7 @@
       // 3. Pratique
       function pratique() {
         const dispo = App.audio.disponible();
-        const file = (lecon.exercices || []).map((ex, i) => ({ ex: App.exercices.adapter(ex, dispo), i, reprise: false }));
+        const file = exercicesLecon().map((ex, i) => ({ ex: App.exercices.adapter(ex, dispo), i, reprise: false }));
         let justes = 0, faits = 0;
         const reprises = [];
         function suivant() {
@@ -124,7 +127,7 @@
           App.enregistrer();
           A().sons.fin();
           A().confettis();
-          const suivId = App.progression.leconSuivante(parcours, App.etat, App.leconExiste());
+          const suivId = App.progression.leconSuivante(parcours, App.etat, App.leconExiste(), id);
           const etoiles = score >= 0.95 ? "★★★" : score >= 0.88 ? "★★☆" : "★☆☆";
           corps.append(el("div", { class: "bilan reussi" },
             el("div", { class: "medaille" }, pct + " %"),
@@ -142,9 +145,9 @@
           corps.append(el("div", { class: "bilan" },
             el("div", { class: "medaille" }, pct + " %"),
             el("h2", {}, "Presque ! Encore un essai"),
-            el("p", {}, "Il faut " + SEUIL * 100 + " % pour valider la leçon. Relisez la grammaire, puis réessayez : la deuxième fois est souvent la bonne."),
+            el("p", {}, "Il faut " + SEUIL * 100 + " % pour valider la leçon. " + (sansGrammaire ? "Revoyez les mots" : "Relisez la grammaire") + ", puis réessayez : la deuxième fois est souvent la bonne."),
             el("div", { class: "actions" },
-              el("button", { onclick: () => grammaire() }, "Revoir la grammaire"),
+              el("button", { onclick: () => (sansGrammaire ? decouverte(0) : grammaire()) }, sansGrammaire ? "Revoir les mots" : "Revoir la grammaire"),
               el("button", { class: "principal", onclick: () => pratique() }, "Réessayer"))));
         }
         const btn = corps.querySelector(".principal"); if (btn) btn.focus();

@@ -1,0 +1,45 @@
+// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("anglais", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : flight, booking / reservation, reception…"],
+  vocabulaire: [
+    { id: "en.d.flight", en: "flight", fr: "vol (en avion)" },
+    { id: "en.d.booking-reservation", en: "booking / reservation", fr: "réservation" },
+    { id: "en.d.reception", en: "reception", fr: "réception" },
+    { id: "en.d.luggage", en: "luggage", fr: "bagages" },
+    { id: "en.d.visa", en: "visa", fr: "visa" },
+    { id: "en.d.customs", en: "customs", fr: "douane" },
+    { id: "en.d.border", en: "border", fr: "frontière" },
+    { id: "en.d.foreigner", en: "foreigner", fr: "étranger (personne)" },
+    { id: "en.d.guide", en: "guide", fr: "guide" },
+    { id: "en.d.postcard", en: "postcard", fr: "carte postale" },
+    { id: "en.d.souvenir", en: "souvenir", fr: "souvenir (objet)" },
+    { id: "en.d.camping", en: "camping", fr: "camping" },
+    { id: "en.d.tent", en: "tent", fr: "tente" },
+    { id: "en.d.view", en: "view", fr: "vue" },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : landscape, port / harbour, platform…"],
+  vocabulaire: [
+    { id: "en.d.landscape", en: "landscape", fr: "paysage" },
+    { id: "en.d.port-harbour", en: "port / harbour", fr: "port" },
+    { id: "en.d.platform", en: "platform", fr: "quai" },
+    { id: "en.d.delay", en: "delay", fr: "retard" },
+    { id: "en.d.departure", en: "departure", fr: "départ" },
+    { id: "en.d.arrival", en: "arrival", fr: "arrivée" },
+    { id: "en.d.return-ticket-round-trip", en: "return ticket / round trip", fr: "aller-retour" },
+    { id: "en.d.backpack", en: "backpack", fr: "sac à dos" },
+    { id: "en.d.sun-cream-sunscreen", en: "sun cream / sunscreen", fr: "crème solaire" },
+    { id: "en.d.swimsuit", en: "swimsuit", fr: "maillot de bain" },
+    { id: "en.d.to-get-lost", en: "to get lost", fr: "se perdre" },
+    { id: "en.d.to-take-off", en: "to take off", fr: "décoller" },
+    { id: "en.d.to-land", en: "to land", fr: "atterrir" },
+  ],
+});

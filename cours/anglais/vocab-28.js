@@ -1,0 +1,62 @@
+// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("anglais", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : flour, yoghurt, cream…"],
+  vocabulaire: [
+    { id: "en.d.flour", en: "flour", fr: "farine" },
+    { id: "en.d.yoghurt", en: "yoghurt", fr: "yaourt" },
+    { id: "en.d.cream", en: "cream", fr: "crème" },
+    { id: "en.d.honey", en: "honey", fr: "miel" },
+    { id: "en.d.jam", en: "jam", fr: "confiture" },
+    { id: "en.d.vinegar", en: "vinegar", fr: "vinaigre" },
+    { id: "en.d.spices", en: "spices", fr: "épices" },
+    { id: "en.d.sandwich", en: "sandwich", fr: "sandwich" },
+    { id: "en.d.pizza", en: "pizza", fr: "pizza" },
+    { id: "en.d.chips-fries", en: "chips / fries", fr: "frites" },
+    { id: "en.d.ham", en: "ham", fr: "jambon" },
+    { id: "en.d.sausage", en: "sausage", fr: "saucisse" },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : salmon, beans, peas…"],
+  vocabulaire: [
+    { id: "en.d.salmon", en: "salmon", fr: "saumon" },
+    { id: "en.d.beans", en: "beans", fr: "haricots" },
+    { id: "en.d.peas", en: "peas", fr: "petits pois" },
+    { id: "en.d.cabbage", en: "cabbage", fr: "chou" },
+    { id: "en.d.cucumber", en: "cucumber", fr: "concombre" },
+    { id: "en.d.pepper-vegetable", en: "pepper (vegetable)", fr: "poivron" },
+    { id: "en.d.aubergine-eggplant", en: "aubergine / eggplant", fr: "aubergine" },
+    { id: "en.d.corn", en: "corn", fr: "maïs" },
+    { id: "en.d.watermelon", en: "watermelon", fr: "pastèque" },
+    { id: "en.d.mango", en: "mango", fr: "mangue" },
+    { id: "en.d.pineapple", en: "pineapple", fr: "ananas" },
+    { id: "en.d.cherry", en: "cherry", fr: "cerise" },
+  ],
+});
+Cours.lecon("anglais", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : peach, pear, nut / walnut…"],
+  vocabulaire: [
+    { id: "en.d.peach", en: "peach", fr: "pêche" },
+    { id: "en.d.pear", en: "pear", fr: "poire" },
+    { id: "en.d.nut-walnut", en: "nut / walnut", fr: "noix" },
+    { id: "en.d.peanut", en: "peanut", fr: "cacahuète" },
+    { id: "en.d.sparkling-water", en: "sparkling water", fr: "eau gazeuse" },
+    { id: "en.d.alcohol", en: "alcohol", fr: "alcool" },
+    { id: "en.d.recipe", en: "recipe", fr: "recette" },
+    { id: "en.d.dessert", en: "dessert", fr: "dessert" },
+    { id: "en.d.to-boil", en: "to boil", fr: "faire bouillir" },
+    { id: "en.d.to-fry", en: "to fry", fr: "faire frire" },
+    { id: "en.d.to-mix", en: "to mix", fr: "mélanger" },
+    { id: "en.d.to-peel", en: "to peel", fr: "éplucher" },
+  ],
+});
