@@ -124,6 +124,7 @@
   const ONGLETS = [
     ["accueil", "#/", "maison", "Apprendre"],
     ["revision", "#/revision", "cartes", "Réviser"],
+    ["dictionnaire", "#/dictionnaire", "livre", "Dico"],
     ["stats", "#/stats", "graphe", "Progrès"],
     ["langues", "#/langues", "globe", "Langues"],
   ];
@@ -144,7 +145,7 @@
     const conteneur = document.getElementById("vue");
     const morceaux = (location.hash || "#/").slice(2).split("/");
     const nom = morceaux[0] || "accueil";
-    const vues = { accueil: "accueil", lecon: "lecon", revision: "revision", stats: "stats", langues: "langues" };
+    const vues = { accueil: "accueil", lecon: "lecon", revision: "revision", stats: "stats", langues: "langues", dictionnaire: "dictionnaire" };
     const cle = vues[nom] || "accueil";
     if (window.speechSynthesis) window.speechSynthesis.cancel();
     conteneur.innerHTML = "";

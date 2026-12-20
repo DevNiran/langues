@@ -7,6 +7,7 @@ App.vues = App.vues || {};
   const parcours = {};
   const lecons = {};
   const audios = {};
+  const dictionnaires = {};
 
   window.Cours = {
     langues(liste) { langues.splice(0, langues.length, ...liste); },
@@ -18,6 +19,9 @@ App.vues = App.vues || {};
     // Enregistrements audio : { texte: fichier }, produits par outils/generer-voix.ps1.
     audio(langueId, table) { audios[langueId] = table; },
     obtenirAudio(langueId) { return audios[langueId] || {}; },
+    // Dictionnaire langue → français : [[mot, traduction, nature, romanisation?], …] (cours/<langue>/dictionnaire.js).
+    dictionnaire(langueId, liste) { dictionnaires[langueId] = liste; },
+    obtenirDictionnaire(langueId) { return dictionnaires[langueId] || null; },
     obtenirLangues() { return langues.slice(); },
     obtenirParcours(langueId) { return parcours[langueId]; },
     obtenirLecon(langueId, leconId) { return (lecons[langueId] || {})[leconId]; },
