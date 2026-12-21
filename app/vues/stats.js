@@ -75,6 +75,14 @@
         } }, voixDispo.map((v) => el("option", Object.assign({ value: v.voiceURI }, actuelle && v.voiceURI === actuelle.voiceURI ? { selected: "" } : {}),
           v.name.replace(/\s*\((enhanced|premium|améliorée?)\)/i, "") + " · " + NIV[Au.qualite(v)] + (v.lang.replace("_", "-") !== App.langue().codeVoix ? " (" + v.lang.replace("_", "-") + ")" : "")))),
         el("button", { type: "button", onclick: testVoix }, "Tester")) : el("p", {}, "Aucune voix " + App.langue().voix + " sur cet appareil.");
+      const sourceActuelle = (etat.reglages.sourceVoix || {})[App.langue().id] === "appareil" ? "appareil" : "enregistrements";
+      const choixSource = el("div", { class: "choix" }, [["Enregistrements", "enregistrements"], ["Voix choisie", "appareil"]].map(([nom, v]) => el("button", {
+        class: sourceActuelle === v ? "actif" : "",
+        onclick: () => {
+          etat.reglages.sourceVoix = Object.assign({}, etat.reglages.sourceVoix, { [App.langue().id]: v });
+          App.enregistrer(); c.innerHTML = ""; App.vues.stats.afficher(c);
+        },
+      }, nom)));
       const champ = (cle, libelle) => el("label", { class: "reglage" }, libelle,
         el("input", { type: "number", min: "0", max: "9999", value: etat.reglages[cle], onchange: (e) => {
           const v = Math.max(0, parseInt(e.target.value, 10) || 0);
@@ -86,7 +94,9 @@
         el("div", { class: "reglage" }, el("span", {}, "Apparence"), choixTheme),
         el("div", { class: "reglage" }, el("span", {}, "Sons"), choixSon),
         el("div", { class: "reglage" }, el("span", {}, "Voix " + App.langue().voix), choixVoix,
-          el("p", { class: "explication-reglage" }, "Les mots des leçons ont des enregistrements. Pour les autres, l'appareil lit avec sa propre voix. "
+          voixDispo.length && Au.enregistre() ? el("div", { class: "reglage" }, el("span", {}, "Prononciation"), choixSource) : null,
+          el("p", { class: "explication-reglage" }, "« Enregistrements » : les mots sont lus par une voix neuronale enregistrée ; la voix choisie ci-dessus ne lit que ce qui n'est pas enregistré. "
+            + "« Voix choisie » : tout est lu par la voix de l'appareil sélectionnée. "
             + "Pour une voix bien plus naturelle (gratuit) sur iPhone : Réglages › Accessibilité › Contenu énoncé › Voix › " + App.langue().nom
             + ", téléchargez une voix « Premium » ou « Améliorée », puis rouvrez l'application et choisissez-la ici.")),
         App.langue().ecriture !== "latine" ? el("div", { class: "reglage" }, el("span", {}, "Lecture en lettres latines"), choixRom,

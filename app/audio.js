@@ -78,6 +78,9 @@
   function parler(texte, options) {
     const lent = !!(options && options.lent);
     arreter();
+    // Réglage « Voix de l'appareil » : la voix choisie passe avant les enregistrements.
+    const appareil = App.etat && (App.etat.reglages.sourceVoix || {})[langueId] === "appareil";
+    if (appareil && synthese(texte, lent)) return true;
     const f = fichier(texte);
     if (f) {
       const a = new Audio(App.chargeur.base + "cours/" + langueId + "/audio/" + f);
