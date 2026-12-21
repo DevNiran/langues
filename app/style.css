@@ -518,3 +518,8 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .unite.repliable .tete-unite > .ico { color: var(--doux); transition: transform .2s; align-self: center; }
 .unite.repliable[open] .tete-unite > .ico { transform: rotate(180deg); }
 .unite.repliable:not([open]) { padding-bottom: 1rem; }
+
+/* Choix de la voix de synthèse (réglages) */
+.choix-voix { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.choix-voix select { flex: 1; min-width: 0; max-width: 100%; font: inherit; padding: 8px 10px; border-radius: 12px; border: 1px solid var(--bord, #ddd); background: var(--carte, #fff); color: inherit; }
+.choix-voix button { font: inherit; font-weight: 600; padding: 8px 14px; border-radius: 12px; border: 0; background: var(--u-clair); color: var(--u-fonce); cursor: pointer; }

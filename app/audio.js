@@ -28,15 +28,32 @@
   function table() { return window.Cours && Cours.obtenirAudio ? Cours.obtenirAudio(langueId) : {}; }
   function fichier(texte) { return table()[App.textesAudio.cle(texte)] || null; }
 
-  // Meilleure voix système : voix « naturelles » d'abord, puis l'accent du cours, puis n'importe quel anglais.
-  function choisirVoix() {
+  // Qualité d'une voix système. iPhone / Mac : « Premium » > « Améliorée » > standard ;
+  // les voix fantaisie (Albert, Bulles…) et les voix « Eloquence » (Grand-mère, Rocko…) sont écartées.
+  const FANTAISIE = /^(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|junior|ralph|fred|kathy)\b/i;
+  function qualite(v) {
+    const id = (v.voiceURI || "") + " " + v.name;
+    if (/eloquence|speech\.synthesis\.voice/i.test(id) || FANTAISIE.test(v.name)) return -1;
+    if (/premium/i.test(id)) return 4;
+    if (/enhanced|am[ée]lior|natural|neural|online/i.test(id)) return 3;
+    if (/siri/i.test(id)) return 2;
+    return 1;
+  }
+  function deLaLangue(v) {
     const prefixe = codeVoix.split("-")[0];
-    const de = (v) => v.lang && v.lang.replace("_", "-").toLowerCase().startsWith(prefixe);
-    const naturelle = (v) => /natural|neural|online/i.test(v.name);
-    return voix.find((v) => de(v) && naturelle(v) && v.lang === codeVoix) ||
-      voix.find((v) => de(v) && naturelle(v)) ||
-      voix.find((v) => v.lang === codeVoix) ||
-      voix.find(de);
+    return v.lang && v.lang.replace("_", "-").toLowerCase().startsWith(prefixe);
+  }
+  // Voix de la langue du cours, de la meilleure à la moins bonne (l'accent du cours départage).
+  function liste() {
+    const accent = (v) => (v.lang.replace("_", "-") === codeVoix ? 0.5 : 0);
+    return voix.filter((v) => deLaLangue(v) && qualite(v) >= 0)
+      .sort((a, b) => (qualite(b) + accent(b)) - (qualite(a) + accent(a)) || a.name.localeCompare(b.name));
+  }
+  // Voix choisie dans les réglages, sinon la meilleure disponible.
+  function choisirVoix() {
+    const choix = App.etat && App.etat.reglages.voix && App.etat.reglages.voix[langueId];
+    const l = liste();
+    return (choix && l.find((v) => v.voiceURI === choix)) || l[0] || voix.find(deLaLangue);
   }
 
   function enregistre() { return Object.keys(table()).length > 0; }
@@ -51,7 +68,7 @@
     const v = choisirVoix();
     if (!v) return false;
     const u = new SpeechSynthesisUtterance(texte);
-    u.voice = v; u.lang = v.lang; u.rate = lent ? 0.6 : 0.85; u.volume = 1;
+    u.voice = v; u.lang = v.lang; u.rate = lent ? 0.6 : 0.9; u.volume = 1;
     window.speechSynthesis.speak(u);
     return true;
   }
@@ -104,5 +121,5 @@
     }, App.ambiance.icone("tortue"), "Lent");
   }
 
-  App.audio = { init, disponible, enregistre, fichier, parler, jouer, arreter, bouton, boutonLent, LENT };
+  App.audio = { init, synthese, liste, qualite, choisirVoix, disponible, enregistre, fichier, parler, jouer, arreter, bouton, boutonLent, LENT };
 })();

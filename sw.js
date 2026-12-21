@@ -1,10 +1,10 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "9c9ba15f88";
+const VERSION = "209c727373";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
-"app/audio.js": "6c5d503577da",
+"app/audio.js": "cd21e816bc45",
 "app/chargeur.js": "f71684accc62",
 "app/correction.js": "a2a5f23154e7",
 "app/exercices.js": "c2e73f187b20",
@@ -15,7 +15,7 @@ const FICHIERS = {
 "app/progression.js": "f404e15914ca",
 "app/srs.js": "8cc704e4a64e",
 "app/stockage.js": "36ac968f70f7",
-"app/style.css": "f231b0757fe9",
+"app/style.css": "3abe0822236a",
 "app/textes-audio.js": "59f9e4ae9093",
 "app/validation.js": "ff2062310e3a",
 "app/vues/accueil.js": "283e7b803b8e",
@@ -23,7 +23,7 @@ const FICHIERS = {
 "app/vues/langues.js": "3cc812b7358b",
 "app/vues/lecon.js": "3145ada88653",
 "app/vues/revision.js": "a23757b9bd78",
-"app/vues/stats.js": "a1703834a018",
+"app/vues/stats.js": "5bf09bcc58af",
 "app/web.js": "e8bcdd05d0a8",
 "cours/allemand/a1-u01-l01.js": "9073cd181a4b",
 "cours/allemand/a1-u01-l02.js": "6d176d387230",

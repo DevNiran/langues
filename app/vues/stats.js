@@ -61,6 +61,20 @@
         class: (etat.reglages.theme || "auto") === v ? "actif" : "",
         onclick: () => { etat.reglages.theme = v; App.enregistrer(); App.appliquerTheme(); c.innerHTML = ""; App.vues.stats.afficher(c); },
       }, nom)));
+      // Voix de synthèse (mots sans enregistrement : dictionnaire, vocabulaire).
+      const Au = App.audio, voixDispo = Au.liste(), actuelle = Au.choisirVoix();
+      const NIV = ["", "standard", "Siri", "améliorée", "premium"];
+      const PHRASES = { anglais: "Hello, how are you today?", espagnol: "Hola, ¿qué tal estás?", italien: "Ciao, come stai oggi?",
+        allemand: "Hallo, wie geht es dir heute?", neerlandais: "Hallo, hoe gaat het vandaag?", japonais: "こんにちは、お元気ですか？",
+        coreen: "안녕하세요, 오늘 어떻게 지내세요?", mandarin: "你好，你今天好吗？", thai: "สวัสดีครับ วันนี้สบายดีไหม", russe: "Здравствуйте, как у вас дела?" };
+      const testVoix = () => { Au.arreter(); Au.synthese(PHRASES[App.langue().id] || App.langue().natif); };
+      const choixVoix = voixDispo.length ? el("div", { class: "choix-voix" },
+        el("select", { "aria-label": "Voix", onchange: (e) => {
+          etat.reglages.voix = Object.assign({}, etat.reglages.voix, { [App.langue().id]: e.target.value });
+          App.enregistrer(); testVoix();
+        } }, voixDispo.map((v) => el("option", Object.assign({ value: v.voiceURI }, actuelle && v.voiceURI === actuelle.voiceURI ? { selected: "" } : {}),
+          v.name.replace(/\s*\((enhanced|premium|améliorée?)\)/i, "") + " · " + NIV[Au.qualite(v)] + (v.lang.replace("_", "-") !== App.langue().codeVoix ? " (" + v.lang.replace("_", "-") + ")" : "")))),
+        el("button", { type: "button", onclick: testVoix }, "Tester")) : el("p", {}, "Aucune voix " + App.langue().voix + " sur cet appareil.");
       const champ = (cle, libelle) => el("label", { class: "reglage" }, libelle,
         el("input", { type: "number", min: "0", max: "9999", value: etat.reglages[cle], onchange: (e) => {
           const v = Math.max(0, parseInt(e.target.value, 10) || 0);
@@ -71,6 +85,10 @@
         el("p", { class: "explication-reglage" }, "1 point par carte révisée, " + M.POINTS_LECON + " points par nouvelle leçon terminée."),
         el("div", { class: "reglage" }, el("span", {}, "Apparence"), choixTheme),
         el("div", { class: "reglage" }, el("span", {}, "Sons"), choixSon),
+        el("div", { class: "reglage" }, el("span", {}, "Voix " + App.langue().voix), choixVoix,
+          el("p", { class: "explication-reglage" }, "Les mots des leçons ont des enregistrements. Pour les autres, l'appareil lit avec sa propre voix. "
+            + "Pour une voix bien plus naturelle (gratuit) sur iPhone : Réglages › Accessibilité › Contenu énoncé › Voix › " + App.langue().nom
+            + ", téléchargez une voix « Premium » ou « Améliorée », puis rouvrez l'application et choisissez-la ici.")),
         App.langue().ecriture !== "latine" ? el("div", { class: "reglage" }, el("span", {}, "Lecture en lettres latines"), choixRom,
           el("p", { class: "explication-reglage" }, "Masquez-la quand vous savez lire l'écriture : vous pourrez toujours répondre en lettres latines.")) : null,
         champ("nouvellesParJour", "Nouvelles cartes par jour"),
