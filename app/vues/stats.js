@@ -99,8 +99,7 @@
           (voixDispo.length || Au.IOS) && Au.enregistre() ? el("div", { class: "reglage" }, el("span", {}, "Prononciation"), choixSource) : null,
           el("p", { class: "explication-reglage" }, "« Enregistrements » : les mots sont lus par une voix neuronale enregistrée ; la voix choisie ci-dessus ne lit que ce qui n'est pas enregistré. "
             + "« Voix choisie » : tout est lu par la voix de l'appareil sélectionnée. "
-            + "Pour une voix bien plus naturelle (gratuit) sur iPhone : Réglages › Accessibilité › Contenu énoncé › Voix › " + App.langue().nom
-            + ", téléchargez une voix « Premium » ou « Améliorée » et cochez-la, puis rouvrez l'application. Si elle n'est pas dans la liste ci-dessus, choisissez « Celle réglée sur l'iPhone ».")),
+            + (Au.IOS ? "Sur iPhone, Apple ne montre aux applications web que les voix installées d'origine : une voix téléchargée dans les Réglages (Premium, Améliorée) peut ne pas apparaître ici." : ""))),
         App.langue().ecriture !== "latine" ? el("div", { class: "reglage" }, el("span", {}, "Lecture en lettres latines"), choixRom,
           el("p", { class: "explication-reglage" }, "Masquez-la quand vous savez lire l'écriture : vous pourrez toujours répondre en lettres latines.")) : null,
         champ("nouvellesParJour", "Nouvelles cartes par jour"),
