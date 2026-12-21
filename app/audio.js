@@ -45,6 +45,7 @@
   }
   // Voix de la langue du cours, de la meilleure à la moins bonne (l'accent du cours départage).
   function liste() {
+    rafraichir();
     const accent = (v) => (v.lang.replace("_", "-") === codeVoix ? 0.5 : 0);
     return voix.filter((v) => deLaLangue(v) && qualite(v) >= 0)
       .sort((a, b) => (qualite(b) + accent(b)) - (qualite(a) + accent(a)) || a.name.localeCompare(b.name));
