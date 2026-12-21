@@ -426,11 +426,22 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .pied .cible .rom { color: inherit; opacity: .8; }
 
 /* Installation sur iPhone */
-.installer { display: flex; gap: .8rem; align-items: flex-start; background: var(--u-clair); color: var(--u-encre); border-radius: 18px; padding: .9rem 1rem; margin: 0 0 1rem; font-size: .92rem; }
-.installer .ico { font-size: 1.4rem; flex-shrink: 0; margin-top: .1rem; }
-.installer p { margin: 0; }
-.installer .partager { display: inline-flex; vertical-align: -0.2em; }
-.installer button { margin-left: auto; min-height: 0; padding: .2rem .5rem; box-shadow: none; border: none; background: transparent; color: inherit; }
+.installer { display: flex; gap: .7rem; align-items: center; background: var(--u-clair); color: var(--u-encre); border-radius: 18px; padding: .7rem .6rem .7rem 1rem; margin: 0 0 1rem; font-size: .88rem; line-height: 1.35; }
+.installer .ico { font-size: 1.4rem; flex-shrink: 0; }
+.installer p { margin: 0; flex: 1; min-width: 0; }
+.installer p strong { display: block; font-size: .98rem; }
+.installer .bouton-installer { min-height: 44px; padding: .4rem 1rem; background: var(--u); border-color: var(--u); color: #fff; box-shadow: none; }
+.installer .fermer { min-height: 44px; min-width: 36px; padding: 0; box-shadow: none; border: none; background: transparent; color: inherit; }
+.installer .fermer .ico { font-size: 1.05rem; }
+.guide-installation { border: none; border-radius: var(--rayon); background: var(--carte); color: var(--texte); box-shadow: var(--ombre-forte); padding: 1.4rem; width: min(26rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow: auto; }
+.guide-installation::backdrop { background: rgba(18, 17, 23, .55); }
+.guide-installation h2 { margin: 0 0 1rem; font-size: 1.35rem; }
+.guide-installation ol { list-style: none; counter-reset: etape; margin: 0 0 1.2rem; padding: 0; display: grid; gap: 1rem; }
+.guide-installation li { counter-increment: etape; display: flex; gap: .8rem; line-height: 1.45; }
+.guide-installation li::before { content: counter(etape); flex: none; width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center; background: var(--u-clair); color: var(--u-encre); font-weight: 800; font-size: .95rem; }
+.guide-installation .partager { display: inline-flex; vertical-align: -.2em; font-size: 1.25rem; color: var(--u); }
+.guide-installation .note { margin: 0 0 1.2rem; font-size: .9rem; color: var(--doux); }
+.guide-installation > button { width: 100%; justify-content: center; background: var(--u); border-color: var(--u); color: #fff; box-shadow: 0 3px 0 var(--u-fonce); }
 
 .telechargement { position: fixed; left: 50%; top: calc(4.2rem + var(--haut-sur)); transform: translateX(-50%); z-index: 40; background: var(--texte); color: var(--fond); font-size: .85rem; font-weight: 700; padding: .45rem .9rem; border-radius: 999px; box-shadow: var(--ombre-forte); white-space: nowrap; }
 

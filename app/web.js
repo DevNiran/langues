@@ -6,7 +6,7 @@
   const enLigne = (location.protocol === "https:" && !/^(localhost|127\.|\[::1\])/.test(location.hostname)) || /[?&]test-web/.test(location.search);
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const installee = window.navigator.standalone === true || (window.matchMedia && matchMedia("(display-mode: standalone)").matches);
-  const CLE_ASTUCE = "langues.astuce-installation";
+  const CLE_ENCART = "langues.encart-ferme"; // fermé pour cette visite seulement
   const CLE_MAJ = "langues.vient-de-se-mettre-a-jour";
   const INTERVALLE_VERIF = 60 * 1000; // au plus une vérification par minute
   let pastille = null, aRecharger = false, enregistrement = null, derniereVerif = 0;
@@ -68,20 +68,74 @@
     if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   }
 
-  // Encart affiché sur l'accueil de Safari (iPhone / iPad) tant que l'app n'est pas installée.
-  function encart() {
-    if (!enLigne || !ios || installee) return null;
-    try { if (localStorage.getItem(CLE_ASTUCE)) return null; } catch (e) {}
-    const bloc = el("div", { class: "installer" },
+  // --- Installation sur l'écran d'accueil (visible sur le site, jamais dans l'app installée) ---
+  // Android / ordinateur (Chrome, Edge, Samsung) : le navigateur fournit une vraie demande d'installation.
+  // iPhone / iPad : Apple ne permet à aucun site de le faire, on montre donc les gestes un par un.
+  const androidManuel = /Android/.test(navigator.userAgent) && /Firefox/.test(navigator.userAgent);
+  const autreNavigateurIos = ios && /CriOS|FxiOS|EdgiOS|OPiOS|OPT\//.test(navigator.userAgent);
+  let demande = null, placeEncart = null, faite = false;
+
+  window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); demande = e; remplirEncart(); });
+  window.addEventListener("appinstalled", () => {
+    demande = null; faite = true; remplirEncart();
+    App.ambiance.toast("Langues est installée : ouvrez-la depuis son icône", "coche");
+  });
+
+  async function installer() {
+    if (!demande) return ouvrirGuide();
+    const d = demande;
+    demande = null; // une demande ne sert qu'une fois
+    try { await d.prompt(); await d.userChoice; } catch (e) {}
+    remplirEncart();
+  }
+
+  function ouvrirGuide() {
+    const ico = (nom) => el("span", { class: "partager" }, App.ambiance.icone(nom));
+    const etapes = androidManuel ? [
+      ["Ouvrez le menu ", el("strong", {}, "⋮"), " du navigateur."],
+      ["Touchez ", el("strong", {}, "Installer"), " ou ", el("strong", {}, "Ajouter à l'écran d'accueil"), "."],
+      ["Confirmez : l'icône apparaît avec vos autres apps."],
+    ] : [
+      autreNavigateurIos
+        ? ["Touchez le bouton Partager ", ico("partager"), ", près de l'adresse du site."]
+        : ["Touchez le bouton Partager ", ico("partager"), ". Si vous ne le voyez pas, touchez d'abord ", el("strong", {}, "•••"), " près de l'adresse."],
+      ["Faites défiler, puis touchez ", el("strong", {}, "Sur l'écran d'accueil"), ". S'il n'y est pas, touchez d'abord ", el("strong", {}, "En voir plus"), "."],
+      ["Touchez ", el("strong", {}, "Ajouter"), " en haut à droite."],
+    ];
+    const commence = ios && App.etat && [App.etat, ...Object.values(App.etat.langues || {})].some((p) => p && Object.keys(p.lecons || {}).length);
+    const d = el("dialog", { class: "guide-installation", "aria-labelledby": "titre-guide" },
+      el("h2", { id: "titre-guide" }, "Installer Langues"),
+      el("ol", {}, etapes.map((e) => el("li", {}, el("div", {}, e)))),
+      commence ? el("p", { class: "note" }, "L'app installée démarre avec une progression vide. Pour garder la vôtre, exportez-la ici depuis l'onglet Progrès, puis importez-la dans l'app.") : null,
+      el("button", { type: "button", onclick: () => d.close() }, "J'ai compris"));
+    d.addEventListener("close", () => d.remove());
+    d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
+    document.body.append(d);
+    if (d.showModal) d.showModal(); else d.setAttribute("open", "");
+  }
+
+  function remplirEncart() {
+    if (!placeEncart) return;
+    placeEncart.innerHTML = "";
+    let ferme = false;
+    try { ferme = sessionStorage.getItem(CLE_ENCART) === "1"; } catch (e) {}
+    if (installee || faite || ferme || !(demande || ios || androidManuel)) return;
+    placeEncart.append(el("div", { class: "installer" },
       App.ambiance.icone("telephone"),
-      el("p", {}, el("strong", {}, "Installez Langues sur votre iPhone. "),
-        "Touchez le bouton Partager ", el("span", { class: "partager", "aria-label": "Partager" }, App.ambiance.icone("partager")),
-        " puis « Sur l'écran d'accueil ». L'app s'ouvrira en plein écran et marchera sans connexion."),
-      el("button", { type: "button", "aria-label": "Fermer", onclick: () => {
-        try { localStorage.setItem(CLE_ASTUCE, "1"); } catch (e) {}
-        bloc.remove();
-      } }, App.ambiance.icone("croix")));
-    return bloc;
+      el("p", {}, el("strong", {}, "Installez l'app"), " Plein écran, et sans connexion."),
+      el("button", { type: "button", class: "bouton-installer", onclick: installer }, "Installer"),
+      el("button", { type: "button", class: "fermer", "aria-label": "Fermer", onclick: () => {
+        try { sessionStorage.setItem(CLE_ENCART, "1"); } catch (e) {}
+        placeEncart.innerHTML = "";
+      } }, App.ambiance.icone("croix"))));
+  }
+
+  // Emplacement en haut de l'accueil : il se remplit quand l'installation devient possible.
+  function encart() {
+    if (!enLigne || installee) return null;
+    placeEncart = el("div", { class: "place-installer" });
+    remplirEncart();
+    return placeEncart;
   }
 
   // Exporter un fichier : sur iPhone, la feuille de partage (Fichiers, AirDrop, mail…) ; ailleurs, un téléchargement.
