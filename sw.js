@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "1dd8d72f43";
+const VERSION = "b8db20f726";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "937fcc7d8615",
@@ -906,6 +906,7 @@ const FICHIERS = {
 "cours/anglais/audio/df202c3abaeed3.m4a": "bcb97f64ef57",
 "cours/anglais/audio/dfb113015430aa.m4a": "9e9ee7acf1a8",
 "cours/anglais/audio/dfc725c1075342.m4a": "40ab0695311c",
+"cours/anglais/audio/dico.js": "78e5a6f80383",
 "cours/anglais/audio/e034f3b1f71740.m4a": "67f029c3b88e",
 "cours/anglais/audio/e0485dcfea6bb1.m4a": "9807f309a6ef",
 "cours/anglais/audio/e06725b3447cda.m4a": "84c097ebf51b",
@@ -1360,7 +1361,7 @@ const FICHIERS = {
 "cours/espagnol/audio/dd6ab979712599.m4a": "4efd5fed5627",
 "cours/espagnol/audio/dfd49107a06057.m4a": "ebaa4d169a0c",
 "cours/espagnol/audio/dff0ec2743f2c4.m4a": "960f28e1fa76",
-"cours/espagnol/audio/dico.js": "1d61e9c791a7",
+"cours/espagnol/audio/dico.js": "0a768335df59",
 "cours/espagnol/audio/e07589a22e8ce6.m4a": "50ea9c3fba9d",
 "cours/espagnol/audio/e394e0de0f7670.m4a": "c7dea5f9aeca",
 "cours/espagnol/audio/e4db420f83e1a1.m4a": "27c7e5c3e39b",
@@ -1572,7 +1573,7 @@ const FICHIERS = {
 "cours/italien/audio/d94cebc9ad475b.m4a": "0f9b2701f4af",
 "cours/italien/audio/de384eea9fffb0.m4a": "2d383b1881cf",
 "cours/italien/audio/dec24502970489.m4a": "e224abd55c61",
-"cours/italien/audio/dico.js": "749523863cee",
+"cours/italien/audio/dico.js": "d14507b3e49e",
 "cours/italien/audio/e00d218732e248.m4a": "733d022a9396",
 "cours/italien/audio/e0f75a53c94d51.m4a": "c4dc30aa8fdc",
 "cours/italien/audio/e33ec9ab176ca8.m4a": "6cf9d2f9f26f",
@@ -2005,7 +2006,7 @@ const FICHIERS = {
 "cours/mandarin/audio/d055c9889679d6.m4a": "fad8f484106b",
 "cours/mandarin/audio/d705aeb011b82e.m4a": "9f87cbbf81b6",
 "cours/mandarin/audio/d7cc81f34a6253.m4a": "9a7f4fa84e9c",
-"cours/mandarin/audio/dico.js": "3279c92810bd",
+"cours/mandarin/audio/dico.js": "19c17fb485c5",
 "cours/mandarin/audio/e067859d3d8205.m4a": "697d042e2ece",
 "cours/mandarin/audio/e329e74f8d482b.m4a": "7c85ac3f347d",
 "cours/mandarin/audio/e80169cf706ddd.m4a": "c6e1c2aeb1b2",
@@ -2220,7 +2221,7 @@ const FICHIERS = {
 "cours/neerlandais/audio/d8341e2776a57c.m4a": "e00447abfbf0",
 "cours/neerlandais/audio/de441241217b56.m4a": "2829f1cade4d",
 "cours/neerlandais/audio/dec229635aa2c3.m4a": "22d2e8974c71",
-"cours/neerlandais/audio/dico.js": "89955005cbde",
+"cours/neerlandais/audio/dico.js": "e4a962d0d5de",
 "cours/neerlandais/audio/e5a1a829f69c98.m4a": "97d93d9d1b16",
 "cours/neerlandais/audio/e6c127ccca55f0.m4a": "69aeb1447322",
 "cours/neerlandais/audio/e6d353a756d4f3.m4a": "47b4ef649981",
