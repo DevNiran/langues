@@ -57,7 +57,11 @@
         for (const [t, r] of Object.entries(def.romanisation || {})) ajouter(t, r);
       }
     }
-    return indexRom[App.textesAudio.cle(texte)] || null;
+    const r = indexRom[App.textesAudio.cle(texte)];
+    if (r) return r;
+    // Russe : translittération automatique de tout texte cyrillique.
+    if (App.langue().translit === "cyrillique" && /[а-яё]/i.test(texte)) return App.outils.cyrillique(texte);
+    return null;
   };
   // Texte de la langue apprise, avec sa romanisation en dessous s'il en a une.
   App.cible = function (texte, rom) {

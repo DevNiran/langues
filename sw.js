@@ -1,21 +1,21 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "a731ea6130";
+const VERSION = "0e53a798a3";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "6c5d503577da",
 "app/chargeur.js": "f71684accc62",
 "app/correction.js": "a2a5f23154e7",
 "app/exercices.js": "c2e73f187b20",
-"app/main.js": "a9bed9dcf841",
+"app/main.js": "c98fdd58f308",
 "app/motivation.js": "3a2c4343cddc",
 "app/noyau.js": "e0e521b23def",
-"app/outils.js": "c7d3743ac439",
+"app/outils.js": "dc8becf4c260",
 "app/progression.js": "f404e15914ca",
 "app/srs.js": "8cc704e4a64e",
 "app/stockage.js": "36ac968f70f7",
-"app/style.css": "6d586ba02b99",
+"app/style.css": "f231b0757fe9",
 "app/textes-audio.js": "59f9e4ae9093",
 "app/validation.js": "ff2062310e3a",
 "app/vues/accueil.js": "283e7b803b8e",
@@ -1521,7 +1521,7 @@ const FICHIERS = {
 "cours/japonais/audio/index.js": "847d55d7b7cf",
 "cours/japonais/dictionnaire.js": "cf03d4c06e8f",
 "cours/japonais/parcours.js": "0ef8735f3cfd",
-"cours/langues.js": "d378267fbbd7",
+"cours/langues.js": "207d9f61e044",
 "cours/mandarin/a1-u01-l01.js": "d336cbf041c4",
 "cours/mandarin/a1-u01-l02.js": "dd873ef12819",
 "cours/mandarin/a1-u01-l03.js": "09b4e6b462b8",
@@ -1755,6 +1755,12 @@ const FICHIERS = {
 "cours/neerlandais/audio/index.js": "2288288dda1d",
 "cours/neerlandais/dictionnaire.js": "b625800af678",
 "cours/neerlandais/parcours.js": "4e6e3552aa15",
+"cours/russe/a1-u01-l01.js": "068426db9d84",
+"cours/russe/a1-u01-l02.js": "95718147be0e",
+"cours/russe/a1-u01-l03.js": "c814bef27de1",
+"cours/russe/a1-u01-l04.js": "1f2c92eee887",
+"cours/russe/dictionnaire.js": "e8b8a474644e",
+"cours/russe/parcours.js": "73d366e2d22b",
 "cours/thai/a1-u01-l01.js": "33a03a9d3b65",
 "cours/thai/a1-u01-l02.js": "ef1b8b164700",
 "cours/thai/a1-u01-l03.js": "181a3bda3bac",

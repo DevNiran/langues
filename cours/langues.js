@@ -11,5 +11,6 @@ Cours.langues([
   { id: "japonais", nom: "Japonais", natif: "日本語", code: "JA", couleur: "rose", dans: "en japonais", voix: "japonaise", codeVoix: "ja-JP", ecriture: "kana et kanji" },
   { id: "coreen", nom: "Coréen", natif: "한국어", code: "KO", couleur: "sarcelle", dans: "en coréen", voix: "coréenne", codeVoix: "ko-KR", ecriture: "hangul" },
   { id: "mandarin", nom: "Chinois mandarin", natif: "中文", code: "ZH", couleur: "rouge", dans: "en chinois", voix: "chinoise", codeVoix: "zh-CN", ecriture: "caractères et pinyin" },
+  { id: "russe", nom: "Russe", natif: "Русский", code: "RU", couleur: "marine", dans: "en russe", voix: "russe", codeVoix: "ru-RU", ecriture: "cyrillique", translit: "cyrillique" },
   { id: "thai", nom: "Thaï", natif: "ภาษาไทย", code: "TH", couleur: "ciel", dans: "en thaï", voix: "thaïe", codeVoix: "th-TH", ecriture: "alphabet thaï" },
 ]);

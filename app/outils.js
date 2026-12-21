@@ -70,5 +70,22 @@
   // « bonjour / salut » → ["bonjour", "salut"]
   function variantes(s) { return String(s || "").split(" / ").map((x) => x.trim()).filter(Boolean); }
 
-  App.outils = { echapper, markdown, melanger, el, aujourdhui, variantes };
+  // Cyrillique → lettres latines (translittération simple, sans signe mou ni dur) : « Здравствуйте » → « Zdravstvuyte ».
+  const CYR = { а: "a", б: "b", в: "v", г: "g", д: "d", е: "e", ё: "yo", ж: "zh", з: "z", и: "i", й: "y", к: "k", л: "l", м: "m", н: "n", о: "o", п: "p",
+    р: "r", с: "s", т: "t", у: "u", ф: "f", х: "kh", ц: "ts", ч: "ch", ш: "sh", щ: "shch", ъ: "", ы: "y", ь: "", э: "e", ю: "yu", я: "ya" };
+  function cyrillique(texte) {
+    const s = String(texte || "");
+    let res = "";
+    for (let i = 0; i < s.length; i++) {
+      const c = s[i], l = c.toLowerCase();
+      if (!(l in CYR)) { res += c; continue; }
+      let r = CYR[l];
+      if (l === "е") { const p = (s[i - 1] || "").toLowerCase(); if (!/[а-яё]/.test(p) || "аеёиоуыэюяьъ".includes(p)) r = "ye"; }
+      if (c !== l && r) r = r[0].toUpperCase() + r.slice(1);
+      res += r;
+    }
+    return res;
+  }
+
+  App.outils = { echapper, markdown, melanger, el, aujourdhui, variantes, cyrillique };
 })();
