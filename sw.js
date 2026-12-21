@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "b8db20f726";
+const VERSION = "49e99eec32";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "937fcc7d8615",
@@ -906,7 +906,7 @@ const FICHIERS = {
 "cours/anglais/audio/df202c3abaeed3.m4a": "bcb97f64ef57",
 "cours/anglais/audio/dfb113015430aa.m4a": "9e9ee7acf1a8",
 "cours/anglais/audio/dfc725c1075342.m4a": "40ab0695311c",
-"cours/anglais/audio/dico.js": "78e5a6f80383",
+"cours/anglais/audio/dico.js": "56ad9fdda26e",
 "cours/anglais/audio/e034f3b1f71740.m4a": "67f029c3b88e",
 "cours/anglais/audio/e0485dcfea6bb1.m4a": "9807f309a6ef",
 "cours/anglais/audio/e06725b3447cda.m4a": "84c097ebf51b",
@@ -2006,7 +2006,7 @@ const FICHIERS = {
 "cours/mandarin/audio/d055c9889679d6.m4a": "fad8f484106b",
 "cours/mandarin/audio/d705aeb011b82e.m4a": "9f87cbbf81b6",
 "cours/mandarin/audio/d7cc81f34a6253.m4a": "9a7f4fa84e9c",
-"cours/mandarin/audio/dico.js": "19c17fb485c5",
+"cours/mandarin/audio/dico.js": "de7faf657d03",
 "cours/mandarin/audio/e067859d3d8205.m4a": "697d042e2ece",
 "cours/mandarin/audio/e329e74f8d482b.m4a": "7c85ac3f347d",
 "cours/mandarin/audio/e80169cf706ddd.m4a": "c6e1c2aeb1b2",
