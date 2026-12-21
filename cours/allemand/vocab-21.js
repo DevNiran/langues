@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (À table) : les exercices sont créés par l'application.
+Cours.lecon("allemand", {
+  id: "voc-u21-l01",
+  titre: "À table 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : das Essen, das Mittagessen, die Suppe…"],
+  vocabulaire: [
+    { id: "de.d.das-essen", en: "das Essen", fr: "nourriture" },
+    { id: "de.d.das-mittagessen", en: "das Mittagessen", fr: "déjeuner" },
+    { id: "de.d.die-suppe", en: "die Suppe", fr: "soupe" },
+    { id: "de.d.der-salat", en: "der Salat", fr: "salade" },
+    { id: "de.d.der-kase", en: "der Käse", fr: "fromage" },
+    { id: "de.d.die-butter", en: "die Butter", fr: "beurre" },
+    { id: "de.d.das-ol", en: "das Öl", fr: "huile" },
+    { id: "de.d.der-pfeffer", en: "der Pfeffer", fr: "poivre" },
+    { id: "de.d.die-soe", en: "die Soße", fr: "sauce" },
+    { id: "de.d.die-nudeln", en: "die Nudeln", fr: "pâtes" },
+    { id: "de.d.die-nudeln-asiatisch", en: "die Nudeln (asiatisch)", fr: "nouilles" },
+    { id: "de.d.die-kartoffel", en: "die Kartoffel", fr: "pomme de terre" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u21-l02",
+  titre: "À table 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : die Tomate, die Zwiebel, der Knoblauch…"],
+  vocabulaire: [
+    { id: "de.d.die-tomate", en: "die Tomate", fr: "tomate" },
+    { id: "de.d.die-zwiebel", en: "die Zwiebel", fr: "oignon" },
+    { id: "de.d.der-knoblauch", en: "der Knoblauch", fr: "ail" },
+    { id: "de.d.die-karotte", en: "die Karotte", fr: "carotte" },
+    { id: "de.d.der-pilz", en: "der Pilz", fr: "champignon" },
+    { id: "de.d.die-banane", en: "die Banane", fr: "banane" },
+    { id: "de.d.die-orange", en: "die Orange", fr: "orange (fruit)" },
+    { id: "de.d.die-traube", en: "die Traube", fr: "raisin" },
+    { id: "de.d.die-erdbeere", en: "die Erdbeere", fr: "fraise" },
+    { id: "de.d.die-zitrone", en: "die Zitrone", fr: "citron" },
+    { id: "de.d.der-kuchen", en: "der Kuchen", fr: "gâteau" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u21-l03",
+  titre: "À table 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : die Schokolade, das Bonbon, das Eis…"],
+  vocabulaire: [
+    { id: "de.d.die-schokolade", en: "die Schokolade", fr: "chocolat" },
+    { id: "de.d.das-bonbon", en: "das Bonbon", fr: "bonbon" },
+    { id: "de.d.das-eis.glace-dessert", en: "das Eis", fr: "glace (dessert)" },
+    { id: "de.d.der-saft", en: "der Saft", fr: "jus" },
+    { id: "de.d.das-getrank", en: "das Getränk", fr: "boisson" },
+    { id: "de.d.das-schweinefleisch", en: "das Schweinefleisch", fr: "porc" },
+    { id: "de.d.das-rindfleisch", en: "das Rindfleisch", fr: "bœuf" },
+    { id: "de.d.die-garnele", en: "die Garnele", fr: "crevette" },
+    { id: "de.d.die-speisekarte", en: "die Speisekarte", fr: "menu / carte" },
+    { id: "de.d.die-rechnung.addition", en: "die Rechnung", fr: "addition" },
+    { id: "de.d.der-hunger", en: "der Hunger", fr: "faim" },
+    { id: "de.d.der-durst", en: "der Durst", fr: "soif" },
+  ],
+});

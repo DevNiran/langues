@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("allemand", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : die Wolke, das Gewitter, die Temperatur…"],
+  vocabulaire: [
+    { id: "de.d.die-wolke", en: "die Wolke", fr: "nuage" },
+    { id: "de.d.das-gewitter", en: "das Gewitter", fr: "orage" },
+    { id: "de.d.die-temperatur", en: "die Temperatur", fr: "température" },
+    { id: "de.d.die-erde", en: "die Erde", fr: "terre" },
+    { id: "de.d.die-welt", en: "die Welt", fr: "monde" },
+    { id: "de.d.der-mond", en: "der Mond", fr: "lune" },
+    { id: "de.d.der-stern", en: "der Stern", fr: "étoile" },
+    { id: "de.d.der-fluss", en: "der Fluss", fr: "rivière" },
+    { id: "de.d.der-see", en: "der See", fr: "lac" },
+    { id: "de.d.der-wald", en: "der Wald", fr: "forêt" },
+    { id: "de.d.die-insel", en: "die Insel", fr: "île" },
+    { id: "de.d.die-pflanze", en: "die Pflanze", fr: "plante" },
+    { id: "de.d.das-gras", en: "das Gras", fr: "herbe" },
+    { id: "de.d.das-blatt", en: "das Blatt", fr: "feuille" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : der Stein, das Tier, das Pferd…"],
+  vocabulaire: [
+    { id: "de.d.der-stein", en: "der Stein", fr: "pierre" },
+    { id: "de.d.das-tier", en: "das Tier", fr: "animal" },
+    { id: "de.d.das-pferd", en: "das Pferd", fr: "cheval" },
+    { id: "de.d.die-kuh", en: "die Kuh", fr: "vache" },
+    { id: "de.d.das-schwein", en: "das Schwein", fr: "cochon" },
+    { id: "de.d.das-schaf", en: "das Schaf", fr: "mouton" },
+    { id: "de.d.das-kaninchen", en: "das Kaninchen", fr: "lapin" },
+    { id: "de.d.die-maus.souris", en: "die Maus", fr: "souris" },
+    { id: "de.d.die-schlange", en: "die Schlange", fr: "serpent" },
+    { id: "de.d.das-insekt", en: "das Insekt", fr: "insecte" },
+    { id: "de.d.der-affe", en: "der Affe", fr: "singe" },
+    { id: "de.d.der-bar", en: "der Bär", fr: "ours" },
+    { id: "de.d.der-elefant", en: "der Elefant", fr: "éléphant" },
+    { id: "de.d.der-tiger", en: "der Tiger", fr: "tigre" },
+  ],
+});

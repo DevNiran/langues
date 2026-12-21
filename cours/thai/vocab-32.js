@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("thai", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : เที่ยวบิน, การจอง, แผนกต้อนรับ / ล็อบบี้…"],
+  vocabulaire: [
+    { id: "th.d.thiao-bin", en: "เที่ยวบิน", fr: "vol (en avion)", rom: "thîao-bin" },
+    { id: "th.d.gaan-jaawng", en: "การจอง", fr: "réservation", rom: "gaan jaawng" },
+    { id: "th.d.pha-naaek-taawn-rap-laawp-bii", en: "แผนกต้อนรับ / ล็อบบี้", fr: "réception", rom: "phà-nàaek tâawn-ráp / láawp-bîi" },
+    { id: "th.d.gra-pao-sam-phaa-ra", en: "กระเป๋า / สัมภาระ", fr: "bagages", rom: "grà-pǎo / sǎm-phaa-rá" },
+    { id: "th.d.wii-saa", en: "วีซ่า", fr: "visa", rom: "wii-sâa" },
+    { id: "th.d.sun-la-gaa-gaawn", en: "ศุลกากร", fr: "douane", rom: "sǔn-lá-gaa-gaawn" },
+    { id: "th.d.chaai-daaen", en: "ชายแดน", fr: "frontière", rom: "chaai-daaen" },
+    { id: "th.d.chaao-taang-chaat-fa-rang", en: "ชาวต่างชาติ / ฝรั่ง", fr: "étranger (personne) / Occidental", rom: "chaao-tàang-châat / fà-ràng" },
+    { id: "th.d.gai", en: "ไกด์", fr: "guide", rom: "gái" },
+    { id: "th.d.poot-sa-gaat", en: "โปสการ์ด", fr: "carte postale", rom: "póot-sà-gáat" },
+    { id: "th.d.khaawng-thii-ra-luek", en: "ของที่ระลึก", fr: "souvenir (objet)", rom: "khǎawng thîi-rá-lúek" },
+    { id: "th.d.gaan-tang-khaem", en: "การตั้งแคมป์", fr: "camping", rom: "gaan tâng-khaem" },
+    { id: "th.d.ten-2", en: "เต็นท์", fr: "tente", rom: "tén" },
+    { id: "th.d.wiu", en: "วิว", fr: "vue", rom: "wiu" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : ทิวทัศน์, ท่าเรือ, ชานชาลา…"],
+  vocabulaire: [
+    { id: "th.d.thiu-that", en: "ทิวทัศน์", fr: "paysage", rom: "thiu-thát" },
+    { id: "th.d.thaa-ruea", en: "ท่าเรือ", fr: "port", rom: "thâa-ruea" },
+    { id: "th.d.chaan-chaa-laa", en: "ชานชาลา", fr: "quai", rom: "chaan-chaa-laa" },
+    { id: "th.d.khwaam-laa-chaa-dii-lee", en: "ความล่าช้า / ดีเลย์", fr: "retard", rom: "khwaam lâa-cháa / dii-lee" },
+    { id: "th.d.khaa-aawk-gaan-aawk-doen-thaang", en: "ขาออก / การออกเดินทาง", fr: "départ", rom: "khǎa-àawk / gaan àawk-doen-thaang" },
+    { id: "th.d.khaa-khao-gaan-maa-thueng", en: "ขาเข้า / การมาถึง", fr: "arrivée", rom: "khǎa-khâo / gaan maa-thǔeng" },
+    { id: "th.d.pai-glap", en: "ไปกลับ", fr: "aller-retour", rom: "pai-glàp" },
+    { id: "th.d.pee", en: "เป้", fr: "sac à dos", rom: "pêe" },
+    { id: "th.d.khriim-gan-daaet", en: "ครีมกันแดด", fr: "crème solaire", rom: "khriim gan-dàaet" },
+    { id: "th.d.chut-waai-naam", en: "ชุดว่ายน้ำ", fr: "maillot de bain", rom: "chút wâai-náam" },
+    { id: "th.d.long-thaang.se-perdre", en: "หลงทาง", fr: "se perdre", rom: "lǒng-thaang" },
+    { id: "th.d.khrueang-khuen-aawk-bin", en: "เครื่องขึ้น / ออกบิน", fr: "décoller", rom: "khrûeang khûen / àawk bin" },
+    { id: "th.d.khrueang-long", en: "เครื่องลง", fr: "atterrir", rom: "khrûeang long" },
+  ],
+});

@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("russe", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : рейс, бронь, ресепшен…"],
+  vocabulaire: [
+    { id: "ru.d.reys", en: "рейс", fr: "vol (en avion)", rom: "reys" },
+    { id: "ru.d.bron", en: "бронь", fr: "réservation", rom: "bron" },
+    { id: "ru.d.resepshen", en: "ресепшен", fr: "réception", rom: "resepshen" },
+    { id: "ru.d.bagazh", en: "багаж", fr: "bagages", rom: "bagazh" },
+    { id: "ru.d.viza", en: "виза", fr: "visa", rom: "viza" },
+    { id: "ru.d.tamozhnya", en: "таможня", fr: "douane", rom: "tamozhnya" },
+    { id: "ru.d.granitsa", en: "граница", fr: "frontière", rom: "granitsa" },
+    { id: "ru.d.inostranets", en: "иностранец", fr: "étranger (personne)", rom: "inostranets" },
+    { id: "ru.d.gid", en: "гид", fr: "guide", rom: "gid" },
+    { id: "ru.d.otkrytka", en: "открытка", fr: "carte postale", rom: "otkrytka" },
+    { id: "ru.d.suvenir", en: "сувенир", fr: "souvenir (objet)", rom: "suvenir" },
+    { id: "ru.d.kemping", en: "кемпинг", fr: "camping", rom: "kemping" },
+    { id: "ru.d.palatka", en: "палатка", fr: "tente", rom: "palatka" },
+    { id: "ru.d.vid", en: "вид", fr: "vue", rom: "vid" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : пейзаж, порт, платформа…"],
+  vocabulaire: [
+    { id: "ru.d.peyzazh", en: "пейзаж", fr: "paysage", rom: "peyzazh" },
+    { id: "ru.d.port", en: "порт", fr: "port", rom: "port" },
+    { id: "ru.d.platforma", en: "платформа", fr: "quai", rom: "platforma" },
+    { id: "ru.d.opozdaniye", en: "опоздание", fr: "retard", rom: "opozdaniye" },
+    { id: "ru.d.otpravleniye", en: "отправление", fr: "départ", rom: "otpravleniye" },
+    { id: "ru.d.pribytiye", en: "прибытие", fr: "arrivée", rom: "pribytiye" },
+    { id: "ru.d.tuda-i-obratno", en: "туда и обратно", fr: "aller-retour", rom: "tuda i obratno" },
+    { id: "ru.d.ryukzak", en: "рюкзак", fr: "sac à dos", rom: "ryukzak" },
+    { id: "ru.d.solntsezashchitnyy-krem", en: "солнцезащитный крем", fr: "crème solaire", rom: "solntsezashchitnyy krem" },
+    { id: "ru.d.kupalnik", en: "купальник", fr: "maillot de bain", rom: "kupalnik" },
+    { id: "ru.d.zabluditsya", en: "заблудиться", fr: "se perdre", rom: "zabluditsya" },
+    { id: "ru.d.vzletat", en: "взлетать", fr: "décoller", rom: "vzletat" },
+    { id: "ru.d.prizemlyatsya", en: "приземляться", fr: "atterrir", rom: "prizemlyatsya" },
+  ],
+});

@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("espagnol", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : la harina, el yogur, la nata…"],
+  vocabulaire: [
+    { id: "es.d.la-harina", en: "la harina", fr: "farine" },
+    { id: "es.d.el-yogur", en: "el yogur", fr: "yaourt" },
+    { id: "es.d.la-nata", en: "la nata", fr: "crème" },
+    { id: "es.d.la-miel", en: "la miel", fr: "miel" },
+    { id: "es.d.la-mermelada", en: "la mermelada", fr: "confiture" },
+    { id: "es.d.el-vinagre", en: "el vinagre", fr: "vinaigre" },
+    { id: "es.d.las-especias", en: "las especias", fr: "épices" },
+    { id: "es.d.el-bocadillo-el-sandwich", en: "el bocadillo / el sándwich", fr: "sandwich" },
+    { id: "es.d.la-pizza", en: "la pizza", fr: "pizza" },
+    { id: "es.d.las-patatas-fritas", en: "las patatas fritas", fr: "frites" },
+    { id: "es.d.el-jamon", en: "el jamón", fr: "jambon" },
+    { id: "es.d.la-salchicha", en: "la salchicha", fr: "saucisse" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : el salmón, las judías / los frijoles, los guisantes…"],
+  vocabulaire: [
+    { id: "es.d.el-salmon", en: "el salmón", fr: "saumon" },
+    { id: "es.d.las-judias-los-frijoles", en: "las judías / los frijoles", fr: "haricots" },
+    { id: "es.d.los-guisantes", en: "los guisantes", fr: "petits pois" },
+    { id: "es.d.la-col", en: "la col", fr: "chou" },
+    { id: "es.d.el-pepino", en: "el pepino", fr: "concombre" },
+    { id: "es.d.el-pimiento", en: "el pimiento", fr: "poivron" },
+    { id: "es.d.la-berenjena", en: "la berenjena", fr: "aubergine" },
+    { id: "es.d.el-maiz", en: "el maíz", fr: "maïs" },
+    { id: "es.d.la-sandia", en: "la sandía", fr: "pastèque" },
+    { id: "es.d.el-mango", en: "el mango", fr: "mangue" },
+    { id: "es.d.la-pina", en: "la piña", fr: "ananas" },
+    { id: "es.d.la-cereza", en: "la cereza", fr: "cerise" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : el melocotón, la pera, la nuez…"],
+  vocabulaire: [
+    { id: "es.d.el-melocoton", en: "el melocotón", fr: "pêche" },
+    { id: "es.d.la-pera", en: "la pera", fr: "poire" },
+    { id: "es.d.la-nuez", en: "la nuez", fr: "noix" },
+    { id: "es.d.el-cacahuete", en: "el cacahuete", fr: "cacahuète" },
+    { id: "es.d.el-agua-con-gas", en: "el agua con gas", fr: "eau gazeuse" },
+    { id: "es.d.el-alcohol", en: "el alcohol", fr: "alcool" },
+    { id: "es.d.la-receta", en: "la receta", fr: "recette" },
+    { id: "es.d.el-postre", en: "el postre", fr: "dessert" },
+    { id: "es.d.hervir", en: "hervir", fr: "faire bouillir" },
+    { id: "es.d.freir", en: "freír", fr: "faire frire" },
+    { id: "es.d.mezclar", en: "mezclar", fr: "mélanger" },
+    { id: "es.d.pelar", en: "pelar", fr: "éplucher" },
+  ],
+});

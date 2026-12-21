@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("russe", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : простыня, одеяло, подушка…"],
+  vocabulaire: [
+    { id: "ru.d.prostynya", en: "простыня", fr: "drap", rom: "prostynya" },
+    { id: "ru.d.odeyalo", en: "одеяло", fr: "couverture", rom: "odeyalo" },
+    { id: "ru.d.podushka", en: "подушка", fr: "oreiller", rom: "podushka" },
+    { id: "ru.d.zanaveska", en: "занавеска", fr: "rideau", rom: "zanaveska" },
+    { id: "ru.d.kovyor", en: "ковёр", fr: "tapis", rom: "kovyor" },
+    { id: "ru.d.polka", en: "полка", fr: "étagère", rom: "polka" },
+    { id: "ru.d.pismennyy-stol", en: "письменный стол", fr: "bureau (meuble)", rom: "pismennyy stol" },
+    { id: "ru.d.musornoye-vedro", en: "мусорное ведро", fr: "poubelle", rom: "musornoye vedro" },
+    { id: "ru.d.stiralnaya-mashina", en: "стиральная машина", fr: "machine à laver", rom: "stiralnaya mashina" },
+    { id: "ru.d.dukhovka", en: "духовка", fr: "four", rom: "dukhovka" },
+    { id: "ru.d.mikrovolnovka", en: "микроволновка", fr: "micro-ondes", rom: "mikrovolnovka" },
+    { id: "ru.d.kastryulya", en: "кастрюля", fr: "casserole", rom: "kastryulya" },
+    { id: "ru.d.skovoroda", en: "сковорода", fr: "poêle", rom: "skovoroda" },
+    { id: "ru.d.kran", en: "кран", fr: "robinet", rom: "kran" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : душ, ванна, розетка…"],
+  vocabulaire: [
+    { id: "ru.d.dush", en: "душ", fr: "douche", rom: "dush" },
+    { id: "ru.d.vanna", en: "ванна", fr: "baignoire", rom: "vanna" },
+    { id: "ru.d.rozetka", en: "розетка", fr: "prise (électrique)", rom: "rozetka" },
+    { id: "ru.d.otopleniye", en: "отопление", fr: "chauffage", rom: "otopleniye" },
+    { id: "ru.d.konditsioner", en: "кондиционер", fr: "climatisation", rom: "konditsioner" },
+    { id: "ru.d.ventilyator", en: "вентилятор", fr: "ventilateur", rom: "ventilyator" },
+    { id: "ru.d.pylesos", en: "пылесос", fr: "aspirateur", rom: "pylesos" },
+    { id: "ru.d.uborka", en: "уборка", fr: "ménage", rom: "uborka" },
+    { id: "ru.d.stirka", en: "стирка", fr: "lessive", rom: "stirka" },
+    { id: "ru.d.posuda", en: "посуда", fr: "vaisselle", rom: "posuda" },
+    { id: "ru.d.kvartplata", en: "квартплата", fr: "loyer", rom: "kvartplata" },
+    { id: "ru.d.pereyezzhat", en: "переезжать", fr: "déménager", rom: "pereyezzhat" },
+    { id: "ru.d.ubirat-na-mesto", en: "убирать на место", fr: "ranger", rom: "ubirat na mesto" },
+    { id: "ru.d.vklyuchat", en: "включать", fr: "allumer", rom: "vklyuchat" },
+    { id: "ru.d.vyklyuchat", en: "выключать", fr: "éteindre", rom: "vyklyuchat" },
+  ],
+});

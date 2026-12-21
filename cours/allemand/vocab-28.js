@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("allemand", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : das Mehl, der Joghurt, die Sahne…"],
+  vocabulaire: [
+    { id: "de.d.das-mehl", en: "das Mehl", fr: "farine" },
+    { id: "de.d.der-joghurt", en: "der Joghurt", fr: "yaourt" },
+    { id: "de.d.die-sahne", en: "die Sahne", fr: "crème" },
+    { id: "de.d.der-honig", en: "der Honig", fr: "miel" },
+    { id: "de.d.die-marmelade", en: "die Marmelade", fr: "confiture" },
+    { id: "de.d.der-essig", en: "der Essig", fr: "vinaigre" },
+    { id: "de.d.die-gewurze", en: "die Gewürze", fr: "épices" },
+    { id: "de.d.das-sandwich-das-belegte-brotchen", en: "das Sandwich / das belegte Brötchen", fr: "sandwich" },
+    { id: "de.d.die-pizza", en: "die Pizza", fr: "pizza" },
+    { id: "de.d.die-pommes-frites", en: "die Pommes (frites)", fr: "frites" },
+    { id: "de.d.der-schinken", en: "der Schinken", fr: "jambon" },
+    { id: "de.d.die-wurst-das-wurstchen", en: "die Wurst / das Würstchen", fr: "saucisse" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : der Lachs, die Bohnen, die Erbsen…"],
+  vocabulaire: [
+    { id: "de.d.der-lachs", en: "der Lachs", fr: "saumon" },
+    { id: "de.d.die-bohnen", en: "die Bohnen", fr: "haricots" },
+    { id: "de.d.die-erbsen", en: "die Erbsen", fr: "petits pois" },
+    { id: "de.d.der-kohl", en: "der Kohl", fr: "chou" },
+    { id: "de.d.die-gurke", en: "die Gurke", fr: "concombre" },
+    { id: "de.d.die-paprika", en: "die Paprika", fr: "poivron" },
+    { id: "de.d.die-aubergine", en: "die Aubergine", fr: "aubergine" },
+    { id: "de.d.der-mais", en: "der Mais", fr: "maïs" },
+    { id: "de.d.die-wassermelone", en: "die Wassermelone", fr: "pastèque" },
+    { id: "de.d.die-mango", en: "die Mango", fr: "mangue" },
+    { id: "de.d.die-ananas", en: "die Ananas", fr: "ananas" },
+    { id: "de.d.die-kirsche", en: "die Kirsche", fr: "cerise" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : der Pfirsich, die Birne, die Nuss…"],
+  vocabulaire: [
+    { id: "de.d.der-pfirsich", en: "der Pfirsich", fr: "pêche" },
+    { id: "de.d.die-birne", en: "die Birne", fr: "poire" },
+    { id: "de.d.die-nuss", en: "die Nuss", fr: "noix" },
+    { id: "de.d.die-erdnuss", en: "die Erdnuss", fr: "cacahuète" },
+    { id: "de.d.das-mineralwasser-mit-kohlensaure-das-sprudelwasser", en: "das Mineralwasser mit Kohlensäure / das Sprudelwasser", fr: "eau gazeuse" },
+    { id: "de.d.der-alkohol", en: "der Alkohol", fr: "alcool" },
+    { id: "de.d.das-rezept", en: "das Rezept", fr: "recette" },
+    { id: "de.d.der-nachtisch", en: "der Nachtisch", fr: "dessert" },
+    { id: "de.d.kochen-sieden-lassen", en: "kochen / sieden lassen", fr: "faire bouillir" },
+    { id: "de.d.braten-frittieren", en: "braten / frittieren", fr: "faire frire" },
+    { id: "de.d.mischen-verruhren", en: "mischen / verrühren", fr: "mélanger" },
+    { id: "de.d.schalen", en: "schälen", fr: "éplucher" },
+  ],
+});

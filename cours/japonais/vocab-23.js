@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("japonais", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 雲 / くも, 嵐 / あらし, 気温 / きおん…"],
+  vocabulaire: [
+    { id: "ja.d.kumo", en: "雲 / くも", fr: "nuage", rom: "kumo" },
+    { id: "ja.d.arashi", en: "嵐 / あらし", fr: "orage", rom: "arashi" },
+    { id: "ja.d.kion", en: "気温 / きおん", fr: "température", rom: "kion" },
+    { id: "ja.d.chikyu-tsuchi", en: "地球 / 土", fr: "terre (la planète / le sol)", rom: "chikyū / tsuchi" },
+    { id: "ja.d.sekai", en: "世界 / せかい", fr: "monde", rom: "sekai" },
+    { id: "ja.d.tsuki.lune-et-mois", en: "月 / つき", fr: "lune (et mois)", rom: "tsuki" },
+    { id: "ja.d.kawa", en: "川 / かわ", fr: "rivière", rom: "kawa" },
+    { id: "ja.d.mizuumi", en: "湖 / みずうみ", fr: "lac", rom: "mizuumi" },
+    { id: "ja.d.mori", en: "森 / もり", fr: "forêt", rom: "mori" },
+    { id: "ja.d.shima", en: "島 / しま", fr: "île", rom: "shima" },
+    { id: "ja.d.shokubutsu", en: "植物 / しょくぶつ", fr: "plante", rom: "shokubutsu" },
+    { id: "ja.d.kusa", en: "草 / くさ", fr: "herbe", rom: "kusa" },
+    { id: "ja.d.ha-2", en: "葉 / は", fr: "feuille (d'arbre)", rom: "ha" },
+    { id: "ja.d.ishi", en: "石 / いし", fr: "pierre", rom: "ishi" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : 動物 / どうぶつ, 馬 / うま, 牛 / うし…"],
+  vocabulaire: [
+    { id: "ja.d.dobutsu", en: "動物 / どうぶつ", fr: "animal", rom: "dōbutsu" },
+    { id: "ja.d.uma", en: "馬 / うま", fr: "cheval", rom: "uma" },
+    { id: "ja.d.ushi", en: "牛 / うし", fr: "vache", rom: "ushi" },
+    { id: "ja.d.buta", en: "豚 / ぶた", fr: "cochon", rom: "buta" },
+    { id: "ja.d.hitsuji", en: "羊 / ひつじ", fr: "mouton", rom: "hitsuji" },
+    { id: "ja.d.usagi", en: "うさぎ", fr: "lapin", rom: "usagi" },
+    { id: "ja.d.nezumi", en: "ねずみ", fr: "souris", rom: "nezumi" },
+    { id: "ja.d.hebi", en: "蛇 / へび", fr: "serpent", rom: "hebi" },
+    { id: "ja.d.mushi", en: "虫 / むし", fr: "insecte", rom: "mushi" },
+    { id: "ja.d.saru", en: "猿 / さる", fr: "singe", rom: "saru" },
+    { id: "ja.d.kuma", en: "熊 / くま", fr: "ours", rom: "kuma" },
+    { id: "ja.d.zo", en: "象 / ぞう", fr: "éléphant", rom: "zō" },
+    { id: "ja.d.tora", en: "虎 / とら", fr: "tigre", rom: "tora" },
+  ],
+});

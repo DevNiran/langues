@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nombres) : les exercices sont créés par l'application.
+Cours.lecon("russe", {
+  id: "voc-u04-l01",
+  titre: "Nombres 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ноль, один / одна / одно, два / две…"],
+  vocabulaire: [
+    { id: "ru.d.nol", en: "ноль", fr: "zéro", rom: "nol" },
+    { id: "ru.d.odin-odna-odno", en: "один / одна / одно", fr: "un / une", rom: "odin / odna / odno" },
+    { id: "ru.d.dva-dve", en: "два / две", fr: "deux", rom: "dva / dve" },
+    { id: "ru.d.tri", en: "три", fr: "trois", rom: "tri" },
+    { id: "ru.d.chetyre", en: "четыре", fr: "quatre", rom: "chetyre" },
+    { id: "ru.d.pyat", en: "пять", fr: "cinq", rom: "pyat" },
+    { id: "ru.d.shest", en: "шесть", fr: "six", rom: "shest" },
+    { id: "ru.d.sem", en: "семь", fr: "sept", rom: "sem" },
+    { id: "ru.d.vosem", en: "восемь", fr: "huit", rom: "vosem" },
+    { id: "ru.d.devyat", en: "девять", fr: "neuf", rom: "devyat" },
+    { id: "ru.d.desyat", en: "десять", fr: "dix", rom: "desyat" },
+    { id: "ru.d.dvadtsat", en: "двадцать", fr: "vingt", rom: "dvadtsat" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u04-l02",
+  titre: "Nombres 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : сто, тысяча, одиннадцать…"],
+  vocabulaire: [
+    { id: "ru.d.sto", en: "сто", fr: "cent", rom: "sto" },
+    { id: "ru.d.tysyacha", en: "тысяча", fr: "mille", rom: "tysyacha" },
+    { id: "ru.d.odinnadtsat", en: "одиннадцать", fr: "onze", rom: "odinnadtsat" },
+    { id: "ru.d.dvenadtsat", en: "двенадцать", fr: "douze", rom: "dvenadtsat" },
+    { id: "ru.d.trinadtsat", en: "тринадцать", fr: "treize", rom: "trinadtsat" },
+    { id: "ru.d.chetyrnadtsat", en: "четырнадцать", fr: "quatorze", rom: "chetyrnadtsat" },
+    { id: "ru.d.pyatnadtsat", en: "пятнадцать", fr: "quinze", rom: "pyatnadtsat" },
+    { id: "ru.d.shestnadtsat", en: "шестнадцать", fr: "seize", rom: "shestnadtsat" },
+    { id: "ru.d.semnadtsat", en: "семнадцать", fr: "dix-sept", rom: "semnadtsat" },
+    { id: "ru.d.vosemnadtsat", en: "восемнадцать", fr: "dix-huit", rom: "vosemnadtsat" },
+    { id: "ru.d.devyatnadtsat", en: "девятнадцать", fr: "dix-neuf", rom: "devyatnadtsat" },
+    { id: "ru.d.tridtsat", en: "тридцать", fr: "trente", rom: "tridtsat" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u04-l03",
+  titre: "Nombres 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : сорок, пятьдесят, шестьдесят…"],
+  vocabulaire: [
+    { id: "ru.d.sorok", en: "сорок", fr: "quarante", rom: "sorok" },
+    { id: "ru.d.pyatdesyat", en: "пятьдесят", fr: "cinquante", rom: "pyatdesyat" },
+    { id: "ru.d.shestdesyat", en: "шестьдесят", fr: "soixante", rom: "shestdesyat" },
+    { id: "ru.d.semdesyat", en: "семьдесят", fr: "soixante-dix", rom: "semdesyat" },
+    { id: "ru.d.vosemdesyat", en: "восемьдесят", fr: "quatre-vingts", rom: "vosemdesyat" },
+    { id: "ru.d.devyanosto", en: "девяносто", fr: "quatre-vingt-dix", rom: "devyanosto" },
+    { id: "ru.d.million", en: "миллион", fr: "million", rom: "million" },
+    { id: "ru.d.pervyy", en: "первый", fr: "premier", rom: "pervyy" },
+    { id: "ru.d.vtoroy", en: "второй", fr: "deuxième", rom: "vtoroy" },
+    { id: "ru.d.tretiy", en: "третий", fr: "troisième", rom: "tretiy" },
+    { id: "ru.d.posledniy", en: "последний", fr: "dernier", rom: "posledniy" },
+    { id: "ru.d.polovina", en: "половина", fr: "moitié", rom: "polovina" },
+  ],
+});

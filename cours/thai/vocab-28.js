@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("thai", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : แป้ง, โยเกิร์ต, ครีม…"],
+  vocabulaire: [
+    { id: "th.d.paaeng", en: "แป้ง", fr: "farine", rom: "pâaeng" },
+    { id: "th.d.yoo-goet", en: "โยเกิร์ต", fr: "yaourt", rom: "yoo-gòet" },
+    { id: "th.d.khriim", en: "ครีม", fr: "crème", rom: "khriim" },
+    { id: "th.d.nam-phueng", en: "น้ำผึ้ง", fr: "miel", rom: "nám-phûeng" },
+    { id: "th.d.yaaem", en: "แยม", fr: "confiture", rom: "yaaem" },
+    { id: "th.d.nam-som-saai-chuu", en: "น้ำส้มสายชู", fr: "vinaigre", rom: "nám-sôm-sǎai-chuu" },
+    { id: "th.d.khrueang-theet", en: "เครื่องเทศ", fr: "épices", rom: "khrûeang-thêet" },
+    { id: "th.d.saaen-wit", en: "แซนด์วิช", fr: "sandwich", rom: "saaen-wít" },
+    { id: "th.d.phit-saa", en: "พิซซ่า", fr: "pizza", rom: "phít-sâa" },
+    { id: "th.d.fren-frai", en: "เฟรนช์ฟรายส์", fr: "frites", rom: "fren-frai" },
+    { id: "th.d.haaem", en: "แฮม", fr: "jambon", rom: "haaem" },
+    { id: "th.d.sai-graawk", en: "ไส้กรอก", fr: "saucisse", rom: "sâi-gràawk" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ปลาแซลมอน, ถั่ว, ถั่วลันเตา…"],
+  vocabulaire: [
+    { id: "th.d.plaa-saaen-maawn", en: "ปลาแซลมอน", fr: "saumon", rom: "plaa saaen-maawn" },
+    { id: "th.d.thua", en: "ถั่ว", fr: "haricots", rom: "thùa" },
+    { id: "th.d.thua-lan-tao", en: "ถั่วลันเตา", fr: "petits pois", rom: "thùa lan-tao" },
+    { id: "th.d.ga-lam-plii", en: "กะหล่ำปลี", fr: "chou", rom: "gà-làm-plii" },
+    { id: "th.d.taaeng-gwaa", en: "แตงกวา", fr: "concombre", rom: "taaeng-gwaa" },
+    { id: "th.d.phrik-yuak", en: "พริกหยวก", fr: "poivron", rom: "phrík-yùak" },
+    { id: "th.d.ma-khuea-yaao", en: "มะเขือยาว", fr: "aubergine", rom: "má-khǔea-yaao" },
+    { id: "th.d.khaao-phoot", en: "ข้าวโพด", fr: "maïs", rom: "khâao-phôot" },
+    { id: "th.d.taaeng-moo", en: "แตงโม", fr: "pastèque", rom: "taaeng-moo" },
+    { id: "th.d.ma-muang", en: "มะม่วง", fr: "mangue", rom: "má-mûang" },
+    { id: "th.d.sap-ba-rot", en: "สับปะรด", fr: "ananas", rom: "sàp-bà-rót" },
+    { id: "th.d.chooe-rii", en: "เชอร์รี่", fr: "cerise", rom: "chooe-rîi" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ลูกพีช, ลูกแพร์, ถั่ว / วอลนัท…"],
+  vocabulaire: [
+    { id: "th.d.luuk-phiit", en: "ลูกพีช", fr: "pêche", rom: "lûuk-phîit" },
+    { id: "th.d.luuk-phaae", en: "ลูกแพร์", fr: "poire", rom: "lûuk-phaae" },
+    { id: "th.d.thua-waawn-nat", en: "ถั่ว / วอลนัท", fr: "noix", rom: "thùa / waawn-nát" },
+    { id: "th.d.thua-li-song", en: "ถั่วลิสง", fr: "cacahuète", rom: "thùa-lí-sǒng" },
+    { id: "th.d.nam-soo-daa", en: "น้ำโซดา", fr: "eau gazeuse", rom: "nám-soo-daa" },
+    { id: "th.d.lao-aen-gaaw-haaw", en: "เหล้า / แอลกอฮอล์", fr: "alcool", rom: "lâo / aen-gaaw-haaw" },
+    { id: "th.d.suut-aa-haan", en: "สูตรอาหาร", fr: "recette", rom: "sùut aa-hǎan" },
+    { id: "th.d.khaawng-waan", en: "ของหวาน", fr: "dessert", rom: "khǎawng-wǎan" },
+    { id: "th.d.tom", en: "ต้ม", fr: "faire bouillir", rom: "tôm" },
+    { id: "th.d.thaawt", en: "ทอด", fr: "faire frire", rom: "thâawt" },
+    { id: "th.d.pha-som-khon", en: "ผสม / คน", fr: "mélanger", rom: "phà-sǒm / khon" },
+    { id: "th.d.paawk-plueak", en: "ปอกเปลือก", fr: "éplucher", rom: "pàawk plùeak" },
+  ],
+});

@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("allemand", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : das Bettlaken, die Decke, das Kopfkissen…"],
+  vocabulaire: [
+    { id: "de.d.das-bettlaken", en: "das Bettlaken", fr: "drap" },
+    { id: "de.d.die-decke", en: "die Decke", fr: "couverture" },
+    { id: "de.d.das-kopfkissen", en: "das Kopfkissen", fr: "oreiller" },
+    { id: "de.d.der-vorhang", en: "der Vorhang", fr: "rideau" },
+    { id: "de.d.der-teppich", en: "der Teppich", fr: "tapis" },
+    { id: "de.d.das-regal", en: "das Regal", fr: "étagère" },
+    { id: "de.d.der-schreibtisch", en: "der Schreibtisch", fr: "bureau (meuble)" },
+    { id: "de.d.der-mulleimer", en: "der Mülleimer", fr: "poubelle" },
+    { id: "de.d.die-waschmaschine", en: "die Waschmaschine", fr: "machine à laver" },
+    { id: "de.d.der-backofen", en: "der Backofen", fr: "four" },
+    { id: "de.d.die-mikrowelle", en: "die Mikrowelle", fr: "micro-ondes" },
+    { id: "de.d.der-topf", en: "der Topf", fr: "casserole" },
+    { id: "de.d.die-pfanne", en: "die Pfanne", fr: "poêle" },
+    { id: "de.d.der-wasserhahn", en: "der Wasserhahn", fr: "robinet" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : die Dusche, die Badewanne, die Steckdose…"],
+  vocabulaire: [
+    { id: "de.d.die-dusche", en: "die Dusche", fr: "douche" },
+    { id: "de.d.die-badewanne", en: "die Badewanne", fr: "baignoire" },
+    { id: "de.d.die-steckdose", en: "die Steckdose", fr: "prise (électrique)" },
+    { id: "de.d.die-heizung", en: "die Heizung", fr: "chauffage" },
+    { id: "de.d.die-klimaanlage", en: "die Klimaanlage", fr: "climatisation" },
+    { id: "de.d.der-ventilator", en: "der Ventilator", fr: "ventilateur" },
+    { id: "de.d.der-staubsauger", en: "der Staubsauger", fr: "aspirateur" },
+    { id: "de.d.der-haushalt-das-putzen", en: "der Haushalt / das Putzen", fr: "ménage" },
+    { id: "de.d.die-wasche", en: "die Wäsche", fr: "lessive" },
+    { id: "de.d.der-abwasch-das-geschirr", en: "der Abwasch / das Geschirr", fr: "vaisselle" },
+    { id: "de.d.die-miete", en: "die Miete", fr: "loyer" },
+    { id: "de.d.umziehen", en: "umziehen", fr: "déménager" },
+    { id: "de.d.aufraumen", en: "aufräumen", fr: "ranger" },
+    { id: "de.d.einschalten-anmachen", en: "einschalten / anmachen", fr: "allumer" },
+    { id: "de.d.ausschalten-ausmachen", en: "ausschalten / ausmachen", fr: "éteindre" },
+  ],
+});

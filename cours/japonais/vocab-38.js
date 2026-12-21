@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sports et loisirs) : les exercices sont créés par l'application.
+Cours.lecon("japonais", {
+  id: "voc-u38-l01",
+  titre: "Sports et loisirs 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : サッカー, テニス, ランニング…"],
+  vocabulaire: [
+    { id: "ja.d.sakka-2", en: "サッカー", fr: "football", rom: "sakkā" },
+    { id: "ja.d.tenisu", en: "テニス", fr: "tennis", rom: "tenisu" },
+    { id: "ja.d.ranningu", en: "ランニング", fr: "course à pied", rom: "ranningu" },
+    { id: "ja.d.suiei", en: "水泳 / すいえい", fr: "natation", rom: "suiei" },
+    { id: "ja.d.suki-2", en: "スキー", fr: "ski", rom: "sukī" },
+    { id: "ja.d.haikingu-yamanobori", en: "ハイキング / 山登り", fr: "randonnée", rom: "haikingu / yamanobori" },
+    { id: "ja.d.shiai", en: "試合 / しあい", fr: "match", rom: "shiai" },
+    { id: "ja.d.senshu", en: "選手 / せんしゅ", fr: "joueur", rom: "senshu" },
+    { id: "ja.d.konsato", en: "コンサート", fr: "concert", rom: "konsāto" },
+    { id: "ja.d.gekijo-engeki", en: "劇場 / 演劇", fr: "théâtre", rom: "gekijō / engeki" },
+    { id: "ja.d.tenrankai", en: "展覧会 / てんらんかい", fr: "exposition", rom: "tenrankai" },
+    { id: "ja.d.sho-koen", en: "ショー / 公演", fr: "spectacle", rom: "shō / kōen" },
+    { id: "ja.d.dansu-odori", en: "ダンス / 踊り", fr: "danse", rom: "dansu / odori" },
+    { id: "ja.d.e-kaiga", en: "絵 / 絵画", fr: "peinture", rom: "e / kaiga" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u38-l02",
+  titre: "Sports et loisirs 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 絵 / デッサン, 小説 / しょうせつ, 詩 / し…"],
+  vocabulaire: [
+    { id: "ja.d.e-dessan", en: "絵 / デッサン", fr: "dessin", rom: "e / dessan" },
+    { id: "ja.d.shosetsu", en: "小説 / しょうせつ", fr: "roman", rom: "shōsetsu" },
+    { id: "ja.d.shi-2", en: "詩 / し", fr: "poème", rom: "shi" },
+    { id: "ja.d.terebi-gemu", en: "テレビゲーム", fr: "jeu vidéo", rom: "terebi gēmu" },
+    { id: "ja.d.chesu-shogi", en: "チェス / 将棋", fr: "échecs", rom: "chesu / shōgi" },
+    { id: "ja.d.toranpu", en: "トランプ", fr: "cartes à jouer", rom: "toranpu" },
+    { id: "ja.d.gita", en: "ギター", fr: "guitare", rom: "gitā" },
+    { id: "ja.d.piano", en: "ピアノ", fr: "piano", rom: "piano" },
+    { id: "ja.d.gakki", en: "楽器 / がっき", fr: "instrument", rom: "gakki" },
+    { id: "ja.d.shumi", en: "趣味 / しゅみ", fr: "loisir", rom: "shumi" },
+    { id: "ja.d.tsuri", en: "釣り / つり", fr: "pêche (activité)", rom: "tsuri" },
+    { id: "ja.d.kaku-2", en: "描く / かく", fr: "dessiner", rom: "kaku" },
+    { id: "ja.d.e-o-kaku", en: "絵を描く / えをかく", fr: "peindre", rom: "e o kaku" },
+    { id: "ja.d.renshu-suru-toreningu-suru", en: "練習する / トレーニングする", fr: "s'entraîner", rom: "renshū suru / torēningu suru" },
+  ],
+});

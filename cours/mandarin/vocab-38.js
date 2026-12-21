@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sports et loisirs) : les exercices sont créés par l'application.
+Cours.lecon("mandarin", {
+  id: "voc-u38-l01",
+  titre: "Sports et loisirs 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 足球, 网球, 跑步…"],
+  vocabulaire: [
+    { id: "zh.d.zuqiu", en: "足球", fr: "football", rom: "zúqiú" },
+    { id: "zh.d.wangqiu", en: "网球", fr: "tennis", rom: "wǎngqiú" },
+    { id: "zh.d.paobu", en: "跑步", fr: "course à pied", rom: "pǎobù" },
+    { id: "zh.d.youyong.natation", en: "游泳", fr: "natation", rom: "yóuyǒng" },
+    { id: "zh.d.huaxue", en: "滑雪", fr: "ski", rom: "huáxuě" },
+    { id: "zh.d.tubu-pashan", en: "徒步 / 爬山", fr: "randonnée", rom: "túbù / páshān" },
+    { id: "zh.d.bisai", en: "比赛", fr: "match", rom: "bǐsài" },
+    { id: "zh.d.yundongyuan-qiuyuan", en: "运动员 / 球员", fr: "joueur", rom: "yùndòngyuán / qiúyuán" },
+    { id: "zh.d.yinyuehui", en: "音乐会", fr: "concert", rom: "yīnyuèhuì" },
+    { id: "zh.d.juyuan-xiju", en: "剧院 / 戏剧", fr: "théâtre", rom: "jùyuàn / xìjù" },
+    { id: "zh.d.zhanlan", en: "展览", fr: "exposition", rom: "zhǎnlǎn" },
+    { id: "zh.d.yanchu-biaoyan", en: "演出 / 表演", fr: "spectacle", rom: "yǎnchū / biǎoyǎn" },
+    { id: "zh.d.wudao-tiaowu", en: "舞蹈 / 跳舞", fr: "danse", rom: "wǔdǎo / tiàowǔ" },
+    { id: "zh.d.hua-huihua", en: "画 / 绘画", fr: "peinture", rom: "huà / huìhuà" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u38-l02",
+  titre: "Sports et loisirs 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 画 / 素描, 小说, 诗…"],
+  vocabulaire: [
+    { id: "zh.d.hua-sumiao", en: "画 / 素描", fr: "dessin", rom: "huà / sùmiáo" },
+    { id: "zh.d.xiaoshuo", en: "小说", fr: "roman", rom: "xiǎoshuō" },
+    { id: "zh.d.shi-3", en: "诗", fr: "poème", rom: "shī" },
+    { id: "zh.d.dianzi-youxi", en: "电子游戏", fr: "jeu vidéo", rom: "diànzǐ yóuxì" },
+    { id: "zh.d.xiangqi-guoji-xiangqi", en: "象棋 / 国际象棋", fr: "échecs", rom: "xiàngqí / guójì xiàngqí" },
+    { id: "zh.d.pukepai", en: "扑克牌", fr: "cartes à jouer", rom: "pūkèpái" },
+    { id: "zh.d.jita", en: "吉他", fr: "guitare", rom: "jítā" },
+    { id: "zh.d.gangqin", en: "钢琴", fr: "piano", rom: "gāngqín" },
+    { id: "zh.d.yueqi", en: "乐器", fr: "instrument", rom: "yuèqì" },
+    { id: "zh.d.aihao", en: "爱好", fr: "loisir", rom: "àihào" },
+    { id: "zh.d.diaoyu", en: "钓鱼", fr: "pêche (activité)", rom: "diàoyú" },
+    { id: "zh.d.hua-hua", en: "画画", fr: "dessiner", rom: "huà huà" },
+    { id: "zh.d.hua-youhua", en: "画 / 油画", fr: "peindre", rom: "huà / yóuhuà" },
+    { id: "zh.d.xunlian-duanlian", en: "训练 / 锻炼", fr: "s'entraîner", rom: "xùnliàn / duànliàn" },
+  ],
+});

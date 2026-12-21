@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : het laken, de deken, het kussen…"],
+  vocabulaire: [
+    { id: "nl.d.het-laken", en: "het laken", fr: "drap" },
+    { id: "nl.d.de-deken", en: "de deken", fr: "couverture" },
+    { id: "nl.d.het-kussen", en: "het kussen", fr: "oreiller" },
+    { id: "nl.d.het-gordijn", en: "het gordijn", fr: "rideau" },
+    { id: "nl.d.het-tapijt-het-kleed", en: "het tapijt / het kleed", fr: "tapis" },
+    { id: "nl.d.de-plank", en: "de plank", fr: "étagère" },
+    { id: "nl.d.het-bureau", en: "het bureau", fr: "bureau (meuble)" },
+    { id: "nl.d.de-vuilnisbak", en: "de vuilnisbak", fr: "poubelle" },
+    { id: "nl.d.de-wasmachine", en: "de wasmachine", fr: "machine à laver" },
+    { id: "nl.d.de-oven", en: "de oven", fr: "four" },
+    { id: "nl.d.de-magnetron", en: "de magnetron", fr: "micro-ondes" },
+    { id: "nl.d.de-pan", en: "de pan", fr: "casserole" },
+    { id: "nl.d.de-koekenpan", en: "de koekenpan", fr: "poêle" },
+    { id: "nl.d.de-kraan", en: "de kraan", fr: "robinet" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : de douche, het bad, het stopcontact…"],
+  vocabulaire: [
+    { id: "nl.d.de-douche", en: "de douche", fr: "douche" },
+    { id: "nl.d.het-bad", en: "het bad", fr: "baignoire" },
+    { id: "nl.d.het-stopcontact", en: "het stopcontact", fr: "prise (électrique)" },
+    { id: "nl.d.de-verwarming", en: "de verwarming", fr: "chauffage" },
+    { id: "nl.d.de-airco", en: "de airco", fr: "climatisation" },
+    { id: "nl.d.de-ventilator", en: "de ventilator", fr: "ventilateur" },
+    { id: "nl.d.de-stofzuiger", en: "de stofzuiger", fr: "aspirateur" },
+    { id: "nl.d.het-huishouden", en: "het huishouden", fr: "ménage" },
+    { id: "nl.d.de-was", en: "de was", fr: "lessive" },
+    { id: "nl.d.de-afwas", en: "de afwas", fr: "vaisselle" },
+    { id: "nl.d.de-huur", en: "de huur", fr: "loyer" },
+    { id: "nl.d.verhuizen", en: "verhuizen", fr: "déménager" },
+    { id: "nl.d.opruimen", en: "opruimen", fr: "ranger" },
+    { id: "nl.d.aandoen-aanzetten", en: "aandoen / aanzetten", fr: "allumer" },
+    { id: "nl.d.uitdoen-uitzetten", en: "uitdoen / uitzetten", fr: "éteindre" },
+  ],
+});

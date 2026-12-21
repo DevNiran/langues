@@ -1,4 +1,4 @@
-// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
 // Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
 Cours.lecon("anglais", {
   id: "voc-u32-l01",

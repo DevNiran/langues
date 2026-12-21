@@ -1,0 +1,48 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Gros mots et insultes) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u79-l01",
+  titre: "Gros mots et insultes 1",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : kut, kut!, shit!…"],
+  vocabulaire: [
+    { id: "nl.d.kut", en: "kut", fr: "chatte ; nul, merdique", note: "Gros mots." },
+    { id: "nl.d.kut-2", en: "kut!", fr: "merde ! putain !", note: "Gros mots." },
+    { id: "nl.d.shit", en: "shit!", fr: "merde !", note: "Gros mots." },
+    { id: "nl.d.godverdomme", en: "godverdomme!", fr: "nom de Dieu ! putain !", note: "Gros mots." },
+    { id: "nl.d.verdomme", en: "verdomme!", fr: "bon sang ! merde !", note: "Gros mots." },
+    { id: "nl.d.klote", en: "klote", fr: "nul, merdique", note: "Gros mots." },
+    { id: "nl.d.klootzak", en: "klootzak", fr: "connard", note: "Gros mots." },
+    { id: "nl.d.lul", en: "lul", fr: "bite ; connard", note: "Gros mots." },
+    { id: "nl.d.eikel", en: "eikel", fr: "gland ; connard", note: "Gros mots." },
+    { id: "nl.d.lul-lullo", en: "lul! / lullo", fr: "crétin", note: "Gros mots." },
+    { id: "nl.d.zak", en: "zak", fr: "connard", note: "Gros mots." },
+    { id: "nl.d.hoer", en: "hoer", fr: "pute", note: "Gros mots." },
+    { id: "nl.d.hoerenzoon", en: "hoerenzoon", fr: "fils de pute", note: "Gros mots." },
+    { id: "nl.d.tering", en: "tering!", fr: "putain ! (juron offensant, maladie)", note: "Gros mots." },
+    { id: "nl.d.kanker", en: "kanker!", fr: "putain ! (juron très offensant, maladie)", note: "Gros mots." },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u79-l02",
+  titre: "Gros mots et insultes 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : tyfus, sukkel, idioot…"],
+  vocabulaire: [
+    { id: "nl.d.tyfus", en: "tyfus", fr: "juron (maladie, très grossier)", note: "Gros mots." },
+    { id: "nl.d.sukkel", en: "sukkel", fr: "nigaud", note: "Familier." },
+    { id: "nl.d.idioot", en: "idioot", fr: "idiot", note: "Familier." },
+    { id: "nl.d.debiel", en: "debiel", fr: "débile", note: "Gros mots." },
+    { id: "nl.d.mongool", en: "mongool", fr: "abruti (très offensant)", note: "Gros mots." },
+    { id: "nl.d.rund", en: "rund", fr: "crétin", note: "Familier." },
+    { id: "nl.d.trut", en: "trut", fr: "pétasse", note: "Gros mots." },
+    { id: "nl.d.kreng", en: "kreng", fr: "garce", note: "Gros mots." },
+    { id: "nl.d.sodemieter-op", en: "sodemieter op!", fr: "fous le camp !", note: "Gros mots." },
+    { id: "nl.d.rot-op", en: "rot op!", fr: "dégage !", note: "Gros mots." },
+    { id: "nl.d.hou-je-bek", en: "hou je bek!", fr: "ta gueule !", note: "Gros mots." },
+    { id: "nl.d.hou-je-mond", en: "hou je mond!", fr: "tais-toi !", note: "Familier." },
+    { id: "nl.d.pis", en: "pis", fr: "pisse", note: "Gros mots." },
+    { id: "nl.d.schijt", en: "schijt", fr: "merde ; chier", note: "Gros mots." },
+    { id: "nl.d.ik-heb-er-schijt-aan", en: "ik heb er schijt aan", fr: "je m'en fous", note: "Gros mots." },
+  ],
+});

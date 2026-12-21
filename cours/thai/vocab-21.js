@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (À table) : les exercices sont créés par l'application.
+Cours.lecon("thai", {
+  id: "voc-u21-l01",
+  titre: "À table 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : อาหาร, อาหารกลางวัน, ซุป / ต้ม…"],
+  vocabulaire: [
+    { id: "th.d.aa-haan", en: "อาหาร", fr: "nourriture", rom: "aa-hǎan" },
+    { id: "th.d.aa-haan-glaang-wan", en: "อาหารกลางวัน", fr: "déjeuner", rom: "aa-hǎan glaang-wan" },
+    { id: "th.d.sup-tom", en: "ซุป / ต้ม", fr: "soupe", rom: "súp / tôm" },
+    { id: "th.d.sa-lat", en: "สลัด", fr: "salade", rom: "sà-làt" },
+    { id: "th.d.chiit", en: "ชีส", fr: "fromage", rom: "chíit" },
+    { id: "th.d.nooei", en: "เนย", fr: "beurre", rom: "nooei" },
+    { id: "th.d.nam-man", en: "น้ำมัน", fr: "huile", rom: "nám-man" },
+    { id: "th.d.phrik-thai", en: "พริกไทย", fr: "poivre", rom: "phrík-thai" },
+    { id: "th.d.saawt-nam-jim", en: "ซอส / น้ำจิ้ม", fr: "sauce", rom: "sáawt / nám-jîm" },
+    { id: "th.d.phaas-taa", en: "พาสต้า", fr: "pâtes", rom: "phaas-tâa" },
+    { id: "th.d.guay-tiao-ba-mii", en: "ก๋วยเตี๋ยว / บะหมี่", fr: "nouilles", rom: "gǔay-tǐao / bà-mìi" },
+    { id: "th.d.man-fa-rang", en: "มันฝรั่ง", fr: "pomme de terre", rom: "man-fà-ràng" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u21-l02",
+  titre: "À table 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : มะเขือเทศ, หัวหอม, กระเทียม…"],
+  vocabulaire: [
+    { id: "th.d.ma-khuea-theet", en: "มะเขือเทศ", fr: "tomate", rom: "má-khǔea-thêet" },
+    { id: "th.d.hua-haawm", en: "หัวหอม", fr: "oignon", rom: "hǔa-hǎawm" },
+    { id: "th.d.gra-thiam", en: "กระเทียม", fr: "ail", rom: "grà-thiam" },
+    { id: "th.d.khaae-raawt", en: "แครอท", fr: "carotte", rom: "khaae-ràawt" },
+    { id: "th.d.het", en: "เห็ด", fr: "champignon", rom: "hèt" },
+    { id: "th.d.gluay", en: "กล้วย", fr: "banane", rom: "glûay" },
+    { id: "th.d.som", en: "ส้ม", fr: "orange (fruit)", rom: "sôm" },
+    { id: "th.d.a-ngun", en: "องุ่น", fr: "raisin", rom: "à-ngùn" },
+    { id: "th.d.sa-traaw-booe-rii", en: "สตรอว์เบอร์รี", fr: "fraise", rom: "sà-traaw-booe-rîi" },
+    { id: "th.d.ma-naao", en: "มะนาว", fr: "citron", rom: "má-naao" },
+    { id: "th.d.kheek", en: "เค้ก", fr: "gâteau", rom: "khéek" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u21-l03",
+  titre: "À table 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ช็อกโกแลต, ลูกอม, ไอศกรีม…"],
+  vocabulaire: [
+    { id: "th.d.chaawk-goo-laet", en: "ช็อกโกแลต", fr: "chocolat", rom: "cháawk-goo-láet" },
+    { id: "th.d.luuk-om", en: "ลูกอม", fr: "bonbon", rom: "lûuk-om" },
+    { id: "th.d.ai-sa-khriim", en: "ไอศกรีม", fr: "glace (dessert)", rom: "ai-sà-khriim" },
+    { id: "th.d.nam-phon-la-maai", en: "น้ำผลไม้", fr: "jus", rom: "nám phǒn-lá-máai" },
+    { id: "th.d.khrueang-duuem", en: "เครื่องดื่ม", fr: "boisson", rom: "khrûeang-dùuem" },
+    { id: "th.d.muu.porc", en: "หมู", fr: "porc", rom: "mǔu" },
+    { id: "th.d.nuea-wua", en: "เนื้อวัว", fr: "bœuf", rom: "núea-wua" },
+    { id: "th.d.gung", en: "กุ้ง", fr: "crevette", rom: "gûng" },
+    { id: "th.d.mee-nuu", en: "เมนู", fr: "menu / carte", rom: "mee-nuu" },
+    { id: "th.d.bin-chek-bin", en: "บิล / เช็กบิล", fr: "addition", rom: "bin / chék-bin" },
+    { id: "th.d.khwaam-hiu-hiu", en: "ความหิว / หิว", fr: "faim (หิว : avoir faim)", rom: "khwaam-hǐu / hǐu" },
+    { id: "th.d.khwaam-gra-haai-hiu-naam", en: "ความกระหาย / หิวน้ำ", fr: "soif (หิวน้ำ : avoir soif)", rom: "khwaam grà-hǎai / hǐu-náam" },
+  ],
+});

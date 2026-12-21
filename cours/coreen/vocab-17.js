@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Les gens) : les exercices sont créés par l'application.
+Cours.lecon("coreen", {
+  id: "voc-u17-l01",
+  titre: "Les gens 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 사람들, 할머니, 할아버지…"],
+  vocabulaire: [
+    { id: "ko.d.saramdeul", en: "사람들", fr: "gens", rom: "saramdeul" },
+    { id: "ko.d.halmeoni", en: "할머니", fr: "grand-mère", rom: "halmeoni" },
+    { id: "ko.d.harabeoji", en: "할아버지", fr: "grand-père", rom: "harabeoji" },
+    { id: "ko.d.samchon", en: "삼촌", fr: "oncle", rom: "samchon" },
+    { id: "ko.d.imo-gomo", en: "이모 / 고모", fr: "tante (côté mère / côté père)", rom: "imo / gomo" },
+    { id: "ko.d.sachon", en: "사촌", fr: "cousin / cousine", rom: "sachon" },
+    { id: "ko.d.iut", en: "이웃", fr: "voisin / voisine", rom: "iut" },
+    { id: "ko.d.dongnyo", en: "동료", fr: "collègue", rom: "dongnyo" },
+    { id: "ko.d.sajangnim-sangsa", en: "사장님 / 상사", fr: "patron / chef", rom: "sajangnim / sangsa" },
+    { id: "ko.d.sonnim.client-cliente", en: "손님", fr: "client / cliente", rom: "sonnim" },
+    { id: "ko.d.namja-chingu", en: "남자 친구", fr: "petit ami", rom: "namja chingu" },
+    { id: "ko.d.yeoja-chingu", en: "여자 친구", fr: "petite amie", rom: "yeoja chingu" },
+    { id: "ko.d.gyeongchalgwan", en: "경찰관", fr: "policier", rom: "gyeongchalgwan" },
+    { id: "ko.d.ganhosa", en: "간호사", fr: "infirmier / infirmière", rom: "ganhosa" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u17-l02",
+  titre: "Les gens 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : 요리사, 종업원, 판매원 / 점원…"],
+  vocabulaire: [
+    { id: "ko.d.yorisa", en: "요리사", fr: "cuisinier / cuisinière", rom: "yorisa" },
+    { id: "ko.d.jongeobwon", en: "종업원", fr: "serveur / serveuse", rom: "jongeobwon" },
+    { id: "ko.d.panmaewon-jeomwon", en: "판매원 / 점원", fr: "vendeur / vendeuse", rom: "panmaewon / jeomwon" },
+    { id: "ko.d.enjinieo-gisulja", en: "엔지니어 / 기술자", fr: "ingénieur", rom: "enjinieo / gisulja" },
+    { id: "ko.d.byeonhosa", en: "변호사", fr: "avocat / avocate", rom: "byeonhosa" },
+    { id: "ko.d.unjeongisa", en: "운전기사", fr: "chauffeur", rom: "unjeongisa" },
+    { id: "ko.d.nongbu", en: "농부", fr: "agriculteur", rom: "nongbu" },
+    { id: "ko.d.yesulga", en: "예술가", fr: "artiste", rom: "yesulga" },
+    { id: "ko.d.jakga", en: "작가", fr: "écrivain", rom: "jakga" },
+    { id: "ko.d.ireum", en: "이름", fr: "nom", rom: "ireum" },
+    { id: "ko.d.nai", en: "나이", fr: "âge", rom: "nai" },
+    { id: "ko.d.eoreun", en: "어른", fr: "adulte", rom: "eoreun" },
+    { id: "ko.d.gyeolhonsik", en: "결혼식", fr: "mariage", rom: "gyeolhonsik" },
+  ],
+});

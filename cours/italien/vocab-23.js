@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("italien", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : la nuvola, il temporale, la temperatura…"],
+  vocabulaire: [
+    { id: "it.d.la-nuvola", en: "la nuvola", fr: "nuage" },
+    { id: "it.d.il-temporale", en: "il temporale", fr: "orage" },
+    { id: "it.d.la-temperatura", en: "la temperatura", fr: "température" },
+    { id: "it.d.la-terra", en: "la terra", fr: "terre" },
+    { id: "it.d.il-mondo", en: "il mondo", fr: "monde" },
+    { id: "it.d.la-luna", en: "la luna", fr: "lune" },
+    { id: "it.d.la-stella", en: "la stella", fr: "étoile" },
+    { id: "it.d.il-fiume", en: "il fiume", fr: "rivière" },
+    { id: "it.d.il-lago", en: "il lago", fr: "lac" },
+    { id: "it.d.il-bosco-la-foresta", en: "il bosco / la foresta", fr: "forêt" },
+    { id: "it.d.l-isola", en: "l'isola", fr: "île" },
+    { id: "it.d.la-pianta", en: "la pianta", fr: "plante" },
+    { id: "it.d.l-erba", en: "l'erba", fr: "herbe" },
+    { id: "it.d.la-foglia", en: "la foglia", fr: "feuille" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : la pietra, l'animale, il cavallo…"],
+  vocabulaire: [
+    { id: "it.d.la-pietra", en: "la pietra", fr: "pierre" },
+    { id: "it.d.l-animale", en: "l'animale", fr: "animal" },
+    { id: "it.d.il-cavallo", en: "il cavallo", fr: "cheval" },
+    { id: "it.d.la-mucca", en: "la mucca", fr: "vache" },
+    { id: "it.d.il-maiale.cochon", en: "il maiale", fr: "cochon" },
+    { id: "it.d.la-pecora", en: "la pecora", fr: "mouton" },
+    { id: "it.d.il-coniglio", en: "il coniglio", fr: "lapin" },
+    { id: "it.d.il-topo", en: "il topo", fr: "souris" },
+    { id: "it.d.il-serpente", en: "il serpente", fr: "serpent" },
+    { id: "it.d.l-insetto", en: "l'insetto", fr: "insecte" },
+    { id: "it.d.la-scimmia", en: "la scimmia", fr: "singe" },
+    { id: "it.d.l-orso", en: "l'orso", fr: "ours" },
+    { id: "it.d.l-elefante", en: "l'elefante", fr: "éléphant" },
+    { id: "it.d.la-tigre", en: "la tigre", fr: "tigre" },
+  ],
+});

@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("espagnol", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : la sábana, la manta, la almohada…"],
+  vocabulaire: [
+    { id: "es.d.la-sabana", en: "la sábana", fr: "drap" },
+    { id: "es.d.la-manta", en: "la manta", fr: "couverture" },
+    { id: "es.d.la-almohada", en: "la almohada", fr: "oreiller" },
+    { id: "es.d.la-cortina", en: "la cortina", fr: "rideau" },
+    { id: "es.d.la-alfombra", en: "la alfombra", fr: "tapis" },
+    { id: "es.d.la-estanteria", en: "la estantería", fr: "étagère" },
+    { id: "es.d.el-escritorio", en: "el escritorio", fr: "bureau (meuble)" },
+    { id: "es.d.la-basura-el-cubo-de-la-basura", en: "la basura / el cubo de la basura", fr: "poubelle" },
+    { id: "es.d.la-lavadora", en: "la lavadora", fr: "machine à laver" },
+    { id: "es.d.el-horno", en: "el horno", fr: "four" },
+    { id: "es.d.el-microondas", en: "el microondas", fr: "micro-ondes" },
+    { id: "es.d.la-olla-el-cazo", en: "la olla / el cazo", fr: "casserole" },
+    { id: "es.d.la-sarten", en: "la sartén", fr: "poêle" },
+    { id: "es.d.el-grifo", en: "el grifo", fr: "robinet" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : la ducha, la bañera, el enchufe…"],
+  vocabulaire: [
+    { id: "es.d.la-ducha", en: "la ducha", fr: "douche" },
+    { id: "es.d.la-banera", en: "la bañera", fr: "baignoire" },
+    { id: "es.d.el-enchufe", en: "el enchufe", fr: "prise (électrique)" },
+    { id: "es.d.la-calefaccion", en: "la calefacción", fr: "chauffage" },
+    { id: "es.d.el-aire-acondicionado", en: "el aire acondicionado", fr: "climatisation" },
+    { id: "es.d.el-ventilador", en: "el ventilador", fr: "ventilateur" },
+    { id: "es.d.la-aspiradora", en: "la aspiradora", fr: "aspirateur" },
+    { id: "es.d.las-tareas-de-la-casa", en: "las tareas de la casa", fr: "ménage" },
+    { id: "es.d.la-colada", en: "la colada", fr: "lessive" },
+    { id: "es.d.los-platos", en: "los platos", fr: "vaisselle" },
+    { id: "es.d.el-alquiler", en: "el alquiler", fr: "loyer" },
+    { id: "es.d.mudarse", en: "mudarse", fr: "déménager" },
+    { id: "es.d.ordenar", en: "ordenar", fr: "ranger" },
+    { id: "es.d.encender", en: "encender", fr: "allumer" },
+    { id: "es.d.apagar", en: "apagar", fr: "éteindre" },
+  ],
+});

@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("coreen", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 시트 / 침대보, 이불 / 담요, 베개…"],
+  vocabulaire: [
+    { id: "ko.d.siteu-chimdaebo", en: "시트 / 침대보", fr: "drap", rom: "siteu / chimdaebo" },
+    { id: "ko.d.ibul-damyo", en: "이불 / 담요", fr: "couverture", rom: "ibul / damyo" },
+    { id: "ko.d.begae", en: "베개", fr: "oreiller", rom: "begae" },
+    { id: "ko.d.keoteun", en: "커튼", fr: "rideau", rom: "keoteun" },
+    { id: "ko.d.kapet-yangtanja", en: "카펫 / 양탄자", fr: "tapis", rom: "kapet / yangtanja" },
+    { id: "ko.d.seonban", en: "선반", fr: "étagère", rom: "seonban" },
+    { id: "ko.d.chaeksang", en: "책상", fr: "bureau (meuble)", rom: "chaeksang" },
+    { id: "ko.d.sseuregitong", en: "쓰레기통", fr: "poubelle", rom: "sseuregitong" },
+    { id: "ko.d.setakgi", en: "세탁기", fr: "machine à laver", rom: "setakgi" },
+    { id: "ko.d.obeun", en: "오븐", fr: "four", rom: "obeun" },
+    { id: "ko.d.jeonjareinji", en: "전자레인지", fr: "micro-ondes", rom: "jeonjareinji" },
+    { id: "ko.d.naembi", en: "냄비", fr: "casserole", rom: "naembi" },
+    { id: "ko.d.peuraipaen", en: "프라이팬", fr: "poêle", rom: "peuraipaen" },
+    { id: "ko.d.sudokkokji", en: "수도꼭지", fr: "robinet", rom: "sudokkokji" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : 샤워, 욕조, 콘센트…"],
+  vocabulaire: [
+    { id: "ko.d.syawo", en: "샤워", fr: "douche", rom: "syawo" },
+    { id: "ko.d.yokjo", en: "욕조", fr: "baignoire", rom: "yokjo" },
+    { id: "ko.d.konsenteu", en: "콘센트", fr: "prise (électrique)", rom: "konsenteu" },
+    { id: "ko.d.nanbang", en: "난방", fr: "chauffage", rom: "nanbang" },
+    { id: "ko.d.eeokeon", en: "에어컨", fr: "climatisation", rom: "eeokeon" },
+    { id: "ko.d.seonpunggi", en: "선풍기", fr: "ventilateur", rom: "seonpunggi" },
+    { id: "ko.d.cheongsogi", en: "청소기", fr: "aspirateur", rom: "cheongsogi" },
+    { id: "ko.d.jibannil", en: "집안일", fr: "ménage", rom: "jibannil" },
+    { id: "ko.d.ppallae", en: "빨래", fr: "lessive", rom: "ppallae" },
+    { id: "ko.d.seolgeoji", en: "설거지", fr: "vaisselle", rom: "seolgeoji" },
+    { id: "ko.d.wolse-jipse", en: "월세 / 집세", fr: "loyer", rom: "wolse / jipse" },
+    { id: "ko.d.isahada", en: "이사하다", fr: "déménager", rom: "isahada" },
+    { id: "ko.d.jeongnihada", en: "정리하다", fr: "ranger", rom: "jeongnihada" },
+    { id: "ko.d.kyeoda", en: "켜다", fr: "allumer", rom: "kyeoda" },
+    { id: "ko.d.kkeuda", en: "끄다", fr: "éteindre", rom: "kkeuda" },
+  ],
+});

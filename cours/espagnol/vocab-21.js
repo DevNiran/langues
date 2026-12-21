@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (À table) : les exercices sont créés par l'application.
+Cours.lecon("espagnol", {
+  id: "voc-u21-l01",
+  titre: "À table 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : la comida, el almuerzo / la comida, la sopa…"],
+  vocabulaire: [
+    { id: "es.d.la-comida.nourriture", en: "la comida", fr: "nourriture" },
+    { id: "es.d.el-almuerzo-la-comida", en: "el almuerzo / la comida", fr: "déjeuner" },
+    { id: "es.d.la-sopa", en: "la sopa", fr: "soupe" },
+    { id: "es.d.la-ensalada", en: "la ensalada", fr: "salade" },
+    { id: "es.d.el-queso", en: "el queso", fr: "fromage" },
+    { id: "es.d.la-mantequilla", en: "la mantequilla", fr: "beurre" },
+    { id: "es.d.el-aceite", en: "el aceite", fr: "huile" },
+    { id: "es.d.la-pimienta", en: "la pimienta", fr: "poivre" },
+    { id: "es.d.la-salsa", en: "la salsa", fr: "sauce" },
+    { id: "es.d.la-pasta", en: "la pasta", fr: "pâtes" },
+    { id: "es.d.los-fideos", en: "los fideos", fr: "nouilles" },
+    { id: "es.d.la-patata", en: "la patata", fr: "pomme de terre" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u21-l02",
+  titre: "À table 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : el tomate, la cebolla, el ajo…"],
+  vocabulaire: [
+    { id: "es.d.el-tomate", en: "el tomate", fr: "tomate" },
+    { id: "es.d.la-cebolla", en: "la cebolla", fr: "oignon" },
+    { id: "es.d.el-ajo", en: "el ajo", fr: "ail" },
+    { id: "es.d.la-zanahoria", en: "la zanahoria", fr: "carotte" },
+    { id: "es.d.el-champinon", en: "el champiñón", fr: "champignon" },
+    { id: "es.d.el-platano", en: "el plátano", fr: "banane" },
+    { id: "es.d.la-naranja", en: "la naranja", fr: "orange (fruit)" },
+    { id: "es.d.la-uva", en: "la uva", fr: "raisin" },
+    { id: "es.d.la-fresa", en: "la fresa", fr: "fraise" },
+    { id: "es.d.el-limon", en: "el limón", fr: "citron" },
+    { id: "es.d.el-pastel-la-tarta", en: "el pastel / la tarta", fr: "gâteau" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u21-l03",
+  titre: "À table 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : el chocolate, el caramelo, el helado…"],
+  vocabulaire: [
+    { id: "es.d.el-chocolate", en: "el chocolate", fr: "chocolat" },
+    { id: "es.d.el-caramelo", en: "el caramelo", fr: "bonbon" },
+    { id: "es.d.el-helado", en: "el helado", fr: "glace (dessert)" },
+    { id: "es.d.el-zumo", en: "el zumo", fr: "jus" },
+    { id: "es.d.la-bebida", en: "la bebida", fr: "boisson" },
+    { id: "es.d.el-cerdo.porc", en: "el cerdo", fr: "porc" },
+    { id: "es.d.la-ternera", en: "la ternera", fr: "bœuf" },
+    { id: "es.d.la-gamba", en: "la gamba", fr: "crevette" },
+    { id: "es.d.la-carta-el-menu", en: "la carta / el menú", fr: "menu / carte" },
+    { id: "es.d.la-cuenta", en: "la cuenta", fr: "addition" },
+    { id: "es.d.el-hambre", en: "el hambre", fr: "faim" },
+    { id: "es.d.la-sed", en: "la sed", fr: "soif" },
+  ],
+});

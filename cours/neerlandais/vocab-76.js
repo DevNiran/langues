@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sigles et abréviations) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u76-l01",
+  titre: "Sigles et abréviations 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : NS, OV, OV-chipkaart…"],
+  vocabulaire: [
+    { id: "nl.d.ns", en: "NS", fr: "chemins de fer néerlandais", note: "Sigles." },
+    { id: "nl.d.ov", en: "OV", fr: "transports en commun", note: "Sigles." },
+    { id: "nl.d.ov-chipkaart", en: "OV-chipkaart", fr: "carte de transport", note: "Sigles." },
+    { id: "nl.d.eu", en: "EU", fr: "UE, Union européenne", note: "Sigles." },
+    { id: "nl.d.vn", en: "VN", fr: "ONU", note: "Sigles." },
+    { id: "nl.d.vs", en: "VS", fr: "États-Unis", note: "Sigles." },
+    { id: "nl.d.bv", en: "BV", fr: "SARL, société privée", note: "Sigles." },
+    { id: "nl.d.nv", en: "NV", fr: "SA, société anonyme", note: "Sigles." },
+    { id: "nl.d.btw", en: "btw", fr: "TVA", note: "Sigles." },
+    { id: "nl.d.bsn", en: "BSN", fr: "numéro de citoyen (sécurité sociale)", note: "Sigles." },
+    { id: "nl.d.kvk", en: "KvK", fr: "chambre de commerce", note: "Sigles." },
+    { id: "nl.d.ggd", en: "GGD", fr: "service municipal de santé", note: "Sigles." },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u76-l02",
+  titre: "Sigles et abréviations 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : EHBO, wc, tv…"],
+  vocabulaire: [
+    { id: "nl.d.ehbo", en: "EHBO", fr: "premiers secours", note: "Sigles." },
+    { id: "nl.d.wc", en: "wc", fr: "toilettes", note: "Sigles." },
+    { id: "nl.d.tv", en: "tv", fr: "télé", note: "Sigles." },
+    { id: "nl.d.o-a", en: "o.a.", fr: "entre autres", note: "Abréviations." },
+    { id: "nl.d.bijv-bv", en: "bijv. / bv.", fr: "par ex.", note: "Abréviations." },
+    { id: "nl.d.d-w-z", en: "d.w.z.", fr: "c.-à-d.", note: "Abréviations." },
+    { id: "nl.d.enz", en: "enz.", fr: "etc.", note: "Abréviations." },
+    { id: "nl.d.ca", en: "ca.", fr: "env., environ", note: "Abréviations." },
+    { id: "nl.d.incl", en: "incl.", fr: "inclus", note: "Abréviations." },
+    { id: "nl.d.nr", en: "nr.", fr: "n°", note: "Abréviations." },
+    { id: "nl.d.dhr-mevr", en: "dhr. / mevr.", fr: "M. / Mme", note: "Abréviations." },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u76-l03",
+  titre: "Sigles et abréviations 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : tel., z.s.m., m.b.t.…"],
+  vocabulaire: [
+    { id: "nl.d.tel", en: "tel.", fr: "tél.", note: "Abréviations." },
+    { id: "nl.d.z-s-m", en: "z.s.m.", fr: "dès que possible (zo snel mogelijk)", note: "Abréviations." },
+    { id: "nl.d.m-b-t", en: "m.b.t.", fr: "concernant", note: "Abréviations." },
+    { id: "nl.d.s-v-p", en: "s.v.p.", fr: "s.v.p.", note: "Abréviations." },
+    { id: "nl.d.mvg", en: "mvg", fr: "cordialement (met vriendelijke groet)", note: "Abréviations." },
+    { id: "nl.d.hvj", en: "hvj", fr: "je t'aime (hou van je)", note: "Abréviations." },
+    { id: "nl.d.ff", en: "ff", fr: "vite fait, un instant (effe, SMS)", note: "Abréviations." },
+    { id: "nl.d.idd", en: "idd", fr: "en effet (inderdaad, SMS)", note: "Abréviations." },
+    { id: "nl.d.wrm", en: "wrm", fr: "pourquoi (waarom, SMS)", note: "Abréviations." },
+    { id: "nl.d.nvm", en: "nvm", fr: "laisse tomber", note: "Abréviations." },
+    { id: "nl.d.haha", en: "haha", fr: "haha, mdr", note: "Abréviations." },
+    { id: "nl.d.uni", en: "uni", fr: "fac", note: "Abréviations." },
+  ],
+});

@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Les gens) : les exercices sont créés par l'application.
+Cours.lecon("allemand", {
+  id: "voc-u17-l01",
+  titre: "Les gens 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : die Person / der Mensch, die Leute, die Großmutter / die Oma…"],
+  vocabulaire: [
+    { id: "de.d.die-person-der-mensch", en: "die Person / der Mensch", fr: "personne (individu)" },
+    { id: "de.d.die-leute", en: "die Leute", fr: "gens" },
+    { id: "de.d.die-gromutter-die-oma", en: "die Großmutter / die Oma", fr: "grand-mère" },
+    { id: "de.d.der-grovater-der-opa", en: "der Großvater / der Opa", fr: "grand-père" },
+    { id: "de.d.der-onkel", en: "der Onkel", fr: "oncle" },
+    { id: "de.d.die-tante", en: "die Tante", fr: "tante" },
+    { id: "de.d.der-cousin-die-cousine", en: "der Cousin / die Cousine", fr: "cousin / cousine" },
+    { id: "de.d.der-nachbar-die-nachbarin", en: "der Nachbar / die Nachbarin", fr: "voisin / voisine" },
+    { id: "de.d.der-kollege-die-kollegin", en: "der Kollege / die Kollegin", fr: "collègue" },
+    { id: "de.d.der-chef-die-chefin", en: "der Chef / die Chefin", fr: "patron / chef" },
+    { id: "de.d.der-kunde-die-kundin", en: "der Kunde / die Kundin", fr: "client / cliente" },
+    { id: "de.d.der-freund", en: "der Freund", fr: "petit ami (et ami)" },
+    { id: "de.d.die-freundin", en: "die Freundin", fr: "petite amie (et amie)" },
+    { id: "de.d.der-polizist-die-polizistin", en: "der Polizist / die Polizistin", fr: "policier" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u17-l02",
+  titre: "Les gens 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : der Krankenpfleger / die Krankenschwester, der Koch / die Köchin, der Kellner / die Kellnerin…"],
+  vocabulaire: [
+    { id: "de.d.der-krankenpfleger-die-krankenschwester", en: "der Krankenpfleger / die Krankenschwester", fr: "infirmier / infirmière" },
+    { id: "de.d.der-koch-die-kochin", en: "der Koch / die Köchin", fr: "cuisinier / cuisinière" },
+    { id: "de.d.der-kellner-die-kellnerin", en: "der Kellner / die Kellnerin", fr: "serveur / serveuse" },
+    { id: "de.d.der-verkaufer-die-verkauferin", en: "der Verkäufer / die Verkäuferin", fr: "vendeur / vendeuse" },
+    { id: "de.d.der-ingenieur-die-ingenieurin", en: "der Ingenieur / die Ingenieurin", fr: "ingénieur" },
+    { id: "de.d.der-anwalt-die-anwaltin", en: "der Anwalt / die Anwältin", fr: "avocat / avocate" },
+    { id: "de.d.der-fahrer-die-fahrerin", en: "der Fahrer / die Fahrerin", fr: "chauffeur" },
+    { id: "de.d.der-bauer-die-bauerin", en: "der Bauer / die Bäuerin", fr: "agriculteur" },
+    { id: "de.d.der-kunstler-die-kunstlerin", en: "der Künstler / die Künstlerin", fr: "artiste" },
+    { id: "de.d.der-sanger-die-sangerin", en: "der Sänger / die Sängerin", fr: "chanteur / chanteuse" },
+    { id: "de.d.der-schriftsteller-die-schriftstellerin", en: "der Schriftsteller / die Schriftstellerin", fr: "écrivain" },
+    { id: "de.d.der-name", en: "der Name", fr: "nom" },
+    { id: "de.d.das-alter", en: "das Alter", fr: "âge" },
+    { id: "de.d.der-erwachsene", en: "der Erwachsene", fr: "adulte" },
+    { id: "de.d.die-hochzeit", en: "die Hochzeit", fr: "mariage" },
+  ],
+});

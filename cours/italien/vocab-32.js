@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("italien", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : il volo, la prenotazione, la reception…"],
+  vocabulaire: [
+    { id: "it.d.il-volo", en: "il volo", fr: "vol (en avion)" },
+    { id: "it.d.la-prenotazione", en: "la prenotazione", fr: "réservation" },
+    { id: "it.d.la-reception", en: "la reception", fr: "réception" },
+    { id: "it.d.i-bagagli", en: "i bagagli", fr: "bagages" },
+    { id: "it.d.il-visto", en: "il visto", fr: "visa" },
+    { id: "it.d.la-dogana", en: "la dogana", fr: "douane" },
+    { id: "it.d.il-confine-la-frontiera", en: "il confine / la frontiera", fr: "frontière" },
+    { id: "it.d.lo-straniero-la-straniera", en: "lo straniero / la straniera", fr: "étranger (personne)" },
+    { id: "it.d.la-guida", en: "la guida", fr: "guide" },
+    { id: "it.d.la-cartolina", en: "la cartolina", fr: "carte postale" },
+    { id: "it.d.il-souvenir-il-ricordo", en: "il souvenir / il ricordo", fr: "souvenir (objet)" },
+    { id: "it.d.il-campeggio", en: "il campeggio", fr: "camping" },
+    { id: "it.d.la-tenda.tente", en: "la tenda", fr: "tente" },
+    { id: "it.d.la-vista", en: "la vista", fr: "vue" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : il paesaggio, il porto, il binario…"],
+  vocabulaire: [
+    { id: "it.d.il-paesaggio", en: "il paesaggio", fr: "paysage" },
+    { id: "it.d.il-porto", en: "il porto", fr: "port" },
+    { id: "it.d.il-binario", en: "il binario", fr: "quai" },
+    { id: "it.d.il-ritardo", en: "il ritardo", fr: "retard" },
+    { id: "it.d.la-partenza", en: "la partenza", fr: "départ" },
+    { id: "it.d.l-arrivo", en: "l'arrivo", fr: "arrivée" },
+    { id: "it.d.andata-e-ritorno", en: "andata e ritorno", fr: "aller-retour" },
+    { id: "it.d.lo-zaino", en: "lo zaino", fr: "sac à dos" },
+    { id: "it.d.la-crema-solare", en: "la crema solare", fr: "crème solaire" },
+    { id: "it.d.il-costume-da-bagno", en: "il costume da bagno", fr: "maillot de bain" },
+    { id: "it.d.perdersi", en: "perdersi", fr: "se perdre" },
+    { id: "it.d.decollare", en: "decollare", fr: "décoller" },
+    { id: "it.d.atterrare", en: "atterrare", fr: "atterrir" },
+  ],
+});

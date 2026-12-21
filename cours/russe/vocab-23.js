@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("russe", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : облако, гроза, земля…"],
+  vocabulaire: [
+    { id: "ru.d.oblako", en: "облако", fr: "nuage", rom: "oblako" },
+    { id: "ru.d.groza", en: "гроза", fr: "orage", rom: "groza" },
+    { id: "ru.d.zemlya", en: "земля", fr: "terre", rom: "zemlya" },
+    { id: "ru.d.mir", en: "мир", fr: "monde / paix", rom: "mir" },
+    { id: "ru.d.luna", en: "луна", fr: "lune", rom: "luna" },
+    { id: "ru.d.zvezda", en: "звезда", fr: "étoile", rom: "zvezda" },
+    { id: "ru.d.reka", en: "река", fr: "rivière", rom: "reka" },
+    { id: "ru.d.ozero", en: "озеро", fr: "lac", rom: "ozero" },
+    { id: "ru.d.les", en: "лес", fr: "forêt", rom: "les" },
+    { id: "ru.d.ostrov", en: "остров", fr: "île", rom: "ostrov" },
+    { id: "ru.d.rasteniye", en: "растение", fr: "plante", rom: "rasteniye" },
+    { id: "ru.d.trava", en: "трава", fr: "herbe", rom: "trava" },
+    { id: "ru.d.list", en: "лист", fr: "feuille", rom: "list" },
+    { id: "ru.d.kamen", en: "камень", fr: "pierre", rom: "kamen" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : животное, лошадь, корова…"],
+  vocabulaire: [
+    { id: "ru.d.zhivotnoye", en: "животное", fr: "animal", rom: "zhivotnoye" },
+    { id: "ru.d.loshad", en: "лошадь", fr: "cheval", rom: "loshad" },
+    { id: "ru.d.korova", en: "корова", fr: "vache", rom: "korova" },
+    { id: "ru.d.svinya", en: "свинья", fr: "cochon", rom: "svinya" },
+    { id: "ru.d.ovtsa", en: "овца", fr: "mouton", rom: "ovtsa" },
+    { id: "ru.d.krolik", en: "кролик", fr: "lapin", rom: "krolik" },
+    { id: "ru.d.mysh", en: "мышь", fr: "souris", rom: "mysh" },
+    { id: "ru.d.zmeya", en: "змея", fr: "serpent", rom: "zmeya" },
+    { id: "ru.d.nasekomoye", en: "насекомое", fr: "insecte", rom: "nasekomoye" },
+    { id: "ru.d.obezyana", en: "обезьяна", fr: "singe", rom: "obezyana" },
+    { id: "ru.d.medved", en: "медведь", fr: "ours", rom: "medved" },
+    { id: "ru.d.slon", en: "слон", fr: "éléphant", rom: "slon" },
+    { id: "ru.d.tigr", en: "тигр", fr: "tigre", rom: "tigr" },
+  ],
+});

@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("coreen", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 구름, 폭풍, 온도 / 기온…"],
+  vocabulaire: [
+    { id: "ko.d.gureum", en: "구름", fr: "nuage", rom: "gureum" },
+    { id: "ko.d.pokpung", en: "폭풍", fr: "orage", rom: "pokpung" },
+    { id: "ko.d.ondo-gion", en: "온도 / 기온", fr: "température", rom: "ondo / gion" },
+    { id: "ko.d.ttang-jigu", en: "땅 / 지구", fr: "terre (sol / planète)", rom: "ttang / jigu" },
+    { id: "ko.d.segye-sesang", en: "세계 / 세상", fr: "monde", rom: "segye / sesang" },
+    { id: "ko.d.dal", en: "달", fr: "lune (et mois)", rom: "dal" },
+    { id: "ko.d.byeol", en: "별", fr: "étoile", rom: "byeol" },
+    { id: "ko.d.gang", en: "강", fr: "rivière", rom: "gang" },
+    { id: "ko.d.hosu", en: "호수", fr: "lac", rom: "hosu" },
+    { id: "ko.d.sup", en: "숲", fr: "forêt", rom: "sup" },
+    { id: "ko.d.seom", en: "섬", fr: "île", rom: "seom" },
+    { id: "ko.d.singmul", en: "식물", fr: "plante", rom: "singmul" },
+    { id: "ko.d.pul", en: "풀", fr: "herbe", rom: "pul" },
+    { id: "ko.d.ip-namunnip", en: "잎 / 나뭇잎", fr: "feuille", rom: "ip / namunnip" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 돌, 동물, 말…"],
+  vocabulaire: [
+    { id: "ko.d.dol", en: "돌", fr: "pierre", rom: "dol" },
+    { id: "ko.d.dongmul", en: "동물", fr: "animal", rom: "dongmul" },
+    { id: "ko.d.mal", en: "말", fr: "cheval (et parole)", rom: "mal" },
+    { id: "ko.d.so", en: "소", fr: "vache", rom: "so" },
+    { id: "ko.d.dwaeji", en: "돼지", fr: "cochon", rom: "dwaeji" },
+    { id: "ko.d.yang", en: "양", fr: "mouton", rom: "yang" },
+    { id: "ko.d.tokki", en: "토끼", fr: "lapin", rom: "tokki" },
+    { id: "ko.d.jwi", en: "쥐", fr: "souris", rom: "jwi" },
+    { id: "ko.d.baem", en: "뱀", fr: "serpent", rom: "baem" },
+    { id: "ko.d.gonchung-beolle", en: "곤충 / 벌레", fr: "insecte", rom: "gonchung / beolle" },
+    { id: "ko.d.wonsungi", en: "원숭이", fr: "singe", rom: "wonsungi" },
+    { id: "ko.d.gom", en: "곰", fr: "ours", rom: "gom" },
+    { id: "ko.d.kokkiri", en: "코끼리", fr: "éléphant", rom: "kokkiri" },
+    { id: "ko.d.horangi", en: "호랑이", fr: "tigre", rom: "horangi" },
+  ],
+});

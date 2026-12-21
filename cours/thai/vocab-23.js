@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("thai", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : เมฆ, พายุ, อุณหภูมิ…"],
+  vocabulaire: [
+    { id: "th.d.meek", en: "เมฆ", fr: "nuage", rom: "mêek" },
+    { id: "th.d.phaa-yu", en: "พายุ", fr: "orage", rom: "phaa-yú" },
+    { id: "th.d.un-ha-phuum", en: "อุณหภูมิ", fr: "température", rom: "un-hà-phuum" },
+    { id: "th.d.look", en: "โลก", fr: "monde (et Terre)", rom: "lôok" },
+    { id: "th.d.phra-jan-duang-jan", en: "พระจันทร์ / ดวงจันทร์", fr: "lune", rom: "phrá-jan / duang-jan" },
+    { id: "th.d.daao", en: "ดาว", fr: "étoile", rom: "daao" },
+    { id: "th.d.maae-naam", en: "แม่น้ำ", fr: "rivière", rom: "mâae-náam" },
+    { id: "th.d.tha-lee-saap", en: "ทะเลสาบ", fr: "lac", rom: "thá-lee-sàap" },
+    { id: "th.d.paa", en: "ป่า", fr: "forêt", rom: "pàa" },
+    { id: "th.d.gaw", en: "เกาะ", fr: "île", rom: "gàw" },
+    { id: "th.d.ton-maai-phuet", en: "ต้นไม้ / พืช", fr: "plante (arbre / végétal)", rom: "tôn-máai / phûet" },
+    { id: "th.d.yaa-2", en: "หญ้า", fr: "herbe", rom: "yâa" },
+    { id: "th.d.bai-maai", en: "ใบไม้", fr: "feuille", rom: "bai-máai" },
+    { id: "th.d.hin", en: "หิน", fr: "pierre", rom: "hǐn" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : สัตว์, ม้า, วัว…"],
+  vocabulaire: [
+    { id: "th.d.sat", en: "สัตว์", fr: "animal", rom: "sàt" },
+    { id: "th.d.maa", en: "ม้า", fr: "cheval", rom: "máa" },
+    { id: "th.d.wua", en: "วัว", fr: "vache", rom: "wua" },
+    { id: "th.d.muu.cochon-et-porc", en: "หมู", fr: "cochon (et porc)", rom: "mǔu" },
+    { id: "th.d.gae", en: "แกะ", fr: "mouton", rom: "gàe" },
+    { id: "th.d.gra-taai", en: "กระต่าย", fr: "lapin", rom: "grà-tàai" },
+    { id: "th.d.nuu", en: "หนู", fr: "souris", rom: "nǔu" },
+    { id: "th.d.nguu", en: "งู", fr: "serpent", rom: "nguu" },
+    { id: "th.d.ma-laaeng", en: "แมลง", fr: "insecte", rom: "má-laaeng" },
+    { id: "th.d.ling", en: "ลิง", fr: "singe", rom: "ling" },
+    { id: "th.d.mii", en: "หมี", fr: "ours", rom: "mǐi" },
+    { id: "th.d.chaang", en: "ช้าง", fr: "éléphant", rom: "cháang" },
+    { id: "th.d.suea", en: "เสือ", fr: "tigre", rom: "sǔea" },
+  ],
+});

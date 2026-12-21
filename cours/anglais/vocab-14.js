@@ -1,4 +1,4 @@
-// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
 // Leçons de vocabulaire (Verbes · partie 2) : les exercices sont créés par l'application.
 Cours.lecon("anglais", {
   id: "voc-u14-l01",

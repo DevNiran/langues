@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature) : les exercices sont créés par l'application.
+Cours.lecon("coreen", {
+  id: "voc-u35-l01",
+  titre: "Nature 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 사막, 화산, 언덕…"],
+  vocabulaire: [
+    { id: "ko.d.samak", en: "사막", fr: "désert", rom: "samak" },
+    { id: "ko.d.hwasan", en: "화산", fr: "volcan", rom: "hwasan" },
+    { id: "ko.d.eondeok", en: "언덕", fr: "colline", rom: "eondeok" },
+    { id: "ko.d.gyegok", en: "계곡", fr: "vallée", rom: "gyegok" },
+    { id: "ko.d.bat-deulpan", en: "밭 / 들판", fr: "champ", rom: "bat / deulpan" },
+    { id: "ko.d.pado", en: "파도", fr: "vague", rom: "pado" },
+    { id: "ko.d.gonggi", en: "공기", fr: "air", rom: "gonggi" },
+    { id: "ko.d.eoreum", en: "얼음", fr: "glace (eau gelée)", rom: "eoreum" },
+    { id: "ko.d.angae", en: "안개", fr: "brouillard", rom: "angae" },
+    { id: "ko.d.beongae", en: "번개", fr: "éclair", rom: "beongae" },
+    { id: "ko.d.mujigae", en: "무지개", fr: "arc-en-ciel", rom: "mujigae" },
+    { id: "ko.d.jijin", en: "지진", fr: "tremblement de terre", rom: "jijin" },
+    { id: "ko.d.hongsu", en: "홍수", fr: "inondation", rom: "hongsu" },
+    { id: "ko.d.gihu", en: "기후", fr: "climat", rom: "gihu" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u35-l02",
+  titre: "Nature 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : 환경, 오염, 닭…"],
+  vocabulaire: [
+    { id: "ko.d.hwangyeong", en: "환경", fr: "environnement", rom: "hwangyeong" },
+    { id: "ko.d.oyeom", en: "오염", fr: "pollution", rom: "oyeom" },
+    { id: "ko.d.dak", en: "닭", fr: "poule", rom: "dak" },
+    { id: "ko.d.ori", en: "오리", fr: "canard", rom: "ori" },
+    { id: "ko.d.neukdae", en: "늑대", fr: "loup", rom: "neukdae" },
+    { id: "ko.d.yeou", en: "여우", fr: "renard", rom: "yeou" },
+    { id: "ko.d.saja", en: "사자", fr: "lion", rom: "saja" },
+    { id: "ko.d.gorae", en: "고래", fr: "baleine", rom: "gorae" },
+    { id: "ko.d.dolgorae", en: "돌고래", fr: "dauphin", rom: "dolgorae" },
+    { id: "ko.d.nabi", en: "나비", fr: "papillon", rom: "nabi" },
+    { id: "ko.d.beol", en: "벌", fr: "abeille", rom: "beol" },
+    { id: "ko.d.mogi", en: "모기", fr: "moustique", rom: "mogi" },
+    { id: "ko.d.geomi", en: "거미", fr: "araignée", rom: "geomi" },
+    { id: "ko.d.gaemi", en: "개미", fr: "fourmi", rom: "gaemi" },
+    { id: "ko.d.geobugi", en: "거북이", fr: "tortue", rom: "geobugi" },
+  ],
+});

@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nombres) : les exercices sont créés par l'application.
+Cours.lecon("japonais", {
+  id: "voc-u04-l01",
+  titre: "Nombres 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ゼロ / れい, いち, に…"],
+  vocabulaire: [
+    { id: "ja.d.zero-rei", en: "ゼロ / れい", fr: "zéro", rom: "zero / rei" },
+    { id: "ja.d.ichi", en: "いち", fr: "un", rom: "ichi" },
+    { id: "ja.d.ni", en: "に", fr: "deux", rom: "ni" },
+    { id: "ja.d.san", en: "さん", fr: "trois", rom: "san" },
+    { id: "ja.d.yon-shi", en: "よん / し", fr: "quatre", rom: "yon / shi" },
+    { id: "ja.d.go", en: "ご", fr: "cinq", rom: "go" },
+    { id: "ja.d.roku", en: "ろく", fr: "six", rom: "roku" },
+    { id: "ja.d.nana-shichi", en: "なな / しち", fr: "sept", rom: "nana / shichi" },
+    { id: "ja.d.hachi", en: "はち", fr: "huit", rom: "hachi" },
+    { id: "ja.d.kyu", en: "きゅう", fr: "neuf", rom: "kyū" },
+    { id: "ja.d.ju", en: "じゅう", fr: "dix", rom: "jū" },
+    { id: "ja.d.niju", en: "にじゅう", fr: "vingt", rom: "nijū" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u04-l02",
+  titre: "Nombres 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : せん, じゅういち, じゅうに…"],
+  vocabulaire: [
+    { id: "ja.d.sen", en: "せん", fr: "mille", rom: "sen" },
+    { id: "ja.d.juichi", en: "じゅういち", fr: "onze", rom: "jūichi" },
+    { id: "ja.d.juni", en: "じゅうに", fr: "douze", rom: "jūni" },
+    { id: "ja.d.jusan", en: "じゅうさん", fr: "treize", rom: "jūsan" },
+    { id: "ja.d.juyon", en: "じゅうよん", fr: "quatorze", rom: "jūyon" },
+    { id: "ja.d.jugo", en: "じゅうご", fr: "quinze", rom: "jūgo" },
+    { id: "ja.d.juroku", en: "じゅうろく", fr: "seize", rom: "jūroku" },
+    { id: "ja.d.junana", en: "じゅうなな", fr: "dix-sept", rom: "jūnana" },
+    { id: "ja.d.juhachi", en: "じゅうはち", fr: "dix-huit", rom: "jūhachi" },
+    { id: "ja.d.jukyu", en: "じゅうきゅう", fr: "dix-neuf", rom: "jūkyū" },
+    { id: "ja.d.sanju", en: "さんじゅう", fr: "trente", rom: "sanjū" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u04-l03",
+  titre: "Nombres 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : よんじゅう, ごじゅう, ろくじゅう…"],
+  vocabulaire: [
+    { id: "ja.d.yonju", en: "よんじゅう", fr: "quarante", rom: "yonjū" },
+    { id: "ja.d.goju", en: "ごじゅう", fr: "cinquante", rom: "gojū" },
+    { id: "ja.d.rokuju", en: "ろくじゅう", fr: "soixante", rom: "rokujū" },
+    { id: "ja.d.nanaju", en: "ななじゅう", fr: "soixante-dix", rom: "nanajū" },
+    { id: "ja.d.hachiju", en: "はちじゅう", fr: "quatre-vingts", rom: "hachijū" },
+    { id: "ja.d.kyuju", en: "きゅうじゅう", fr: "quatre-vingt-dix", rom: "kyūjū" },
+    { id: "ja.d.hyakuman", en: "百万 / ひゃくまん", fr: "million", rom: "hyakuman" },
+    { id: "ja.d.ichibanme", en: "一番目 / いちばんめ", fr: "premier", rom: "ichibanme" },
+    { id: "ja.d.nibanme", en: "二番目 / にばんめ", fr: "deuxième", rom: "nibanme" },
+    { id: "ja.d.sanbanme", en: "三番目 / さんばんめ", fr: "troisième", rom: "sanbanme" },
+    { id: "ja.d.saigo", en: "最後 / さいご", fr: "dernier", rom: "saigo" },
+    { id: "ja.d.hanbun", en: "半分 / はんぶん", fr: "moitié", rom: "hanbun" },
+  ],
+});

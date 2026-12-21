@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("espagnol", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : el vuelo, la reserva, la recepción…"],
+  vocabulaire: [
+    { id: "es.d.el-vuelo", en: "el vuelo", fr: "vol (en avion)" },
+    { id: "es.d.la-reserva", en: "la reserva", fr: "réservation" },
+    { id: "es.d.la-recepcion", en: "la recepción", fr: "réception" },
+    { id: "es.d.el-equipaje", en: "el equipaje", fr: "bagages" },
+    { id: "es.d.el-visado", en: "el visado", fr: "visa" },
+    { id: "es.d.la-aduana", en: "la aduana", fr: "douane" },
+    { id: "es.d.la-frontera", en: "la frontera", fr: "frontière" },
+    { id: "es.d.el-extranjero-la-extranjera", en: "el extranjero / la extranjera", fr: "étranger (personne)" },
+    { id: "es.d.el-guia", en: "el guía", fr: "guide" },
+    { id: "es.d.la-postal", en: "la postal", fr: "carte postale" },
+    { id: "es.d.el-recuerdo", en: "el recuerdo", fr: "souvenir (objet)" },
+    { id: "es.d.el-camping", en: "el camping", fr: "camping" },
+    { id: "es.d.la-tienda-de-campana", en: "la tienda de campaña", fr: "tente" },
+    { id: "es.d.la-vista", en: "la vista", fr: "vue" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : el paisaje, el puerto, el andén…"],
+  vocabulaire: [
+    { id: "es.d.el-paisaje", en: "el paisaje", fr: "paysage" },
+    { id: "es.d.el-puerto", en: "el puerto", fr: "port" },
+    { id: "es.d.el-anden", en: "el andén", fr: "quai" },
+    { id: "es.d.el-retraso", en: "el retraso", fr: "retard" },
+    { id: "es.d.la-salida", en: "la salida", fr: "départ" },
+    { id: "es.d.la-llegada", en: "la llegada", fr: "arrivée" },
+    { id: "es.d.ida-y-vuelta", en: "ida y vuelta", fr: "aller-retour" },
+    { id: "es.d.la-mochila", en: "la mochila", fr: "sac à dos" },
+    { id: "es.d.la-crema-solar", en: "la crema solar", fr: "crème solaire" },
+    { id: "es.d.el-banador", en: "el bañador", fr: "maillot de bain" },
+    { id: "es.d.perderse", en: "perderse", fr: "se perdre" },
+    { id: "es.d.despegar", en: "despegar", fr: "décoller" },
+    { id: "es.d.aterrizar", en: "aterrizar", fr: "atterrir" },
+  ],
+});

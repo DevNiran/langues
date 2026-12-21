@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nombres) : les exercices sont créés par l'application.
+Cours.lecon("italien", {
+  id: "voc-u04-l01",
+  titre: "Nombres 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : zero, uno, due…"],
+  vocabulaire: [
+    { id: "it.d.zero", en: "zero", fr: "zéro" },
+    { id: "it.d.uno", en: "uno", fr: "un" },
+    { id: "it.d.due", en: "due", fr: "deux" },
+    { id: "it.d.tre", en: "tre", fr: "trois" },
+    { id: "it.d.quattro", en: "quattro", fr: "quatre" },
+    { id: "it.d.cinque", en: "cinque", fr: "cinq" },
+    { id: "it.d.sei", en: "sei", fr: "six" },
+    { id: "it.d.sette", en: "sette", fr: "sept" },
+    { id: "it.d.otto", en: "otto", fr: "huit" },
+    { id: "it.d.nove", en: "nove", fr: "neuf" },
+    { id: "it.d.dieci", en: "dieci", fr: "dix" },
+    { id: "it.d.venti", en: "venti", fr: "vingt" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u04-l02",
+  titre: "Nombres 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : cento, mille, undici…"],
+  vocabulaire: [
+    { id: "it.d.cento", en: "cento", fr: "cent" },
+    { id: "it.d.mille", en: "mille", fr: "mille" },
+    { id: "it.d.undici", en: "undici", fr: "onze" },
+    { id: "it.d.dodici", en: "dodici", fr: "douze" },
+    { id: "it.d.tredici", en: "tredici", fr: "treize" },
+    { id: "it.d.quattordici", en: "quattordici", fr: "quatorze" },
+    { id: "it.d.quindici", en: "quindici", fr: "quinze" },
+    { id: "it.d.sedici", en: "sedici", fr: "seize" },
+    { id: "it.d.diciassette", en: "diciassette", fr: "dix-sept" },
+    { id: "it.d.diciotto", en: "diciotto", fr: "dix-huit" },
+    { id: "it.d.diciannove", en: "diciannove", fr: "dix-neuf" },
+    { id: "it.d.trenta", en: "trenta", fr: "trente" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u04-l03",
+  titre: "Nombres 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : quaranta, cinquanta, sessanta…"],
+  vocabulaire: [
+    { id: "it.d.quaranta", en: "quaranta", fr: "quarante" },
+    { id: "it.d.cinquanta", en: "cinquanta", fr: "cinquante" },
+    { id: "it.d.sessanta", en: "sessanta", fr: "soixante" },
+    { id: "it.d.settanta", en: "settanta", fr: "soixante-dix" },
+    { id: "it.d.ottanta", en: "ottanta", fr: "quatre-vingts" },
+    { id: "it.d.novanta", en: "novanta", fr: "quatre-vingt-dix" },
+    { id: "it.d.milione", en: "milione", fr: "million" },
+    { id: "it.d.primo", en: "primo", fr: "premier" },
+    { id: "it.d.secondo.deuxieme", en: "secondo", fr: "deuxième" },
+    { id: "it.d.terzo", en: "terzo", fr: "troisième" },
+    { id: "it.d.ultimo", en: "ultimo", fr: "dernier" },
+    { id: "it.d.la-meta", en: "la metà", fr: "moitié" },
+  ],
+});

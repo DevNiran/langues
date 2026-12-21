@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("japonais", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 小麦粉 / こむぎこ, ヨーグルト, クリーム…"],
+  vocabulaire: [
+    { id: "ja.d.komugiko", en: "小麦粉 / こむぎこ", fr: "farine", rom: "komugiko" },
+    { id: "ja.d.yoguruto", en: "ヨーグルト", fr: "yaourt", rom: "yōguruto" },
+    { id: "ja.d.kurimu", en: "クリーム", fr: "crème", rom: "kurīmu" },
+    { id: "ja.d.hachimitsu", en: "はちみつ", fr: "miel", rom: "hachimitsu" },
+    { id: "ja.d.jamu", en: "ジャム", fr: "confiture", rom: "jamu" },
+    { id: "ja.d.su", en: "酢 / す", fr: "vinaigre", rom: "su" },
+    { id: "ja.d.supaisu-koshinryo", en: "スパイス / 香辛料", fr: "épices", rom: "supaisu / kōshinryō" },
+    { id: "ja.d.sandoicchi", en: "サンドイッチ", fr: "sandwich", rom: "sandoicchi" },
+    { id: "ja.d.piza", en: "ピザ", fr: "pizza", rom: "piza" },
+    { id: "ja.d.furaido-poteto", en: "フライドポテト", fr: "frites", rom: "furaido poteto" },
+    { id: "ja.d.hamu", en: "ハム", fr: "jambon", rom: "hamu" },
+    { id: "ja.d.soseji", en: "ソーセージ", fr: "saucisse", rom: "sōsēji" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 鮭 / さけ, 豆 / まめ, グリーンピース…"],
+  vocabulaire: [
+    { id: "ja.d.sake", en: "鮭 / さけ", fr: "saumon", rom: "sake" },
+    { id: "ja.d.mame", en: "豆 / まめ", fr: "haricots", rom: "mame" },
+    { id: "ja.d.gurinpisu", en: "グリーンピース", fr: "petits pois", rom: "gurīnpīsu" },
+    { id: "ja.d.kyabetsu", en: "キャベツ", fr: "chou", rom: "kyabetsu" },
+    { id: "ja.d.kyuri", en: "きゅうり", fr: "concombre", rom: "kyūri" },
+    { id: "ja.d.piman", en: "ピーマン", fr: "poivron", rom: "pīman" },
+    { id: "ja.d.nasu", en: "なす", fr: "aubergine", rom: "nasu" },
+    { id: "ja.d.tomorokoshi", en: "とうもろこし", fr: "maïs", rom: "tōmorokoshi" },
+    { id: "ja.d.suika", en: "すいか", fr: "pastèque", rom: "suika" },
+    { id: "ja.d.mango", en: "マンゴー", fr: "mangue", rom: "mangō" },
+    { id: "ja.d.painappuru", en: "パイナップル", fr: "ananas", rom: "painappuru" },
+    { id: "ja.d.sakuranbo", en: "さくらんぼ", fr: "cerise", rom: "sakuranbo" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 桃 / もも, 梨 / なし, ナッツ / くるみ…"],
+  vocabulaire: [
+    { id: "ja.d.momo", en: "桃 / もも", fr: "pêche", rom: "momo" },
+    { id: "ja.d.nashi", en: "梨 / なし", fr: "poire", rom: "nashi" },
+    { id: "ja.d.nattsu-kurumi", en: "ナッツ / くるみ", fr: "noix", rom: "nattsu / kurumi" },
+    { id: "ja.d.pinattsu", en: "ピーナッツ", fr: "cacahuète", rom: "pīnattsu" },
+    { id: "ja.d.tansansui", en: "炭酸水 / たんさんすい", fr: "eau gazeuse", rom: "tansansui" },
+    { id: "ja.d.osake", en: "お酒 / おさけ", fr: "alcool (et saké)", rom: "osake" },
+    { id: "ja.d.reshipi", en: "レシピ", fr: "recette", rom: "reshipi" },
+    { id: "ja.d.dezato", en: "デザート", fr: "dessert", rom: "dezāto" },
+    { id: "ja.d.yuderu", en: "ゆでる", fr: "faire bouillir", rom: "yuderu" },
+    { id: "ja.d.ageru-3", en: "揚げる / あげる", fr: "faire frire", rom: "ageru" },
+    { id: "ja.d.mazeru", en: "混ぜる / まぜる", fr: "mélanger", rom: "mazeru" },
+    { id: "ja.d.muku", en: "むく", fr: "éplucher", rom: "muku" },
+  ],
+});

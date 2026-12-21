@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sports et loisirs) : les exercices sont créés par l'application.
+Cours.lecon("italien", {
+  id: "voc-u38-l01",
+  titre: "Sports et loisirs 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : il calcio, il tennis, la corsa…"],
+  vocabulaire: [
+    { id: "it.d.il-calcio", en: "il calcio", fr: "football" },
+    { id: "it.d.il-tennis", en: "il tennis", fr: "tennis" },
+    { id: "it.d.la-corsa", en: "la corsa", fr: "course à pied" },
+    { id: "it.d.il-nuoto", en: "il nuoto", fr: "natation" },
+    { id: "it.d.lo-sci", en: "lo sci", fr: "ski" },
+    { id: "it.d.l-escursionismo-il-trekking", en: "l'escursionismo / il trekking", fr: "randonnée" },
+    { id: "it.d.la-partita", en: "la partita", fr: "match" },
+    { id: "it.d.il-giocatore-la-giocatrice", en: "il giocatore / la giocatrice", fr: "joueur" },
+    { id: "it.d.il-concerto", en: "il concerto", fr: "concert" },
+    { id: "it.d.il-teatro", en: "il teatro", fr: "théâtre" },
+    { id: "it.d.la-mostra", en: "la mostra", fr: "exposition" },
+    { id: "it.d.lo-spettacolo", en: "lo spettacolo", fr: "spectacle" },
+    { id: "it.d.la-danza-il-ballo", en: "la danza / il ballo", fr: "danse" },
+    { id: "it.d.la-pittura", en: "la pittura", fr: "peinture" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u38-l02",
+  titre: "Sports et loisirs 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : il disegno, il romanzo, la poesia…"],
+  vocabulaire: [
+    { id: "it.d.il-disegno", en: "il disegno", fr: "dessin" },
+    { id: "it.d.il-romanzo", en: "il romanzo", fr: "roman" },
+    { id: "it.d.la-poesia", en: "la poesia", fr: "poème" },
+    { id: "it.d.il-videogioco", en: "il videogioco", fr: "jeu vidéo" },
+    { id: "it.d.gli-scacchi", en: "gli scacchi", fr: "échecs" },
+    { id: "it.d.le-carte-da-gioco", en: "le carte da gioco", fr: "cartes à jouer" },
+    { id: "it.d.la-chitarra", en: "la chitarra", fr: "guitare" },
+    { id: "it.d.il-pianoforte", en: "il pianoforte", fr: "piano" },
+    { id: "it.d.lo-strumento", en: "lo strumento", fr: "instrument" },
+    { id: "it.d.l-hobby-il-passatempo", en: "l'hobby / il passatempo", fr: "loisir" },
+    { id: "it.d.la-pesca.peche-activite", en: "la pesca", fr: "pêche (activité)" },
+    { id: "it.d.disegnare", en: "disegnare", fr: "dessiner" },
+    { id: "it.d.dipingere", en: "dipingere", fr: "peindre" },
+    { id: "it.d.allenarsi", en: "allenarsi", fr: "s'entraîner" },
+  ],
+});

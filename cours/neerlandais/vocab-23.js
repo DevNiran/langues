@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : de wolk, het onweer, de temperatuur…"],
+  vocabulaire: [
+    { id: "nl.d.de-wolk", en: "de wolk", fr: "nuage" },
+    { id: "nl.d.het-onweer", en: "het onweer", fr: "orage" },
+    { id: "nl.d.de-temperatuur", en: "de temperatuur", fr: "température" },
+    { id: "nl.d.de-aarde", en: "de aarde", fr: "terre" },
+    { id: "nl.d.de-wereld", en: "de wereld", fr: "monde" },
+    { id: "nl.d.de-ster", en: "de ster", fr: "étoile" },
+    { id: "nl.d.de-rivier", en: "de rivier", fr: "rivière" },
+    { id: "nl.d.het-meer", en: "het meer", fr: "lac" },
+    { id: "nl.d.het-bos", en: "het bos", fr: "forêt" },
+    { id: "nl.d.het-eiland", en: "het eiland", fr: "île" },
+    { id: "nl.d.de-plant", en: "de plant", fr: "plante" },
+    { id: "nl.d.het-gras", en: "het gras", fr: "herbe" },
+    { id: "nl.d.het-blad", en: "het blad", fr: "feuille" },
+    { id: "nl.d.de-steen", en: "de steen", fr: "pierre" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : het dier, het paard, de koe…"],
+  vocabulaire: [
+    { id: "nl.d.het-dier", en: "het dier", fr: "animal" },
+    { id: "nl.d.het-paard", en: "het paard", fr: "cheval" },
+    { id: "nl.d.de-koe", en: "de koe", fr: "vache" },
+    { id: "nl.d.het-varken", en: "het varken", fr: "cochon" },
+    { id: "nl.d.het-schaap", en: "het schaap", fr: "mouton" },
+    { id: "nl.d.het-konijn", en: "het konijn", fr: "lapin" },
+    { id: "nl.d.de-muis.souris", en: "de muis", fr: "souris" },
+    { id: "nl.d.de-slang", en: "de slang", fr: "serpent" },
+    { id: "nl.d.het-insect", en: "het insect", fr: "insecte" },
+    { id: "nl.d.de-aap", en: "de aap", fr: "singe" },
+    { id: "nl.d.de-beer", en: "de beer", fr: "ours" },
+    { id: "nl.d.de-olifant", en: "de olifant", fr: "éléphant" },
+    { id: "nl.d.de-tijger", en: "de tijger", fr: "tigre" },
+  ],
+});

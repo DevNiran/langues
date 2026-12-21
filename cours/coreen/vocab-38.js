@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sports et loisirs) : les exercices sont créés par l'application.
+Cours.lecon("coreen", {
+  id: "voc-u38-l01",
+  titre: "Sports et loisirs 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 축구, 테니스, 달리기…"],
+  vocabulaire: [
+    { id: "ko.d.chukgu", en: "축구", fr: "football", rom: "chukgu" },
+    { id: "ko.d.teniseu", en: "테니스", fr: "tennis", rom: "teniseu" },
+    { id: "ko.d.dalligi", en: "달리기", fr: "course à pied", rom: "dalligi" },
+    { id: "ko.d.suyeong", en: "수영", fr: "natation", rom: "suyeong" },
+    { id: "ko.d.seuki", en: "스키", fr: "ski", rom: "seuki" },
+    { id: "ko.d.deungsan-haiking", en: "등산 / 하이킹", fr: "randonnée", rom: "deungsan / haiking" },
+    { id: "ko.d.gyeonggi-sihap", en: "경기 / 시합", fr: "match", rom: "gyeonggi / sihap" },
+    { id: "ko.d.seonsu", en: "선수", fr: "joueur", rom: "seonsu" },
+    { id: "ko.d.konseoteu-gongyeon", en: "콘서트 / 공연", fr: "concert", rom: "konseoteu / gongyeon" },
+    { id: "ko.d.yeongeuk-geukjang", en: "연극 / 극장", fr: "théâtre", rom: "yeongeuk / geukjang" },
+    { id: "ko.d.jeonsihoe", en: "전시회", fr: "exposition", rom: "jeonsihoe" },
+    { id: "ko.d.gongyeon-syo", en: "공연 / 쇼", fr: "spectacle", rom: "gongyeon / syo" },
+    { id: "ko.d.chum", en: "춤", fr: "danse", rom: "chum" },
+    { id: "ko.d.geurim-hoehwa", en: "그림 / 회화", fr: "peinture", rom: "geurim / hoehwa" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u38-l02",
+  titre: "Sports et loisirs 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 그림 / 드로잉, 소설, 시…"],
+  vocabulaire: [
+    { id: "ko.d.geurim-deuroing", en: "그림 / 드로잉", fr: "dessin", rom: "geurim / deuroing" },
+    { id: "ko.d.soseol", en: "소설", fr: "roman", rom: "soseol" },
+    { id: "ko.d.si", en: "시", fr: "poème", rom: "si" },
+    { id: "ko.d.bidio-geim", en: "비디오 게임", fr: "jeu vidéo", rom: "bidio geim" },
+    { id: "ko.d.cheseu-janggi", en: "체스 / 장기", fr: "échecs", rom: "cheseu / janggi" },
+    { id: "ko.d.kadeu-teureompeu", en: "카드 / 트럼프", fr: "cartes à jouer", rom: "kadeu / teureompeu" },
+    { id: "ko.d.gita", en: "기타", fr: "guitare", rom: "gita" },
+    { id: "ko.d.piano", en: "피아노", fr: "piano", rom: "piano" },
+    { id: "ko.d.akgi", en: "악기", fr: "instrument", rom: "akgi" },
+    { id: "ko.d.chwimi", en: "취미", fr: "loisir", rom: "chwimi" },
+    { id: "ko.d.naksi", en: "낚시", fr: "pêche (activité)", rom: "naksi" },
+    { id: "ko.d.geurida", en: "그리다", fr: "dessiner", rom: "geurida" },
+    { id: "ko.d.geurimeul-geurida", en: "그림을 그리다", fr: "peindre", rom: "geurimeul geurida" },
+    { id: "ko.d.hullyeonhada-yeonseupada", en: "훈련하다 / 연습하다", fr: "s'entraîner", rom: "hullyeonhada / yeonseupada" },
+  ],
+});

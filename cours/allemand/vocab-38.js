@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sports et loisirs) : les exercices sont créés par l'application.
+Cours.lecon("allemand", {
+  id: "voc-u38-l01",
+  titre: "Sports et loisirs 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : der Fußball, das Tennis, das Laufen / das Joggen…"],
+  vocabulaire: [
+    { id: "de.d.der-fuball", en: "der Fußball", fr: "football" },
+    { id: "de.d.das-tennis", en: "das Tennis", fr: "tennis" },
+    { id: "de.d.das-laufen-das-joggen", en: "das Laufen / das Joggen", fr: "course à pied" },
+    { id: "de.d.das-schwimmen", en: "das Schwimmen", fr: "natation" },
+    { id: "de.d.das-skifahren", en: "das Skifahren", fr: "ski" },
+    { id: "de.d.das-wandern", en: "das Wandern", fr: "randonnée" },
+    { id: "de.d.das-spiel-das-match", en: "das Spiel / das Match", fr: "match" },
+    { id: "de.d.der-spieler-die-spielerin", en: "der Spieler / die Spielerin", fr: "joueur" },
+    { id: "de.d.das-konzert", en: "das Konzert", fr: "concert" },
+    { id: "de.d.das-theater", en: "das Theater", fr: "théâtre" },
+    { id: "de.d.die-ausstellung", en: "die Ausstellung", fr: "exposition" },
+    { id: "de.d.die-vorstellung-die-show", en: "die Vorstellung / die Show", fr: "spectacle" },
+    { id: "de.d.der-tanz", en: "der Tanz", fr: "danse" },
+    { id: "de.d.die-malerei-das-gemalde", en: "die Malerei / das Gemälde", fr: "peinture" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u38-l02",
+  titre: "Sports et loisirs 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : die Zeichnung, der Roman, das Gedicht…"],
+  vocabulaire: [
+    { id: "de.d.die-zeichnung", en: "die Zeichnung", fr: "dessin" },
+    { id: "de.d.der-roman", en: "der Roman", fr: "roman" },
+    { id: "de.d.das-gedicht", en: "das Gedicht", fr: "poème" },
+    { id: "de.d.das-videospiel", en: "das Videospiel", fr: "jeu vidéo" },
+    { id: "de.d.das-schach", en: "das Schach", fr: "échecs" },
+    { id: "de.d.die-spielkarten", en: "die Spielkarten", fr: "cartes à jouer" },
+    { id: "de.d.die-gitarre", en: "die Gitarre", fr: "guitare" },
+    { id: "de.d.das-klavier", en: "das Klavier", fr: "piano" },
+    { id: "de.d.das-instrument", en: "das Instrument", fr: "instrument" },
+    { id: "de.d.das-hobby", en: "das Hobby", fr: "loisir" },
+    { id: "de.d.das-angeln", en: "das Angeln", fr: "pêche (activité)" },
+    { id: "de.d.zeichnen", en: "zeichnen", fr: "dessiner" },
+    { id: "de.d.malen", en: "malen", fr: "peindre" },
+    { id: "de.d.trainieren", en: "trainieren", fr: "s'entraîner" },
+  ],
+});

@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Langage familier) : les exercices sont créés par l'application.
+Cours.lecon("coreen", {
+  id: "voc-u77-l01",
+  titre: "Langage familier 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 대박, 진짜?, 헐…"],
+  vocabulaire: [
+    { id: "ko.d.daebak", en: "대박", fr: "génial ! trop fort !", rom: "daebak", note: "Familier." },
+    { id: "ko.d.jinjja", en: "진짜?", fr: "vraiment ? sérieux ?", rom: "jinjja?", note: "Familier." },
+    { id: "ko.d.heol", en: "헐", fr: "quoi ?! la vache !", rom: "heol", note: "Familier." },
+    { id: "ko.d.jjang", en: "짱", fr: "le top, génial", rom: "jjang", note: "Familier." },
+    { id: "ko.d.wanjeon", en: "완전", fr: "complètement, trop", rom: "wanjeon", note: "Familier." },
+    { id: "ko.d.eomcheong", en: "엄청", fr: "vachement", rom: "eomcheong", note: "Familier." },
+    { id: "ko.d.doege", en: "되게", fr: "super, très", rom: "doege", note: "Familier." },
+    { id: "ko.d.daechung.a-peu-pres-vite-fait", en: "대충", fr: "à peu près, vite fait", rom: "daechung", note: "Familier." },
+    { id: "ko.d.ya", en: "야", fr: "eh ! (interpeller)", rom: "ya", note: "Familier." },
+    { id: "ko.d.eung", en: "응", fr: "ouais", rom: "eung", note: "Familier." },
+    { id: "ko.d.ani", en: "아니", fr: "non", rom: "ani", note: "Familier." },
+    { id: "ko.d.jal-ga", en: "잘 가", fr: "salut (à quelqu'un qui part)", rom: "jal ga", note: "Familier." },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u77-l02",
+  titre: "Langage familier 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 있잖아, 그냥, 뭐?…"],
+  vocabulaire: [
+    { id: "ko.d.itjana", en: "있잖아", fr: "tu sais…", rom: "itjana", note: "Familier." },
+    { id: "ko.d.geunyang.comme-ca-juste", en: "그냥", fr: "comme ça, juste", rom: "geunyang", note: "Familier." },
+    { id: "ko.d.mwo", en: "뭐?", fr: "quoi ?", rom: "mwo?", note: "Familier." },
+    { id: "ko.d.wae-2", en: "왜?", fr: "pourquoi ?", rom: "wae?", note: "Familier." },
+    { id: "ko.d.molla", en: "몰라", fr: "je sais pas", rom: "molla", note: "Familier." },
+    { id: "ko.d.gwaenchana", en: "괜찮아", fr: "ça va, pas grave", rom: "gwaenchana", note: "Familier." },
+    { id: "ko.d.jjajeungna", en: "짜증나", fr: "ça m'énerve", rom: "jjajeungna", note: "Familier." },
+    { id: "ko.d.gwichana", en: "귀찮아", fr: "la flemme, c'est chiant", rom: "gwichana", note: "Familier." },
+    { id: "ko.d.baegopa", en: "배고파", fr: "j'ai faim", rom: "baegopa", note: "Familier." },
+    { id: "ko.d.jollyeo", en: "졸려", fr: "j'ai sommeil", rom: "jollyeo", note: "Familier." },
+    { id: "ko.d.gwiyeowo", en: "귀여워", fr: "trop mignon", rom: "gwiyeowo", note: "Familier." },
+    { id: "ko.d.meosisseo", en: "멋있어", fr: "classe, stylé", rom: "meosisseo", note: "Familier." },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u77-l03",
+  titre: "Langage familier 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 웃겨, 오빠, 언니…"],
+  vocabulaire: [
+    { id: "ko.d.utgyeo", en: "웃겨", fr: "trop drôle", rom: "utgyeo", note: "Familier." },
+    { id: "ko.d.oppa", en: "오빠", fr: "grand frère (dit par une fille) ; chéri", rom: "oppa" },
+    { id: "ko.d.eonni", en: "언니", fr: "grande sœur (dit par une fille)", rom: "eonni" },
+    { id: "ko.d.hyeong", en: "형", fr: "grand frère (dit par un garçon)", rom: "hyeong" },
+    { id: "ko.d.nuna", en: "누나", fr: "grande sœur (dit par un garçon)", rom: "nuna" },
+    { id: "ko.d.namchin", en: "남친", fr: "petit copain", rom: "namchin", note: "Familier." },
+    { id: "ko.d.yeochin", en: "여친", fr: "petite copine", rom: "yeochin", note: "Familier." },
+    { id: "ko.d.kkondae", en: "꼰대", fr: "vieux con, donneur de leçons", rom: "kkondae", note: "Familier." },
+    { id: "ko.d.sulgorae", en: "술고래", fr: "gros buveur", rom: "sulgorae", note: "Familier." },
+    { id: "ko.d.chwihaesseo", en: "취했어", fr: "je suis bourré", rom: "chwihaesseo", note: "Familier." },
+    { id: "ko.d.sukchwi", en: "숙취", fr: "gueule de bois", rom: "sukchwi" },
+    { id: "ko.d.don-eopseo", en: "돈 없어", fr: "je suis fauché", rom: "don eopseo", note: "Familier." },
+  ],
+});

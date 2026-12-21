@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("italien", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : il lenzuolo, la coperta, il cuscino…"],
+  vocabulaire: [
+    { id: "it.d.il-lenzuolo", en: "il lenzuolo", fr: "drap" },
+    { id: "it.d.la-coperta", en: "la coperta", fr: "couverture" },
+    { id: "it.d.il-cuscino", en: "il cuscino", fr: "oreiller" },
+    { id: "it.d.la-tenda.rideau", en: "la tenda", fr: "rideau" },
+    { id: "it.d.il-tappeto", en: "il tappeto", fr: "tapis" },
+    { id: "it.d.lo-scaffale-la-mensola", en: "lo scaffale / la mensola", fr: "étagère" },
+    { id: "it.d.la-scrivania", en: "la scrivania", fr: "bureau (meuble)" },
+    { id: "it.d.la-spazzatura-il-bidone", en: "la spazzatura / il bidone", fr: "poubelle" },
+    { id: "it.d.la-lavatrice", en: "la lavatrice", fr: "machine à laver" },
+    { id: "it.d.il-forno", en: "il forno", fr: "four" },
+    { id: "it.d.il-microonde", en: "il microonde", fr: "micro-ondes" },
+    { id: "it.d.la-pentola", en: "la pentola", fr: "casserole" },
+    { id: "it.d.la-padella", en: "la padella", fr: "poêle" },
+    { id: "it.d.il-rubinetto", en: "il rubinetto", fr: "robinet" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : la doccia, la vasca da bagno, la presa…"],
+  vocabulaire: [
+    { id: "it.d.la-doccia", en: "la doccia", fr: "douche" },
+    { id: "it.d.la-vasca-da-bagno", en: "la vasca da bagno", fr: "baignoire" },
+    { id: "it.d.la-presa", en: "la presa", fr: "prise (électrique)" },
+    { id: "it.d.il-riscaldamento", en: "il riscaldamento", fr: "chauffage" },
+    { id: "it.d.l-aria-condizionata", en: "l'aria condizionata", fr: "climatisation" },
+    { id: "it.d.il-ventilatore", en: "il ventilatore", fr: "ventilateur" },
+    { id: "it.d.l-aspirapolvere", en: "l'aspirapolvere", fr: "aspirateur" },
+    { id: "it.d.le-pulizie", en: "le pulizie", fr: "ménage" },
+    { id: "it.d.il-bucato", en: "il bucato", fr: "lessive" },
+    { id: "it.d.i-piatti", en: "i piatti", fr: "vaisselle" },
+    { id: "it.d.l-affitto", en: "l'affitto", fr: "loyer" },
+    { id: "it.d.traslocare", en: "traslocare", fr: "déménager" },
+    { id: "it.d.mettere-in-ordine", en: "mettere in ordine", fr: "ranger" },
+    { id: "it.d.accendere", en: "accendere", fr: "allumer" },
+    { id: "it.d.spegnere", en: "spegnere", fr: "éteindre" },
+  ],
+});

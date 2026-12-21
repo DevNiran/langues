@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sports et loisirs) : les exercices sont créés par l'application.
+Cours.lecon("espagnol", {
+  id: "voc-u38-l01",
+  titre: "Sports et loisirs 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : el fútbol, el tenis, correr / el running…"],
+  vocabulaire: [
+    { id: "es.d.el-futbol", en: "el fútbol", fr: "football" },
+    { id: "es.d.el-tenis", en: "el tenis", fr: "tennis" },
+    { id: "es.d.correr-el-running", en: "correr / el running", fr: "course à pied" },
+    { id: "es.d.la-natacion", en: "la natación", fr: "natation" },
+    { id: "es.d.el-esqui", en: "el esquí", fr: "ski" },
+    { id: "es.d.el-senderismo", en: "el senderismo", fr: "randonnée" },
+    { id: "es.d.el-partido", en: "el partido", fr: "match" },
+    { id: "es.d.el-jugador-la-jugadora", en: "el jugador / la jugadora", fr: "joueur" },
+    { id: "es.d.el-concierto", en: "el concierto", fr: "concert" },
+    { id: "es.d.el-teatro", en: "el teatro", fr: "théâtre" },
+    { id: "es.d.la-exposicion", en: "la exposición", fr: "exposition" },
+    { id: "es.d.el-espectaculo", en: "el espectáculo", fr: "spectacle" },
+    { id: "es.d.el-baile", en: "el baile", fr: "danse" },
+    { id: "es.d.la-pintura", en: "la pintura", fr: "peinture" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u38-l02",
+  titre: "Sports et loisirs 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : el dibujo, la novela, el poema…"],
+  vocabulaire: [
+    { id: "es.d.el-dibujo", en: "el dibujo", fr: "dessin" },
+    { id: "es.d.la-novela", en: "la novela", fr: "roman" },
+    { id: "es.d.el-poema", en: "el poema", fr: "poème" },
+    { id: "es.d.el-videojuego", en: "el videojuego", fr: "jeu vidéo" },
+    { id: "es.d.el-ajedrez", en: "el ajedrez", fr: "échecs" },
+    { id: "es.d.las-cartas", en: "las cartas", fr: "cartes à jouer" },
+    { id: "es.d.la-guitarra", en: "la guitarra", fr: "guitare" },
+    { id: "es.d.el-piano", en: "el piano", fr: "piano" },
+    { id: "es.d.el-instrumento", en: "el instrumento", fr: "instrument" },
+    { id: "es.d.el-pasatiempo-la-aficion", en: "el pasatiempo / la afición", fr: "loisir" },
+    { id: "es.d.la-pesca", en: "la pesca", fr: "pêche (activité)" },
+    { id: "es.d.dibujar", en: "dibujar", fr: "dessiner" },
+    { id: "es.d.pintar", en: "pintar", fr: "peindre" },
+    { id: "es.d.entrenar", en: "entrenar", fr: "s'entraîner" },
+  ],
+});

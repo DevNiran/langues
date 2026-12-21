@@ -1,4 +1,4 @@
-// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
 // Leçons de vocabulaire (Vocabulaire courant · partie 13) : les exercices sont créés par l'application.
 Cours.lecon("anglais", {
   id: "voc-u71-l01",

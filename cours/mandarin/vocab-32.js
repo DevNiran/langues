@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("mandarin", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 航班, 预订, 前台…"],
+  vocabulaire: [
+    { id: "zh.d.hangban", en: "航班", fr: "vol (en avion)", rom: "hángbān" },
+    { id: "zh.d.yuding", en: "预订", fr: "réservation", rom: "yùdìng" },
+    { id: "zh.d.qiantai", en: "前台", fr: "réception", rom: "qiántái" },
+    { id: "zh.d.xingli", en: "行李", fr: "bagages", rom: "xíngli" },
+    { id: "zh.d.qianzheng", en: "签证", fr: "visa", rom: "qiānzhèng" },
+    { id: "zh.d.haiguan", en: "海关", fr: "douane", rom: "hǎiguān" },
+    { id: "zh.d.bianjing", en: "边境", fr: "frontière", rom: "biānjìng" },
+    { id: "zh.d.waiguoren", en: "外国人", fr: "étranger (personne)", rom: "wàiguórén" },
+    { id: "zh.d.daoyou", en: "导游", fr: "guide", rom: "dǎoyóu" },
+    { id: "zh.d.mingxinpian", en: "明信片", fr: "carte postale", rom: "míngxìnpiàn" },
+    { id: "zh.d.jinianpin", en: "纪念品", fr: "souvenir (objet)", rom: "jìniànpǐn" },
+    { id: "zh.d.luying", en: "露营", fr: "camping", rom: "lùyíng" },
+    { id: "zh.d.zhangpeng", en: "帐篷", fr: "tente", rom: "zhàngpeng" },
+    { id: "zh.d.fengjing-jingse", en: "风景 / 景色", fr: "vue", rom: "fēngjǐng / jǐngsè" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : 风景, 港口, 站台…"],
+  vocabulaire: [
+    { id: "zh.d.fengjing", en: "风景", fr: "paysage", rom: "fēngjǐng" },
+    { id: "zh.d.gangkou", en: "港口", fr: "port", rom: "gǎngkǒu" },
+    { id: "zh.d.zhantai", en: "站台", fr: "quai", rom: "zhàntái" },
+    { id: "zh.d.wandian-yanwu", en: "晚点 / 延误", fr: "retard", rom: "wǎndiǎn / yánwù" },
+    { id: "zh.d.chufa", en: "出发", fr: "départ", rom: "chūfā" },
+    { id: "zh.d.daoda", en: "到达", fr: "arrivée", rom: "dàodá" },
+    { id: "zh.d.wangfan", en: "往返", fr: "aller-retour", rom: "wǎngfǎn" },
+    { id: "zh.d.beibao", en: "背包", fr: "sac à dos", rom: "bēibāo" },
+    { id: "zh.d.fangshaishuang", en: "防晒霜", fr: "crème solaire", rom: "fángshàishuāng" },
+    { id: "zh.d.yongyi", en: "泳衣", fr: "maillot de bain", rom: "yǒngyī" },
+    { id: "zh.d.milu", en: "迷路", fr: "se perdre", rom: "mílù" },
+    { id: "zh.d.qifei", en: "起飞", fr: "décoller", rom: "qǐfēi" },
+    { id: "zh.d.jiangluo", en: "降落", fr: "atterrir", rom: "jiàngluò" },
+  ],
+});

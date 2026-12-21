@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : de vlucht, de reservering / de boeking, de receptie…"],
+  vocabulaire: [
+    { id: "nl.d.de-vlucht", en: "de vlucht", fr: "vol (en avion)" },
+    { id: "nl.d.de-reservering-de-boeking", en: "de reservering / de boeking", fr: "réservation" },
+    { id: "nl.d.de-receptie", en: "de receptie", fr: "réception" },
+    { id: "nl.d.de-bagage", en: "de bagage", fr: "bagages" },
+    { id: "nl.d.het-visum", en: "het visum", fr: "visa" },
+    { id: "nl.d.de-douane", en: "de douane", fr: "douane" },
+    { id: "nl.d.de-grens", en: "de grens", fr: "frontière" },
+    { id: "nl.d.de-buitenlander", en: "de buitenlander", fr: "étranger (personne)" },
+    { id: "nl.d.de-gids", en: "de gids", fr: "guide" },
+    { id: "nl.d.de-ansichtkaart", en: "de ansichtkaart", fr: "carte postale" },
+    { id: "nl.d.het-souvenir", en: "het souvenir", fr: "souvenir (objet)" },
+    { id: "nl.d.het-kamperen-de-camping", en: "het kamperen / de camping", fr: "camping" },
+    { id: "nl.d.de-tent", en: "de tent", fr: "tente" },
+    { id: "nl.d.het-uitzicht", en: "het uitzicht", fr: "vue" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : het landschap, de haven, het perron…"],
+  vocabulaire: [
+    { id: "nl.d.het-landschap", en: "het landschap", fr: "paysage" },
+    { id: "nl.d.de-haven", en: "de haven", fr: "port" },
+    { id: "nl.d.het-perron", en: "het perron", fr: "quai" },
+    { id: "nl.d.de-vertraging", en: "de vertraging", fr: "retard" },
+    { id: "nl.d.het-vertrek", en: "het vertrek", fr: "départ" },
+    { id: "nl.d.de-aankomst", en: "de aankomst", fr: "arrivée" },
+    { id: "nl.d.retour-heen-en-terug", en: "retour / heen en terug", fr: "aller-retour" },
+    { id: "nl.d.de-rugzak", en: "de rugzak", fr: "sac à dos" },
+    { id: "nl.d.de-zonnebrandcreme", en: "de zonnebrandcrème", fr: "crème solaire" },
+    { id: "nl.d.het-zwempak-de-zwembroek", en: "het zwempak / de zwembroek", fr: "maillot de bain" },
+    { id: "nl.d.verdwalen", en: "verdwalen", fr: "se perdre" },
+    { id: "nl.d.opstijgen", en: "opstijgen", fr: "décoller" },
+    { id: "nl.d.landen", en: "landen", fr: "atterrir" },
+  ],
+});

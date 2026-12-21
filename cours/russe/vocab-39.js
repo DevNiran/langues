@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Liaisons et adverbes) : les exercices sont créés par l'application.
+Cours.lecon("russe", {
+  id: "voc-u39-l01",
+  titre: "Liaisons et adverbes 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : сначала, когда-то / раньше, позавчера…"],
+  vocabulaire: [
+    { id: "ru.d.snachala", en: "сначала", fr: "d'abord", rom: "snachala" },
+    { id: "ru.d.kogda-to-ranshe", en: "когда-то / раньше", fr: "autrefois", rom: "kogda-to / ranshe" },
+    { id: "ru.d.pozavchera", en: "позавчера", fr: "avant-hier", rom: "pozavchera" },
+    { id: "ru.d.poslezavtra", en: "послезавтра", fr: "après-demain", rom: "poslezavtra" },
+    { id: "ru.d.v-drugom-meste", en: "в другом месте", fr: "ailleurs", rom: "v drugom meste" },
+    { id: "ru.d.po-krayney-mere", en: "по крайней мере", fr: "au moins", rom: "po krayney mere" },
+    { id: "ru.d.odnako", en: "однако", fr: "cependant", rom: "odnako" },
+    { id: "ru.d.navernyaka", en: "наверняка", fr: "certainement", rom: "navernyaka" },
+    { id: "ru.d.polnostyu", en: "полностью", fr: "complètement", rom: "polnostyu" },
+    { id: "ru.d.kak-tolko", en: "как только", fr: "dès que", rom: "kak tolko" },
+    { id: "ru.d.na-samom-dele", en: "на самом деле", fr: "en fait", rom: "na samom dele" },
+    { id: "ru.d.v-obshchem", en: "в общем", fr: "en général", rom: "v obshchem" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u39-l02",
+  titre: "Liaisons et adverbes 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : точно, легко, к счастью…"],
+  vocabulaire: [
+    { id: "ru.d.tochno", en: "точно", fr: "exactement", rom: "tochno" },
+    { id: "ru.d.legko", en: "легко", fr: "facilement", rom: "legko" },
+    { id: "ru.d.k-schastyu", en: "к счастью", fr: "heureusement", rom: "k schastyu" },
+    { id: "ru.d.k-sozhaleniyu", en: "к сожалению", fr: "malheureusement", rom: "k sozhaleniyu" },
+    { id: "ru.d.medlenno", en: "медленно", fr: "lentement", rom: "medlenno" },
+    { id: "ru.d.dolgo", en: "долго", fr: "longtemps", rom: "dolgo" },
+    { id: "ru.d.dazhe", en: "даже", fr: "même (adverbe)", rom: "dazhe" },
+    { id: "ru.d.nigde", en: "нигде", fr: "nulle part", rom: "nigde" },
+    { id: "ru.d.skoreye", en: "скорее", fr: "plutôt", rom: "skoreye" },
+    { id: "ru.d.veroyatno", en: "вероятно", fr: "probablement", rom: "veroyatno" },
+    { id: "ru.d.vsyo-taki", en: "всё-таки", fr: "quand même", rom: "vsyo-taki" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u39-l03",
+  titre: "Liaisons et adverbes 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : быстро, недавно, кроме…"],
+  vocabulaire: [
+    { id: "ru.d.bystro", en: "быстро", fr: "rapidement", rom: "bystro" },
+    { id: "ru.d.nedavno", en: "недавно", fr: "récemment", rom: "nedavno" },
+    { id: "ru.d.krome", en: "кроме", fr: "sauf", rom: "krome" },
+    { id: "ru.d.po-soglasno", en: "по / согласно", fr: "selon", rom: "po / soglasno" },
+    { id: "ru.d.inache", en: "иначе", fr: "sinon", rom: "inache" },
+    { id: "ru.d.vdrug", en: "вдруг", fr: "soudain", rom: "vdrug" },
+    { id: "ru.d.vse", en: "все", fr: "tout le monde", rom: "vse" },
+    { id: "ru.d.tak-kak", en: "так как", fr: "puisque", rom: "tak kak" },
+    { id: "ru.d.iz-za", en: "из-за", fr: "à cause de", rom: "iz-za" },
+    { id: "ru.d.blagodarya", en: "благодаря", fr: "grâce à", rom: "blagodarya" },
+    { id: "ru.d.nesmotrya-na", en: "несмотря на", fr: "malgré", rom: "nesmotrya na" },
+    { id: "ru.d.vmesto", en: "вместо", fr: "au lieu de", rom: "vmesto" },
+  ],
+});

@@ -1,0 +1,60 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (À table) : les exercices sont créés par l'application.
+Cours.lecon("japonais", {
+  id: "voc-u21-l01",
+  titre: "À table 1",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : 食べ物 / たべもの, 昼ご飯 / ひるごはん, スープ / みそ汁…"],
+  vocabulaire: [
+    { id: "ja.d.tabemono", en: "食べ物 / たべもの", fr: "nourriture", rom: "tabemono" },
+    { id: "ja.d.hirugohan", en: "昼ご飯 / ひるごはん", fr: "déjeuner", rom: "hirugohan" },
+    { id: "ja.d.supu-misoshiru", en: "スープ / みそ汁", fr: "soupe", rom: "sūpu / misoshiru" },
+    { id: "ja.d.sarada", en: "サラダ", fr: "salade", rom: "sarada" },
+    { id: "ja.d.chizu-2", en: "チーズ", fr: "fromage", rom: "chīzu" },
+    { id: "ja.d.bata", en: "バター", fr: "beurre", rom: "batā" },
+    { id: "ja.d.abura", en: "油 / あぶら", fr: "huile", rom: "abura" },
+    { id: "ja.d.kosho", en: "こしょう", fr: "poivre", rom: "koshō" },
+    { id: "ja.d.sosu-tare", en: "ソース / たれ", fr: "sauce", rom: "sōsu / tare" },
+    { id: "ja.d.pasuta", en: "パスタ", fr: "pâtes", rom: "pasuta" },
+    { id: "ja.d.men", en: "麺 / めん", fr: "nouilles", rom: "men" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u21-l02",
+  titre: "À table 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : じゃがいも, トマト, 玉ねぎ / たまねぎ…"],
+  vocabulaire: [
+    { id: "ja.d.jagaimo", en: "じゃがいも", fr: "pomme de terre", rom: "jagaimo" },
+    { id: "ja.d.tomato", en: "トマト", fr: "tomate", rom: "tomato" },
+    { id: "ja.d.tamanegi", en: "玉ねぎ / たまねぎ", fr: "oignon", rom: "tamanegi" },
+    { id: "ja.d.ninniku", en: "にんにく", fr: "ail", rom: "ninniku" },
+    { id: "ja.d.ninjin", en: "にんじん", fr: "carotte", rom: "ninjin" },
+    { id: "ja.d.kinoko", en: "きのこ", fr: "champignon", rom: "kinoko" },
+    { id: "ja.d.banana", en: "バナナ", fr: "banane", rom: "banana" },
+    { id: "ja.d.orenji-mikan", en: "オレンジ / みかん", fr: "orange (fruit)", rom: "orenji / mikan" },
+    { id: "ja.d.ichigo", en: "いちご", fr: "fraise", rom: "ichigo" },
+    { id: "ja.d.remon", en: "レモン", fr: "citron", rom: "remon" },
+    { id: "ja.d.keki", en: "ケーキ", fr: "gâteau", rom: "kēki" },
+    { id: "ja.d.chokoreto", en: "チョコレート", fr: "chocolat", rom: "chokorēto" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u21-l03",
+  titre: "À table 3",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : あめ, アイスクリーム, ジュース…"],
+  vocabulaire: [
+    { id: "ja.d.ame-2", en: "あめ", fr: "bonbon", rom: "ame" },
+    { id: "ja.d.aisukurimu", en: "アイスクリーム", fr: "glace (dessert)", rom: "aisukurīmu" },
+    { id: "ja.d.jusu", en: "ジュース", fr: "jus", rom: "jūsu" },
+    { id: "ja.d.nomimono", en: "飲み物 / のみもの", fr: "boisson", rom: "nomimono" },
+    { id: "ja.d.butaniku", en: "豚肉 / ぶたにく", fr: "porc", rom: "butaniku" },
+    { id: "ja.d.gyuniku", en: "牛肉 / ぎゅうにく", fr: "bœuf", rom: "gyūniku" },
+    { id: "ja.d.ebi", en: "えび", fr: "crevette", rom: "ebi" },
+    { id: "ja.d.menyu", en: "メニュー", fr: "menu / carte", rom: "menyū" },
+    { id: "ja.d.okaikei", en: "お会計 / おかいけい", fr: "addition", rom: "okaikei" },
+    { id: "ja.d.kufuku", en: "空腹 / くうふく", fr: "faim (お腹がすいた : j'ai faim)", rom: "kūfuku" },
+    { id: "ja.d.nodo-no-kawaki", en: "のどの渇き / のどのかわき", fr: "soif (のどがかわいた : j'ai soif)", rom: "nodo no kawaki" },
+  ],
+});

@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nombres) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u04-l01",
+  titre: "Nombres 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : nul, een, twee…"],
+  vocabulaire: [
+    { id: "nl.d.nul", en: "nul", fr: "zéro" },
+    { id: "nl.d.een", en: "een", fr: "un" },
+    { id: "nl.d.twee", en: "twee", fr: "deux" },
+    { id: "nl.d.drie", en: "drie", fr: "trois" },
+    { id: "nl.d.vier", en: "vier", fr: "quatre" },
+    { id: "nl.d.vijf", en: "vijf", fr: "cinq" },
+    { id: "nl.d.zes", en: "zes", fr: "six" },
+    { id: "nl.d.zeven", en: "zeven", fr: "sept" },
+    { id: "nl.d.acht", en: "acht", fr: "huit" },
+    { id: "nl.d.negen", en: "negen", fr: "neuf" },
+    { id: "nl.d.tien", en: "tien", fr: "dix" },
+    { id: "nl.d.twintig", en: "twintig", fr: "vingt" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u04-l02",
+  titre: "Nombres 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : honderd, duizend, elf…"],
+  vocabulaire: [
+    { id: "nl.d.honderd", en: "honderd", fr: "cent" },
+    { id: "nl.d.duizend", en: "duizend", fr: "mille" },
+    { id: "nl.d.elf", en: "elf", fr: "onze" },
+    { id: "nl.d.twaalf", en: "twaalf", fr: "douze" },
+    { id: "nl.d.dertien", en: "dertien", fr: "treize" },
+    { id: "nl.d.veertien", en: "veertien", fr: "quatorze" },
+    { id: "nl.d.vijftien", en: "vijftien", fr: "quinze" },
+    { id: "nl.d.zestien", en: "zestien", fr: "seize" },
+    { id: "nl.d.zeventien", en: "zeventien", fr: "dix-sept" },
+    { id: "nl.d.achttien", en: "achttien", fr: "dix-huit" },
+    { id: "nl.d.negentien", en: "negentien", fr: "dix-neuf" },
+    { id: "nl.d.dertig", en: "dertig", fr: "trente" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u04-l03",
+  titre: "Nombres 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : veertig, vijftig, zestig…"],
+  vocabulaire: [
+    { id: "nl.d.veertig", en: "veertig", fr: "quarante" },
+    { id: "nl.d.vijftig", en: "vijftig", fr: "cinquante" },
+    { id: "nl.d.zestig", en: "zestig", fr: "soixante" },
+    { id: "nl.d.zeventig", en: "zeventig", fr: "soixante-dix" },
+    { id: "nl.d.tachtig", en: "tachtig", fr: "quatre-vingts" },
+    { id: "nl.d.negentig", en: "negentig", fr: "quatre-vingt-dix" },
+    { id: "nl.d.het-miljoen", en: "het miljoen", fr: "million" },
+    { id: "nl.d.eerste", en: "eerste", fr: "premier" },
+    { id: "nl.d.tweede", en: "tweede", fr: "deuxième" },
+    { id: "nl.d.derde", en: "derde", fr: "troisième" },
+    { id: "nl.d.laatste", en: "laatste", fr: "dernier" },
+    { id: "nl.d.de-helft", en: "de helft", fr: "moitié" },
+  ],
+});

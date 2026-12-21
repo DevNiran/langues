@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Les gens) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u17-l01",
+  titre: "Les gens 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : de persoon, de mensen, de oma / de grootmoeder…"],
+  vocabulaire: [
+    { id: "nl.d.de-persoon", en: "de persoon", fr: "personne (individu)" },
+    { id: "nl.d.de-mensen", en: "de mensen", fr: "gens" },
+    { id: "nl.d.de-oma-de-grootmoeder", en: "de oma / de grootmoeder", fr: "grand-mère" },
+    { id: "nl.d.de-opa-de-grootvader", en: "de opa / de grootvader", fr: "grand-père" },
+    { id: "nl.d.de-oom", en: "de oom", fr: "oncle" },
+    { id: "nl.d.de-tante", en: "de tante", fr: "tante" },
+    { id: "nl.d.de-neef-de-nicht", en: "de neef / de nicht", fr: "cousin / cousine" },
+    { id: "nl.d.de-buurman-de-buurvrouw", en: "de buurman / de buurvrouw", fr: "voisin / voisine" },
+    { id: "nl.d.de-collega", en: "de collega", fr: "collègue" },
+    { id: "nl.d.de-baas", en: "de baas", fr: "patron / chef" },
+    { id: "nl.d.de-klant", en: "de klant", fr: "client / cliente" },
+    { id: "nl.d.het-vriendje-de-vriend", en: "het vriendje / de vriend", fr: "petit ami" },
+    { id: "nl.d.het-vriendinnetje-de-vriendin", en: "het vriendinnetje / de vriendin", fr: "petite amie" },
+    { id: "nl.d.de-politieagent", en: "de politieagent", fr: "policier" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u17-l02",
+  titre: "Les gens 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : de verpleegkundige, de kok, de ober / de serveerster…"],
+  vocabulaire: [
+    { id: "nl.d.de-verpleegkundige", en: "de verpleegkundige", fr: "infirmier / infirmière" },
+    { id: "nl.d.de-kok", en: "de kok", fr: "cuisinier / cuisinière" },
+    { id: "nl.d.de-ober-de-serveerster", en: "de ober / de serveerster", fr: "serveur / serveuse" },
+    { id: "nl.d.de-verkoper-de-verkoopster", en: "de verkoper / de verkoopster", fr: "vendeur / vendeuse" },
+    { id: "nl.d.de-ingenieur", en: "de ingenieur", fr: "ingénieur" },
+    { id: "nl.d.de-advocaat", en: "de advocaat", fr: "avocat / avocate" },
+    { id: "nl.d.de-chauffeur", en: "de chauffeur", fr: "chauffeur" },
+    { id: "nl.d.de-boer", en: "de boer", fr: "agriculteur" },
+    { id: "nl.d.de-kunstenaar", en: "de kunstenaar", fr: "artiste" },
+    { id: "nl.d.de-zanger-de-zangeres", en: "de zanger / de zangeres", fr: "chanteur / chanteuse" },
+    { id: "nl.d.de-schrijver", en: "de schrijver", fr: "écrivain" },
+    { id: "nl.d.de-naam", en: "de naam", fr: "nom" },
+    { id: "nl.d.de-leeftijd", en: "de leeftijd", fr: "âge" },
+    { id: "nl.d.de-volwassene", en: "de volwassene", fr: "adulte" },
+    { id: "nl.d.de-bruiloft", en: "de bruiloft", fr: "mariage" },
+  ],
+});

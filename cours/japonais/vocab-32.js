@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("japonais", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 便 / フライト, 予約 / よやく, フロント / 受付…"],
+  vocabulaire: [
+    { id: "ja.d.bin-furaito", en: "便 / フライト", fr: "vol (en avion)", rom: "bin / furaito" },
+    { id: "ja.d.yoyaku", en: "予約 / よやく", fr: "réservation", rom: "yoyaku" },
+    { id: "ja.d.furonto-uketsuke", en: "フロント / 受付", fr: "réception", rom: "furonto / uketsuke" },
+    { id: "ja.d.nimotsu", en: "荷物 / にもつ", fr: "bagages", rom: "nimotsu" },
+    { id: "ja.d.biza", en: "ビザ", fr: "visa", rom: "biza" },
+    { id: "ja.d.zeikan", en: "税関 / ぜいかん", fr: "douane", rom: "zeikan" },
+    { id: "ja.d.kokkyo", en: "国境 / こっきょう", fr: "frontière", rom: "kokkyō" },
+    { id: "ja.d.gaikokujin", en: "外国人 / がいこくじん", fr: "étranger (personne)", rom: "gaikokujin" },
+    { id: "ja.d.gaido-annai", en: "ガイド / 案内", fr: "guide", rom: "gaido / annai" },
+    { id: "ja.d.ehagaki", en: "絵はがき / えはがき", fr: "carte postale", rom: "ehagaki" },
+    { id: "ja.d.omiyage", en: "お土産 / おみやげ", fr: "souvenir (objet)", rom: "omiyage" },
+    { id: "ja.d.kyanpu", en: "キャンプ", fr: "camping", rom: "kyanpu" },
+    { id: "ja.d.tento", en: "テント", fr: "tente", rom: "tento" },
+    { id: "ja.d.nagame", en: "眺め / ながめ", fr: "vue", rom: "nagame" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : 景色 / けしき, 港 / みなと, ホーム…"],
+  vocabulaire: [
+    { id: "ja.d.keshiki", en: "景色 / けしき", fr: "paysage", rom: "keshiki" },
+    { id: "ja.d.minato", en: "港 / みなと", fr: "port", rom: "minato" },
+    { id: "ja.d.homu", en: "ホーム", fr: "quai", rom: "hōmu" },
+    { id: "ja.d.okure", en: "遅れ / おくれ", fr: "retard", rom: "okure" },
+    { id: "ja.d.shuppatsu", en: "出発 / しゅっぱつ", fr: "départ", rom: "shuppatsu" },
+    { id: "ja.d.tochaku", en: "到着 / とうちゃく", fr: "arrivée", rom: "tōchaku" },
+    { id: "ja.d.ofuku", en: "往復 / おうふく", fr: "aller-retour", rom: "ōfuku" },
+    { id: "ja.d.ryukku", en: "リュック", fr: "sac à dos", rom: "ryukku" },
+    { id: "ja.d.hiyakedome", en: "日焼け止め / ひやけどめ", fr: "crème solaire", rom: "hiyakedome" },
+    { id: "ja.d.mizugi", en: "水着 / みずぎ", fr: "maillot de bain", rom: "mizugi" },
+    { id: "ja.d.michi-ni-mayou", en: "道に迷う / みちにまよう", fr: "se perdre", rom: "michi ni mayou" },
+    { id: "ja.d.ririku-suru", en: "離陸する / りりくする", fr: "décoller", rom: "ririku suru" },
+    { id: "ja.d.chakuriku-suru", en: "着陸する / ちゃくりくする", fr: "atterrir", rom: "chakuriku suru" },
+  ],
+});

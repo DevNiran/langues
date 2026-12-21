@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Les gens) : les exercices sont créés par l'application.
+Cours.lecon("italien", {
+  id: "voc-u17-l01",
+  titre: "Les gens 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : la persona, la gente, la nonna…"],
+  vocabulaire: [
+    { id: "it.d.la-persona", en: "la persona", fr: "personne (individu)" },
+    { id: "it.d.la-gente", en: "la gente", fr: "gens" },
+    { id: "it.d.la-nonna", en: "la nonna", fr: "grand-mère" },
+    { id: "it.d.il-nonno", en: "il nonno", fr: "grand-père" },
+    { id: "it.d.lo-zio", en: "lo zio", fr: "oncle" },
+    { id: "it.d.la-zia", en: "la zia", fr: "tante" },
+    { id: "it.d.il-cugino-la-cugina", en: "il cugino / la cugina", fr: "cousin / cousine" },
+    { id: "it.d.il-vicino-la-vicina", en: "il vicino / la vicina", fr: "voisin / voisine" },
+    { id: "it.d.il-collega-la-collega", en: "il collega / la collega", fr: "collègue" },
+    { id: "it.d.il-capo", en: "il capo", fr: "patron / chef" },
+    { id: "it.d.il-cliente-la-cliente", en: "il cliente / la cliente", fr: "client / cliente" },
+    { id: "it.d.il-ragazzo.petit-ami-et-garcon", en: "il ragazzo", fr: "petit ami (et garçon)" },
+    { id: "it.d.la-ragazza.petite-amie-et-fille", en: "la ragazza", fr: "petite amie (et fille)" },
+    { id: "it.d.il-poliziotto", en: "il poliziotto", fr: "policier" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u17-l02",
+  titre: "Les gens 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : l'infermiere / l'infermiera, il cuoco / la cuoca, il cameriere / la cameriera…"],
+  vocabulaire: [
+    { id: "it.d.l-infermiere-l-infermiera", en: "l'infermiere / l'infermiera", fr: "infirmier / infirmière" },
+    { id: "it.d.il-cuoco-la-cuoca", en: "il cuoco / la cuoca", fr: "cuisinier / cuisinière" },
+    { id: "it.d.il-cameriere-la-cameriera", en: "il cameriere / la cameriera", fr: "serveur / serveuse" },
+    { id: "it.d.il-commesso-la-commessa", en: "il commesso / la commessa", fr: "vendeur / vendeuse" },
+    { id: "it.d.l-ingegnere", en: "l'ingegnere", fr: "ingénieur" },
+    { id: "it.d.l-avvocato-l-avvocata", en: "l'avvocato / l'avvocata", fr: "avocat / avocate" },
+    { id: "it.d.l-autista", en: "l'autista", fr: "chauffeur" },
+    { id: "it.d.il-contadino-l-agricoltore", en: "il contadino / l'agricoltore", fr: "agriculteur" },
+    { id: "it.d.l-artista", en: "l'artista", fr: "artiste" },
+    { id: "it.d.il-cantante", en: "il cantante", fr: "chanteur / chanteuse" },
+    { id: "it.d.lo-scrittore", en: "lo scrittore", fr: "écrivain" },
+    { id: "it.d.il-nome", en: "il nome", fr: "nom" },
+    { id: "it.d.l-eta", en: "l'età", fr: "âge" },
+    { id: "it.d.l-adulto", en: "l'adulto", fr: "adulte" },
+    { id: "it.d.il-matrimonio", en: "il matrimonio", fr: "mariage" },
+  ],
+});

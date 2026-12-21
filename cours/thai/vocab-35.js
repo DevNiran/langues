@@ -1,0 +1,48 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature) : les exercices sont créés par l'application.
+Cours.lecon("thai", {
+  id: "voc-u35-l01",
+  titre: "Nature 1",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : ทะเลทราย, ภูเขาไฟ, เนินเขา…"],
+  vocabulaire: [
+    { id: "th.d.tha-lee-saai", en: "ทะเลทราย", fr: "désert", rom: "thá-lee-saai" },
+    { id: "th.d.phuu-khao-fai", en: "ภูเขาไฟ", fr: "volcan", rom: "phuu-khǎo-fai" },
+    { id: "th.d.noen-khao", en: "เนินเขา", fr: "colline", rom: "noen-khǎo" },
+    { id: "th.d.hup-khao", en: "หุบเขา", fr: "vallée", rom: "hùp-khǎo" },
+    { id: "th.d.khluuen", en: "คลื่น", fr: "vague", rom: "khlûuen" },
+    { id: "th.d.ma-haa-sa-mut", en: "มหาสมุทร", fr: "océan", rom: "má-hǎa-sà-mùt" },
+    { id: "th.d.aa-gaat.air", en: "อากาศ", fr: "air", rom: "aa-gàat" },
+    { id: "th.d.nam-khaeng", en: "น้ำแข็ง", fr: "glace (eau gelée)", rom: "nám-khǎeng" },
+    { id: "th.d.maawk", en: "หมอก", fr: "brouillard", rom: "màawk" },
+    { id: "th.d.faa-laaep-faa-phaa", en: "ฟ้าแลบ / ฟ้าผ่า", fr: "éclair", rom: "fáa-lâaep / fáa-phàa" },
+    { id: "th.d.rung-saai-rung", en: "รุ้ง / สายรุ้ง", fr: "arc-en-ciel", rom: "rúng / sǎai-rúng" },
+    { id: "th.d.phaaen-din-wai", en: "แผ่นดินไหว", fr: "tremblement de terre", rom: "phàaen-din-wǎi" },
+    { id: "th.d.nam-thuam", en: "น้ำท่วม", fr: "inondation", rom: "nám-thûam" },
+    { id: "th.d.phuu-mi-aa-gaat", en: "ภูมิอากาศ", fr: "climat", rom: "phuu-mí-aa-gàat" },
+    { id: "th.d.sing-waaet-laawm", en: "สิ่งแวดล้อม", fr: "environnement", rom: "sìng-wâaet-láawm" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u35-l02",
+  titre: "Nature 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : มลพิษ, ไม้, ไก่ตัวเมีย / แม่ไก่…"],
+  vocabulaire: [
+    { id: "th.d.mon-la-phit", en: "มลพิษ", fr: "pollution", rom: "mon-lá-phít" },
+    { id: "th.d.maai", en: "ไม้", fr: "bois (matière)", rom: "máai" },
+    { id: "th.d.gai-tua-mia-maae-gai", en: "ไก่ตัวเมีย / แม่ไก่", fr: "poule", rom: "gài tua-mia / mâae-gài" },
+    { id: "th.d.pet", en: "เป็ด", fr: "canard", rom: "pèt" },
+    { id: "th.d.maa-paa", en: "หมาป่า", fr: "loup", rom: "mǎa-pàa" },
+    { id: "th.d.su-nak-jing-jaawk", en: "สุนัขจิ้งจอก", fr: "renard", rom: "sù-nák-jîng-jàawk" },
+    { id: "th.d.sing-too", en: "สิงโต", fr: "lion", rom: "sǐng-too" },
+    { id: "th.d.plaa-waan", en: "ปลาวาฬ", fr: "baleine", rom: "plaa-waan" },
+    { id: "th.d.plaa-loo-maa", en: "ปลาโลมา", fr: "dauphin", rom: "plaa-loo-maa" },
+    { id: "th.d.phii-suea", en: "ผีเสื้อ", fr: "papillon", rom: "phǐi-sûea" },
+    { id: "th.d.phueng", en: "ผึ้ง", fr: "abeille", rom: "phûeng" },
+    { id: "th.d.yung-2", en: "ยุง", fr: "moustique", rom: "yung" },
+    { id: "th.d.maaeng-mum", en: "แมงมุม", fr: "araignée", rom: "maaeng-mum" },
+    { id: "th.d.mot", en: "มด", fr: "fourmi", rom: "mót" },
+    { id: "th.d.tao", en: "เต่า", fr: "tortue", rom: "tào" },
+  ],
+});

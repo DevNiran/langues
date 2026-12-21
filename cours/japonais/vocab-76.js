@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sigles et abréviations) : les exercices sont créés par l'application.
+Cours.lecon("japonais", {
+  id: "voc-u76-l01",
+  titre: "Sigles et abréviations 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : JR, NHK, EU…"],
+  vocabulaire: [
+    { id: "ja.d.jr", en: "JR", fr: "Japan Railways (trains)", rom: "jei āru", note: "Sigles." },
+    { id: "ja.d.nhk", en: "NHK", fr: "télévision publique japonaise", rom: "enu eichi kei", note: "Sigles." },
+    { id: "ja.d.eu", en: "EU", fr: "UE", rom: "ī yū", note: "Sigles." },
+    { id: "ja.d.kokuren", en: "国連 / こくれん", fr: "ONU", rom: "kokuren", note: "Abréviations." },
+    { id: "ja.d.amerika-beikoku", en: "アメリカ / 米国", fr: "États-Unis", rom: "amerika / beikoku" },
+    { id: "ja.d.ol", en: "OL", fr: "employée de bureau (office lady)", rom: "ō eru", note: "Sigles." },
+    { id: "ja.d.jk", en: "JK", fr: "lycéenne (joshi kōsei)", rom: "jei kei", note: "Sigles." },
+    { id: "ja.d.ky", en: "KY", fr: "qui ne sent pas l'ambiance (kūki yomenai)", rom: "kei wai", note: "Sigles." },
+    { id: "ja.d.dm", en: "DM", fr: "message privé", rom: "dī emu", note: "Sigles." },
+    { id: "ja.d.pc", en: "PC / パソコン", fr: "ordinateur", rom: "pī shī / pasokon", note: "Abréviations." },
+    { id: "ja.d.sumaho", en: "スマホ", fr: "smartphone", rom: "sumaho", note: "Abréviations." },
+    { id: "ja.d.konbini", en: "コンビニ", fr: "supérette (convenience store)", rom: "konbini", note: "Abréviations." },
+    { id: "ja.d.eakon", en: "エアコン", fr: "climatisation", rom: "eakon", note: "Abréviations." },
+    { id: "ja.d.rimokon", en: "リモコン", fr: "télécommande", rom: "rimokon", note: "Abréviations." },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u76-l02",
+  titre: "Sigles et abréviations 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : デパート, バイト, ファミレス…"],
+  vocabulaire: [
+    { id: "ja.d.depato", en: "デパート", fr: "grand magasin", rom: "depāto", note: "Abréviations." },
+    { id: "ja.d.baito", en: "バイト", fr: "petit boulot", rom: "baito", note: "Abréviations." },
+    { id: "ja.d.famiresu", en: "ファミレス", fr: "restaurant familial", rom: "famiresu", note: "Abréviations." },
+    { id: "ja.d.sekuhara", en: "セクハラ", fr: "harcèlement sexuel", rom: "sekuhara", note: "Abréviations." },
+    { id: "ja.d.pawahara", en: "パワハラ", fr: "harcèlement moral (au travail)", rom: "pawahara", note: "Abréviations." },
+    { id: "ja.d.shukatsu", en: "就活 / しゅうかつ", fr: "recherche d'emploi", rom: "shūkatsu", note: "Abréviations." },
+    { id: "ja.d.konkatsu", en: "婚活 / こんかつ", fr: "recherche de partenaire pour se marier", rom: "konkatsu", note: "Abréviations." },
+    { id: "ja.d.shame", en: "写メ / しゃめ", fr: "photo prise au téléphone", rom: "shame", note: "Abréviations." },
+    { id: "ja.d.kosupure", en: "コスプレ", fr: "cosplay", rom: "kosupure", note: "Abréviations." },
+    { id: "ja.d.anime", en: "アニメ", fr: "dessin animé", rom: "anime", note: "Abréviations." },
+    { id: "ja.d.rabuho", en: "ラブホ", fr: "love hotel", rom: "rabuho", note: "Abréviations." },
+    { id: "ja.d.makku-makudo", en: "マック / マクド", fr: "McDo (Tokyo / Kansai)", rom: "makku / makudo", note: "Abréviations." },
+    { id: "ja.d.w", en: "草 / w", fr: "mdr (de « wwww »)", rom: "kusa", note: "Argot." },
+  ],
+});

@@ -1,4 +1,4 @@
-// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
 // Leçons de vocabulaire (Couleurs) : les exercices sont créés par l'application.
 Cours.lecon("anglais", {
   id: "voc-u12-l01",

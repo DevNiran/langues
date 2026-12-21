@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (À table) : les exercices sont créés par l'application.
+Cours.lecon("mandarin", {
+  id: "voc-u21-l01",
+  titre: "À table 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 食物 / 吃的, 午饭, 汤…"],
+  vocabulaire: [
+    { id: "zh.d.shiwu-chi-de", en: "食物 / 吃的", fr: "nourriture", rom: "shíwù / chī de" },
+    { id: "zh.d.wufan", en: "午饭", fr: "déjeuner", rom: "wǔfàn" },
+    { id: "zh.d.tang-2", en: "汤", fr: "soupe", rom: "tāng" },
+    { id: "zh.d.shala", en: "沙拉", fr: "salade", rom: "shālā" },
+    { id: "zh.d.nailao", en: "奶酪", fr: "fromage", rom: "nǎilào" },
+    { id: "zh.d.huangyou", en: "黄油", fr: "beurre", rom: "huángyóu" },
+    { id: "zh.d.you-2", en: "油", fr: "huile", rom: "yóu" },
+    { id: "zh.d.hujiao", en: "胡椒", fr: "poivre", rom: "hújiāo" },
+    { id: "zh.d.jiang-jiangzhi", en: "酱 / 酱汁", fr: "sauce", rom: "jiàng / jiàngzhī" },
+    { id: "zh.d.yidali-mian", en: "意大利面", fr: "pâtes", rom: "yìdàlì miàn" },
+    { id: "zh.d.miantiao", en: "面条", fr: "nouilles", rom: "miàntiáo" },
+    { id: "zh.d.tudou", en: "土豆", fr: "pomme de terre", rom: "tǔdòu" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u21-l02",
+  titre: "À table 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : 西红柿, 洋葱, 大蒜…"],
+  vocabulaire: [
+    { id: "zh.d.xihongshi", en: "西红柿", fr: "tomate", rom: "xīhóngshì" },
+    { id: "zh.d.yangcong", en: "洋葱", fr: "oignon", rom: "yángcōng" },
+    { id: "zh.d.dasuan", en: "大蒜", fr: "ail", rom: "dàsuàn" },
+    { id: "zh.d.huluobo", en: "胡萝卜", fr: "carotte", rom: "húluóbo" },
+    { id: "zh.d.mogu", en: "蘑菇", fr: "champignon", rom: "mógu" },
+    { id: "zh.d.xiangjiao", en: "香蕉", fr: "banane", rom: "xiāngjiāo" },
+    { id: "zh.d.chengzi-juzi", en: "橙子 / 橘子", fr: "orange (fruit)", rom: "chéngzi / júzi" },
+    { id: "zh.d.putao", en: "葡萄", fr: "raisin", rom: "pútao" },
+    { id: "zh.d.caomei", en: "草莓", fr: "fraise", rom: "cǎoméi" },
+    { id: "zh.d.ningmeng", en: "柠檬", fr: "citron", rom: "níngméng" },
+    { id: "zh.d.dangao", en: "蛋糕", fr: "gâteau", rom: "dàngāo" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u21-l03",
+  titre: "À table 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 巧克力, 糖 / 糖果, 冰淇淋…"],
+  vocabulaire: [
+    { id: "zh.d.qiaokeli", en: "巧克力", fr: "chocolat", rom: "qiǎokèlì" },
+    { id: "zh.d.tang-tangguo", en: "糖 / 糖果", fr: "bonbon", rom: "táng / tángguǒ" },
+    { id: "zh.d.bingqilin", en: "冰淇淋", fr: "glace (dessert)", rom: "bīngqílín" },
+    { id: "zh.d.guozhi", en: "果汁", fr: "jus", rom: "guǒzhī" },
+    { id: "zh.d.yinliao", en: "饮料", fr: "boisson", rom: "yǐnliào" },
+    { id: "zh.d.zhurou", en: "猪肉", fr: "porc", rom: "zhūròu" },
+    { id: "zh.d.niurou", en: "牛肉", fr: "bœuf", rom: "niúròu" },
+    { id: "zh.d.xia", en: "虾", fr: "crevette", rom: "xiā" },
+    { id: "zh.d.caidan", en: "菜单", fr: "menu / carte", rom: "càidān" },
+    { id: "zh.d.zhangdan-maidan", en: "账单 / 买单", fr: "addition", rom: "zhàngdān / mǎidān" },
+    { id: "zh.d.e", en: "饿", fr: "faim (我饿了 : j'ai faim)", rom: "è" },
+    { id: "zh.d.ke", en: "渴", fr: "soif (我渴了 : j'ai soif)", rom: "kě" },
+  ],
+});

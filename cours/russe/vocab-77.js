@@ -1,0 +1,60 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Langage familier) : les exercices sont créés par l'application.
+Cours.lecon("russe", {
+  id: "voc-u77-l01",
+  titre: "Langage familier 1",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : классно, круто, клёвый…"],
+  vocabulaire: [
+    { id: "ru.d.klassno", en: "классно", fr: "super, génial", rom: "klassno", note: "Familier." },
+    { id: "ru.d.kruto", en: "круто", fr: "cool, génial", rom: "kruto", note: "Familier." },
+    { id: "ru.d.klyovyy", en: "клёвый", fr: "chouette, sympa", rom: "klyovyy", note: "Familier." },
+    { id: "ru.d.prikolnyy", en: "прикольный", fr: "marrant, sympa", rom: "prikolnyy", note: "Familier." },
+    { id: "ru.d.prikol", en: "прикол", fr: "blague, truc marrant", rom: "prikol", note: "Familier." },
+    { id: "ru.d.okey", en: "окей", fr: "OK", rom: "okey", note: "Familier." },
+    { id: "ru.d.ladushki", en: "ладушки", fr: "d'accord, ça marche", rom: "ladushki", note: "Familier." },
+    { id: "ru.d.norm", en: "норм", fr: "ça va, correct", rom: "norm", note: "Familier." },
+    { id: "ru.d.fignya", en: "фигня", fr: "bêtise, truc nul", rom: "fignya", note: "Familier." },
+    { id: "ru.d.yerunda", en: "ерунда", fr: "bêtise, broutille", rom: "yerunda", note: "Familier." },
+    { id: "ru.d.tachka.bagnole", en: "тачка", fr: "bagnole", rom: "tachka", note: "Familier." },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u77-l02",
+  titre: "Langage familier 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : бабки, хата, комп…"],
+  vocabulaire: [
+    { id: "ru.d.babki", en: "бабки", fr: "fric, thunes", rom: "babki", note: "Familier." },
+    { id: "ru.d.khata", en: "хата", fr: "baraque, appart", rom: "khata", note: "Familier." },
+    { id: "ru.d.komp", en: "комп", fr: "ordi", rom: "komp", note: "Familier." },
+    { id: "ru.d.inet", en: "инет", fr: "internet", rom: "inet", note: "Familier." },
+    { id: "ru.d.univer", en: "универ", fr: "fac", rom: "univer", note: "Familier." },
+    { id: "ru.d.obshchaga", en: "общага", fr: "résidence universitaire", rom: "obshchaga", note: "Familier." },
+    { id: "ru.d.ment", en: "мент", fr: "flic", rom: "ment", note: "Familier." },
+    { id: "ru.d.patsan", en: "пацан", fr: "gamin, mec", rom: "patsan", note: "Familier." },
+    { id: "ru.d.chuvak", en: "чувак", fr: "mec", rom: "chuvak", note: "Familier." },
+    { id: "ru.d.bratan", en: "братан", fr: "frérot", rom: "bratan", note: "Familier." },
+    { id: "ru.d.tusovatsya", en: "тусоваться", fr: "traîner, faire la fête", rom: "tusovatsya", note: "Familier." },
+    { id: "ru.d.tusovka", en: "тусовка", fr: "fête, soirée ; bande", rom: "tusovka", note: "Familier." },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u77-l03",
+  titre: "Langage familier 3",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : заморачиваться, халява, кайф…"],
+  vocabulaire: [
+    { id: "ru.d.zamorachivatsya", en: "заморачиваться", fr: "se prendre la tête", rom: "zamorachivatsya", note: "Familier." },
+    { id: "ru.d.khalyava", en: "халява", fr: "truc gratuit, aubaine", rom: "khalyava", note: "Familier." },
+    { id: "ru.d.kayf", en: "кайф", fr: "pied, plaisir", rom: "kayf", note: "Familier." },
+    { id: "ru.d.rzhat", en: "ржать", fr: "se marrer", rom: "rzhat", note: "Familier." },
+    { id: "ru.d.sharit", en: "шарить", fr: "s'y connaître", rom: "sharit", note: "Familier." },
+    { id: "ru.d.tupit", en: "тупить", fr: "bugger, être lent à comprendre", rom: "tupit", note: "Familier." },
+    { id: "ru.d.zavisat", en: "зависать", fr: "traîner ; planter (ordinateur)", rom: "zavisat", note: "Familier." },
+    { id: "ru.d.ofiget", en: "офигеть", fr: "halluciner, être sidéré", rom: "ofiget", note: "Familier." },
+    { id: "ru.d.kapets", en: "капец", fr: "la cata", rom: "kapets", note: "Familier." },
+    { id: "ru.d.nishtyak", en: "ништяк", fr: "génial, top", rom: "nishtyak", note: "Familier." },
+    { id: "ru.d.vau", en: "вау", fr: "waouh", rom: "vau", note: "Familier." },
+  ],
+});

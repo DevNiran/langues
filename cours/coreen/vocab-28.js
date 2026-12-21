@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("coreen", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 밀가루, 요구르트, 크림…"],
+  vocabulaire: [
+    { id: "ko.d.milgaru", en: "밀가루", fr: "farine", rom: "milgaru" },
+    { id: "ko.d.yogureuteu", en: "요구르트", fr: "yaourt", rom: "yogureuteu" },
+    { id: "ko.d.keurim", en: "크림", fr: "crème", rom: "keurim" },
+    { id: "ko.d.kkul", en: "꿀", fr: "miel", rom: "kkul" },
+    { id: "ko.d.jaem", en: "잼", fr: "confiture", rom: "jaem" },
+    { id: "ko.d.sikcho", en: "식초", fr: "vinaigre", rom: "sikcho" },
+    { id: "ko.d.hyangsillyo", en: "향신료", fr: "épices", rom: "hyangsillyo" },
+    { id: "ko.d.saendeuwichi", en: "샌드위치", fr: "sandwich", rom: "saendeuwichi" },
+    { id: "ko.d.pija", en: "피자", fr: "pizza", rom: "pija" },
+    { id: "ko.d.gamjatwigim", en: "감자튀김", fr: "frites", rom: "gamjatwigim" },
+    { id: "ko.d.haem", en: "햄", fr: "jambon", rom: "haem" },
+    { id: "ko.d.sosiji", en: "소시지", fr: "saucisse", rom: "sosiji" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : 연어, 콩, 완두콩…"],
+  vocabulaire: [
+    { id: "ko.d.yeoneo", en: "연어", fr: "saumon", rom: "yeoneo" },
+    { id: "ko.d.kong", en: "콩", fr: "haricots", rom: "kong" },
+    { id: "ko.d.wandukong", en: "완두콩", fr: "petits pois", rom: "wandukong" },
+    { id: "ko.d.yangbaechu-baechu", en: "양배추 / 배추", fr: "chou", rom: "yangbaechu / baechu" },
+    { id: "ko.d.pimang-papeurika", en: "피망 / 파프리카", fr: "poivron", rom: "pimang / papeurika" },
+    { id: "ko.d.gaji", en: "가지", fr: "aubergine", rom: "gaji" },
+    { id: "ko.d.oksusu", en: "옥수수", fr: "maïs", rom: "oksusu" },
+    { id: "ko.d.subak", en: "수박", fr: "pastèque", rom: "subak" },
+    { id: "ko.d.manggo", en: "망고", fr: "mangue", rom: "manggo" },
+    { id: "ko.d.painaepeul", en: "파인애플", fr: "ananas", rom: "painaepeul" },
+    { id: "ko.d.cheri", en: "체리", fr: "cerise", rom: "cheri" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 복숭아, 배, 견과류 / 호두…"],
+  vocabulaire: [
+    { id: "ko.d.boksunga", en: "복숭아", fr: "pêche", rom: "boksunga" },
+    { id: "ko.d.bae.poire-et-ventre-bateau", en: "배", fr: "poire (et ventre, bateau)", rom: "bae" },
+    { id: "ko.d.gyeongwaryu-hodu", en: "견과류 / 호두", fr: "noix", rom: "gyeongwaryu / hodu" },
+    { id: "ko.d.ttangkong", en: "땅콩", fr: "cacahuète", rom: "ttangkong" },
+    { id: "ko.d.tansansu", en: "탄산수", fr: "eau gazeuse", rom: "tansansu" },
+    { id: "ko.d.sul", en: "술", fr: "alcool", rom: "sul" },
+    { id: "ko.d.yoribeop-resipi", en: "요리법 / 레시피", fr: "recette", rom: "yoribeop / resipi" },
+    { id: "ko.d.dijeoteu-husik", en: "디저트 / 후식", fr: "dessert", rom: "dijeoteu / husik" },
+    { id: "ko.d.kkeurida", en: "끓이다", fr: "faire bouillir", rom: "kkeurida" },
+    { id: "ko.d.twigida", en: "튀기다", fr: "faire frire", rom: "twigida" },
+    { id: "ko.d.seokda", en: "섞다", fr: "mélanger", rom: "seokda" },
+    { id: "ko.d.kkeopjireul-beotgida", en: "껍질을 벗기다", fr: "éplucher", rom: "kkeopjireul beotgida" },
+  ],
+});

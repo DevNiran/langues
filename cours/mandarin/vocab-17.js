@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Les gens) : les exercices sont créés par l'application.
+Cours.lecon("mandarin", {
+  id: "voc-u17-l01",
+  titre: "Les gens 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 人们, 奶奶 / 外婆, 爷爷 / 外公…"],
+  vocabulaire: [
+    { id: "zh.d.renmen", en: "人们", fr: "gens", rom: "rénmen" },
+    { id: "zh.d.nainai-waipo", en: "奶奶 / 外婆", fr: "grand-mère (côté père / côté mère)", rom: "nǎinai / wàipó" },
+    { id: "zh.d.yeye-waigong", en: "爷爷 / 外公", fr: "grand-père (côté père / côté mère)", rom: "yéye / wàigōng" },
+    { id: "zh.d.shushu-jiujiu", en: "叔叔 / 舅舅", fr: "oncle", rom: "shūshu / jiùjiu" },
+    { id: "zh.d.ayi-gugu", en: "阿姨 / 姑姑", fr: "tante", rom: "āyí / gūgu" },
+    { id: "zh.d.biaoge-tangge", en: "表哥 / 堂哥", fr: "cousin (aîné, côté mère / côté père)", rom: "biǎogē / tánggē" },
+    { id: "zh.d.linju", en: "邻居", fr: "voisin / voisine", rom: "línjū" },
+    { id: "zh.d.tongshi", en: "同事", fr: "collègue", rom: "tóngshì" },
+    { id: "zh.d.laoban.patron-chef", en: "老板", fr: "patron / chef", rom: "lǎobǎn" },
+    { id: "zh.d.guke-keren", en: "顾客 / 客人", fr: "client / cliente", rom: "gùkè / kèrén" },
+    { id: "zh.d.nanpengyou", en: "男朋友", fr: "petit ami", rom: "nánpéngyou" },
+    { id: "zh.d.nupengyou", en: "女朋友", fr: "petite amie", rom: "nǚpéngyou" },
+    { id: "zh.d.jingcha.policier", en: "警察", fr: "policier", rom: "jǐngchá" },
+    { id: "zh.d.hushi", en: "护士", fr: "infirmier / infirmière", rom: "hùshi" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u17-l02",
+  titre: "Les gens 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 厨师, 服务员, 售货员…"],
+  vocabulaire: [
+    { id: "zh.d.chushi", en: "厨师", fr: "cuisinier / cuisinière", rom: "chúshī" },
+    { id: "zh.d.fuwuyuan", en: "服务员", fr: "serveur / serveuse", rom: "fúwùyuán" },
+    { id: "zh.d.shouhuoyuan", en: "售货员", fr: "vendeur / vendeuse", rom: "shòuhuòyuán" },
+    { id: "zh.d.gongchengshi", en: "工程师", fr: "ingénieur", rom: "gōngchéngshī" },
+    { id: "zh.d.lushi", en: "律师", fr: "avocat / avocate", rom: "lǜshī" },
+    { id: "zh.d.siji", en: "司机", fr: "chauffeur", rom: "sījī" },
+    { id: "zh.d.nongmin", en: "农民", fr: "agriculteur", rom: "nóngmín" },
+    { id: "zh.d.yishujia", en: "艺术家", fr: "artiste", rom: "yìshùjiā" },
+    { id: "zh.d.geshou", en: "歌手", fr: "chanteur / chanteuse", rom: "gēshǒu" },
+    { id: "zh.d.zuojia", en: "作家", fr: "écrivain", rom: "zuòjiā" },
+    { id: "zh.d.mingzi", en: "名字", fr: "nom", rom: "míngzi" },
+    { id: "zh.d.nianling-suishu", en: "年龄 / 岁数", fr: "âge", rom: "niánlíng / suìshu" },
+    { id: "zh.d.daren-chengnianren", en: "大人 / 成年人", fr: "adulte", rom: "dàren / chéngniánrén" },
+    { id: "zh.d.hunli", en: "婚礼", fr: "mariage", rom: "hūnlǐ" },
+  ],
+});

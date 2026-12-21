@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nombres) : les exercices sont créés par l'application.
+Cours.lecon("thai", {
+  id: "voc-u04-l01",
+  titre: "Nombres 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ศูนย์, หนึ่ง, สอง…"],
+  vocabulaire: [
+    { id: "th.d.suun", en: "ศูนย์", fr: "zéro", rom: "sǔun" },
+    { id: "th.d.nueng", en: "หนึ่ง", fr: "un", rom: "nùeng" },
+    { id: "th.d.saawng", en: "สอง", fr: "deux", rom: "sǎawng" },
+    { id: "th.d.saam", en: "สาม", fr: "trois", rom: "sǎam" },
+    { id: "th.d.sii", en: "สี่", fr: "quatre", rom: "sìi" },
+    { id: "th.d.haa", en: "ห้า", fr: "cinq", rom: "hâa" },
+    { id: "th.d.hok", en: "หก", fr: "six", rom: "hòk" },
+    { id: "th.d.jet", en: "เจ็ด", fr: "sept", rom: "jèt" },
+    { id: "th.d.paaet", en: "แปด", fr: "huit", rom: "pàaet" },
+    { id: "th.d.gao", en: "เก้า", fr: "neuf", rom: "gâo" },
+    { id: "th.d.sip", en: "สิบ", fr: "dix", rom: "sìp" },
+    { id: "th.d.yii-sip", en: "ยี่สิบ", fr: "vingt", rom: "yîi-sìp" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u04-l02",
+  titre: "Nombres 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ร้อย, พัน, สิบเอ็ด…"],
+  vocabulaire: [
+    { id: "th.d.raauy", en: "ร้อย", fr: "cent", rom: "ráauy" },
+    { id: "th.d.phan", en: "พัน", fr: "mille", rom: "phan" },
+    { id: "th.d.sip-et", en: "สิบเอ็ด", fr: "onze", rom: "sìp-èt" },
+    { id: "th.d.sip-saawng", en: "สิบสอง", fr: "douze", rom: "sìp-sǎawng" },
+    { id: "th.d.sip-saam", en: "สิบสาม", fr: "treize", rom: "sìp-sǎam" },
+    { id: "th.d.sip-sii", en: "สิบสี่", fr: "quatorze", rom: "sìp-sìi" },
+    { id: "th.d.sip-haa", en: "สิบห้า", fr: "quinze", rom: "sìp-hâa" },
+    { id: "th.d.sip-hok", en: "สิบหก", fr: "seize", rom: "sìp-hòk" },
+    { id: "th.d.sip-jet", en: "สิบเจ็ด", fr: "dix-sept", rom: "sìp-jèt" },
+    { id: "th.d.sip-paaet", en: "สิบแปด", fr: "dix-huit", rom: "sìp-pàaet" },
+    { id: "th.d.sip-gao", en: "สิบเก้า", fr: "dix-neuf", rom: "sìp-gâo" },
+    { id: "th.d.saam-sip", en: "สามสิบ", fr: "trente", rom: "sǎam-sìp" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u04-l03",
+  titre: "Nombres 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : สี่สิบ, ห้าสิบ, หกสิบ…"],
+  vocabulaire: [
+    { id: "th.d.sii-sip", en: "สี่สิบ", fr: "quarante", rom: "sìi-sìp" },
+    { id: "th.d.haa-sip", en: "ห้าสิบ", fr: "cinquante", rom: "hâa-sìp" },
+    { id: "th.d.hok-sip", en: "หกสิบ", fr: "soixante", rom: "hòk-sìp" },
+    { id: "th.d.jet-sip", en: "เจ็ดสิบ", fr: "soixante-dix", rom: "jèt-sìp" },
+    { id: "th.d.paaet-sip", en: "แปดสิบ", fr: "quatre-vingts", rom: "pàaet-sìp" },
+    { id: "th.d.gao-sip", en: "เก้าสิบ", fr: "quatre-vingt-dix", rom: "gâo-sìp" },
+    { id: "th.d.laan", en: "ล้าน", fr: "million", rom: "láan" },
+    { id: "th.d.thii-nueng", en: "ที่หนึ่ง", fr: "premier", rom: "thîi nùeng" },
+    { id: "th.d.thii-saawng", en: "ที่สอง", fr: "deuxième", rom: "thîi sǎawng" },
+    { id: "th.d.thii-saam", en: "ที่สาม", fr: "troisième", rom: "thîi sǎam" },
+    { id: "th.d.sut-thaai", en: "สุดท้าย", fr: "dernier", rom: "sùt-tháai" },
+    { id: "th.d.khrueng", en: "ครึ่ง", fr: "moitié", rom: "khrûeng" },
+  ],
+});

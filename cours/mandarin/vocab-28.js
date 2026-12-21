@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("mandarin", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 面粉, 酸奶, 奶油…"],
+  vocabulaire: [
+    { id: "zh.d.mianfen", en: "面粉", fr: "farine", rom: "miànfěn" },
+    { id: "zh.d.suannai", en: "酸奶", fr: "yaourt", rom: "suānnǎi" },
+    { id: "zh.d.naiyou", en: "奶油", fr: "crème", rom: "nǎiyóu" },
+    { id: "zh.d.fengmi", en: "蜂蜜", fr: "miel", rom: "fēngmì" },
+    { id: "zh.d.guojiang", en: "果酱", fr: "confiture", rom: "guǒjiàng" },
+    { id: "zh.d.cu", en: "醋", fr: "vinaigre", rom: "cù" },
+    { id: "zh.d.xiangliao", en: "香料", fr: "épices", rom: "xiāngliào" },
+    { id: "zh.d.sanmingzhi", en: "三明治", fr: "sandwich", rom: "sānmíngzhì" },
+    { id: "zh.d.bisa-pisa", en: "比萨 / 披萨", fr: "pizza", rom: "bǐsà / pīsà" },
+    { id: "zh.d.shutiao", en: "薯条", fr: "frites", rom: "shǔtiáo" },
+    { id: "zh.d.huotui", en: "火腿", fr: "jambon", rom: "huǒtuǐ" },
+    { id: "zh.d.xiangchang", en: "香肠", fr: "saucisse", rom: "xiāngcháng" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 三文鱼, 豆子, 豌豆…"],
+  vocabulaire: [
+    { id: "zh.d.sanwenyu", en: "三文鱼", fr: "saumon", rom: "sānwényú" },
+    { id: "zh.d.douzi", en: "豆子", fr: "haricots", rom: "dòuzi" },
+    { id: "zh.d.wandou", en: "豌豆", fr: "petits pois", rom: "wāndòu" },
+    { id: "zh.d.baicai-juanxincai", en: "白菜 / 卷心菜", fr: "chou", rom: "báicài / juǎnxīncài" },
+    { id: "zh.d.huanggua", en: "黄瓜", fr: "concombre", rom: "huánggua" },
+    { id: "zh.d.qingjiao-caijiao", en: "青椒 / 彩椒", fr: "poivron", rom: "qīngjiāo / cǎijiāo" },
+    { id: "zh.d.qiezi", en: "茄子", fr: "aubergine", rom: "qiézi" },
+    { id: "zh.d.yumi", en: "玉米", fr: "maïs", rom: "yùmǐ" },
+    { id: "zh.d.xigua", en: "西瓜", fr: "pastèque", rom: "xīguā" },
+    { id: "zh.d.mangguo", en: "芒果", fr: "mangue", rom: "mángguǒ" },
+    { id: "zh.d.boluo", en: "菠萝", fr: "ananas", rom: "bōluó" },
+    { id: "zh.d.yingtao", en: "樱桃", fr: "cerise", rom: "yīngtáo" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 桃子, 梨, 坚果 / 核桃…"],
+  vocabulaire: [
+    { id: "zh.d.taozi", en: "桃子", fr: "pêche", rom: "táozi" },
+    { id: "zh.d.li", en: "梨", fr: "poire", rom: "lí" },
+    { id: "zh.d.jianguo-hetao", en: "坚果 / 核桃", fr: "noix", rom: "jiānguǒ / hétao" },
+    { id: "zh.d.huasheng", en: "花生", fr: "cacahuète", rom: "huāshēng" },
+    { id: "zh.d.qipaoshui-sudashui", en: "气泡水 / 苏打水", fr: "eau gazeuse", rom: "qìpàoshuǐ / sūdáshuǐ" },
+    { id: "zh.d.jiu-3", en: "酒", fr: "alcool", rom: "jiǔ" },
+    { id: "zh.d.caipu-shipu", en: "菜谱 / 食谱", fr: "recette", rom: "càipǔ / shípǔ" },
+    { id: "zh.d.tiandian", en: "甜点", fr: "dessert", rom: "tiándiǎn" },
+    { id: "zh.d.zhu-2", en: "煮", fr: "faire bouillir", rom: "zhǔ" },
+    { id: "zh.d.zha", en: "炸", fr: "faire frire", rom: "zhá" },
+    { id: "zh.d.jiaoban-hunhe", en: "搅拌 / 混合", fr: "mélanger", rom: "jiǎobàn / hùnhé" },
+    { id: "zh.d.xiaopi-bao", en: "削皮 / 剥", fr: "éplucher", rom: "xiāopí / bāo" },
+  ],
+});

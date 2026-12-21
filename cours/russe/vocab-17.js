@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Les gens) : les exercices sont créés par l'application.
+Cours.lecon("russe", {
+  id: "voc-u17-l01",
+  titre: "Les gens 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : человек, люди, бабушка…"],
+  vocabulaire: [
+    { id: "ru.d.chelovek", en: "человек", fr: "personne (individu)", rom: "chelovek" },
+    { id: "ru.d.lyudi", en: "люди", fr: "gens", rom: "lyudi" },
+    { id: "ru.d.babushka", en: "бабушка", fr: "grand-mère", rom: "babushka" },
+    { id: "ru.d.dedushka", en: "дедушка", fr: "grand-père", rom: "dedushka" },
+    { id: "ru.d.dyadya", en: "дядя", fr: "oncle", rom: "dyadya" },
+    { id: "ru.d.tyotya", en: "тётя", fr: "tante", rom: "tyotya" },
+    { id: "ru.d.dvoyurodnyy-brat-dvoyurodnaya-sestra", en: "двоюродный брат / двоюродная сестра", fr: "cousin / cousine", rom: "dvoyurodnyy brat / dvoyurodnaya sestra" },
+    { id: "ru.d.sosed-sosedka", en: "сосед / соседка", fr: "voisin / voisine", rom: "sosed / sosedka" },
+    { id: "ru.d.kollega", en: "коллега", fr: "collègue", rom: "kollega" },
+    { id: "ru.d.nachalnik", en: "начальник", fr: "patron / chef", rom: "nachalnik" },
+    { id: "ru.d.kliyent-kliyentka", en: "клиент / клиентка", fr: "client / cliente", rom: "kliyent / kliyentka" },
+    { id: "ru.d.paren", en: "парень", fr: "petit ami", rom: "paren" },
+    { id: "ru.d.devushka", en: "девушка", fr: "petite amie / jeune femme", rom: "devushka" },
+    { id: "ru.d.politseyskiy", en: "полицейский", fr: "policier", rom: "politseyskiy" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u17-l02",
+  titre: "Les gens 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : медбрат / медсестра, повар, официант / официантка…"],
+  vocabulaire: [
+    { id: "ru.d.medbrat-medsestra", en: "медбрат / медсестра", fr: "infirmier / infirmière", rom: "medbrat / medsestra" },
+    { id: "ru.d.povar", en: "повар", fr: "cuisinier / cuisinière", rom: "povar" },
+    { id: "ru.d.ofitsiant-ofitsiantka", en: "официант / официантка", fr: "serveur / serveuse", rom: "ofitsiant / ofitsiantka" },
+    { id: "ru.d.prodavets-prodavshchitsa", en: "продавец / продавщица", fr: "vendeur / vendeuse", rom: "prodavets / prodavshchitsa" },
+    { id: "ru.d.inzhener", en: "инженер", fr: "ingénieur", rom: "inzhener" },
+    { id: "ru.d.advokat", en: "адвокат", fr: "avocat / avocate", rom: "advokat" },
+    { id: "ru.d.voditel", en: "водитель", fr: "chauffeur", rom: "voditel" },
+    { id: "ru.d.fermer", en: "фермер", fr: "agriculteur", rom: "fermer" },
+    { id: "ru.d.khudozhnik", en: "художник", fr: "artiste", rom: "khudozhnik" },
+    { id: "ru.d.pevets-pevitsa", en: "певец / певица", fr: "chanteur / chanteuse", rom: "pevets / pevitsa" },
+    { id: "ru.d.pisatel", en: "писатель", fr: "écrivain", rom: "pisatel" },
+    { id: "ru.d.imya", en: "имя", fr: "nom", rom: "imya" },
+    { id: "ru.d.vozrast", en: "возраст", fr: "âge", rom: "vozrast" },
+    { id: "ru.d.vzroslyy", en: "взрослый", fr: "adulte", rom: "vzroslyy" },
+    { id: "ru.d.svadba", en: "свадьба", fr: "mariage", rom: "svadba" },
+  ],
+});

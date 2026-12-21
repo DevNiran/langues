@@ -1,12 +1,15 @@
-# Génère les leçons de vocabulaire d'anglais à partir du dictionnaire (cours/anglais/dictionnaire.js) :
-#  - cours/anglais/vocab-NN.js : une unité par fichier, ~15 mots par leçon (exercices créés par l'appli) ;
-#  - le niveau « Vocabulaire » de cours/anglais/parcours.js (entre les marqueurs <vocab> et </vocab>).
+# Génère les leçons de vocabulaire de chaque langue à partir de son dictionnaire (cours/<langue>/dictionnaire.js) :
+#  - cours/<langue>/vocab-NN.js : une unité par fichier, ~15 mots par leçon (exercices créés par l'appli) ;
+#  - le niveau « Vocabulaire » de cours/<langue>/parcours.js (entre les marqueurs <vocab> et </vocab>).
 # Les mots déjà présents dans les leçons écrites sont laissés de côté.
-# À lancer depuis la racine du dépôt :  python3 outils/vocab_anglais.py   (puis python3 outils/maj_sw.py)
-import glob, json, math, os, re, unicodedata
+# À lancer depuis la racine du dépôt :  python3 outils/vocab.py [langue ...]   (puis python3 outils/maj_sw.py)
+# Sans argument : toutes les langues.
+import glob, json, math, os, re, sys, unicodedata
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOSSIER = os.path.join(RACINE, "cours", "anglais")
+PREFIXES = {"anglais": "en", "espagnol": "es", "italien": "it", "allemand": "de", "neerlandais": "nl",
+            "japonais": "ja", "coreen": "ko", "mandarin": "zh", "thai": "th", "russe": "ru"}
+LANGUE = DOSSIER = None
 PAR_LECON = 15       # mots visés par leçon
 PAR_UNITE = 12       # leçons au plus par unité
 
@@ -60,7 +63,10 @@ def js(s):
     return json.dumps(s, ensure_ascii=False)
 
 
-def main():
+def generer(langue):
+    global LANGUE, DOSSIER
+    LANGUE, DOSSIER = langue, os.path.join(RACINE, "cours", langue)
+    pref = PREFIXES[langue]
     sections = lire_dictionnaire()
     deja = mots_des_lecons()
     tous = [e for s in sections for e in s["mots"]]
@@ -70,7 +76,8 @@ def main():
 
     ids = set()
     def ident(e):
-        base = "en.d." + slug(e[0])
+        cle = e[0] if re.search(r"[a-zA-Z]", e[0]) or len(e) < 4 or not e[3] else e[3]
+        base = pref + ".d." + slug(cle)
         if compte_en[norm(e[0])] > 1:
             base += "." + slug(e[1])[:24]
         i, r = 2, base
@@ -105,7 +112,7 @@ def main():
     for nu, u in enumerate(unites, 1):
         fichier = "vocab-%02d.js" % nu
         uid = "voc-u%02d" % nu
-        sortie = ["// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.",
+        sortie = ["// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.",
                   "// Leçons de vocabulaire (" + u["titre"] + ") : les exercices sont créés par l'application."]
         entrees = []
         for nl, mots in enumerate(u["lecons"], 1):
@@ -114,12 +121,14 @@ def main():
             vocab = []
             for e in mots:
                 v = '{ id: %s, en: %s, fr: %s' % (js(ident(e)), js(e[0]), js(e[1]))
+                if len(e) > 3 and e[3]:
+                    v += ", rom: %s" % js(e[3])
                 if e[2] in NOMS_NATURE:
                     v += ", note: %s" % js(NOMS_NATURE[e[2]] + ".")
                 vocab.append("    " + v + " },")
             titre_l = u["titre"] + " " + str(nl)
-            sortie.append('Cours.lecon("anglais", {\n  id: %s,\n  titre: %s,\n  auto: true,\n  objectifs: [%s],\n  vocabulaire: [\n%s\n  ],\n});'
-                          % (js(lid), js(titre_l), js("Apprendre %d mots : %s" % (len(mots), apercu)), "\n".join(vocab)))
+            sortie.append('Cours.lecon(%s, {\n  id: %s,\n  titre: %s,\n  auto: true,\n  objectifs: [%s],\n  vocabulaire: [\n%s\n  ],\n});'
+                          % (js(LANGUE), js(lid), js(titre_l), js("Apprendre %d mots : %s" % (len(mots), apercu)), "\n".join(vocab)))
             entrees.append('          { id: %s, titre: %s, fichier: %s, libre: true },' % (js(lid), js(apercu), js(fichier)))
             total_mots += len(mots)
             total_lecons += 1
@@ -128,7 +137,7 @@ def main():
         blocs.append('        { id: %s, titre: %s, description: %s, lecons: [\n%s\n        ] },'
                      % (js(uid), js("%d. %s" % (nu, u["titre"])), js("%d mots, %d leçon%s. Accès libre, dans l'ordre qui vous plaît." % (n_mots, len(u["lecons"]), "s" if len(u["lecons"]) > 1 else "")), "\n".join(entrees)))
 
-    niveau = ("    // <vocab> Généré par outils/vocab_anglais.py : tous les mots du dictionnaire, en leçons libres.\n"
+    niveau = ("    // <vocab> Généré par outils/vocab.py : tous les mots du dictionnaire, en leçons libres.\n"
               "    {\n      id: \"VOC\", titre: \"Vocabulaire\", replie: true,\n      unites: [\n"
               + "\n".join(blocs) + "\n      ],\n    },\n    // </vocab>\n")
     chemin = os.path.join(DOSSIER, "parcours.js")
@@ -143,7 +152,8 @@ def main():
     if crlf:
         p = p.replace("\n", "\r\n")
     open(chemin, "w", encoding="utf-8", newline="").write(p)
-    print("%d mots en %d leçons, %d unités (%d mots déjà dans les leçons écrites)" % (total_mots, total_lecons, len(unites), ignores))
+    print("%-12s %d mots en %d leçons, %d unités (%d mots déjà dans les leçons écrites)" % (langue, total_mots, total_lecons, len(unites), ignores))
 
 
-main()
+for l in sys.argv[1:] or list(PREFIXES):
+    generer(l)

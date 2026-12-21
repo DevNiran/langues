@@ -1,4 +1,4 @@
-// Généré par outils/vocab_anglais.py à partir du dictionnaire : ne pas modifier à la main.
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
 // Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
 Cours.lecon("anglais", {
   id: "voc-u27-l01",

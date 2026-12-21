@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("thai", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : ผ้าปูที่นอน, ผ้าห่ม, หมอน…"],
+  vocabulaire: [
+    { id: "th.d.phaa-puu-thii-naawn", en: "ผ้าปูที่นอน", fr: "drap", rom: "phâa-puu-thîi-naawn" },
+    { id: "th.d.phaa-hom", en: "ผ้าห่ม", fr: "couverture", rom: "phâa-hòm" },
+    { id: "th.d.maawn", en: "หมอน", fr: "oreiller", rom: "mǎawn" },
+    { id: "th.d.phaa-maan", en: "ผ้าม่าน", fr: "rideau", rom: "phâa-mâan" },
+    { id: "th.d.phrom", en: "พรม", fr: "tapis", rom: "phrom" },
+    { id: "th.d.chan-waang-khaawng", en: "ชั้นวางของ", fr: "étagère", rom: "chán waang khǎawng" },
+    { id: "th.d.to-tham-ngaan", en: "โต๊ะทำงาน", fr: "bureau (meuble)", rom: "tó tham-ngaan" },
+    { id: "th.d.thang-kha-ya", en: "ถังขยะ", fr: "poubelle", rom: "thǎng khà-yà" },
+    { id: "th.d.khrueang-sak-phaa", en: "เครื่องซักผ้า", fr: "machine à laver", rom: "khrûeang sák-phâa" },
+    { id: "th.d.tao-op", en: "เตาอบ", fr: "four", rom: "tao-òp" },
+    { id: "th.d.mai-khroo-weep", en: "ไมโครเวฟ", fr: "micro-ondes", rom: "mai-khroo-wéep" },
+    { id: "th.d.maaw-2", en: "หม้อ", fr: "casserole", rom: "mâaw" },
+    { id: "th.d.gra-tha", en: "กระทะ", fr: "poêle", rom: "grà-thá" },
+    { id: "th.d.gaawk-naam", en: "ก๊อกน้ำ", fr: "robinet", rom: "gáawk-náam" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : ฝักบัว, อ่างอาบน้ำ, ปลั๊กไฟ…"],
+  vocabulaire: [
+    { id: "th.d.fak-bua", en: "ฝักบัว", fr: "douche", rom: "fàk-bua" },
+    { id: "th.d.aang-aap-naam", en: "อ่างอาบน้ำ", fr: "baignoire", rom: "àang àap-náam" },
+    { id: "th.d.plak-fai", en: "ปลั๊กไฟ", fr: "prise (électrique)", rom: "plák-fai" },
+    { id: "th.d.khrueang-tham-khwaam-raawn", en: "เครื่องทำความร้อน", fr: "chauffage", rom: "khrûeang tham khwaam-ráawn" },
+    { id: "th.d.aae.climatisation", en: "แอร์", fr: "climatisation", rom: "aae" },
+    { id: "th.d.phat-lom", en: "พัดลม", fr: "ventilateur", rom: "phát-lom" },
+    { id: "th.d.khrueang-duut-fun", en: "เครื่องดูดฝุ่น", fr: "aspirateur", rom: "khrûeang dùut-fùn" },
+    { id: "th.d.ngaan-baan", en: "งานบ้าน", fr: "ménage", rom: "ngaan-bâan" },
+    { id: "th.d.gaan-sak-phaa", en: "การซักผ้า", fr: "lessive", rom: "gaan sák-phâa" },
+    { id: "th.d.gaan-laang-jaan", en: "การล้างจาน", fr: "vaisselle", rom: "gaan láang-jaan" },
+    { id: "th.d.khaa-chao", en: "ค่าเช่า", fr: "loyer", rom: "khâa-châo" },
+    { id: "th.d.yaai-baan", en: "ย้ายบ้าน", fr: "déménager", rom: "yáai bâan" },
+    { id: "th.d.gep-khaawng-jat", en: "เก็บของ / จัด", fr: "ranger", rom: "gèp khǎawng / jàt" },
+    { id: "th.d.pooet.allumer", en: "เปิด", fr: "allumer", rom: "pòoet" },
+    { id: "th.d.pit.eteindre", en: "ปิด", fr: "éteindre", rom: "pìt" },
+  ],
+});

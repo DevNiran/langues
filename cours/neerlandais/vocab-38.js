@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sports et loisirs) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u38-l01",
+  titre: "Sports et loisirs 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : het voetbal, het tennis, het hardlopen…"],
+  vocabulaire: [
+    { id: "nl.d.het-voetbal", en: "het voetbal", fr: "football" },
+    { id: "nl.d.het-tennis", en: "het tennis", fr: "tennis" },
+    { id: "nl.d.het-hardlopen", en: "het hardlopen", fr: "course à pied" },
+    { id: "nl.d.het-zwemmen", en: "het zwemmen", fr: "natation" },
+    { id: "nl.d.het-skien", en: "het skiën", fr: "ski" },
+    { id: "nl.d.het-wandelen", en: "het wandelen", fr: "randonnée" },
+    { id: "nl.d.de-wedstrijd", en: "de wedstrijd", fr: "match" },
+    { id: "nl.d.de-speler", en: "de speler", fr: "joueur" },
+    { id: "nl.d.het-concert", en: "het concert", fr: "concert" },
+    { id: "nl.d.het-theater", en: "het theater", fr: "théâtre" },
+    { id: "nl.d.de-tentoonstelling", en: "de tentoonstelling", fr: "exposition" },
+    { id: "nl.d.de-voorstelling-de-show", en: "de voorstelling / de show", fr: "spectacle" },
+    { id: "nl.d.de-dans", en: "de dans", fr: "danse" },
+    { id: "nl.d.de-schilderkunst-het-schilderij", en: "de schilderkunst / het schilderij", fr: "peinture" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u38-l02",
+  titre: "Sports et loisirs 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : de tekening, de roman, het gedicht…"],
+  vocabulaire: [
+    { id: "nl.d.de-tekening", en: "de tekening", fr: "dessin" },
+    { id: "nl.d.de-roman", en: "de roman", fr: "roman" },
+    { id: "nl.d.het-gedicht", en: "het gedicht", fr: "poème" },
+    { id: "nl.d.het-videospel-de-game", en: "het videospel / de game", fr: "jeu vidéo" },
+    { id: "nl.d.het-schaken", en: "het schaken", fr: "échecs" },
+    { id: "nl.d.de-speelkaarten", en: "de speelkaarten", fr: "cartes à jouer" },
+    { id: "nl.d.de-gitaar", en: "de gitaar", fr: "guitare" },
+    { id: "nl.d.de-piano", en: "de piano", fr: "piano" },
+    { id: "nl.d.het-instrument", en: "het instrument", fr: "instrument" },
+    { id: "nl.d.de-hobby", en: "de hobby", fr: "loisir" },
+    { id: "nl.d.het-vissen", en: "het vissen", fr: "pêche (activité)" },
+    { id: "nl.d.tekenen", en: "tekenen", fr: "dessiner" },
+    { id: "nl.d.schilderen", en: "schilderen", fr: "peindre" },
+    { id: "nl.d.trainen", en: "trainen", fr: "s'entraîner" },
+  ],
+});

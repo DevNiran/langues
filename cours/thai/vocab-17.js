@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Les gens) : les exercices sont créés par l'application.
+Cours.lecon("thai", {
+  id: "voc-u17-l01",
+  titre: "Les gens 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : คน, ผู้คน, ย่า / ยาย…"],
+  vocabulaire: [
+    { id: "th.d.khon", en: "คน", fr: "personne (individu)", rom: "khon" },
+    { id: "th.d.phuu-khon", en: "ผู้คน", fr: "gens", rom: "phûu-khon" },
+    { id: "th.d.yaa-yaai", en: "ย่า / ยาย", fr: "grand-mère (côté père / côté mère)", rom: "yâa / yaai" },
+    { id: "th.d.lung-aa-naa", en: "ลุง / อา / น้า", fr: "oncle", rom: "lung / aa / náa" },
+    { id: "th.d.paa-aa-naa", en: "ป้า / อา / น้า", fr: "tante", rom: "pâa / aa / náa" },
+    { id: "th.d.luuk-phii-luuk-naawng", en: "ลูกพี่ลูกน้อง", fr: "cousin / cousine", rom: "lûuk-phîi-lûuk-náawng" },
+    { id: "th.d.phuean-baan", en: "เพื่อนบ้าน", fr: "voisin / voisine", rom: "phûean-bâan" },
+    { id: "th.d.phuean-ruam-ngaan", en: "เพื่อนร่วมงาน", fr: "collègue", rom: "phûean rûam-ngaan" },
+    { id: "th.d.hua-naa-jao-naai", en: "หัวหน้า / เจ้านาย", fr: "patron / chef", rom: "hǔa-nâa / jâo-naai" },
+    { id: "th.d.luuk-khaa", en: "ลูกค้า", fr: "client / cliente", rom: "lûuk-kháa" },
+    { id: "th.d.faaen.petit-ami-et-petite-amie", en: "แฟน", fr: "petit ami (et petite amie)", rom: "faaen" },
+    { id: "th.d.faaen.petite-amie-et-petit-ami", en: "แฟน", fr: "petite amie (et petit ami)", rom: "faaen" },
+    { id: "th.d.tam-ruat.policier", en: "ตำรวจ", fr: "policier", rom: "tam-rùat" },
+    { id: "th.d.pha-yaa-baan", en: "พยาบาล", fr: "infirmier / infirmière", rom: "phá-yaa-baan" },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u17-l02",
+  titre: "Les gens 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : พ่อครัว / แม่ครัว, พนักงานเสิร์ฟ, พนักงานขาย…"],
+  vocabulaire: [
+    { id: "th.d.phaw-khrua-maae-khrua", en: "พ่อครัว / แม่ครัว", fr: "cuisinier / cuisinière", rom: "phâw-khrua / mâae-khrua" },
+    { id: "th.d.pha-nak-ngaan-sooep", en: "พนักงานเสิร์ฟ", fr: "serveur / serveuse", rom: "phá-nák-ngaan sòoep" },
+    { id: "th.d.pha-nak-ngaan-khaai", en: "พนักงานขาย", fr: "vendeur / vendeuse", rom: "phá-nák-ngaan khǎai" },
+    { id: "th.d.wit-sa-wa-gaawn", en: "วิศวกร", fr: "ingénieur", rom: "wít-sà-wá-gaawn" },
+    { id: "th.d.tha-naai-khwaam", en: "ทนายความ", fr: "avocat / avocate", rom: "thá-naai-khwaam" },
+    { id: "th.d.khon-khap-rot", en: "คนขับรถ", fr: "chauffeur", rom: "khon-khàp-rót" },
+    { id: "th.d.chaao-naa", en: "ชาวนา", fr: "agriculteur", rom: "chaao-naa" },
+    { id: "th.d.sin-la-pin", en: "ศิลปิน", fr: "artiste", rom: "sǐn-lá-pin" },
+    { id: "th.d.nak-raawng", en: "นักร้อง", fr: "chanteur / chanteuse", rom: "nák-ráawng" },
+    { id: "th.d.nak-khian", en: "นักเขียน", fr: "écrivain", rom: "nák-khǐan" },
+    { id: "th.d.aa-yu", en: "อายุ", fr: "âge", rom: "aa-yú" },
+    { id: "th.d.phuu-yai", en: "ผู้ใหญ่", fr: "adulte", rom: "phûu-yài" },
+    { id: "th.d.ngaan-taeng-ngaan", en: "งานแต่งงาน", fr: "mariage", rom: "ngaan tàeng-ngaan" },
+  ],
+});

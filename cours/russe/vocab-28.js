@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("russe", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : мука, йогурт, сливки…"],
+  vocabulaire: [
+    { id: "ru.d.muka", en: "мука", fr: "farine", rom: "muka" },
+    { id: "ru.d.yogurt", en: "йогурт", fr: "yaourt", rom: "yogurt" },
+    { id: "ru.d.slivki", en: "сливки", fr: "crème", rom: "slivki" },
+    { id: "ru.d.myod", en: "мёд", fr: "miel", rom: "myod" },
+    { id: "ru.d.varenye", en: "варенье", fr: "confiture", rom: "varenye" },
+    { id: "ru.d.uksus", en: "уксус", fr: "vinaigre", rom: "uksus" },
+    { id: "ru.d.spetsii", en: "специи", fr: "épices", rom: "spetsii" },
+    { id: "ru.d.buterbrod", en: "бутерброд", fr: "sandwich", rom: "buterbrod" },
+    { id: "ru.d.pitstsa", en: "пицца", fr: "pizza", rom: "pitstsa" },
+    { id: "ru.d.kartofel-fri", en: "картофель фри", fr: "frites", rom: "kartofel fri" },
+    { id: "ru.d.vetchina", en: "ветчина", fr: "jambon", rom: "vetchina" },
+    { id: "ru.d.kolbasa", en: "колбаса", fr: "saucisse", rom: "kolbasa" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : лосось, фасоль, горошек…"],
+  vocabulaire: [
+    { id: "ru.d.losos", en: "лосось", fr: "saumon", rom: "losos" },
+    { id: "ru.d.fasol", en: "фасоль", fr: "haricots", rom: "fasol" },
+    { id: "ru.d.goroshek", en: "горошек", fr: "petits pois", rom: "goroshek" },
+    { id: "ru.d.kapusta", en: "капуста", fr: "chou", rom: "kapusta" },
+    { id: "ru.d.ogurets", en: "огурец", fr: "concombre", rom: "ogurets" },
+    { id: "ru.d.sladkiy-perets", en: "сладкий перец", fr: "poivron", rom: "sladkiy perets" },
+    { id: "ru.d.baklazhan", en: "баклажан", fr: "aubergine", rom: "baklazhan" },
+    { id: "ru.d.kukuruza", en: "кукуруза", fr: "maïs", rom: "kukuruza" },
+    { id: "ru.d.arbuz", en: "арбуз", fr: "pastèque", rom: "arbuz" },
+    { id: "ru.d.mango", en: "манго", fr: "mangue", rom: "mango" },
+    { id: "ru.d.ananas", en: "ананас", fr: "ananas", rom: "ananas" },
+    { id: "ru.d.vishnya", en: "вишня", fr: "cerise", rom: "vishnya" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : персик, груша, орех…"],
+  vocabulaire: [
+    { id: "ru.d.persik", en: "персик", fr: "pêche", rom: "persik" },
+    { id: "ru.d.grusha", en: "груша", fr: "poire", rom: "grusha" },
+    { id: "ru.d.orekh", en: "орех", fr: "noix", rom: "orekh" },
+    { id: "ru.d.arakhis", en: "арахис", fr: "cacahuète", rom: "arakhis" },
+    { id: "ru.d.gazirovannaya-voda", en: "газированная вода", fr: "eau gazeuse", rom: "gazirovannaya voda" },
+    { id: "ru.d.alkogol", en: "алкоголь", fr: "alcool", rom: "alkogol" },
+    { id: "ru.d.retsept", en: "рецепт", fr: "recette", rom: "retsept" },
+    { id: "ru.d.desert", en: "десерт", fr: "dessert", rom: "desert" },
+    { id: "ru.d.varit", en: "варить", fr: "faire bouillir", rom: "varit" },
+    { id: "ru.d.zharit", en: "жарить", fr: "faire frire", rom: "zharit" },
+    { id: "ru.d.smeshivat", en: "смешивать", fr: "mélanger", rom: "smeshivat" },
+    { id: "ru.d.chistit", en: "чистить", fr: "éplucher", rom: "chistit" },
+  ],
+});

@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nombres) : les exercices sont créés par l'application.
+Cours.lecon("espagnol", {
+  id: "voc-u04-l01",
+  titre: "Nombres 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : cero, dos, tres…"],
+  vocabulaire: [
+    { id: "es.d.cero", en: "cero", fr: "zéro" },
+    { id: "es.d.dos", en: "dos", fr: "deux" },
+    { id: "es.d.tres", en: "tres", fr: "trois" },
+    { id: "es.d.cuatro", en: "cuatro", fr: "quatre" },
+    { id: "es.d.cinco", en: "cinco", fr: "cinq" },
+    { id: "es.d.seis", en: "seis", fr: "six" },
+    { id: "es.d.siete", en: "siete", fr: "sept" },
+    { id: "es.d.ocho", en: "ocho", fr: "huit" },
+    { id: "es.d.nueve", en: "nueve", fr: "neuf" },
+    { id: "es.d.diez", en: "diez", fr: "dix" },
+    { id: "es.d.veinte", en: "veinte", fr: "vingt" },
+    { id: "es.d.cien", en: "cien", fr: "cent" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u04-l02",
+  titre: "Nombres 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : mil, once, doce…"],
+  vocabulaire: [
+    { id: "es.d.mil", en: "mil", fr: "mille" },
+    { id: "es.d.once", en: "once", fr: "onze" },
+    { id: "es.d.doce", en: "doce", fr: "douze" },
+    { id: "es.d.trece", en: "trece", fr: "treize" },
+    { id: "es.d.catorce", en: "catorce", fr: "quatorze" },
+    { id: "es.d.quince", en: "quince", fr: "quinze" },
+    { id: "es.d.dieciseis", en: "dieciséis", fr: "seize" },
+    { id: "es.d.diecisiete", en: "diecisiete", fr: "dix-sept" },
+    { id: "es.d.dieciocho", en: "dieciocho", fr: "dix-huit" },
+    { id: "es.d.diecinueve", en: "diecinueve", fr: "dix-neuf" },
+    { id: "es.d.treinta", en: "treinta", fr: "trente" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u04-l03",
+  titre: "Nombres 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : cuarenta, cincuenta, sesenta…"],
+  vocabulaire: [
+    { id: "es.d.cuarenta", en: "cuarenta", fr: "quarante" },
+    { id: "es.d.cincuenta", en: "cincuenta", fr: "cinquante" },
+    { id: "es.d.sesenta", en: "sesenta", fr: "soixante" },
+    { id: "es.d.setenta", en: "setenta", fr: "soixante-dix" },
+    { id: "es.d.ochenta", en: "ochenta", fr: "quatre-vingts" },
+    { id: "es.d.noventa", en: "noventa", fr: "quatre-vingt-dix" },
+    { id: "es.d.millon", en: "millón", fr: "million" },
+    { id: "es.d.primero.premier", en: "primero", fr: "premier" },
+    { id: "es.d.segundo", en: "segundo", fr: "deuxième" },
+    { id: "es.d.tercero", en: "tercero", fr: "troisième" },
+    { id: "es.d.ultimo", en: "último", fr: "dernier" },
+    { id: "es.d.la-mitad", en: "la mitad", fr: "moitié" },
+  ],
+});

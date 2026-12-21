@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (À table) : les exercices sont créés par l'application.
+Cours.lecon("italien", {
+  id: "voc-u21-l01",
+  titre: "À table 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : il cibo, il pranzo, la zuppa / la minestra…"],
+  vocabulaire: [
+    { id: "it.d.il-cibo", en: "il cibo", fr: "nourriture" },
+    { id: "it.d.il-pranzo", en: "il pranzo", fr: "déjeuner" },
+    { id: "it.d.la-zuppa-la-minestra", en: "la zuppa / la minestra", fr: "soupe" },
+    { id: "it.d.l-insalata", en: "l'insalata", fr: "salade" },
+    { id: "it.d.il-formaggio", en: "il formaggio", fr: "fromage" },
+    { id: "it.d.il-burro", en: "il burro", fr: "beurre" },
+    { id: "it.d.l-olio", en: "l'olio", fr: "huile" },
+    { id: "it.d.il-pepe", en: "il pepe", fr: "poivre" },
+    { id: "it.d.la-salsa-il-sugo", en: "la salsa / il sugo", fr: "sauce" },
+    { id: "it.d.la-pasta", en: "la pasta", fr: "pâtes" },
+    { id: "it.d.i-noodles-gli-spaghetti-di-riso", en: "i noodles / gli spaghetti di riso", fr: "nouilles" },
+    { id: "it.d.la-patata", en: "la patata", fr: "pomme de terre" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u21-l02",
+  titre: "À table 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : il pomodoro, la cipolla, l'aglio…"],
+  vocabulaire: [
+    { id: "it.d.il-pomodoro", en: "il pomodoro", fr: "tomate" },
+    { id: "it.d.la-cipolla", en: "la cipolla", fr: "oignon" },
+    { id: "it.d.l-aglio", en: "l'aglio", fr: "ail" },
+    { id: "it.d.la-carota", en: "la carota", fr: "carotte" },
+    { id: "it.d.il-fungo", en: "il fungo", fr: "champignon" },
+    { id: "it.d.la-banana", en: "la banana", fr: "banane" },
+    { id: "it.d.l-arancia", en: "l'arancia", fr: "orange (fruit)" },
+    { id: "it.d.l-uva", en: "l'uva", fr: "raisin" },
+    { id: "it.d.la-fragola", en: "la fragola", fr: "fraise" },
+    { id: "it.d.il-limone", en: "il limone", fr: "citron" },
+    { id: "it.d.la-torta", en: "la torta", fr: "gâteau" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u21-l03",
+  titre: "À table 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : il cioccolato, la caramella, il gelato…"],
+  vocabulaire: [
+    { id: "it.d.il-cioccolato", en: "il cioccolato", fr: "chocolat" },
+    { id: "it.d.la-caramella", en: "la caramella", fr: "bonbon" },
+    { id: "it.d.il-gelato", en: "il gelato", fr: "glace (dessert)" },
+    { id: "it.d.il-succo", en: "il succo", fr: "jus" },
+    { id: "it.d.la-bevanda", en: "la bevanda", fr: "boisson" },
+    { id: "it.d.il-maiale.porc", en: "il maiale", fr: "porc" },
+    { id: "it.d.il-manzo", en: "il manzo", fr: "bœuf" },
+    { id: "it.d.il-gambero", en: "il gambero", fr: "crevette" },
+    { id: "it.d.il-menu", en: "il menù", fr: "menu / carte" },
+    { id: "it.d.il-conto", en: "il conto", fr: "addition" },
+    { id: "it.d.la-fame", en: "la fame", fr: "faim" },
+    { id: "it.d.la-sete", en: "la sete", fr: "soif" },
+  ],
+});

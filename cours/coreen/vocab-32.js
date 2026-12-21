@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("coreen", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 항공편 / 비행, 예약, 프런트 / 접수처…"],
+  vocabulaire: [
+    { id: "ko.d.hanggongpyeon-bihaeng", en: "항공편 / 비행", fr: "vol (en avion)", rom: "hanggongpyeon / bihaeng" },
+    { id: "ko.d.yeyak", en: "예약", fr: "réservation", rom: "yeyak" },
+    { id: "ko.d.peureonteu-jeopsucheo", en: "프런트 / 접수처", fr: "réception", rom: "peureonteu / jeopsucheo" },
+    { id: "ko.d.jim-suhamul", en: "짐 / 수하물", fr: "bagages", rom: "jim / suhamul" },
+    { id: "ko.d.bija", en: "비자", fr: "visa", rom: "bija" },
+    { id: "ko.d.segwan", en: "세관", fr: "douane", rom: "segwan" },
+    { id: "ko.d.gukgyeong", en: "국경", fr: "frontière", rom: "gukgyeong" },
+    { id: "ko.d.oegugin", en: "외국인", fr: "étranger (personne)", rom: "oegugin" },
+    { id: "ko.d.gaideu-annaewon", en: "가이드 / 안내원", fr: "guide", rom: "gaideu / annaewon" },
+    { id: "ko.d.yeopseo", en: "엽서", fr: "carte postale", rom: "yeopseo" },
+    { id: "ko.d.ginyeompum", en: "기념품", fr: "souvenir (objet)", rom: "ginyeompum" },
+    { id: "ko.d.kaemping", en: "캠핑", fr: "camping", rom: "kaemping" },
+    { id: "ko.d.tenteu", en: "텐트", fr: "tente", rom: "tenteu" },
+    { id: "ko.d.gyeongchi-jeonmang", en: "경치 / 전망", fr: "vue", rom: "gyeongchi / jeonmang" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : 풍경, 항구, 승강장 / 플랫폼…"],
+  vocabulaire: [
+    { id: "ko.d.punggyeong", en: "풍경", fr: "paysage", rom: "punggyeong" },
+    { id: "ko.d.hanggu", en: "항구", fr: "port", rom: "hanggu" },
+    { id: "ko.d.seunggangjang-peullaetpom", en: "승강장 / 플랫폼", fr: "quai", rom: "seunggangjang / peullaetpom" },
+    { id: "ko.d.jiyeon", en: "지연", fr: "retard", rom: "jiyeon" },
+    { id: "ko.d.chulbal", en: "출발", fr: "départ", rom: "chulbal" },
+    { id: "ko.d.dochak", en: "도착", fr: "arrivée", rom: "dochak" },
+    { id: "ko.d.wangbok", en: "왕복", fr: "aller-retour", rom: "wangbok" },
+    { id: "ko.d.baenang", en: "배낭", fr: "sac à dos", rom: "baenang" },
+    { id: "ko.d.seonkeurim", en: "선크림", fr: "crème solaire", rom: "seonkeurim" },
+    { id: "ko.d.suyeongbok", en: "수영복", fr: "maillot de bain", rom: "suyeongbok" },
+    { id: "ko.d.gireul-ilta", en: "길을 잃다", fr: "se perdre", rom: "gireul ilta" },
+    { id: "ko.d.iryukada", en: "이륙하다", fr: "décoller", rom: "iryukada" },
+    { id: "ko.d.changnyukada", en: "착륙하다", fr: "atterrir", rom: "changnyukada" },
+  ],
+});

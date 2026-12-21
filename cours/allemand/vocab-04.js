@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nombres) : les exercices sont créés par l'application.
+Cours.lecon("allemand", {
+  id: "voc-u04-l01",
+  titre: "Nombres 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : null, eins, zwei…"],
+  vocabulaire: [
+    { id: "de.d.null", en: "null", fr: "zéro" },
+    { id: "de.d.eins", en: "eins", fr: "un" },
+    { id: "de.d.zwei", en: "zwei", fr: "deux" },
+    { id: "de.d.drei", en: "drei", fr: "trois" },
+    { id: "de.d.vier", en: "vier", fr: "quatre" },
+    { id: "de.d.funf", en: "fünf", fr: "cinq" },
+    { id: "de.d.sechs", en: "sechs", fr: "six" },
+    { id: "de.d.sieben", en: "sieben", fr: "sept" },
+    { id: "de.d.acht", en: "acht", fr: "huit" },
+    { id: "de.d.neun", en: "neun", fr: "neuf" },
+    { id: "de.d.zehn", en: "zehn", fr: "dix" },
+    { id: "de.d.zwanzig", en: "zwanzig", fr: "vingt" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u04-l02",
+  titre: "Nombres 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : hundert, tausend, elf…"],
+  vocabulaire: [
+    { id: "de.d.hundert", en: "hundert", fr: "cent" },
+    { id: "de.d.tausend", en: "tausend", fr: "mille" },
+    { id: "de.d.elf", en: "elf", fr: "onze" },
+    { id: "de.d.zwolf", en: "zwölf", fr: "douze" },
+    { id: "de.d.dreizehn", en: "dreizehn", fr: "treize" },
+    { id: "de.d.vierzehn", en: "vierzehn", fr: "quatorze" },
+    { id: "de.d.funfzehn", en: "fünfzehn", fr: "quinze" },
+    { id: "de.d.sechzehn", en: "sechzehn", fr: "seize" },
+    { id: "de.d.siebzehn", en: "siebzehn", fr: "dix-sept" },
+    { id: "de.d.achtzehn", en: "achtzehn", fr: "dix-huit" },
+    { id: "de.d.neunzehn", en: "neunzehn", fr: "dix-neuf" },
+    { id: "de.d.dreiig", en: "dreißig", fr: "trente" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u04-l03",
+  titre: "Nombres 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : vierzig, fünfzig, sechzig…"],
+  vocabulaire: [
+    { id: "de.d.vierzig", en: "vierzig", fr: "quarante" },
+    { id: "de.d.funfzig", en: "fünfzig", fr: "cinquante" },
+    { id: "de.d.sechzig", en: "sechzig", fr: "soixante" },
+    { id: "de.d.siebzig", en: "siebzig", fr: "soixante-dix" },
+    { id: "de.d.achtzig", en: "achtzig", fr: "quatre-vingts" },
+    { id: "de.d.neunzig", en: "neunzig", fr: "quatre-vingt-dix" },
+    { id: "de.d.die-million", en: "die Million", fr: "million" },
+    { id: "de.d.erste", en: "erste", fr: "premier" },
+    { id: "de.d.zweite", en: "zweite", fr: "deuxième" },
+    { id: "de.d.dritte", en: "dritte", fr: "troisième" },
+    { id: "de.d.letzte", en: "letzte", fr: "dernier" },
+    { id: "de.d.die-halfte", en: "die Hälfte", fr: "moitié" },
+  ],
+});

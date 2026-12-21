@@ -187,7 +187,7 @@ Cours.parcours("anglais", {
         { id: "c2-u05", titre: "5. Finitions", description: "Ponctuation, dialectes, vocabulaire de spécialité.", lecons: [] },
       ],
     },
-    // <vocab> Généré par outils/vocab_anglais.py : tous les mots du dictionnaire, en leçons libres.
+    // <vocab> Généré par outils/vocab.py : tous les mots du dictionnaire, en leçons libres.
     {
       id: "VOC", titre: "Vocabulaire", replie: true,
       unites: [

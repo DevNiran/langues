@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("mandarin", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 床单, 被子 / 毯子, 枕头…"],
+  vocabulaire: [
+    { id: "zh.d.chuangdan", en: "床单", fr: "drap", rom: "chuángdān" },
+    { id: "zh.d.beizi-tanzi", en: "被子 / 毯子", fr: "couverture", rom: "bèizi / tǎnzi" },
+    { id: "zh.d.zhentou", en: "枕头", fr: "oreiller", rom: "zhěntou" },
+    { id: "zh.d.chuanglian", en: "窗帘", fr: "rideau", rom: "chuānglián" },
+    { id: "zh.d.ditan", en: "地毯", fr: "tapis", rom: "dìtǎn" },
+    { id: "zh.d.jiazi-shujia", en: "架子 / 书架", fr: "étagère", rom: "jiàzi / shūjià" },
+    { id: "zh.d.shuzhuo", en: "书桌", fr: "bureau (meuble)", rom: "shūzhuō" },
+    { id: "zh.d.lajitong", en: "垃圾桶", fr: "poubelle", rom: "lājītǒng" },
+    { id: "zh.d.xiyiji", en: "洗衣机", fr: "machine à laver", rom: "xǐyījī" },
+    { id: "zh.d.kaoxiang", en: "烤箱", fr: "four", rom: "kǎoxiāng" },
+    { id: "zh.d.weibolu", en: "微波炉", fr: "micro-ondes", rom: "wēibōlú" },
+    { id: "zh.d.guo", en: "锅", fr: "casserole", rom: "guō" },
+    { id: "zh.d.pingdiguo", en: "平底锅", fr: "poêle", rom: "píngdǐguō" },
+    { id: "zh.d.shuilongtou", en: "水龙头", fr: "robinet", rom: "shuǐlóngtóu" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : 淋浴, 浴缸, 插座…"],
+  vocabulaire: [
+    { id: "zh.d.linyu", en: "淋浴", fr: "douche", rom: "línyù" },
+    { id: "zh.d.yugang", en: "浴缸", fr: "baignoire", rom: "yùgāng" },
+    { id: "zh.d.chazuo", en: "插座", fr: "prise (électrique)", rom: "chāzuò" },
+    { id: "zh.d.nuanqi", en: "暖气", fr: "chauffage", rom: "nuǎnqì" },
+    { id: "zh.d.kongtiao", en: "空调", fr: "climatisation", rom: "kōngtiáo" },
+    { id: "zh.d.dianfengshan", en: "电风扇", fr: "ventilateur", rom: "diànfēngshàn" },
+    { id: "zh.d.xichenqi", en: "吸尘器", fr: "aspirateur", rom: "xīchénqì" },
+    { id: "zh.d.jiawu", en: "家务", fr: "ménage", rom: "jiāwù" },
+    { id: "zh.d.xi-yifu", en: "洗衣服", fr: "lessive", rom: "xǐ yīfu" },
+    { id: "zh.d.xi-wan", en: "洗碗", fr: "vaisselle", rom: "xǐ wǎn" },
+    { id: "zh.d.fangzu", en: "房租", fr: "loyer", rom: "fángzū" },
+    { id: "zh.d.banjia", en: "搬家", fr: "déménager", rom: "bānjiā" },
+    { id: "zh.d.shoushi-zhengli", en: "收拾 / 整理", fr: "ranger", rom: "shōushi / zhěnglǐ" },
+    { id: "zh.d.kai-dakai.allumer", en: "开 / 打开", fr: "allumer", rom: "kāi / dǎkāi" },
+    { id: "zh.d.guan-guandiao", en: "关 / 关掉", fr: "éteindre", rom: "guān / guāndiào" },
+  ],
+});

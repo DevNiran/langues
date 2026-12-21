@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : het meel / de bloem, de yoghurt, de room…"],
+  vocabulaire: [
+    { id: "nl.d.het-meel-de-bloem", en: "het meel / de bloem", fr: "farine" },
+    { id: "nl.d.de-yoghurt", en: "de yoghurt", fr: "yaourt" },
+    { id: "nl.d.de-room", en: "de room", fr: "crème" },
+    { id: "nl.d.de-honing", en: "de honing", fr: "miel" },
+    { id: "nl.d.de-jam", en: "de jam", fr: "confiture" },
+    { id: "nl.d.de-azijn", en: "de azijn", fr: "vinaigre" },
+    { id: "nl.d.de-kruiden-de-specerijen", en: "de kruiden / de specerijen", fr: "épices" },
+    { id: "nl.d.de-sandwich-het-broodje", en: "de sandwich / het broodje", fr: "sandwich" },
+    { id: "nl.d.de-pizza", en: "de pizza", fr: "pizza" },
+    { id: "nl.d.de-patat-de-friet", en: "de patat / de friet", fr: "frites" },
+    { id: "nl.d.de-ham", en: "de ham", fr: "jambon" },
+    { id: "nl.d.de-worst", en: "de worst", fr: "saucisse" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : de zalm, de bonen, de erwten / de doperwten…"],
+  vocabulaire: [
+    { id: "nl.d.de-zalm", en: "de zalm", fr: "saumon" },
+    { id: "nl.d.de-bonen", en: "de bonen", fr: "haricots" },
+    { id: "nl.d.de-erwten-de-doperwten", en: "de erwten / de doperwten", fr: "petits pois" },
+    { id: "nl.d.de-kool", en: "de kool", fr: "chou" },
+    { id: "nl.d.de-komkommer", en: "de komkommer", fr: "concombre" },
+    { id: "nl.d.de-paprika", en: "de paprika", fr: "poivron" },
+    { id: "nl.d.de-aubergine", en: "de aubergine", fr: "aubergine" },
+    { id: "nl.d.de-mais", en: "de maïs", fr: "maïs" },
+    { id: "nl.d.de-watermeloen", en: "de watermeloen", fr: "pastèque" },
+    { id: "nl.d.de-mango", en: "de mango", fr: "mangue" },
+    { id: "nl.d.de-ananas", en: "de ananas", fr: "ananas" },
+    { id: "nl.d.de-kers", en: "de kers", fr: "cerise" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : de perzik, de peer, de noot…"],
+  vocabulaire: [
+    { id: "nl.d.de-perzik", en: "de perzik", fr: "pêche" },
+    { id: "nl.d.de-peer", en: "de peer", fr: "poire" },
+    { id: "nl.d.de-noot", en: "de noot", fr: "noix" },
+    { id: "nl.d.de-pinda", en: "de pinda", fr: "cacahuète" },
+    { id: "nl.d.het-bruiswater-water-met-prik", en: "het bruiswater / water met prik", fr: "eau gazeuse" },
+    { id: "nl.d.de-alcohol", en: "de alcohol", fr: "alcool" },
+    { id: "nl.d.het-recept", en: "het recept", fr: "recette" },
+    { id: "nl.d.het-dessert-het-toetje", en: "het dessert / het toetje", fr: "dessert" },
+    { id: "nl.d.koken-aan-de-kook-brengen", en: "koken / aan de kook brengen", fr: "faire bouillir" },
+    { id: "nl.d.bakken-frituren", en: "bakken / frituren", fr: "faire frire" },
+    { id: "nl.d.mengen", en: "mengen", fr: "mélanger" },
+    { id: "nl.d.schillen", en: "schillen", fr: "éplucher" },
+  ],
+});

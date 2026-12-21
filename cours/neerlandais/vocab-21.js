@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (À table) : les exercices sont créés par l'application.
+Cours.lecon("neerlandais", {
+  id: "voc-u21-l01",
+  titre: "À table 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : het eten, de lunch, de soep…"],
+  vocabulaire: [
+    { id: "nl.d.het-eten", en: "het eten", fr: "nourriture" },
+    { id: "nl.d.de-lunch", en: "de lunch", fr: "déjeuner" },
+    { id: "nl.d.de-soep", en: "de soep", fr: "soupe" },
+    { id: "nl.d.de-salade", en: "de salade", fr: "salade" },
+    { id: "nl.d.de-kaas", en: "de kaas", fr: "fromage" },
+    { id: "nl.d.de-boter", en: "de boter", fr: "beurre" },
+    { id: "nl.d.de-olie", en: "de olie", fr: "huile" },
+    { id: "nl.d.de-peper", en: "de peper", fr: "poivre" },
+    { id: "nl.d.de-saus", en: "de saus", fr: "sauce" },
+    { id: "nl.d.de-pasta", en: "de pasta", fr: "pâtes" },
+    { id: "nl.d.de-noedels", en: "de noedels", fr: "nouilles" },
+    { id: "nl.d.de-aardappel", en: "de aardappel", fr: "pomme de terre" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u21-l02",
+  titre: "À table 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : de tomaat, de ui, de knoflook…"],
+  vocabulaire: [
+    { id: "nl.d.de-tomaat", en: "de tomaat", fr: "tomate" },
+    { id: "nl.d.de-ui", en: "de ui", fr: "oignon" },
+    { id: "nl.d.de-knoflook", en: "de knoflook", fr: "ail" },
+    { id: "nl.d.de-wortel", en: "de wortel", fr: "carotte" },
+    { id: "nl.d.de-paddenstoel-de-champignon", en: "de paddenstoel / de champignon", fr: "champignon" },
+    { id: "nl.d.de-banaan", en: "de banaan", fr: "banane" },
+    { id: "nl.d.de-sinaasappel", en: "de sinaasappel", fr: "orange (fruit)" },
+    { id: "nl.d.de-druif", en: "de druif", fr: "raisin" },
+    { id: "nl.d.de-aardbei", en: "de aardbei", fr: "fraise" },
+    { id: "nl.d.de-citroen", en: "de citroen", fr: "citron" },
+    { id: "nl.d.de-taart", en: "de taart", fr: "gâteau" },
+  ],
+});
+Cours.lecon("neerlandais", {
+  id: "voc-u21-l03",
+  titre: "À table 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : de chocolade, het snoepje, het ijs…"],
+  vocabulaire: [
+    { id: "nl.d.de-chocolade", en: "de chocolade", fr: "chocolat" },
+    { id: "nl.d.het-snoepje", en: "het snoepje", fr: "bonbon" },
+    { id: "nl.d.het-ijs.glace-dessert", en: "het ijs", fr: "glace (dessert)" },
+    { id: "nl.d.het-sap", en: "het sap", fr: "jus" },
+    { id: "nl.d.het-drankje", en: "het drankje", fr: "boisson" },
+    { id: "nl.d.het-varkensvlees", en: "het varkensvlees", fr: "porc" },
+    { id: "nl.d.het-rundvlees", en: "het rundvlees", fr: "bœuf" },
+    { id: "nl.d.de-garnaal", en: "de garnaal", fr: "crevette" },
+    { id: "nl.d.de-menukaart", en: "de menukaart", fr: "menu / carte" },
+    { id: "nl.d.de-rekening", en: "de rekening", fr: "addition" },
+    { id: "nl.d.de-honger", en: "de honger", fr: "faim" },
+    { id: "nl.d.de-dorst", en: "de dorst", fr: "soif" },
+  ],
+});

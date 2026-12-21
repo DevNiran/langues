@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Cuisine et ingrédients) : les exercices sont créés par l'application.
+Cours.lecon("italien", {
+  id: "voc-u28-l01",
+  titre: "Cuisine et ingrédients 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : la farina, lo yogurt, la panna…"],
+  vocabulaire: [
+    { id: "it.d.la-farina", en: "la farina", fr: "farine" },
+    { id: "it.d.lo-yogurt", en: "lo yogurt", fr: "yaourt" },
+    { id: "it.d.la-panna", en: "la panna", fr: "crème" },
+    { id: "it.d.il-miele", en: "il miele", fr: "miel" },
+    { id: "it.d.la-marmellata", en: "la marmellata", fr: "confiture" },
+    { id: "it.d.l-aceto", en: "l'aceto", fr: "vinaigre" },
+    { id: "it.d.le-spezie", en: "le spezie", fr: "épices" },
+    { id: "it.d.il-panino", en: "il panino", fr: "sandwich" },
+    { id: "it.d.la-pizza", en: "la pizza", fr: "pizza" },
+    { id: "it.d.le-patatine-fritte", en: "le patatine fritte", fr: "frites" },
+    { id: "it.d.il-prosciutto", en: "il prosciutto", fr: "jambon" },
+    { id: "it.d.la-salsiccia", en: "la salsiccia", fr: "saucisse" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u28-l02",
+  titre: "Cuisine et ingrédients 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : il salmone, i fagioli, i piselli…"],
+  vocabulaire: [
+    { id: "it.d.il-salmone", en: "il salmone", fr: "saumon" },
+    { id: "it.d.i-fagioli", en: "i fagioli", fr: "haricots" },
+    { id: "it.d.i-piselli", en: "i piselli", fr: "petits pois" },
+    { id: "it.d.il-cavolo", en: "il cavolo", fr: "chou" },
+    { id: "it.d.il-cetriolo", en: "il cetriolo", fr: "concombre" },
+    { id: "it.d.il-peperone", en: "il peperone", fr: "poivron" },
+    { id: "it.d.la-melanzana", en: "la melanzana", fr: "aubergine" },
+    { id: "it.d.il-mais", en: "il mais", fr: "maïs" },
+    { id: "it.d.l-anguria-il-cocomero", en: "l'anguria / il cocomero", fr: "pastèque" },
+    { id: "it.d.il-mango", en: "il mango", fr: "mangue" },
+    { id: "it.d.l-ananas", en: "l'ananas", fr: "ananas" },
+    { id: "it.d.la-ciliegia", en: "la ciliegia", fr: "cerise" },
+  ],
+});
+Cours.lecon("italien", {
+  id: "voc-u28-l03",
+  titre: "Cuisine et ingrédients 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : la pesca, la pera, la noce…"],
+  vocabulaire: [
+    { id: "it.d.la-pesca.peche", en: "la pesca", fr: "pêche" },
+    { id: "it.d.la-pera", en: "la pera", fr: "poire" },
+    { id: "it.d.la-noce", en: "la noce", fr: "noix" },
+    { id: "it.d.l-arachide-la-nocciolina", en: "l'arachide / la nocciolina", fr: "cacahuète" },
+    { id: "it.d.l-acqua-frizzante", en: "l'acqua frizzante", fr: "eau gazeuse" },
+    { id: "it.d.l-alcol", en: "l'alcol", fr: "alcool" },
+    { id: "it.d.la-ricetta", en: "la ricetta", fr: "recette" },
+    { id: "it.d.il-dolce-il-dessert", en: "il dolce / il dessert", fr: "dessert" },
+    { id: "it.d.bollire", en: "bollire", fr: "faire bouillir" },
+    { id: "it.d.friggere", en: "friggere", fr: "faire frire" },
+    { id: "it.d.mescolare", en: "mescolare", fr: "mélanger" },
+    { id: "it.d.sbucciare-pelare", en: "sbucciare / pelare", fr: "éplucher" },
+  ],
+});

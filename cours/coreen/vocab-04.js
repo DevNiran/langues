@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nombres) : les exercices sont créés par l'application.
+Cours.lecon("coreen", {
+  id: "voc-u04-l01",
+  titre: "Nombres 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 영 / 공, 이 / 둘, 삼 / 셋…"],
+  vocabulaire: [
+    { id: "ko.d.yeong-gong", en: "영 / 공", fr: "zéro", rom: "yeong / gong" },
+    { id: "ko.d.i-dul", en: "이 / 둘", fr: "deux", rom: "i / dul" },
+    { id: "ko.d.sam-set", en: "삼 / 셋", fr: "trois", rom: "sam / set" },
+    { id: "ko.d.sa-net", en: "사 / 넷", fr: "quatre", rom: "sa / net" },
+    { id: "ko.d.o-daseot", en: "오 / 다섯", fr: "cinq", rom: "o / daseot" },
+    { id: "ko.d.yuk-yeoseot", en: "육 / 여섯", fr: "six", rom: "yuk / yeoseot" },
+    { id: "ko.d.chil-ilgop", en: "칠 / 일곱", fr: "sept", rom: "chil / ilgop" },
+    { id: "ko.d.pal-yeodeol", en: "팔 / 여덟", fr: "huit", rom: "pal / yeodeol" },
+    { id: "ko.d.gu-ahop", en: "구 / 아홉", fr: "neuf", rom: "gu / ahop" },
+    { id: "ko.d.sip-yeol", en: "십 / 열", fr: "dix", rom: "sip / yeol" },
+    { id: "ko.d.isip-seumul", en: "이십 / 스물", fr: "vingt", rom: "isip / seumul" },
+    { id: "ko.d.baek", en: "백", fr: "cent", rom: "baek" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u04-l02",
+  titre: "Nombres 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : 천, 십일 / 열하나, 십이 / 열둘…"],
+  vocabulaire: [
+    { id: "ko.d.cheon", en: "천", fr: "mille", rom: "cheon" },
+    { id: "ko.d.sibil-yeolhana", en: "십일 / 열하나", fr: "onze", rom: "sibil / yeolhana" },
+    { id: "ko.d.sibi-yeoldul", en: "십이 / 열둘", fr: "douze", rom: "sibi / yeoldul" },
+    { id: "ko.d.sipsam-yeolset", en: "십삼 / 열셋", fr: "treize", rom: "sipsam / yeolset" },
+    { id: "ko.d.sipsa-yeollet", en: "십사 / 열넷", fr: "quatorze", rom: "sipsa / yeollet" },
+    { id: "ko.d.sibo-yeoldaseot", en: "십오 / 열다섯", fr: "quinze", rom: "sibo / yeoldaseot" },
+    { id: "ko.d.simnyuk-yeollyeoseot", en: "십육 / 열여섯", fr: "seize", rom: "simnyuk / yeollyeoseot" },
+    { id: "ko.d.sipchil-yeorilgop", en: "십칠 / 열일곱", fr: "dix-sept", rom: "sipchil / yeorilgop" },
+    { id: "ko.d.sippal-yeollyeodeol", en: "십팔 / 열여덟", fr: "dix-huit", rom: "sippal / yeollyeodeol" },
+    { id: "ko.d.sipgu-yeorahop", en: "십구 / 열아홉", fr: "dix-neuf", rom: "sipgu / yeorahop" },
+    { id: "ko.d.samsip-seoreun", en: "삼십 / 서른", fr: "trente", rom: "samsip / seoreun" },
+  ],
+});
+Cours.lecon("coreen", {
+  id: "voc-u04-l03",
+  titre: "Nombres 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 사십 / 마흔, 오십 / 쉰, 육십 / 예순…"],
+  vocabulaire: [
+    { id: "ko.d.sasip-maheun", en: "사십 / 마흔", fr: "quarante", rom: "sasip / maheun" },
+    { id: "ko.d.osip-swin", en: "오십 / 쉰", fr: "cinquante", rom: "osip / swin" },
+    { id: "ko.d.yuksip-yesun", en: "육십 / 예순", fr: "soixante", rom: "yuksip / yesun" },
+    { id: "ko.d.chilsip-ilheun", en: "칠십 / 일흔", fr: "soixante-dix", rom: "chilsip / ilheun" },
+    { id: "ko.d.palsip-yeodeun", en: "팔십 / 여든", fr: "quatre-vingts", rom: "palsip / yeodeun" },
+    { id: "ko.d.gusip-aheun", en: "구십 / 아흔", fr: "quatre-vingt-dix", rom: "gusip / aheun" },
+    { id: "ko.d.baengman", en: "백만", fr: "million", rom: "baengman" },
+    { id: "ko.d.cheot-beonjjae", en: "첫 번째", fr: "premier", rom: "cheot beonjjae" },
+    { id: "ko.d.du-beonjjae", en: "두 번째", fr: "deuxième", rom: "du beonjjae" },
+    { id: "ko.d.se-beonjjae", en: "세 번째", fr: "troisième", rom: "se beonjjae" },
+    { id: "ko.d.majimak", en: "마지막", fr: "dernier", rom: "majimak" },
+    { id: "ko.d.ban", en: "반", fr: "moitié", rom: "ban" },
+  ],
+});

@@ -1,0 +1,60 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Langage familier) : les exercices sont créés par l'application.
+Cours.lecon("thai", {
+  id: "voc-u77-l01",
+  titre: "Langage familier 1",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : เจ๋ง, สุดยอด, เท่…"],
+  vocabulaire: [
+    { id: "th.d.jeng", en: "เจ๋ง", fr: "génial, cool", rom: "jěng", note: "Familier." },
+    { id: "th.d.sut-yaawt", en: "สุดยอด", fr: "trop fort, génial", rom: "sùt-yâawt", note: "Familier." },
+    { id: "th.d.thee-2", en: "เท่", fr: "classe, stylé", rom: "thêe", note: "Familier." },
+    { id: "th.d.laaw-3", en: "หล่อ", fr: "beau (garçon)", rom: "làaw", note: "Familier." },
+    { id: "th.d.suay.belle-joli", en: "สวย", fr: "belle, joli", rom: "sǔay" },
+    { id: "th.d.naa-rak", en: "น่ารัก", fr: "mignon", rom: "nâa-rák" },
+    { id: "th.d.saep", en: "แซ่บ", fr: "délicieux, épicé ; sexy", rom: "sâep", note: "Familier." },
+    { id: "th.d.jing-di", en: "จริงดิ", fr: "sérieux ? pour de vrai ?", rom: "jing dì", note: "Familier." },
+    { id: "th.d.roe", en: "เหรอ", fr: "ah bon ?", rom: "rǒe", note: "Familier." },
+    { id: "th.d.chin-chin", en: "ชิล ๆ", fr: "tranquille, cool", rom: "chin chin", note: "Familier." },
+    { id: "th.d.sa-baai-sa-baai", en: "สบาย ๆ", fr: "tranquille", rom: "sà-baai sà-baai", note: "Familier." },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u77-l02",
+  titre: "Langage familier 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ช่างมัน, เบื่อ, ขี้เกียจ…"],
+  vocabulaire: [
+    { id: "th.d.chang-man", en: "ช่างมัน", fr: "laisse tomber, tant pis", rom: "châng man", note: "Familier." },
+    { id: "th.d.buea.marre-s-ennuyer", en: "เบื่อ", fr: "marre, s'ennuyer", rom: "bùea", note: "Familier." },
+    { id: "th.d.khii-giat.flemmard-la-flemme", en: "ขี้เกียจ", fr: "flemmard ; la flemme", rom: "khîi-gìat", note: "Familier." },
+    { id: "th.d.ngong", en: "งง", fr: "paumé, confus", rom: "ngong", note: "Familier." },
+    { id: "th.d.phuean.ami-pote", en: "เพื่อน", fr: "ami, pote", rom: "phûean" },
+    { id: "th.d.gaae", en: "แก", fr: "toi (entre amis)", rom: "gaae", note: "Familier." },
+    { id: "th.d.guu", en: "กู", fr: "moi (très familier, grossier)", rom: "guu", note: "Gros mots." },
+    { id: "th.d.mueng", en: "มึง", fr: "toi (très familier, grossier)", rom: "mueng", note: "Gros mots." },
+    { id: "th.d.phii", en: "พี่", fr: "grand frère / sœur ; toi (plus âgé)", rom: "phîi" },
+    { id: "th.d.naawng-2", en: "น้อง", fr: "petit frère / sœur ; toi (plus jeune)", rom: "náawng" },
+    { id: "th.d.faaen.petit-e-ami-e-conjoint", en: "แฟน", fr: "petit(e) ami(e) ; conjoint", rom: "faaen" },
+    { id: "th.d.num-saao.jeune-homme-jeune-femme", en: "หนุ่ม / สาว", fr: "jeune homme / jeune femme", rom: "nùm / sǎao", note: "Familier." },
+  ],
+});
+Cours.lecon("thai", {
+  id: "voc-u77-l03",
+  titre: "Langage familier 3",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : กิ๊ก, ตังค์, หมดตัว…"],
+  vocabulaire: [
+    { id: "th.d.gik", en: "กิ๊ก", fr: "amant(e), flirt", rom: "gík", note: "Familier." },
+    { id: "th.d.tang", en: "ตังค์", fr: "fric, thune", rom: "tang", note: "Familier." },
+    { id: "th.d.mot-tua", en: "หมดตัว", fr: "fauché, à sec", rom: "mòt tua", note: "Familier." },
+    { id: "th.d.mao-2", en: "เมา", fr: "bourré", rom: "mao", note: "Familier." },
+    { id: "th.d.mao-khaang", en: "เมาค้าง", fr: "gueule de bois", rom: "mao kháang", note: "Familier." },
+    { id: "th.d.ta-laawn-thiao", en: "ตะลอน / เที่ยว", fr: "se balader, sortir", rom: "tà-laawn / thîao", note: "Familier." },
+    { id: "th.d.fa-rang", en: "ฝรั่ง", fr: "Occidental (et goyave)", rom: "fà-ràng", note: "Familier." },
+    { id: "th.d.wooe", en: "เว่อร์", fr: "exagéré", rom: "wôoe", note: "Familier." },
+    { id: "th.d.mua", en: "มั่ว", fr: "n'importe quoi, au pif", rom: "mûa", note: "Familier." },
+    { id: "th.d.pa", en: "ป่ะ / ปะ", fr: "…non ? on y va ? (particule)", rom: "pà", note: "Familier." },
+    { id: "th.d.na", en: "นะ", fr: "hein, s'il te plaît (adoucit)", rom: "ná" },
+  ],
+});

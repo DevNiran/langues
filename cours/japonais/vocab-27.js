@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Tâches et objets de la maison) : les exercices sont créés par l'application.
+Cours.lecon("japonais", {
+  id: "voc-u27-l01",
+  titre: "Tâches et objets de la maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : シーツ, 毛布 / もうふ, 枕 / まくら…"],
+  vocabulaire: [
+    { id: "ja.d.shitsu", en: "シーツ", fr: "drap", rom: "shītsu" },
+    { id: "ja.d.mofu", en: "毛布 / もうふ", fr: "couverture", rom: "mōfu" },
+    { id: "ja.d.makura", en: "枕 / まくら", fr: "oreiller", rom: "makura" },
+    { id: "ja.d.katen", en: "カーテン", fr: "rideau", rom: "kāten" },
+    { id: "ja.d.jutan-ragu", en: "じゅうたん / ラグ", fr: "tapis", rom: "jūtan / ragu" },
+    { id: "ja.d.tana", en: "棚 / たな", fr: "étagère", rom: "tana" },
+    { id: "ja.d.tsukue", en: "机 / つくえ", fr: "bureau (meuble)", rom: "tsukue" },
+    { id: "ja.d.gomibako", en: "ごみ箱 / ごみばこ", fr: "poubelle", rom: "gomibako" },
+    { id: "ja.d.sentakuki", en: "洗濯機 / せんたくき", fr: "machine à laver", rom: "sentakuki" },
+    { id: "ja.d.obun", en: "オーブン", fr: "four", rom: "ōbun" },
+    { id: "ja.d.denshi-renji", en: "電子レンジ / でんしレンジ", fr: "micro-ondes", rom: "denshi renji" },
+    { id: "ja.d.nabe", en: "鍋 / なべ", fr: "casserole", rom: "nabe" },
+    { id: "ja.d.furaipan", en: "フライパン", fr: "poêle", rom: "furaipan" },
+    { id: "ja.d.jaguchi", en: "蛇口 / じゃぐち", fr: "robinet", rom: "jaguchi" },
+  ],
+});
+Cours.lecon("japonais", {
+  id: "voc-u27-l02",
+  titre: "Tâches et objets de la maison 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : シャワー, 浴槽 / 湯船, コンセント…"],
+  vocabulaire: [
+    { id: "ja.d.shawa", en: "シャワー", fr: "douche", rom: "shawā" },
+    { id: "ja.d.yokuso-yubune", en: "浴槽 / 湯船", fr: "baignoire", rom: "yokusō / yubune" },
+    { id: "ja.d.konsento", en: "コンセント", fr: "prise (électrique)", rom: "konsento" },
+    { id: "ja.d.danbo", en: "暖房 / だんぼう", fr: "chauffage", rom: "danbō" },
+    { id: "ja.d.reibo-eakon", en: "冷房 / エアコン", fr: "climatisation", rom: "reibō / eakon" },
+    { id: "ja.d.senpuki", en: "扇風機 / せんぷうき", fr: "ventilateur", rom: "senpūki" },
+    { id: "ja.d.sojiki", en: "掃除機 / そうじき", fr: "aspirateur", rom: "sōjiki" },
+    { id: "ja.d.kaji", en: "家事 / かじ", fr: "ménage", rom: "kaji" },
+    { id: "ja.d.sentaku-2", en: "洗濯 / せんたく", fr: "lessive", rom: "sentaku" },
+    { id: "ja.d.saraarai", en: "皿洗い / さらあらい", fr: "vaisselle", rom: "saraarai" },
+    { id: "ja.d.yachin", en: "家賃 / やちん", fr: "loyer", rom: "yachin" },
+    { id: "ja.d.hikkosu", en: "引っ越す / ひっこす", fr: "déménager", rom: "hikkosu" },
+    { id: "ja.d.katazukeru", en: "片付ける / かたづける", fr: "ranger", rom: "katazukeru" },
+    { id: "ja.d.tsukeru", en: "つける", fr: "allumer", rom: "tsukeru" },
+    { id: "ja.d.kesu", en: "消す / けす", fr: "éteindre (et effacer)", rom: "kesu" },
+  ],
+});

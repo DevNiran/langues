@@ -1,0 +1,60 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (À table) : les exercices sont créés par l'application.
+Cours.lecon("russe", {
+  id: "voc-u21-l01",
+  titre: "À table 1",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : пища, обед, суп…"],
+  vocabulaire: [
+    { id: "ru.d.pishcha", en: "пища", fr: "nourriture", rom: "pishcha" },
+    { id: "ru.d.obed", en: "обед", fr: "déjeuner", rom: "obed" },
+    { id: "ru.d.sup", en: "суп", fr: "soupe", rom: "sup" },
+    { id: "ru.d.salat", en: "салат", fr: "salade", rom: "salat" },
+    { id: "ru.d.syr", en: "сыр", fr: "fromage", rom: "syr" },
+    { id: "ru.d.maslo", en: "масло", fr: "beurre / huile", rom: "maslo" },
+    { id: "ru.d.rastitelnoye-maslo", en: "растительное масло", fr: "huile", rom: "rastitelnoye maslo" },
+    { id: "ru.d.perets", en: "перец", fr: "poivre", rom: "perets" },
+    { id: "ru.d.sous", en: "соус", fr: "sauce", rom: "sous" },
+    { id: "ru.d.makarony", en: "макароны", fr: "pâtes", rom: "makarony" },
+    { id: "ru.d.lapsha", en: "лапша", fr: "nouilles", rom: "lapsha" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u21-l02",
+  titre: "À table 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : картошка, помидор, лук…"],
+  vocabulaire: [
+    { id: "ru.d.kartoshka", en: "картошка", fr: "pomme de terre", rom: "kartoshka" },
+    { id: "ru.d.pomidor", en: "помидор", fr: "tomate", rom: "pomidor" },
+    { id: "ru.d.luk", en: "лук", fr: "oignon", rom: "luk" },
+    { id: "ru.d.chesnok", en: "чеснок", fr: "ail", rom: "chesnok" },
+    { id: "ru.d.morkov", en: "морковь", fr: "carotte", rom: "morkov" },
+    { id: "ru.d.grib", en: "гриб", fr: "champignon", rom: "grib" },
+    { id: "ru.d.banan", en: "банан", fr: "banane", rom: "banan" },
+    { id: "ru.d.apelsin", en: "апельсин", fr: "orange (fruit)", rom: "apelsin" },
+    { id: "ru.d.vinograd", en: "виноград", fr: "raisin", rom: "vinograd" },
+    { id: "ru.d.klubnika", en: "клубника", fr: "fraise", rom: "klubnika" },
+    { id: "ru.d.limon", en: "лимон", fr: "citron", rom: "limon" },
+    { id: "ru.d.tort", en: "торт", fr: "gâteau", rom: "tort" },
+  ],
+});
+Cours.lecon("russe", {
+  id: "voc-u21-l03",
+  titre: "À table 3",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : шоколад, конфета, мороженое…"],
+  vocabulaire: [
+    { id: "ru.d.shokolad", en: "шоколад", fr: "chocolat", rom: "shokolad" },
+    { id: "ru.d.konfeta", en: "конфета", fr: "bonbon", rom: "konfeta" },
+    { id: "ru.d.morozhenoye", en: "мороженое", fr: "glace (dessert)", rom: "morozhenoye" },
+    { id: "ru.d.napitok", en: "напиток", fr: "boisson", rom: "napitok" },
+    { id: "ru.d.svinina", en: "свинина", fr: "porc", rom: "svinina" },
+    { id: "ru.d.govyadina", en: "говядина", fr: "bœuf", rom: "govyadina" },
+    { id: "ru.d.krevetka", en: "креветка", fr: "crevette", rom: "krevetka" },
+    { id: "ru.d.menyu", en: "меню", fr: "menu / carte", rom: "menyu" },
+    { id: "ru.d.schyot", en: "счёт", fr: "addition", rom: "schyot" },
+    { id: "ru.d.golod", en: "голод", fr: "faim", rom: "golod" },
+    { id: "ru.d.zhazhda", en: "жажда", fr: "soif", rom: "zhazhda" },
+  ],
+});

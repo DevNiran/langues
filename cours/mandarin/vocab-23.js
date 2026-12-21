@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("mandarin", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : 云, 暴风雨, 温度 / 气温…"],
+  vocabulaire: [
+    { id: "zh.d.yun", en: "云", fr: "nuage", rom: "yún" },
+    { id: "zh.d.baofengyu", en: "暴风雨", fr: "orage", rom: "bàofēngyǔ" },
+    { id: "zh.d.wendu-qiwen", en: "温度 / 气温", fr: "température", rom: "wēndù / qìwēn" },
+    { id: "zh.d.di-diqiu", en: "地 / 地球", fr: "terre (sol / planète)", rom: "dì / dìqiú" },
+    { id: "zh.d.shijie", en: "世界", fr: "monde", rom: "shìjiè" },
+    { id: "zh.d.yueliang", en: "月亮", fr: "lune", rom: "yuèliang" },
+    { id: "zh.d.xingxing", en: "星星", fr: "étoile", rom: "xīngxing" },
+    { id: "zh.d.he-2", en: "河", fr: "rivière", rom: "hé" },
+    { id: "zh.d.hu", en: "湖", fr: "lac", rom: "hú" },
+    { id: "zh.d.senlin", en: "森林", fr: "forêt", rom: "sēnlín" },
+    { id: "zh.d.dao", en: "岛", fr: "île", rom: "dǎo" },
+    { id: "zh.d.zhiwu", en: "植物", fr: "plante", rom: "zhíwù" },
+    { id: "zh.d.cao", en: "草", fr: "herbe", rom: "cǎo" },
+    { id: "zh.d.yezi", en: "叶子", fr: "feuille", rom: "yèzi" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : 石头, 动物, 牛…"],
+  vocabulaire: [
+    { id: "zh.d.shitou", en: "石头", fr: "pierre", rom: "shítou" },
+    { id: "zh.d.dongwu", en: "动物", fr: "animal", rom: "dòngwù" },
+    { id: "zh.d.niu", en: "牛", fr: "vache", rom: "niú" },
+    { id: "zh.d.zhu", en: "猪", fr: "cochon", rom: "zhū" },
+    { id: "zh.d.yang", en: "羊", fr: "mouton", rom: "yáng" },
+    { id: "zh.d.tuzi", en: "兔子", fr: "lapin", rom: "tùzi" },
+    { id: "zh.d.laoshu", en: "老鼠", fr: "souris", rom: "lǎoshǔ" },
+    { id: "zh.d.she", en: "蛇", fr: "serpent", rom: "shé" },
+    { id: "zh.d.chongzi-kunchong", en: "虫子 / 昆虫", fr: "insecte", rom: "chóngzi / kūnchóng" },
+    { id: "zh.d.houzi", en: "猴子", fr: "singe", rom: "hóuzi" },
+    { id: "zh.d.xiong-2", en: "熊", fr: "ours", rom: "xióng" },
+    { id: "zh.d.daxiang", en: "大象", fr: "éléphant", rom: "dàxiàng" },
+    { id: "zh.d.laohu", en: "老虎", fr: "tigre", rom: "lǎohǔ" },
+  ],
+});

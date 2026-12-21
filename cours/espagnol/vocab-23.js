@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature et animaux) : les exercices sont créés par l'application.
+Cours.lecon("espagnol", {
+  id: "voc-u23-l01",
+  titre: "Nature et animaux 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : la nube, la tormenta, la temperatura…"],
+  vocabulaire: [
+    { id: "es.d.la-nube", en: "la nube", fr: "nuage" },
+    { id: "es.d.la-tormenta", en: "la tormenta", fr: "orage" },
+    { id: "es.d.la-temperatura", en: "la temperatura", fr: "température" },
+    { id: "es.d.la-tierra", en: "la tierra", fr: "terre" },
+    { id: "es.d.el-mundo", en: "el mundo", fr: "monde" },
+    { id: "es.d.la-luna", en: "la luna", fr: "lune" },
+    { id: "es.d.la-estrella", en: "la estrella", fr: "étoile" },
+    { id: "es.d.el-rio", en: "el río", fr: "rivière" },
+    { id: "es.d.el-lago", en: "el lago", fr: "lac" },
+    { id: "es.d.el-bosque", en: "el bosque", fr: "forêt" },
+    { id: "es.d.la-isla", en: "la isla", fr: "île" },
+    { id: "es.d.la-planta", en: "la planta", fr: "plante" },
+    { id: "es.d.la-hierba", en: "la hierba", fr: "herbe" },
+    { id: "es.d.la-hoja", en: "la hoja", fr: "feuille" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u23-l02",
+  titre: "Nature et animaux 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : la piedra, el animal, el caballo…"],
+  vocabulaire: [
+    { id: "es.d.la-piedra", en: "la piedra", fr: "pierre" },
+    { id: "es.d.el-animal", en: "el animal", fr: "animal" },
+    { id: "es.d.el-caballo", en: "el caballo", fr: "cheval" },
+    { id: "es.d.la-vaca", en: "la vaca", fr: "vache" },
+    { id: "es.d.el-cerdo.cochon", en: "el cerdo", fr: "cochon" },
+    { id: "es.d.la-oveja", en: "la oveja", fr: "mouton" },
+    { id: "es.d.el-conejo", en: "el conejo", fr: "lapin" },
+    { id: "es.d.el-raton.souris", en: "el ratón", fr: "souris" },
+    { id: "es.d.la-serpiente", en: "la serpiente", fr: "serpent" },
+    { id: "es.d.el-insecto", en: "el insecto", fr: "insecte" },
+    { id: "es.d.el-mono", en: "el mono", fr: "singe" },
+    { id: "es.d.el-oso", en: "el oso", fr: "ours" },
+    { id: "es.d.el-elefante", en: "el elefante", fr: "éléphant" },
+    { id: "es.d.el-tigre", en: "el tigre", fr: "tigre" },
+  ],
+});

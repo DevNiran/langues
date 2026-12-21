@@ -1,0 +1,47 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Les gens) : les exercices sont créés par l'application.
+Cours.lecon("espagnol", {
+  id: "voc-u17-l01",
+  titre: "Les gens 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : la persona, la gente, la abuela…"],
+  vocabulaire: [
+    { id: "es.d.la-persona", en: "la persona", fr: "personne (individu)" },
+    { id: "es.d.la-gente", en: "la gente", fr: "gens" },
+    { id: "es.d.la-abuela", en: "la abuela", fr: "grand-mère" },
+    { id: "es.d.el-abuelo", en: "el abuelo", fr: "grand-père" },
+    { id: "es.d.el-tio", en: "el tío", fr: "oncle" },
+    { id: "es.d.la-tia", en: "la tía", fr: "tante" },
+    { id: "es.d.el-primo-la-prima", en: "el primo / la prima", fr: "cousin / cousine" },
+    { id: "es.d.el-vecino-la-vecina", en: "el vecino / la vecina", fr: "voisin / voisine" },
+    { id: "es.d.el-companero-de-trabajo", en: "el compañero de trabajo", fr: "collègue" },
+    { id: "es.d.el-jefe-la-jefa", en: "el jefe / la jefa", fr: "patron / chef" },
+    { id: "es.d.el-cliente-la-clienta", en: "el cliente / la clienta", fr: "client / cliente" },
+    { id: "es.d.el-novio", en: "el novio", fr: "petit ami" },
+    { id: "es.d.la-novia", en: "la novia", fr: "petite amie" },
+    { id: "es.d.el-policia", en: "el policía", fr: "policier" },
+  ],
+});
+Cours.lecon("espagnol", {
+  id: "voc-u17-l02",
+  titre: "Les gens 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : el enfermero / la enfermera, el cocinero / la cocinera, el camarero / la camarera…"],
+  vocabulaire: [
+    { id: "es.d.el-enfermero-la-enfermera", en: "el enfermero / la enfermera", fr: "infirmier / infirmière" },
+    { id: "es.d.el-cocinero-la-cocinera", en: "el cocinero / la cocinera", fr: "cuisinier / cuisinière" },
+    { id: "es.d.el-camarero-la-camarera", en: "el camarero / la camarera", fr: "serveur / serveuse" },
+    { id: "es.d.el-vendedor-la-vendedora", en: "el vendedor / la vendedora", fr: "vendeur / vendeuse" },
+    { id: "es.d.el-ingeniero", en: "el ingeniero", fr: "ingénieur" },
+    { id: "es.d.el-abogado-la-abogada", en: "el abogado / la abogada", fr: "avocat / avocate" },
+    { id: "es.d.el-conductor", en: "el conductor", fr: "chauffeur" },
+    { id: "es.d.el-agricultor", en: "el agricultor", fr: "agriculteur" },
+    { id: "es.d.el-artista", en: "el artista", fr: "artiste" },
+    { id: "es.d.el-cantante", en: "el cantante", fr: "chanteur / chanteuse" },
+    { id: "es.d.el-escritor", en: "el escritor", fr: "écrivain" },
+    { id: "es.d.el-nombre", en: "el nombre", fr: "nom" },
+    { id: "es.d.la-edad", en: "la edad", fr: "âge" },
+    { id: "es.d.el-adulto", en: "el adulto", fr: "adulte" },
+    { id: "es.d.la-boda", en: "la boda", fr: "mariage" },
+  ],
+});

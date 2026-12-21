@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nombres) : les exercices sont créés par l'application.
+Cours.lecon("mandarin", {
+  id: "voc-u04-l01",
+  titre: "Nombres 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 零, 一, 二 / 两…"],
+  vocabulaire: [
+    { id: "zh.d.ling", en: "零", fr: "zéro", rom: "líng" },
+    { id: "zh.d.yi", en: "一", fr: "un", rom: "yī" },
+    { id: "zh.d.er-liang", en: "二 / 两", fr: "deux", rom: "èr / liǎng" },
+    { id: "zh.d.san", en: "三", fr: "trois", rom: "sān" },
+    { id: "zh.d.si", en: "四", fr: "quatre", rom: "sì" },
+    { id: "zh.d.wu", en: "五", fr: "cinq", rom: "wǔ" },
+    { id: "zh.d.liu", en: "六", fr: "six", rom: "liù" },
+    { id: "zh.d.ba", en: "八", fr: "huit", rom: "bā" },
+    { id: "zh.d.jiu", en: "九", fr: "neuf", rom: "jiǔ" },
+    { id: "zh.d.shi", en: "十", fr: "dix", rom: "shí" },
+    { id: "zh.d.ershi", en: "二十", fr: "vingt", rom: "èrshí" },
+    { id: "zh.d.yibai", en: "一百", fr: "cent", rom: "yìbǎi" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u04-l02",
+  titre: "Nombres 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : 一千, 十一, 十二…"],
+  vocabulaire: [
+    { id: "zh.d.yiqian", en: "一千", fr: "mille", rom: "yìqiān" },
+    { id: "zh.d.shiyi", en: "十一", fr: "onze", rom: "shíyī" },
+    { id: "zh.d.shi-er", en: "十二", fr: "douze", rom: "shí'èr" },
+    { id: "zh.d.shisan", en: "十三", fr: "treize", rom: "shísān" },
+    { id: "zh.d.shisi", en: "十四", fr: "quatorze", rom: "shísì" },
+    { id: "zh.d.shiwu", en: "十五", fr: "quinze", rom: "shíwǔ" },
+    { id: "zh.d.shiliu", en: "十六", fr: "seize", rom: "shíliù" },
+    { id: "zh.d.shiqi", en: "十七", fr: "dix-sept", rom: "shíqī" },
+    { id: "zh.d.shiba", en: "十八", fr: "dix-huit", rom: "shíbā" },
+    { id: "zh.d.shijiu", en: "十九", fr: "dix-neuf", rom: "shíjiǔ" },
+    { id: "zh.d.sanshi", en: "三十", fr: "trente", rom: "sānshí" },
+  ],
+});
+Cours.lecon("mandarin", {
+  id: "voc-u04-l03",
+  titre: "Nombres 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : 四十, 五十, 六十…"],
+  vocabulaire: [
+    { id: "zh.d.sishi", en: "四十", fr: "quarante", rom: "sìshí" },
+    { id: "zh.d.wushi", en: "五十", fr: "cinquante", rom: "wǔshí" },
+    { id: "zh.d.liushi", en: "六十", fr: "soixante", rom: "liùshí" },
+    { id: "zh.d.qishi", en: "七十", fr: "soixante-dix", rom: "qīshí" },
+    { id: "zh.d.bashi", en: "八十", fr: "quatre-vingts", rom: "bāshí" },
+    { id: "zh.d.jiushi", en: "九十", fr: "quatre-vingt-dix", rom: "jiǔshí" },
+    { id: "zh.d.yibaiwan", en: "一百万", fr: "million", rom: "yìbǎiwàn" },
+    { id: "zh.d.di-yi", en: "第一", fr: "premier", rom: "dì-yī" },
+    { id: "zh.d.di-er", en: "第二", fr: "deuxième", rom: "dì-èr" },
+    { id: "zh.d.di-san", en: "第三", fr: "troisième", rom: "dì-sān" },
+    { id: "zh.d.zuihou", en: "最后", fr: "dernier", rom: "zuìhòu" },
+    { id: "zh.d.yiban", en: "一半", fr: "moitié", rom: "yíbàn" },
+  ],
+});

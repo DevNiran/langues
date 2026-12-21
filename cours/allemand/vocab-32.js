@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Voyage et vacances) : les exercices sont créés par l'application.
+Cours.lecon("allemand", {
+  id: "voc-u32-l01",
+  titre: "Voyage et vacances 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : der Flug, die Reservierung / die Buchung, die Rezeption…"],
+  vocabulaire: [
+    { id: "de.d.der-flug", en: "der Flug", fr: "vol (en avion)" },
+    { id: "de.d.die-reservierung-die-buchung", en: "die Reservierung / die Buchung", fr: "réservation" },
+    { id: "de.d.die-rezeption", en: "die Rezeption", fr: "réception" },
+    { id: "de.d.das-gepack", en: "das Gepäck", fr: "bagages" },
+    { id: "de.d.das-visum", en: "das Visum", fr: "visa" },
+    { id: "de.d.der-zoll", en: "der Zoll", fr: "douane" },
+    { id: "de.d.die-grenze", en: "die Grenze", fr: "frontière" },
+    { id: "de.d.der-auslander-die-auslanderin", en: "der Ausländer / die Ausländerin", fr: "étranger (personne)" },
+    { id: "de.d.der-reisefuhrer", en: "der Reiseführer", fr: "guide" },
+    { id: "de.d.die-postkarte", en: "die Postkarte", fr: "carte postale" },
+    { id: "de.d.das-souvenir-das-andenken", en: "das Souvenir / das Andenken", fr: "souvenir (objet)" },
+    { id: "de.d.das-camping", en: "das Camping", fr: "camping" },
+    { id: "de.d.das-zelt", en: "das Zelt", fr: "tente" },
+    { id: "de.d.die-aussicht", en: "die Aussicht", fr: "vue" },
+  ],
+});
+Cours.lecon("allemand", {
+  id: "voc-u32-l02",
+  titre: "Voyage et vacances 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : die Landschaft, der Hafen, der Bahnsteig / das Gleis…"],
+  vocabulaire: [
+    { id: "de.d.die-landschaft", en: "die Landschaft", fr: "paysage" },
+    { id: "de.d.der-hafen", en: "der Hafen", fr: "port" },
+    { id: "de.d.der-bahnsteig-das-gleis", en: "der Bahnsteig / das Gleis", fr: "quai" },
+    { id: "de.d.die-verspatung", en: "die Verspätung", fr: "retard" },
+    { id: "de.d.die-abfahrt-der-abflug", en: "die Abfahrt / der Abflug", fr: "départ" },
+    { id: "de.d.die-ankunft", en: "die Ankunft", fr: "arrivée" },
+    { id: "de.d.hin-und-zuruck", en: "hin und zurück", fr: "aller-retour" },
+    { id: "de.d.der-rucksack", en: "der Rucksack", fr: "sac à dos" },
+    { id: "de.d.die-sonnencreme", en: "die Sonnencreme", fr: "crème solaire" },
+    { id: "de.d.der-badeanzug-die-badehose", en: "der Badeanzug / die Badehose", fr: "maillot de bain" },
+    { id: "de.d.sich-verlaufen-sich-verirren", en: "sich verlaufen / sich verirren", fr: "se perdre" },
+    { id: "de.d.abheben-starten", en: "abheben / starten", fr: "décoller" },
+    { id: "de.d.landen", en: "landen", fr: "atterrir" },
+  ],
+});
