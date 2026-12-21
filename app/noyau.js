@@ -16,8 +16,8 @@ App.vues = App.vues || {};
       lecons[langueId] = lecons[langueId] || {};
       lecons[langueId][def.id] = def;
     },
-    // Enregistrements audio : { texte: fichier }, produits par outils/generer-voix.ps1.
-    audio(langueId, table) { audios[langueId] = table; },
+    // Enregistrements audio : { texte: fichier }. audio/index.js (leçons) et audio/dico.js (mots du dictionnaire) s'additionnent.
+    audio(langueId, table) { audios[langueId] = Object.assign(audios[langueId] || {}, table); },
     obtenirAudio(langueId) { return audios[langueId] || {}; },
     // Dictionnaire langue → français : [[mot, traduction, nature, romanisation?], …] (cours/<langue>/dictionnaire.js).
     dictionnaire(langueId, liste) { dictionnaires[langueId] = liste; },

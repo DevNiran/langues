@@ -15,7 +15,8 @@ for dossier, sous, noms in os.walk(RACINE):
     sous[:] = sorted(d for d in sous if not d.startswith(".") and d != "outils")
     for n in noms:
         chemin = os.path.relpath(os.path.join(dossier, n), RACINE).replace(os.sep, "/")
-        if chemin not in EXCLUS and not n.startswith("."):
+        # audio/d/ : sons des mots du dictionnaire, téléchargés à la demande (pas à l'installation).
+        if chemin not in EXCLUS and not n.startswith(".") and "/audio/d/" not in chemin:
             fichiers.append(chemin)
 fichiers.sort()
 table = {c: empreinte(c) for c in fichiers}

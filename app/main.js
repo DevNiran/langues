@@ -180,7 +180,8 @@
     document.documentElement.lang = "fr";
     try { await App.chargeur.chargerScript("cours/" + langue.id + "/parcours.js"); }
     catch (e) { document.getElementById("vue").append(el("p", { class: "erreur" }, "Impossible de charger le parcours : " + e.message)); return; }
-    const enregistrements = App.chargeur.chargerScript("cours/" + langue.id + "/audio/index.js").catch(() => null);
+    const enregistrements = Promise.all(["index.js", "dico.js"].map((f) =>
+      App.chargeur.chargerScript("cours/" + langue.id + "/audio/" + f).catch(() => null)));
     await Promise.all([App.chargeur.chargerTout(langue.id), enregistrements]);
     await App.audio.init(langue.codeVoix, langue.id);
     window.addEventListener("hashchange", route);
