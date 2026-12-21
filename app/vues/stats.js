@@ -62,17 +62,19 @@
         onclick: () => { etat.reglages.theme = v; App.enregistrer(); App.appliquerTheme(); c.innerHTML = ""; App.vues.stats.afficher(c); },
       }, nom)));
       // Voix de synthèse (mots sans enregistrement : dictionnaire, vocabulaire).
-      const Au = App.audio, voixDispo = Au.liste(), actuelle = Au.choisirVoix();
+      const Au = App.audio, voixDispo = Au.liste(), systeme = Au.voixSysteme(), actuelle = systeme ? null : Au.choisirVoix();
       const NIV = ["", "standard", "Siri", "améliorée", "premium"];
       const PHRASES = { anglais: "Hello, how are you today?", espagnol: "Hola, ¿qué tal estás?", italien: "Ciao, come stai oggi?",
         allemand: "Hallo, wie geht es dir heute?", neerlandais: "Hallo, hoe gaat het vandaag?", japonais: "こんにちは、お元気ですか？",
         coreen: "안녕하세요, 오늘 어떻게 지내세요?", mandarin: "你好，你今天好吗？", thai: "สวัสดีครับ วันนี้สบายดีไหม", russe: "Здравствуйте, как у вас дела?" };
       const testVoix = () => { Au.arreter(); Au.synthese(PHRASES[App.langue().id] || App.langue().natif); };
-      const choixVoix = voixDispo.length ? el("div", { class: "choix-voix" },
+      const choixVoix = voixDispo.length || Au.IOS ? el("div", { class: "choix-voix" },
         el("select", { "aria-label": "Voix", onchange: (e) => {
           etat.reglages.voix = Object.assign({}, etat.reglages.voix, { [App.langue().id]: e.target.value });
-          App.enregistrer(); testVoix();
-        } }, voixDispo.map((v) => el("option", Object.assign({ value: v.voiceURI }, actuelle && v.voiceURI === actuelle.voiceURI ? { selected: "" } : {}),
+          // Choisir une voix, c'est vouloir l'entendre : elle passe devant les enregistrements.
+          etat.reglages.sourceVoix = Object.assign({}, etat.reglages.sourceVoix, { [App.langue().id]: "appareil" });
+          App.enregistrer(); testVoix(); c.innerHTML = ""; App.vues.stats.afficher(c);
+        } }, Au.IOS ? el("option", Object.assign({ value: "systeme" }, systeme ? { selected: "" } : {}), "Celle réglée sur l'iPhone") : null, voixDispo.map((v) => el("option", Object.assign({ value: v.voiceURI }, actuelle && v.voiceURI === actuelle.voiceURI ? { selected: "" } : {}),
           v.name.replace(/\s*\((enhanced|premium|améliorée?)\)/i, "") + " · " + NIV[Au.qualite(v)] + (v.lang.replace("_", "-") !== App.langue().codeVoix ? " (" + v.lang.replace("_", "-") + ")" : "")))),
         el("button", { type: "button", onclick: testVoix }, "Tester")) : el("p", {}, "Aucune voix " + App.langue().voix + " sur cet appareil.");
       const sourceActuelle = (etat.reglages.sourceVoix || {})[App.langue().id] === "appareil" ? "appareil" : "enregistrements";
@@ -94,11 +96,11 @@
         el("div", { class: "reglage" }, el("span", {}, "Apparence"), choixTheme),
         el("div", { class: "reglage" }, el("span", {}, "Sons"), choixSon),
         el("div", { class: "reglage" }, el("span", {}, "Voix " + App.langue().voix), choixVoix,
-          voixDispo.length && Au.enregistre() ? el("div", { class: "reglage" }, el("span", {}, "Prononciation"), choixSource) : null,
+          (voixDispo.length || Au.IOS) && Au.enregistre() ? el("div", { class: "reglage" }, el("span", {}, "Prononciation"), choixSource) : null,
           el("p", { class: "explication-reglage" }, "« Enregistrements » : les mots sont lus par une voix neuronale enregistrée ; la voix choisie ci-dessus ne lit que ce qui n'est pas enregistré. "
             + "« Voix choisie » : tout est lu par la voix de l'appareil sélectionnée. "
             + "Pour une voix bien plus naturelle (gratuit) sur iPhone : Réglages › Accessibilité › Contenu énoncé › Voix › " + App.langue().nom
-            + ", téléchargez une voix « Premium » ou « Améliorée », puis rouvrez l'application et choisissez-la ici.")),
+            + ", téléchargez une voix « Premium » ou « Améliorée » et cochez-la, puis rouvrez l'application. Si elle n'est pas dans la liste ci-dessus, choisissez « Celle réglée sur l'iPhone ».")),
         App.langue().ecriture !== "latine" ? el("div", { class: "reglage" }, el("span", {}, "Lecture en lettres latines"), choixRom,
           el("p", { class: "explication-reglage" }, "Masquez-la quand vous savez lire l'écriture : vous pourrez toujours répondre en lettres latines.")) : null,
         champ("nouvellesParJour", "Nouvelles cartes par jour"),
