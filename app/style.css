@@ -523,3 +523,31 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .choix-voix { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .choix-voix select { flex: 1; min-width: 0; max-width: 100%; font: inherit; padding: 8px 10px; border-radius: 12px; border: 1px solid var(--bord, #ddd); background: var(--carte, #fff); color: inherit; }
 .choix-voix button { font: inherit; font-weight: 600; padding: 8px 14px; border-radius: 12px; border: 0; background: var(--u-clair); color: var(--u-fonce); cursor: pointer; }
+
+/* Fiches : en leçon et dans « Mes fiches » */
+.lien-fiches { display: flex; align-items: center; gap: .9rem; margin: .9rem 0; padding: .9rem 1rem; background: var(--carte); border-radius: var(--rayon-p); box-shadow: var(--ombre); color: inherit; text-decoration: none; }
+.lien-fiches > .ico:first-child { font-size: 1.4rem; color: var(--u); }
+.lien-fiches > .ico:last-child { color: var(--gris-texte); }
+.lien-fiches .texte { flex: 1; min-width: 0; padding: 0; margin: 0; text-align: left; display: flex; flex-direction: column; }
+.lien-fiches .texte span { font-size: .85rem; color: var(--doux); }
+.titre-fiche { margin: 0 0 .8rem; font-size: 1.35rem; }
+.fiche-lecture .grammaire .rom-ligne { color: var(--doux); font-weight: 500; font-size: .85em; }
+.fiche-mots { margin-top: 1.4rem; }
+.fiche-mots .tete { display: flex; align-items: center; justify-content: space-between; gap: .6rem; margin-bottom: .5rem; }
+.fiche-mots .tete h3 { margin: 0; color: var(--u-encre); font-size: 1.15rem; }
+.fiche-mots .tete button { font-size: .85rem; padding: .45rem .8rem; }
+.fiche-mots ul { list-style: none; margin: 0; padding: 0; border: 1.5px solid var(--bord); border-radius: 14px; overflow: hidden; }
+.fiche-mots li { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) auto; align-items: center; gap: .6rem; padding: .5rem .8rem; border-bottom: 1px solid var(--bord); }
+.fiche-mots li:last-child { border-bottom: none; }
+.fiche-mots .fiche-mot { font-weight: 700; min-width: 0; overflow-wrap: break-word; }
+.fiche-mots .fiche-mot .cible { align-items: flex-start; text-align: left; }
+.fiche-mots .sens { min-width: 0; overflow-wrap: anywhere; }
+.fiche-mots.cache .sens:not(.vu) { color: transparent; background: var(--gris); border-radius: 8px; cursor: pointer; user-select: none; -webkit-user-select: none; }
+.fiche-rappel { display: flex; gap: .5rem; align-items: center; margin: 1.2rem 0 0; font-size: .85rem; color: var(--doux); }
+.retour-fiches { display: inline-flex; margin-bottom: .8rem; }
+.liste-fiches { display: flex; flex-direction: column; background: var(--carte); border-radius: var(--rayon); box-shadow: var(--ombre); overflow: hidden; margin-bottom: 1.4rem; }
+.liste-fiches a { display: flex; align-items: center; gap: .8rem; padding: .85rem 1rem; color: inherit; text-decoration: none; border-bottom: 1px solid var(--bord); }
+.liste-fiches a:last-child { border-bottom: none; }
+.liste-fiches a > span:first-child { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.liste-fiches small { color: var(--doux); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.liste-fiches .ico { color: var(--gris-texte); }

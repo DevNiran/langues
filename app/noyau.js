@@ -8,6 +8,7 @@ App.vues = App.vues || {};
   const lecons = {};
   const audios = {};
   const dictionnaires = {};
+  const fiches = {};
 
   window.Cours = {
     langues(liste) { langues.splice(0, langues.length, ...liste); },
@@ -22,6 +23,9 @@ App.vues = App.vues || {};
     // Dictionnaire langue → français : [[mot, traduction, nature, romanisation?], …] (cours/<langue>/dictionnaire.js).
     dictionnaire(langueId, liste) { dictionnaires[langueId] = liste; },
     obtenirDictionnaire(langueId) { return dictionnaires[langueId] || null; },
+    // Fiches de grammaire par thème : { cle: "# Titre\ntexte" } (cours/<langue>/fiches.js).
+    fiches(langueId, table) { fiches[langueId] = table; },
+    obtenirFiches(langueId) { return fiches[langueId] || {}; },
     obtenirLangues() { return langues.slice(); },
     obtenirParcours(langueId) { return parcours[langueId]; },
     obtenirLecon(langueId, leconId) { return (lecons[langueId] || {})[leconId]; },

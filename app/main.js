@@ -149,14 +149,14 @@
     const conteneur = document.getElementById("vue");
     const morceaux = (location.hash || "#/").slice(2).split("/");
     const nom = morceaux[0] || "accueil";
-    const vues = { accueil: "accueil", lecon: "lecon", revision: "revision", stats: "stats", langues: "langues", dictionnaire: "dictionnaire" };
+    const vues = { accueil: "accueil", lecon: "lecon", revision: "revision", stats: "stats", langues: "langues", dictionnaire: "dictionnaire", fiches: "fiches" };
     const cle = vues[nom] || "accueil";
     if (window.speechSynthesis) window.speechSynthesis.cancel();
     conteneur.innerHTML = "";
     conteneur.className = "";
     document.onkeydown = null;
     window.scrollTo(0, 0);
-    document.querySelectorAll("#nav a, #barre-onglets a").forEach((a) => a.classList.toggle("actif", a.dataset.route === cle));
+    document.querySelectorAll("#nav a, #barre-onglets a").forEach((a) => a.classList.toggle("actif", a.dataset.route === (cle === "fiches" ? "accueil" : cle)));
     // Leçons et révisions en plein écran : pas d'onglets pour ne pas distraire.
     document.body.dataset.vue = cle;
     document.body.classList.toggle("concentre", cle === "lecon" || cle === "revision");
@@ -182,7 +182,8 @@
     catch (e) { document.getElementById("vue").append(el("p", { class: "erreur" }, "Impossible de charger le parcours : " + e.message)); return; }
     const enregistrements = Promise.all(["index.js", "dico.js"].map((f) =>
       App.chargeur.chargerScript("cours/" + langue.id + "/audio/" + f).catch(() => null)));
-    await Promise.all([App.chargeur.chargerTout(langue.id), enregistrements]);
+    const fiches = App.chargeur.chargerScript("cours/" + langue.id + "/fiches.js").catch(() => null);
+    await Promise.all([App.chargeur.chargerTout(langue.id), enregistrements, fiches]);
     await App.audio.init(langue.codeVoix, langue.id);
     window.addEventListener("hashchange", route);
     route();

@@ -1,6 +1,6 @@
-// Leçon : découverte → grammaire → pratique → bilan.
+// Leçon : découverte → fiche → pratique → bilan.
 (function () {
-  const { el, markdown, aujourdhui } = App.outils;
+  const { el, aujourdhui } = App.outils;
   const A = () => App.ambiance;
   const SEUIL = 0.8;
 
@@ -37,7 +37,6 @@
       const corps = el("section", { class: "carte corps-lecon" });
       c.append(haut, corps);
       const nbVocab = lecon.vocabulaire.length;
-      const sansGrammaire = !lecon.grammaire && lecon.auto;
       const exercicesLecon = () => (lecon.auto && !(lecon.exercices || []).length ? App.exercices.generer(lecon.vocabulaire) : lecon.exercices || []);
       const nbEx = exercicesLecon().length;
       const total = nbVocab + 1 + nbEx;
@@ -67,17 +66,17 @@
               el("p", {}, v.exemple.fr)) : null));
         setTimeout(() => App.audio.parler(enPrincipal), 200);
         const dernier = i + 1 >= nbVocab;
-        const suite = el("button", { class: "principal", onclick: () => (!dernier ? decouverte(i + 1) : sansGrammaire ? pratique() : grammaire()) },
-          !dernier ? "Suivant" : sansGrammaire ? "C'est parti pour les exercices" : "Voir la grammaire");
+        const suite = el("button", { class: "principal", onclick: () => (!dernier ? decouverte(i + 1) : grammaire()) },
+          dernier ? "Voir la fiche" : "Suivant");
         corps.append(el("div", { class: "actions" }, i > 0 ? el("button", { onclick: () => decouverte(i - 1) }, "Précédent") : null, suite));
         suite.focus();
       }
 
       // 2. Grammaire
       function grammaire() {
-        etape("Grammaire", nbVocab);
-        corps.append(el("div", { class: "grammaire", html: markdown(lecon.grammaire || "Pas de point de grammaire dans cette leçon.") }));
-        corps.querySelectorAll(".grammaire em").forEach((em) => { em.classList.add("parlable"); em.title = "Cliquer pour écouter"; em.onclick = () => App.audio.parler(em.textContent); });
+        etape("Fiche", nbVocab);
+        App.fiches.marquer(id);
+        corps.append(App.fiches.rendre(lecon), el("p", { class: "fiche-rappel" }, A().icone("livre"), el("span", {}, "Cette fiche est gardée dans « Mes fiches », sur l'accueil.")));
         const suite = el("button", { class: "principal", onclick: () => pratique() }, "C'est parti pour les exercices");
         corps.append(el("div", { class: "actions" }, el("button", { onclick: () => decouverte(nbVocab - 1) }, "Revoir les mots"), suite));
       }
@@ -145,9 +144,9 @@
           corps.append(el("div", { class: "bilan" },
             el("div", { class: "medaille" }, pct + " %"),
             el("h2", {}, "Presque ! Encore un essai"),
-            el("p", {}, "Il faut " + SEUIL * 100 + " % pour valider la leçon. " + (sansGrammaire ? "Revoyez les mots" : "Relisez la grammaire") + ", puis réessayez : la deuxième fois est souvent la bonne."),
+            el("p", {}, "Il faut " + SEUIL * 100 + " % pour valider la leçon. " + "Relisez la fiche" + ", puis réessayez : la deuxième fois est souvent la bonne."),
             el("div", { class: "actions" },
-              el("button", { onclick: () => (sansGrammaire ? decouverte(0) : grammaire()) }, sansGrammaire ? "Revoir les mots" : "Revoir la grammaire"),
+              el("button", { onclick: () => grammaire() }, "Revoir la fiche"),
               el("button", { class: "principal", onclick: () => pratique() }, "Réessayer"))));
         }
         const btn = corps.querySelector(".principal"); if (btn) btn.focus();

@@ -5,9 +5,9 @@
   // Chaque langue a sa propre progression (leçons, cartes, historique/série), rangée dans
   // etat.langues[id]. En mémoire, celle de la langue active est aussi « à plat » dans l'état
   // (etat.lecons, etat.cartes…), pour que le reste de l'application n'ait pas à s'en soucier.
-  const PAR_LANGUE = ["lecons", "cartes", "historique", "objectifCelebre"];
+  const PAR_LANGUE = ["lecons", "cartes", "fiches", "historique", "objectifCelebre"];
 
-  function progressionVierge() { return { lecons: {}, cartes: {}, historique: [] }; }
+  function progressionVierge() { return { lecons: {}, cartes: {}, fiches: {}, historique: [] }; }
 
   function etatVierge() {
     return {
@@ -15,6 +15,7 @@
       langue: "anglais",
       lecons: {},
       cartes: {},
+      fiches: {}, // fiches déjà vues : { idLecon: date }
       historique: [],
       langues: {},
       reglages: { nouvellesParJour: 20, revisionsParJour: 200, objectifJour: 20, son: true, theme: "auto" },
@@ -35,7 +36,7 @@
     Object.assign(brut, progressionVierge(), brut.langues[active] || {});
     const e = Object.assign(base, brut);
     e.reglages = Object.assign(etatVierge().reglages, brut.reglages || {});
-    for (const k of ["lecons", "cartes"]) if (!e[k] || typeof e[k] !== "object" || Array.isArray(e[k])) e[k] = {};
+    for (const k of ["lecons", "cartes", "fiches"]) if (!e[k] || typeof e[k] !== "object" || Array.isArray(e[k])) e[k] = {};
     if (!Array.isArray(e.historique)) e.historique = [];
     e.version = VERSION;
     return e;

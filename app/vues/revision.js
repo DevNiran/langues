@@ -33,7 +33,7 @@
             el("p", {}, faites ? reussies + " bonnes réponses sur " + faites + ". Revenez demain : les cartes reviendront juste avant que vous les oubliiez."
               : "Terminez une leçon pour ajouter des mots à vos révisions."),
             faites ? el("div", { class: "gains" }, el("span", { class: "pastille points" }, A().icone("cible"), "+" + faites + " points")) : null,
-            el("div", { class: "actions" }, el("a", { class: "bouton principal", href: "#/" }, "Retour au parcours"))));
+            el("div", { class: "actions" }, el("a", { class: "bouton", href: "#/fiches" }, "Relire mes fiches"), el("a", { class: "bouton principal", href: "#/" }, "Retour au parcours"))));
           return;
         }
         const v = vocab[carte.id.split("|")[0]];

@@ -90,6 +90,13 @@
         el("div", { class: "info" }, contenu),
         el("div", { class: "objectif-jour", title: "Points aujourd'hui / objectif" }, anneau, el("span", {}, "objectif"))));
 
+      // --- Fiches déjà vues ---
+      const nbFiches = App.fiches.vues().length;
+      c.append(el("a", { class: "lien-fiches", href: "#/fiches" }, A().icone("livre"),
+        el("span", { class: "texte" }, el("strong", {}, "Mes fiches"),
+          el("span", {}, nbFiches ? nbFiches + (nbFiches > 1 ? " fiches à relire quand vous voulez" : " fiche à relire quand vous voulez") : "Les fiches vues en leçon seront gardées ici")),
+        A().icone("droite")));
+
       // --- Chiffres ---
       c.append(el("div", { class: "chiffres" },
         el("a", { class: "chiffre", href: "#/revision" }, A().icone("cartes"), el("strong", {}, String(dues.length)), el("span", {}, "à réviser")),
