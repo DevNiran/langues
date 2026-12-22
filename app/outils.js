@@ -10,6 +10,7 @@
       .replace(/\*(.+?)\*/g, "<em>$1</em>");
   }
 
+  // Cartes de lettres : « :: lettre | son | texte à dire | légende | mention » (une par ligne) ; « --- » sépare les étapes d'une fiche.
   // Mini-Markdown : ## / ### titres, - listes, | tableaux |, **gras**, *italique*, paragraphes.
   function markdown(texte) {
     const lignes = String(texte || "").split("\n");
@@ -24,6 +25,19 @@
         while (i < lignes.length && lignes[i].trim().startsWith("- ")) { html += "<li>" + enLigne(lignes[i].trim().slice(2)) + "</li>"; i++; }
         html += "</ul>"; continue;
       }
+      if (l === "---") { html += "<hr>"; i++; continue; }
+      if (l.startsWith(":: ")) {
+        let nb = 0;
+        while (i + nb < lignes.length && lignes[i + nb].trim().startsWith(":: ")) nb++;
+        html += "<div class=\"cartes-lettres" + (nb === 4 || nb === 2 ? " par-deux" : "") + "\">";
+        while (i < lignes.length && lignes[i].trim().startsWith(":: ")) {
+          const [lettre, son, dit, legende, mention] = lignes[i].trim().slice(3).split("|").map((c) => c.trim());
+          html += "<div class=\"carte-lettre\"><span class=\"glyphe\">" + (dit === lettre ? "<em>" + echapper(lettre) + "</em>" : echapper(lettre)) + "</span><span class=\"son\">" + echapper(son) + "</span>"
+            + "<span class=\"legende\">" + (dit === lettre ? "" : "<em>" + echapper(dit) + "</em> ") + enLigne(legende || "") + "</span>" + (mention ? "<span class=\"mention\">" + echapper(mention) + "</span>" : "") + "</div>";
+          i++;
+        }
+        html += "</div>"; continue;
+      }
       if (l.startsWith("|")) {
         const rangs = [];
         while (i < lignes.length && lignes[i].trim().startsWith("|")) { rangs.push(lignes[i].trim()); i++; }
@@ -37,7 +51,7 @@
         html += "</table></div>"; continue;
       }
       const para = [];
-      while (i < lignes.length && lignes[i].trim() && !/^(##|- |\|)/.test(lignes[i].trim())) { para.push(lignes[i].trim()); i++; }
+      while (i < lignes.length && lignes[i].trim() && !/^(##|- |\||:: |---$)/.test(lignes[i].trim())) { para.push(lignes[i].trim()); i++; }
       html += "<p>" + enLigne(para.join(" ")) + "</p>";
     }
     return html;

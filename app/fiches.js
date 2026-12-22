@@ -79,6 +79,10 @@
         if (rom) em.after(el("span", { class: "rom-ligne" }, " (" + rom + ")"));
       }
     });
+    // Toute la carte d'une lettre se touche, pas seulement le mot.
+    bloc.querySelectorAll(".carte-lettre").forEach((carte) => {
+      carte.onclick = (e) => { if (e.target.tagName !== "EM") carte.querySelector("em").click(); };
+    });
     return bloc;
   }
 
@@ -104,6 +108,13 @@
   }
 
   // Fiche complète d'une leçon.
+  // Étapes d'une longue fiche (séparées par « --- »), à montrer une par une pendant la leçon.
+  function etapes(lecon) { return String(lecon.grammaire || "").split(/\n---\n/); }
+  function rendreEtape(lecon, n) {
+    const liste = etapes(lecon);
+    return el("div", { class: "fiche-lecture fiche-alphabet" }, grammaire(liste[n]), n === liste.length - 1 ? App.tracer.bouton(lecon) : null);
+  }
+
   function rendre(lecon) {
     return el("div", { class: "fiche-lecture" + (lecon.ficheDabord ? " fiche-alphabet" : "") },
       App.tracer.bouton(lecon),
@@ -111,5 +122,5 @@
       mots(lecon.vocabulaire));
   }
 
-  App.fiches = { TOUTES, index, regle, marquer, vues, rendre, rendreRegle };
+  App.fiches = { TOUTES, index, regle, marquer, vues, rendre, etapes, rendreEtape, rendreRegle };
 })();

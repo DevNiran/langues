@@ -591,3 +591,16 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .tracer-avis.faux { color: var(--faux-encre); font-weight: 600; }
 .tracer-outils, .tracer-suite { display: flex; gap: 8px; }
 .tracer-outils button, .tracer-suite button { flex: 1 1 0; padding: 0 6px; min-height: 46px; font-size: .9rem; }
+
+/* Cartes de lettres (leçons d'écriture) */
+.cartes-lettres { display: grid; grid-template-columns: repeat(auto-fill, minmax(94px, 1fr)); gap: 8px; margin: .9rem 0 1.3rem; }
+.cartes-lettres.par-deux { grid-template-columns: 1fr 1fr; }
+.carte-lettre .glyphe em.parlable { border: none; color: inherit; font-weight: inherit; font-size: inherit; }
+.carte-lettre { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; padding: 10px 5px 9px; border: 1.5px solid var(--bord); border-radius: 14px; background: var(--saisie); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.carte-lettre:active { background: var(--u-clair); border-color: var(--u); }
+.carte-lettre .glyphe { font-size: 2.3rem; line-height: 1.45; font-weight: 500; color: var(--texte); white-space: nowrap; }
+.carte-lettre .son { font-weight: 700; color: var(--u-encre); line-height: 1.25; font-size: .95rem; }
+.carte-lettre .legende { font-size: .8rem; line-height: 1.35; color: var(--doux); }
+.carte-lettre .legende em.parlable { border: none; font-size: 1.05rem; font-weight: 600; display: block; }
+.carte-lettre .mention { font-size: .7rem; font-weight: 600; color: var(--ambre-encre); background: var(--ambre-clair); border-radius: 6px; padding: 1px 6px; margin-top: 3px; }
+.fiche-lecture hr { border: none; border-top: 1.5px solid var(--bord); margin: 1.6rem 0; }

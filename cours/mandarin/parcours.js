@@ -10,8 +10,9 @@ Cours.parcours("mandarin", {
     {
       id: "A1", titre: "Débutant (≈ HSK 1–2)",
       unites: [
-        { id: "a1-u00", titre: "0. Lire et écrire le chinois", description: "À faire en premier : pas d'alphabet, mais une logique. Les traits, les caractères, tout le pinyin et le clavier.", lecons: [
-          L("a1-u00-l01", "Comment s'écrit le chinois : traits, caractères, pinyin", true),
+        { id: "a1-u00", titre: "0. Lire et écrire le chinois", description: "À faire en premier : pas d'alphabet, mais une logique. Les traits et les caractères, puis tout le pinyin.", lecons: [
+          L("a1-u00-l01", "Comment s'écrit le chinois : les caractères", true),
+          L("a1-u00-l02", "Le pinyin complet", true),
         ] },
         { id: "a1-u01", titre: "1. Saluer, les tons et le pinyin", description: "Les salutations, les 4 tons, les sons du chinois et la politesse.", lecons: [
           L("a1-u01-l01", "Nǐ hǎo : saluer", true),

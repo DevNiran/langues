@@ -77,7 +77,21 @@
       }
 
       // 2. Grammaire
+      // Fiche d'écriture en plusieurs étapes courtes.
+      function parEtapes(n) {
+        const nb = App.fiches.etapes(lecon).length;
+        etape("Étape " + (n + 1) + " / " + nb, n / nb);
+        if (n === 0) corps.append(entete());
+        App.fiches.marquer(id);
+        corps.append(App.fiches.rendreEtape(lecon, n));
+        const dernier = n + 1 >= nb;
+        if (dernier) corps.append(el("p", { class: "fiche-rappel" }, A().icone("livre"), el("span", {}, "Cette fiche est gardée dans « Mes fiches », sur l'accueil.")));
+        const suite = el("button", { class: "principal", onclick: () => (dernier ? decouverte(0) : parEtapes(n + 1)) }, dernier ? "Lire mes premiers mots" : "Suivant");
+        corps.append(el("div", { class: "actions" }, n > 0 ? el("button", { onclick: () => parEtapes(n - 1) }, "Précédent") : null, suite));
+        suite.focus({ preventScroll: true });
+      }
       function grammaire() {
+        if (ficheDabord && App.fiches.etapes(lecon).length > 1) return parEtapes(0);
         etape("Fiche", ficheDabord ? 0 : nbVocab);
         if (ficheDabord) corps.append(entete());
         App.fiches.marquer(id);
