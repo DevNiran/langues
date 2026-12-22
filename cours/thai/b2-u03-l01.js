@@ -15,7 +15,7 @@ Cours.lecon("thai", {
 |---|---|
 | *อะไร* à-rai | « rai » |
 | *อย่างไร* | *ยังไง* |
-| *หรือ* rǔue | *เหรอ, อ๋อ* (rǒoe) |
+| *หรือ* rǔue | *เหรอ* (rǒoe) |
 | *หนึ่ง* après un classificateur | *นึง* (nueng, ton neutre) |
 | *ครับ* khráp | « kháp » |
 | *อย่างนั้น* | *งั้น* |
