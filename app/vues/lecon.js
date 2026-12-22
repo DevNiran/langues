@@ -40,6 +40,10 @@
       const exercicesLecon = () => (lecon.auto && !(lecon.exercices || []).length ? App.exercices.generer(lecon.vocabulaire) : lecon.exercices || []);
       const nbEx = exercicesLecon().length;
       const total = nbVocab + 1 + nbEx;
+      // Leçon d'écriture (alphabet) : l'explication d'abord, les mots ensuite.
+      const ficheDabord = !!lecon.ficheDabord;
+      const entete = () => el("div", { class: "objectifs" }, el("h3", {}, lecon.titre),
+        lecon.objectifs ? el("ul", {}, lecon.objectifs.map((o) => el("li", {}, o))) : null);
 
       function etape(nom, avance) {
         nomEtape.textContent = nom;
@@ -51,9 +55,8 @@
 
       // 1. Découverte
       function decouverte(i) {
-        etape("Nouveaux mots", i);
-        if (i === 0) corps.append(el("div", { class: "objectifs" }, el("h3", {}, lecon.titre),
-          lecon.objectifs ? el("ul", {}, lecon.objectifs.map((o) => el("li", {}, o))) : null));
+        etape("Nouveaux mots", i + (ficheDabord ? 1 : 0));
+        if (i === 0 && !ficheDabord) corps.append(entete());
         const v = lecon.vocabulaire[i];
         const enPrincipal = v.en.split(" / ")[0];
         corps.append(el("p", { class: "compteur-fiche" }, "Nouveau mot " + (i + 1) + " / " + nbVocab),
@@ -66,19 +69,20 @@
               el("p", {}, v.exemple.fr)) : null));
         setTimeout(() => App.audio.parler(enPrincipal), 200);
         const dernier = i + 1 >= nbVocab;
-        const suite = el("button", { class: "principal", onclick: () => (!dernier ? decouverte(i + 1) : grammaire()) },
-          dernier ? "Voir la fiche" : "Suivant");
-        corps.append(el("div", { class: "actions" }, i > 0 ? el("button", { onclick: () => decouverte(i - 1) }, "Précédent") : null, suite));
+        const suite = el("button", { class: "principal", onclick: () => (!dernier ? decouverte(i + 1) : ficheDabord ? pratique() : grammaire()) },
+          !dernier ? "Suivant" : ficheDabord ? "C'est parti pour les exercices" : "Voir la fiche");
+        corps.append(el("div", { class: "actions" }, i > 0 ? el("button", { onclick: () => decouverte(i - 1) }, "Précédent") : ficheDabord ? el("button", { onclick: () => grammaire() }, "Revoir la fiche") : null, suite));
         suite.focus();
       }
 
       // 2. Grammaire
       function grammaire() {
-        etape("Fiche", nbVocab);
+        etape("Fiche", ficheDabord ? 0 : nbVocab);
+        if (ficheDabord) corps.append(entete());
         App.fiches.marquer(id);
         corps.append(App.fiches.rendre(lecon), el("p", { class: "fiche-rappel" }, A().icone("livre"), el("span", {}, "Cette fiche est gardée dans « Mes fiches », sur l'accueil.")));
-        const suite = el("button", { class: "principal", onclick: () => pratique() }, "C'est parti pour les exercices");
-        corps.append(el("div", { class: "actions" }, el("button", { onclick: () => decouverte(nbVocab - 1) }, "Revoir les mots"), suite));
+        const suite = el("button", { class: "principal", onclick: () => (ficheDabord ? decouverte(0) : pratique()) }, ficheDabord ? "Lire mes premiers mots" : "C'est parti pour les exercices");
+        corps.append(el("div", { class: "actions" }, ficheDabord ? null : el("button", { onclick: () => decouverte(nbVocab - 1) }, "Revoir les mots"), suite));
       }
 
       // 3. Pratique
@@ -152,7 +156,7 @@
         const btn = corps.querySelector(".principal"); if (btn) btn.focus();
       }
 
-      decouverte(0);
+      if (ficheDabord) grammaire(); else decouverte(0);
     },
   };
 })();

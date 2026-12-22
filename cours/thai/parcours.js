@@ -10,6 +10,9 @@ Cours.parcours("thai", {
     {
       id: "A1", titre: "Débutant",
       unites: [
+        { id: "a1-u00", titre: "0. Lire et écrire le thaï", description: "À faire en premier : les 44 consonnes, les voyelles, les tons, comment lire une syllabe, tracer et taper.", lecons: [
+          L("a1-u00-l01", "L'alphabet thaï complet", true),
+        ] },
         { id: "a1-u01", titre: "1. Saluer, lire et les tons", description: "Les salutations, l'alphabet thaï en deux étapes, les tons et la politesse.", lecons: [
           L("a1-u01-l01", "Sawatdii : saluer", true),
           L("a1-u01-l02", "L'alphabet 1 : consonnes moyennes", true),

@@ -10,6 +10,9 @@ Cours.parcours("russe", {
     {
       id: "A1", titre: "Débutant",
       unites: [
+        { id: "a1-u00", titre: "0. Lire et écrire le cyrillique", description: "À faire en premier : les 33 lettres, comment les lire, les tracer et les taper.", lecons: [
+          L("a1-u00-l01", "L'alphabet cyrillique complet", true),
+        ] },
         { id: "a1-u01", titre: "1. Saluer et lire le cyrillique", description: "Les salutations, puis l'alphabet cyrillique en deux étapes, et la politesse.", lecons: [
           L("a1-u01-l01", "Здравствуйте : saluer", true),
           L("a1-u01-l02", "Le cyrillique 1 : lettres amies et faux amis", true),

@@ -10,6 +10,9 @@ Cours.parcours("japonais", {
     {
       id: "A1", titre: "Débutant (≈ JLPT N5)",
       unites: [
+        { id: "a1-u00", titre: "0. Lire et écrire le japonais", description: "À faire en premier : les trois écritures, les tableaux complets de kana, comment les lire, les tracer et les taper.", lecons: [
+          L("a1-u00-l01", "Hiragana, katakana, kanji : tout comprendre", true),
+        ] },
         { id: "a1-u01", titre: "1. Saluer et lire les hiragana", description: "Les salutations, puis les 46 hiragana et leurs sons modifiés.", lecons: [
           L("a1-u01-l01", "Konnichiwa : saluer", true),
           L("a1-u01-l02", "Hiragana 1 : a, ka, sa", true),

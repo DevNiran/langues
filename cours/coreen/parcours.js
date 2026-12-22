@@ -10,6 +10,9 @@ Cours.parcours("coreen", {
     {
       id: "A1", titre: "Débutant (≈ TOPIK 1)",
       unites: [
+        { id: "a1-u00", titre: "0. Lire et écrire le hangul", description: "À faire en premier : les 40 lettres, comment former et lire une syllabe, tracer et taper.", lecons: [
+          L("a1-u00-l01", "Le hangul complet", true),
+        ] },
         { id: "a1-u01", titre: "1. Saluer et lire le hangul", description: "Les salutations, puis tout l'alphabet coréen.", lecons: [
           L("a1-u01-l01", "Annyeonghaseyo : saluer", true),
           L("a1-u01-l02", "Hangul 1 : voyelles et consonnes de base", true),

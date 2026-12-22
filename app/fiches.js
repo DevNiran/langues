@@ -105,7 +105,7 @@
 
   // Fiche complète d'une leçon.
   function rendre(lecon) {
-    return el("div", { class: "fiche-lecture" },
+    return el("div", { class: "fiche-lecture" + (lecon.ficheDabord ? " fiche-alphabet" : "") },
       lecon.grammaire ? grammaire(lecon.grammaire) : rendreRegle(index().themeDe[lecon.id]),
       mots(lecon.vocabulaire));
   }

@@ -318,6 +318,10 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .grammaire h3:first-child { margin-top: 0; }
 .grammaire table { border-collapse: separate; border-spacing: 0; margin: .8rem 0; border: 1.5px solid var(--bord); border-radius: 14px; overflow: hidden; width: 100%; font-size: .95rem; }
 .grammaire .tableau { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+/* Leçon d'écriture : lettres agrandies pour bien voir leur forme */
+.fiche-alphabet .grammaire td em { font-size: 1.5em; line-height: 1.5; white-space: nowrap; }
+.fiche-alphabet .grammaire td:first-child strong { font-size: 1.35em; white-space: nowrap; }
+.fiche-alphabet .grammaire td, .fiche-alphabet .grammaire th { padding-left: 9px; padding-right: 6px; }
 .grammaire th, .grammaire td { padding: .5rem .8rem; text-align: left; border-bottom: 1px solid var(--bord); vertical-align: top; }
 .grammaire tr:last-child td { border-bottom: none; }
 .grammaire th { background: var(--u-clair); color: var(--u-encre); }
