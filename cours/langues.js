@@ -14,4 +14,5 @@ Cours.langues([
   { id: "mandarin", nom: "Chinois mandarin", natif: "中文", code: "ZH", couleur: "rouge", dans: "en chinois", voix: "chinoise", codeVoix: "zh-CN", ecriture: "caractères et pinyin", reponse: "en caractères chinois ou en pinyin (tons facultatifs)" },
   { id: "russe", nom: "Russe", natif: "Русский", code: "RU", couleur: "marine", dans: "en russe", voix: "russe", codeVoix: "ru-RU", ecriture: "cyrillique", translit: "cyrillique" },
   { id: "thai", nom: "Thaï", natif: "ภาษาไทย", code: "TH", couleur: "ciel", dans: "en thaï", voix: "thaïe", codeVoix: "th-TH", ecriture: "alphabet thaï", reponse: "en alphabet thaï ou en lettres latines (tons facultatifs)" },
+  { id: "laotien", nom: "Laotien", natif: "ພາສາລາວ", code: "LO", couleur: "lotus", dans: "en laotien", voix: "laotienne", codeVoix: "lo-LA", ecriture: "alphabet laotien", reponse: "en alphabet laotien ou en lettres latines (tons facultatifs)" },
 ]);

@@ -1,0 +1,48 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Corps et santé) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u07-l01",
+  titre: "Corps et santé 1",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : ຮ່າງກາຍ, ຫູ, ດັງ…"],
+  vocabulaire: [
+    { id: "lo.d.haang-kaai", en: "ຮ່າງກາຍ", fr: "corps", rom: "haang-kàai" },
+    { id: "lo.d.huu", en: "ຫູ", fr: "oreille", rom: "hǔu" },
+    { id: "lo.d.dang", en: "ດັງ", fr: "nez", rom: "dàng" },
+    { id: "lo.d.paak", en: "ປາກ", fr: "bouche", rom: "pȁak" },
+    { id: "lo.d.liin", en: "ລີ້ນ", fr: "langue (organe)", rom: "lîin" },
+    { id: "lo.d.phom", en: "ຜົມ", fr: "cheveux", rom: "phǒm" },
+    { id: "lo.d.baa-lai", en: "ບ່າໄຫຼ່", fr: "épaule", rom: "baa-lai" },
+    { id: "lo.d.khaaen", en: "ແຂນ", fr: "bras", rom: "khǎaen" },
+    { id: "lo.d.muue", en: "ມື", fr: "main", rom: "múue" },
+    { id: "lo.d.niu-muue", en: "ນິ້ວມື", fr: "doigt", rom: "nîu-múue" },
+    { id: "lo.d.khaa", en: "ຂາ", fr: "jambe", rom: "khǎa" },
+    { id: "lo.d.hua-khao", en: "ຫົວເຂົ່າ", fr: "genou", rom: "hǔa-khao" },
+    { id: "lo.d.tiin", en: "ຕີນ", fr: "pied", rom: "tìin" },
+    { id: "lo.d.lang", en: "ຫຼັງ", fr: "dos", rom: "lǎng" },
+    { id: "lo.d.oek", en: "ເອິກ", fr: "poitrine", rom: "óek" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u07-l02",
+  titre: "Corps et santé 2",
+  auto: true,
+  objectifs: ["Apprendre 15 mots : ຜິວໜັງ, ກະດູກ, ເລືອດ…"],
+  vocabulaire: [
+    { id: "lo.d.phiu-nang", en: "ຜິວໜັງ", fr: "peau", rom: "phǐu-nǎng" },
+    { id: "lo.d.ka-duuk", en: "ກະດູກ", fr: "os", rom: "ká-dȕuk" },
+    { id: "lo.d.lueat", en: "ເລືອດ", fr: "sang", rom: "lûeat" },
+    { id: "lo.d.hua-jai", en: "ຫົວໃຈ", fr: "cœur (organe)", rom: "hǔa-jài" },
+    { id: "lo.d.pha-nyaat", en: "ພະຍາດ", fr: "maladie", rom: "pha-nyâat" },
+    { id: "lo.d.pen-vat", en: "ເປັນຫວັດ", fr: "être enrhumé", rom: "pèn vát" },
+    { id: "lo.d.baat-phaae", en: "ບາດແຜ", fr: "blessure", rom: "bȁat-phǎae" },
+    { id: "lo.d.haak", en: "ຮາກ", fr: "vomir", rom: "hâak" },
+    { id: "lo.d.vin-hua", en: "ວິນຫົວ", fr: "avoir la tête qui tourne", rom: "vín-hǔa" },
+    { id: "lo.d.pha-nyaa-baan", en: "ພະຍາບານ", fr: "infirmier / infirmière", rom: "pha-nyáa-bàan" },
+    { id: "lo.d.maaw-khaaeo", en: "ໝໍແຂ້ວ", fr: "dentiste", rom: "mǎaw khȁaeo" },
+    { id: "lo.d.lot-hoong-maaw", en: "ລົດໂຮງໝໍ", fr: "ambulance", rom: "lot hóong-mǎaw" },
+    { id: "lo.d.yaa-kaae-puat", en: "ຢາແກ້ປວດ", fr: "antidouleur", rom: "yàa kâae-pȕat" },
+    { id: "lo.d.thuue-phaa", en: "ຖືພາ", fr: "être enceinte", rom: "thǔue-pháa" },
+    { id: "lo.d.khaaeng-haaeng", en: "ແຂງແຮງ", fr: "en bonne santé / fort", rom: "khǎaeng-háaeng" },
+  ],
+});

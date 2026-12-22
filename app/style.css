@@ -38,6 +38,7 @@
 .u-rouge    { --u: #c8323c; --u-fonce: #8e1f28; --u-clair: #fbe6e7; --u-moyen: #efa9ae; --u-encre: #7a1820; }
 .u-ciel     { --u: #0b8fb3; --u-fonce: #06637d; --u-clair: #dff2f8; --u-moyen: #93d3e6; --u-encre: #05566c; }
 .u-marine   { --u: #3557b7; --u-fonce: #22397f; --u-clair: #e5eafa; --u-moyen: #aebbea; --u-encre: #1d316e; }
+.u-lotus    { --u: #a344a8; --u-fonce: #732b77; --u-clair: #f7e8f8; --u-moyen: #dcaedf; --u-encre: #632467; }
 .u-vert     { --u: #4f8f1c; --u-fonce: #356313; --u-clair: #e9f3dc; --u-moyen: #bcdc94; --u-encre: #2c540e; }
 
 :root[data-theme="sombre"] {
@@ -52,7 +53,7 @@
   color-scheme: dark;
 }
 [data-theme="sombre"] .u-violet, [data-theme="sombre"] .u-sarcelle, [data-theme="sombre"] .u-corail, [data-theme="sombre"] .u-rose,
-[data-theme="sombre"] .u-ambre, [data-theme="sombre"] .u-bleu, [data-theme="sombre"] .u-vert, [data-theme="sombre"] .u-rouge, [data-theme="sombre"] .u-ciel, [data-theme="sombre"] .u-marine, :root[data-theme="sombre"] {
+[data-theme="sombre"] .u-ambre, [data-theme="sombre"] .u-bleu, [data-theme="sombre"] .u-vert, [data-theme="sombre"] .u-rouge, [data-theme="sombre"] .u-ciel, [data-theme="sombre"] .u-marine, [data-theme="sombre"] .u-lotus, :root[data-theme="sombre"] {
   --u-clair: color-mix(in srgb, var(--u) 20%, #1c1b23);
   --u-moyen: color-mix(in srgb, var(--u) 50%, #1c1b23);
   --u-encre: color-mix(in srgb, var(--u) 40%, #ffffff);

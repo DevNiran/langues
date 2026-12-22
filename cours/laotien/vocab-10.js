@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Maison) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u10-l01",
+  titre: "Maison 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : ປະຕູ, ປ່ອງຢ້ຽມ, ຫຼັງຄາ…"],
+  vocabulaire: [
+    { id: "lo.d.pa-tuu", en: "ປະຕູ", fr: "porte", rom: "pá-tùu" },
+    { id: "lo.d.paawng-yiam", en: "ປ່ອງຢ້ຽມ", fr: "fenêtre", rom: "paawng-yîam" },
+    { id: "lo.d.lang-khaa", en: "ຫຼັງຄາ", fr: "toit", rom: "lǎng-kháa" },
+    { id: "lo.d.faa", en: "ຝາ", fr: "mur", rom: "fǎa" },
+    { id: "lo.d.khan-dai", en: "ຂັ້ນໄດ", fr: "escalier", rom: "khȁn-dài" },
+    { id: "lo.d.haawng-naawn", en: "ຫ້ອງນອນ", fr: "chambre à coucher", rom: "hȁawng-náawn" },
+    { id: "lo.d.haawng-khua", en: "ຫ້ອງຄົວ", fr: "cuisine (pièce)", rom: "hȁawng-khúa" },
+    { id: "lo.d.haawng-hap-khaaek", en: "ຫ້ອງຮັບແຂກ", fr: "salon", rom: "hȁawng-hap-khȁaek" },
+    { id: "lo.d.tiang", en: "ຕຽງ", fr: "lit", rom: "tìang" },
+    { id: "lo.d.maawn", en: "ໝອນ", fr: "oreiller", rom: "mǎawn" },
+    { id: "lo.d.phaa-hom", en: "ຜ້າຫົ່ມ", fr: "couverture", rom: "phȁa-hom" },
+    { id: "lo.d.to", en: "ໂຕະ", fr: "table", rom: "tó" },
+    { id: "lo.d.tang", en: "ຕັ່ງ", fr: "chaise / tabouret", rom: "tang" },
+    { id: "lo.d.tuu", en: "ຕູ້", fr: "armoire", rom: "tûu" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u10-l02",
+  titre: "Maison 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : ຕູ້ເຢັນ, ພັດລົມ, ໄຟຟ້າ…"],
+  vocabulaire: [
+    { id: "lo.d.tuu-yen", en: "ຕູ້ເຢັນ", fr: "réfrigérateur", rom: "tûu-yèn" },
+    { id: "lo.d.phat-lom", en: "ພັດລົມ", fr: "ventilateur", rom: "phat-lóm" },
+    { id: "lo.d.fai-faa", en: "ໄຟຟ້າ", fr: "électricité", rom: "fái-fâa" },
+    { id: "lo.d.fai", en: "ໄຟ", fr: "feu / lumière", rom: "fái" },
+    { id: "lo.d.thoo-la-phaap", en: "ໂທລະພາບ", fr: "télévision", rom: "thóo-la-phâap" },
+    { id: "lo.d.thoo-la-sap", en: "ໂທລະສັບ", fr: "téléphone", rom: "thóo-la-sáp" },
+    { id: "lo.d.mung", en: "ມຸ້ງ", fr: "moustiquaire", rom: "mûng" },
+    { id: "lo.d.vaaen", en: "ແວ່ນ", fr: "miroir / lunettes", rom: "vaaen" },
+    { id: "lo.d.sa-buu", en: "ສະບູ", fr: "savon", rom: "sá-bùu" },
+    { id: "lo.d.phaa-set-too", en: "ຜ້າເຊັດໂຕ", fr: "serviette de toilette", rom: "phȁa-set-tòo" },
+    { id: "lo.d.suan", en: "ສວນ", fr: "jardin", rom: "sǔan" },
+    { id: "lo.d.pooet", en: "ເປີດ", fr: "ouvrir / allumer", rom: "pȍoet" },
+    { id: "lo.d.pit", en: "ປິດ", fr: "fermer / éteindre", rom: "pít" },
+    { id: "lo.d.a-naa-mai", en: "ອະນາໄມ", fr: "nettoyer / propre", rom: "á-náa-mái" },
+  ],
+});

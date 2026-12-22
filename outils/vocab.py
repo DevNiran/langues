@@ -8,7 +8,7 @@ import glob, json, math, os, re, sys, unicodedata
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PREFIXES = {"anglais": "en", "espagnol": "es", "italien": "it", "allemand": "de", "neerlandais": "nl",
-            "japonais": "ja", "coreen": "ko", "mandarin": "zh", "thai": "th", "russe": "ru"}
+            "japonais": "ja", "coreen": "ko", "mandarin": "zh", "thai": "th", "laotien": "lo", "russe": "ru"}
 LANGUE = DOSSIER = None
 PAR_LECON = 15       # mots visés par leçon
 PAR_UNITE = 12       # leçons au plus par unité

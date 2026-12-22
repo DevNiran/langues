@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Personnes et famille) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u06-l01",
+  titre: "Personnes et famille 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : ຜູ້ຊາຍ, ຜູ້ຍິງ, ເດັກນ້ອຍ…"],
+  vocabulaire: [
+    { id: "lo.d.phuu-saai", en: "ຜູ້ຊາຍ", fr: "homme", rom: "phȕu-sáai" },
+    { id: "lo.d.phuu-nying", en: "ຜູ້ຍິງ", fr: "femme", rom: "phȕu-nyíng" },
+    { id: "lo.d.dek-naawy", en: "ເດັກນ້ອຍ", fr: "enfant (petit)", rom: "dék-nâawy" },
+    { id: "lo.d.aae-naawy", en: "ແອນ້ອຍ", fr: "bébé", rom: "àae-nâawy" },
+    { id: "lo.d.phuu-nyai", en: "ຜູ້ໃຫຍ່", fr: "adulte", rom: "phȕu-nyai" },
+    { id: "lo.d.luuk-saai", en: "ລູກຊາຍ", fr: "fils", rom: "lûuk-sáai" },
+    { id: "lo.d.luuk-saao", en: "ລູກສາວ", fr: "fille (de ses parents)", rom: "lûuk-sǎao" },
+    { id: "lo.d.naawng-saai", en: "ນ້ອງຊາຍ", fr: "petit frère", rom: "nâawng-sáai" },
+    { id: "lo.d.naawng-saao", en: "ນ້ອງສາວ", fr: "petite sœur", rom: "nâawng-sǎao" },
+    { id: "lo.d.puu", en: "ປູ່", fr: "grand-père paternel", rom: "puu" },
+    { id: "lo.d.nyaa", en: "ຍ່າ", fr: "grand-mère paternelle", rom: "nyaa" },
+    { id: "lo.d.laan", en: "ຫຼານ", fr: "petit-enfant / neveu / nièce", rom: "lǎan" },
+    { id: "lo.d.lung", en: "ລຸງ", fr: "oncle (aîné du père ou de la mère)", rom: "lúng" },
+    { id: "lo.d.aao", en: "ອາວ", fr: "oncle (petit frère du père)", rom: "àao" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u06-l02",
+  titre: "Personnes et famille 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : ນ້າ, ພໍ່ແມ່, ພີ່ນ້ອງ…"],
+  vocabulaire: [
+    { id: "lo.d.naa", en: "ນ້າ", fr: "tante / oncle (cadet de la mère)", rom: "nâa" },
+    { id: "lo.d.phaaw-maae", en: "ພໍ່ແມ່", fr: "parents", rom: "phaaw-maae" },
+    { id: "lo.d.phii-naawng", en: "ພີ່ນ້ອງ", fr: "la parenté / les proches", rom: "phii-nâawng" },
+    { id: "lo.d.faaen", en: "ແຟນ", fr: "petit ami / petite amie", rom: "fáaen" },
+    { id: "lo.d.saa-mii", en: "ສາມີ", fr: "mari (soutenu)", rom: "sǎa-míi" },
+    { id: "lo.d.phan-la-nyaa", en: "ພັນລະຍາ", fr: "épouse (soutenu)", rom: "phán-la-nyáa" },
+    { id: "lo.d.phuean-baan", en: "ເພື່ອນບ້ານ", fr: "voisin", rom: "phuean-bâan" },
+    { id: "lo.d.khaaek", en: "ແຂກ", fr: "invité", rom: "khȁaek" },
+    { id: "lo.d.khon-taang-pa-theet", en: "ຄົນຕ່າງປະເທດ", fr: "étranger", rom: "khón taang-pá-thêet" },
+    { id: "lo.d.khon-laao", en: "ຄົນລາວ", fr: "Laotien", rom: "khón láao" },
+    { id: "lo.d.khon-fa-lang", en: "ຄົນຝະລັ່ງ", fr: "Français", rom: "khón fá-lang" },
+    { id: "lo.d.taaeng-ngaan", en: "ແຕ່ງງານ", fr: "se marier", rom: "taaeng-ngáan" },
+    { id: "lo.d.yaa-haang", en: "ຢ່າຮ້າງ", fr: "divorcer", rom: "yaa-hâang" },
+  ],
+});

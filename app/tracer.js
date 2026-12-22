@@ -9,6 +9,7 @@
     mandarin: '"PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif',
     coreen: '"Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif',
     thai: 'Thonburi, "Leelawadee UI", "Noto Sans Thai", sans-serif',
+    laotien: '"Lao Sangam MN", "Leelawadee UI", "Noto Looped Lao", "Noto Sans Lao", sans-serif',
     russe: '"Helvetica Neue", Arial, sans-serif',
   };
   const N = 120; // côté de la grille de comparaison

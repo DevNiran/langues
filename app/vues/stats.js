@@ -66,7 +66,7 @@
       const NIV = ["", "standard", "Siri", "améliorée", "premium"];
       const PHRASES = { anglais: "Hello, how are you today?", espagnol: "Hola, ¿qué tal estás?", italien: "Ciao, come stai oggi?",
         allemand: "Hallo, wie geht es dir heute?", neerlandais: "Hallo, hoe gaat het vandaag?", japonais: "こんにちは、お元気ですか？",
-        coreen: "안녕하세요, 오늘 어떻게 지내세요?", mandarin: "你好，你今天好吗？", thai: "สวัสดีครับ วันนี้สบายดีไหม", russe: "Здравствуйте, как у вас дела?" };
+        coreen: "안녕하세요, 오늘 어떻게 지내세요?", mandarin: "你好，你今天好吗？", thai: "สวัสดีครับ วันนี้สบายดีไหม", laotien: "ສະບາຍດີ ເຈົ້າສະບາຍດີບໍ່", russe: "Здравствуйте, как у вас дела?" };
       const testVoix = () => { Au.arreter(); Au.synthese(PHRASES[App.langue().id] || App.langue().natif); };
       const choixVoix = voixDispo.length || Au.IOS ? el("div", { class: "choix-voix" },
         el("select", { "aria-label": "Voix", onchange: (e) => {

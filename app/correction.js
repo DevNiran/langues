@@ -9,8 +9,11 @@
       .replace(/[.,!?;:"«»()…¿¡\-。、？！，．：；「」『』～〜~·]/g, " ")
       .replace(/\s+/g, " ")
       .trim()
-      // Japonais, chinois, thaï s'écrivent sans espaces : on les ignore.
-      .replace(/(?<=[\u3040-\u30ff\u3400-\u9fff\u0e00-\u0e7f]) (?=[\u3040-\u30ff\u3400-\u9fff\u0e00-\u0e7f])/g, "");
+      // Laotien : une même lettre peut se taper de deux façons (ຳ, ໜ, ໝ, ຫຼ).
+      .replace(/\u0eb3/g, "\u0ecd\u0eb2").replace(/([\u0ec8-\u0ecb])\u0ecd/g, "\u0ecd$1")
+      .replace(/\u0edc/g, "\u0eab\u0e99").replace(/\u0edd/g, "\u0eab\u0ea1").replace(/\u0eab\u0ebc/g, "\u0eab\u0ea5")
+      // Japonais, chinois, thaï, laotien s'écrivent sans espaces : on les ignore.
+      .replace(/(?<=[\u3040-\u30ff\u3400-\u9fff\u0e00-\u0eff]) (?=[\u3040-\u30ff\u3400-\u9fff\u0e00-\u0eff])/g, "");
   }
 
   function levenshtein(a, b) {
@@ -48,6 +51,11 @@
       .replace(/aa?[uw]y|oy/g, "oi").replace(/aa?w/g, "o")
       .replace(/bp/g, "p").replace(/dt/g, "t").replace(/g/g, "k")
       .replace(/([aeiou])\1+/g, "$1");
+  }
+
+  // Laotien : mêmes repères que le thaï, plus les graphies courantes (« khop chai », « Vientiane », « vat »/« wat »).
+  function plierLao(s) {
+    return plierThai(normaliser(s).replace(/vientiane/g, "viang jan").replace(/luang prabang/g, "luang pha bang").replace(/ou/g, "u").replace(/ch/g, "j").replace(/w(?=[aeiou])/g, "v").replace(/x/g, "s").replace(/gn/g, "ny"));
   }
 
   // Japonais : kana tapés alors que la réponse est en kanji. On lit les kana en rōmaji et on compare aux
@@ -96,10 +104,11 @@
     if (r.statut !== "faux" || !/[a-z]/i.test(saisie)) return r;
     // Pinyin avec les tons en chiffres : « ni3 hao3 ».
     if (langueId === "mandarin" && /[a-zü][1-5]/i.test(saisie)) return comparer(saisie.replace(/([a-zü])[1-5]/gi, "$1"), liste);
-    if (langueId === "thai") {
+    if (langueId === "thai" || langueId === "laotien") {
+      const plier = langueId === "thai" ? plierThai : plierLao;
       const s = normaliser(saisie);
-      const formes = [s, s.replace(/ee/g, "ii"), s.replace(/oo/g, "uu"), s.replace(/ee/g, "ii").replace(/oo/g, "uu")].map(plierThai);
-      const trouvee = roms.find((x) => formes.includes(plierThai(x)));
+      const formes = [s, s.replace(/ee/g, "ii"), s.replace(/oo/g, "uu"), s.replace(/ee/g, "ii").replace(/oo/g, "uu")].map(plier);
+      const trouvee = roms.find((x) => formes.includes(plier(x)));
       if (trouvee) return { statut: "presque", attendue: trouvee };
     }
     return r;
