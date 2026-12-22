@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "5325c16508";
+const VERSION = "e901a4e7b5";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "390375cfcc5a",
@@ -1341,7 +1341,7 @@ const FICHIERS = {
 "cours/coreen/audio/d0017be0c18f9b.m4a": "1deebaeee280",
 "cours/coreen/audio/d02cef709c5c7a.m4a": "e7f0df756016",
 "cours/coreen/audio/de0a1823242cec.m4a": "44314fe6bc8d",
-"cours/coreen/audio/dico.js": "7391201d24b8",
+"cours/coreen/audio/dico.js": "bcc38a18f6a6",
 "cours/coreen/audio/e2a6d7862d5736.m4a": "ad31788a1707",
 "cours/coreen/audio/e3386c7556410a.m4a": "3e19ded22a56",
 "cours/coreen/audio/e3f14313e2abe4.m4a": "8e1eb082aa76",
@@ -2223,7 +2223,7 @@ const FICHIERS = {
 "cours/japonais/audio/deec1d863a055a.m4a": "a4767ea6c028",
 "cours/japonais/audio/df7b4cefbe58d6.m4a": "5ab9cf5455cd",
 "cours/japonais/audio/dfb964ddd7a5c0.m4a": "0bdab66ad43b",
-"cours/japonais/audio/dico.js": "a6e5a95e21f7",
+"cours/japonais/audio/dico.js": "03127fb5b09e",
 "cours/japonais/audio/e2f82d20595e60.m4a": "c6f4cb95edca",
 "cours/japonais/audio/e52aba19177e82.m4a": "9b42fa868ad8",
 "cours/japonais/audio/e702b4da2b9bdc.m4a": "f19236c7b015",
@@ -2884,7 +2884,7 @@ const FICHIERS = {
 "cours/russe/a2-u05-l01.js": "a094f80aeb00",
 "cours/russe/a2-u06-l01.js": "c49984b78b57",
 "cours/russe/a2-u06-l02.js": "f30d6d7f98b1",
-"cours/russe/audio/dico.js": "ca99565d35a1",
+"cours/russe/audio/dico.js": "ce1bef2ccceb",
 "cours/russe/b1-u01-l01.js": "9c8003ea68b1",
 "cours/russe/b1-u02-l01.js": "68307bcc0e20",
 "cours/russe/b1-u03-l01.js": "cefae96a0436",
