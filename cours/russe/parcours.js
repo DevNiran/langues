@@ -5,6 +5,7 @@
 const L = (id, titre, fichier) => (fichier ? { id, titre, fichier: id + ".js" } : { id, titre });
 
 Cours.parcours("russe", {
+  toutOuvert: true, // toutes les leçons écrites sont accessibles, dans n'importe quel ordre
   niveaux: [
     {
       id: "A1", titre: "Débutant",
@@ -16,84 +17,118 @@ Cours.parcours("russe", {
           L("a1-u01-l04", "Merci, pardon : la politesse", true),
         ] },
         { id: "a1-u02", titre: "2. Lire couramment", description: "L'accent tonique, le o qui devient a, les lettres molles et dures.", lecons: [
-          L("a1-u02-l01", "L'accent tonique et la réduction des voyelles"),
-          L("a1-u02-l02", "Le signe mou et le signe dur"),
+          L("a1-u02-l01", "L'accent tonique et la réduction des voyelles", true),
+          L("a1-u02-l02", "Le signe mou et le signe dur", true),
         ] },
         { id: "a1-u03", titre: "3. Se présenter", description: "Pas de verbe « être » au présent, les pronoms, les pays et les nationalités.", lecons: [
-          L("a1-u03-l01", "Я студент : je suis étudiant"),
-          L("a1-u03-l02", "Questions et négation"),
-          L("a1-u03-l03", "Pays, langues, nationalités"),
+          L("a1-u03-l01", "Я студент : je suis étudiant", true),
+          L("a1-u03-l02", "Questions et négation", true),
+          L("a1-u03-l03", "Pays, langues, nationalités", true),
         ] },
         { id: "a1-u04", titre: "4. Le genre des noms", description: "Masculin, féminin, neutre ; он, она, оно ; мой, моя, моё.", lecons: [
-          L("a1-u04-l01", "Masculin, féminin, neutre"),
-          L("a1-u04-l02", "Мой, моя, моё : les possessifs"),
+          L("a1-u04-l01", "Masculin, féminin, neutre", true),
+          L("a1-u04-l02", "Мой, моя, моё : les possessifs", true),
         ] },
         { id: "a1-u05", titre: "5. Nombres et âge", description: "Compter jusqu'à 100, dire son âge et les prix.", lecons: [
-          L("a1-u05-l01", "Les nombres de 0 à 20"),
-          L("a1-u05-l02", "De 20 à 100, l'âge et les prix"),
+          L("a1-u05-l01", "Les nombres de 0 à 20", true),
+          L("a1-u05-l02", "De 20 à 100, l'âge et les prix", true),
         ] },
         { id: "a1-u06", titre: "6. La famille", description: "Les membres de la famille, у меня есть : j'ai.", lecons: [
-          L("a1-u06-l01", "Les membres de la famille"),
-          L("a1-u06-l02", "У меня есть : avoir"),
+          L("a1-u06-l01", "Les membres de la famille", true),
+          L("a1-u06-l02", "У меня есть : avoir", true),
         ] },
         { id: "a1-u07", titre: "7. Le présent des verbes", description: "Les deux conjugaisons, les verbes les plus fréquents.", lecons: [
-          L("a1-u07-l01", "Читать : la 1re conjugaison"),
-          L("a1-u07-l02", "Говорить : la 2e conjugaison"),
-          L("a1-u07-l03", "Les 30 verbes les plus fréquents"),
+          L("a1-u07-l01", "Читать : la 1re conjugaison", true),
+          L("a1-u07-l02", "Говорить : la 2e conjugaison", true),
+          L("a1-u07-l03", "Les 30 verbes les plus fréquents", true),
         ] },
         { id: "a1-u08", titre: "8. Où ? Le prépositionnel", description: "В / на + prépositionnel, где.", lecons: [
-          L("a1-u08-l01", "Где ? В Москве, на работе"),
-          L("a1-u08-l02", "Parler de quelque chose : о + prépositionnel"),
+          L("a1-u08-l01", "Где ? В Москве, на работе", true),
+          L("a1-u08-l02", "Parler de quelque chose : о + prépositionnel", true),
         ] },
         { id: "a1-u09", titre: "9. L'accusatif", description: "Le complément d'objet direct, куда.", lecons: [
-          L("a1-u09-l01", "Я читаю книгу : l'accusatif"),
-          L("a1-u09-l02", "Куда ? Aller quelque part"),
+          L("a1-u09-l01", "Я читаю книгу : l'accusatif", true),
+          L("a1-u09-l02", "Куда ? Aller quelque part", true),
         ] },
         { id: "a1-u10", titre: "10. L'heure, les jours, le passé", description: "L'heure, les jours de la semaine, le passé des verbes.", lecons: [
-          L("a1-u10-l01", "Который час ?"),
-          L("a1-u10-l02", "Les jours et les mois"),
-          L("a1-u10-l03", "Le passé : я читал, я читала"),
+          L("a1-u10-l01", "Который час ?", true),
+          L("a1-u10-l02", "Les jours et les mois", true),
+          L("a1-u10-l03", "Le passé : я читал, я читала", true),
         ] },
       ],
     },
     {
       id: "A2", titre: "Élémentaire",
       unites: [
-        { id: "a2-u01", titre: "1. Le génitif", description: "Нет + génitif, les quantités, la possession.", lecons: [] },
-        { id: "a2-u02", titre: "2. Le datif et l'instrumental", description: "Мне нравится, avec quelqu'un, les professions.", lecons: [] },
-        { id: "a2-u03", titre: "3. Les aspects", description: "Imperfectif et perfectif : la grande difficulté du russe.", lecons: [] },
-        { id: "a2-u04", titre: "4. Le futur", description: "Буду + infinitif et le futur perfectif.", lecons: [] },
-        { id: "a2-u05", titre: "5. Les verbes de mouvement", description: "Идти / ходить, ехать / ездить.", lecons: [] },
-        { id: "a2-u06", titre: "6. Se débrouiller", description: "Restaurant, magasin, transports, médecin.", lecons: [] },
+        { id: "a2-u01", titre: "1. Le génitif", description: "Нет + génitif, les quantités, la possession.", lecons: [
+          L("a2-u01-l01", "Нет времени : l'absence", true),
+          L("a2-u01-l02", "Сколько ? Les quantités", true),
+        ] },
+        { id: "a2-u02", titre: "2. Le datif et l'instrumental", description: "Мне нравится, avec quelqu'un, les professions.", lecons: [
+          L("a2-u02-l01", "Мне нравится : le datif", true),
+          L("a2-u02-l02", "С другом : l'instrumental", true),
+        ] },
+        { id: "a2-u03", titre: "3. Les aspects", description: "Imperfectif et perfectif : la grande difficulté du russe.", lecons: [
+          L("a2-u03-l01", "Делать et сделать : deux verbes pour un", true),
+          L("a2-u03-l02", "Choisir le bon aspect", true),
+        ] },
+        { id: "a2-u04", titre: "4. Le futur", description: "Буду + infinitif et le futur perfectif.", lecons: [
+          L("a2-u04-l01", "Буду, сделаю : les deux futurs", true),
+        ] },
+        { id: "a2-u05", titre: "5. Les verbes de mouvement", description: "Идти / ходить, ехать / ездить.", lecons: [
+          L("a2-u05-l01", "Идти ou ходить ?", true),
+        ] },
+        { id: "a2-u06", titre: "6. Se débrouiller", description: "Restaurant, magasin, transports, médecin.", lecons: [
+          L("a2-u06-l01", "В ресторане, в магазине", true),
+          L("a2-u06-l02", "Транспорт, врач", true),
+        ] },
       ],
     },
     {
       id: "B1", titre: "Intermédiaire",
       unites: [
-        { id: "b1-u01", titre: "1. Les six cas au pluriel", description: "Toutes les terminaisons du pluriel.", lecons: [] },
-        { id: "b1-u02", titre: "2. Les préfixes de mouvement", description: "При-, у-, в-, вы-, пере-…", lecons: [] },
-        { id: "b1-u03", titre: "3. Le conditionnel", description: "Бы, если бы, чтобы.", lecons: [] },
-        { id: "b1-u04", titre: "4. Les participes et gérondifs", description: "Les reconnaître à l'écrit.", lecons: [] },
+        { id: "b1-u01", titre: "1. Les six cas au pluriel", description: "Toutes les terminaisons du pluriel.", lecons: [
+          L("b1-u01-l01", "Les six cas au pluriel", true),
+        ] },
+        { id: "b1-u02", titre: "2. Les préfixes de mouvement", description: "При-, у-, в-, вы-, пере-…", lecons: [
+          L("b1-u02-l01", "Прийти, уйти, войти : les préfixes", true),
+        ] },
+        { id: "b1-u03", titre: "3. Le conditionnel", description: "Бы, если бы, чтобы.", lecons: [
+          L("b1-u03-l01", "Если бы, чтобы", true),
+        ] },
+        { id: "b1-u04", titre: "4. Les participes et gérondifs", description: "Les reconnaître à l'écrit.", lecons: [
+          L("b1-u04-l01", "Participes et gérondifs", true),
+        ] },
       ],
     },
     {
       id: "B2", titre: "Intermédiaire avancé",
       unites: [
-        { id: "b2-u01", titre: "1. Nuances des aspects", description: "Les emplois subtils de l'imperfectif et du perfectif.", lecons: [] },
-        { id: "b2-u02", titre: "2. Registres et expressions", description: "Familier, soutenu, expressions idiomatiques.", lecons: [] },
+        { id: "b2-u01", titre: "1. Nuances des aspects", description: "Les emplois subtils de l'imperfectif et du perfectif.", lecons: [
+          L("b2-u01-l01", "Nuances des aspects", true),
+        ] },
+        { id: "b2-u02", titre: "2. Registres et expressions", description: "Familier, soutenu, expressions idiomatiques.", lecons: [
+          L("b2-u02-l01", "Registres et expressions", true),
+        ] },
       ],
     },
     {
       id: "C1", titre: "Avancé",
       unites: [
-        { id: "c1-u01", titre: "1. Le russe des médias", description: "Presse, politique, économie.", lecons: [] },
-        { id: "c1-u02", titre: "2. Littérature", description: "Lire les classiques dans le texte.", lecons: [] },
+        { id: "c1-u01", titre: "1. Le russe des médias", description: "Presse, politique, économie.", lecons: [
+          L("c1-u01-l01", "Le russe des médias", true),
+        ] },
+        { id: "c1-u02", titre: "2. Littérature", description: "Lire les classiques dans le texte.", lecons: [
+          L("c1-u02-l01", "Lire les classiques", true),
+        ] },
       ],
     },
     {
       id: "C2", titre: "Maîtrise",
       unites: [
-        { id: "c2-u01", titre: "1. Finitions", description: "Argot, proverbes, prononciation fine.", lecons: [] },
+        { id: "c2-u01", titre: "1. Finitions", description: "Argot, proverbes, prononciation fine.", lecons: [
+          L("c2-u01-l01", "Argot, proverbes, prononciation", true),
+        ] },
       ],
     },
     // <vocab> Généré par outils/vocab.py : tous les mots du dictionnaire, en leçons libres.
