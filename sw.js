@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "e766fe982b";
+const VERSION = "5325c16508";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "390375cfcc5a",
@@ -199,7 +199,7 @@ const FICHIERS = {
 "cours/allemand/audio/dd9b8e54695aaf.m4a": "ac3d29240d07",
 "cours/allemand/audio/de2b262af91b38.m4a": "3bf2f589db36",
 "cours/allemand/audio/ded9fe8f7bcd77.m4a": "9d86f2eebb58",
-"cours/allemand/audio/dico.js": "01aba276ea60",
+"cours/allemand/audio/dico.js": "bf2b23c22cb4",
 "cours/allemand/audio/e0382fd0196768.m4a": "d3f9d61a9632",
 "cours/allemand/audio/e24a36d8fef1fb.m4a": "954e618873f9",
 "cours/allemand/audio/e2dbb6d414925f.m4a": "2f32dd3eabee",
@@ -1622,7 +1622,7 @@ const FICHIERS = {
 "cours/espagnol/audio/dd6ab979712599.m4a": "4efd5fed5627",
 "cours/espagnol/audio/dfd49107a06057.m4a": "ebaa4d169a0c",
 "cours/espagnol/audio/dff0ec2743f2c4.m4a": "960f28e1fa76",
-"cours/espagnol/audio/dico.js": "0a768335df59",
+"cours/espagnol/audio/dico.js": "f4d0e1573560",
 "cours/espagnol/audio/e07589a22e8ce6.m4a": "50ea9c3fba9d",
 "cours/espagnol/audio/e394e0de0f7670.m4a": "c7dea5f9aeca",
 "cours/espagnol/audio/e4db420f83e1a1.m4a": "27c7e5c3e39b",
@@ -1905,7 +1905,7 @@ const FICHIERS = {
 "cours/italien/audio/d94cebc9ad475b.m4a": "0f9b2701f4af",
 "cours/italien/audio/de384eea9fffb0.m4a": "2d383b1881cf",
 "cours/italien/audio/dec24502970489.m4a": "e224abd55c61",
-"cours/italien/audio/dico.js": "d14507b3e49e",
+"cours/italien/audio/dico.js": "13b35a908618",
 "cours/italien/audio/e00d218732e248.m4a": "733d022a9396",
 "cours/italien/audio/e0f75a53c94d51.m4a": "c4dc30aa8fdc",
 "cours/italien/audio/e33ec9ab176ca8.m4a": "6cf9d2f9f26f",
@@ -2725,7 +2725,7 @@ const FICHIERS = {
 "cours/neerlandais/audio/d8341e2776a57c.m4a": "e00447abfbf0",
 "cours/neerlandais/audio/de441241217b56.m4a": "2829f1cade4d",
 "cours/neerlandais/audio/dec229635aa2c3.m4a": "22d2e8974c71",
-"cours/neerlandais/audio/dico.js": "e4a962d0d5de",
+"cours/neerlandais/audio/dico.js": "afe556a4c5bf",
 "cours/neerlandais/audio/e5a1a829f69c98.m4a": "97d93d9d1b16",
 "cours/neerlandais/audio/e6c127ccca55f0.m4a": "69aeb1447322",
 "cours/neerlandais/audio/e6d353a756d4f3.m4a": "47b4ef649981",
