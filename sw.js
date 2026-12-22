@@ -1,14 +1,14 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "cba98d03d9";
+const VERSION = "4ecb4c136d";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "390375cfcc5a",
 "app/chargeur.js": "f71684accc62",
 "app/correction.js": "4059eac5a35c",
 "app/exercices.js": "c3150e74aa7a",
-"app/fiches.js": "5895fcf3a521",
+"app/fiches.js": "b7ad9fd23d85",
 "app/main.js": "d9e9038e12ef",
 "app/motivation.js": "3a2c4343cddc",
 "app/noyau.js": "e7c12f86ae2c",
@@ -16,14 +16,15 @@ const FICHIERS = {
 "app/progression.js": "545a424cbe2a",
 "app/srs.js": "8cc704e4a64e",
 "app/stockage.js": "4a09112f401d",
-"app/style.css": "d2d8177515fd",
+"app/style.css": "84a942b4398d",
 "app/textes-audio.js": "59f9e4ae9093",
+"app/tracer.js": "8fe9e7b96da3",
 "app/validation.js": "ff2062310e3a",
-"app/vues/accueil.js": "2debf159281b",
+"app/vues/accueil.js": "5b10925164ae",
 "app/vues/dictionnaire.js": "1a2897af9fbe",
 "app/vues/fiches.js": "9cdaab6f00f4",
 "app/vues/langues.js": "3cc812b7358b",
-"app/vues/lecon.js": "417f7977f471",
+"app/vues/lecon.js": "304e493449d8",
 "app/vues/revision.js": "d74cff67f897",
 "app/vues/stats.js": "dca49f612793",
 "app/web.js": "a14c97b2f939",
@@ -1240,7 +1241,7 @@ const FICHIERS = {
 "cours/anglais/vocab-77.js": "a0b50fd9fd5e",
 "cours/anglais/vocab-78.js": "0ebfdc5f7834",
 "cours/anglais/vocab-79.js": "a27ea5f215d3",
-"cours/coreen/a1-u00-l01.js": "cd939c71d4b2",
+"cours/coreen/a1-u00-l01.js": "9acd9adec365",
 "cours/coreen/a1-u01-l01.js": "adaef22a1475",
 "cours/coreen/a1-u01-l02.js": "809b075509b2",
 "cours/coreen/a1-u01-l03.js": "04f2c7d337e3",
@@ -2034,7 +2035,7 @@ const FICHIERS = {
 "cours/italien/vocab-78.js": "ae637e85f302",
 "cours/italien/vocab-79.js": "a98788cc4d4e",
 "cours/italien/vocab-80.js": "0511d2401ebb",
-"cours/japonais/a1-u00-l01.js": "0723a258c006",
+"cours/japonais/a1-u00-l01.js": "aeaf8607269d",
 "cours/japonais/a1-u01-l01.js": "b055aed733e3",
 "cours/japonais/a1-u01-l02.js": "e7f9ca1e2798",
 "cours/japonais/a1-u01-l03.js": "3ba72090434f",
@@ -2347,7 +2348,7 @@ const FICHIERS = {
 "cours/japonais/vocab-79.js": "2cbcb742b218",
 "cours/japonais/vocab-80.js": "d26c31ece45c",
 "cours/langues.js": "309007665b99",
-"cours/mandarin/a1-u00-l01.js": "80a16814f6ae",
+"cours/mandarin/a1-u00-l01.js": "e7334aac6972",
 "cours/mandarin/a1-u01-l01.js": "d336cbf041c4",
 "cours/mandarin/a1-u01-l02.js": "dd873ef12819",
 "cours/mandarin/a1-u01-l03.js": "09b4e6b462b8",
@@ -2852,7 +2853,7 @@ const FICHIERS = {
 "cours/neerlandais/vocab-78.js": "27361eb5aeb6",
 "cours/neerlandais/vocab-79.js": "4b324b1d4c80",
 "cours/neerlandais/vocab-80.js": "c7cf82af23c6",
-"cours/russe/a1-u00-l01.js": "46764d1ac829",
+"cours/russe/a1-u00-l01.js": "8bdfd06753e7",
 "cours/russe/a1-u01-l01.js": "068426db9d84",
 "cours/russe/a1-u01-l02.js": "95718147be0e",
 "cours/russe/a1-u01-l03.js": "c814bef27de1",
@@ -2981,7 +2982,7 @@ const FICHIERS = {
 "cours/russe/vocab-78.js": "a70cad703ab0",
 "cours/russe/vocab-79.js": "816d54da859a",
 "cours/russe/vocab-80.js": "1f9b17515242",
-"cours/thai/a1-u00-l01.js": "f95803eb6668",
+"cours/thai/a1-u00-l01.js": "5294e1d79b1d",
 "cours/thai/a1-u01-l01.js": "33a03a9d3b65",
 "cours/thai/a1-u01-l02.js": "ef1b8b164700",
 "cours/thai/a1-u01-l03.js": "181a3bda3bac",
@@ -3187,9 +3188,9 @@ const FICHIERS = {
 "icones/icone-512.png": "91fb560d7110",
 "icones/icone-masquable-512.png": "4cebc88a9cd2",
 "icones/icone.svg": "6d967c3760f1",
-"index.html": "b42a8710cb6e",
+"index.html": "e8edc778b465",
 "manifest.webmanifest": "536fa5169181",
-"./": "b42a8710cb6e"
+"./": "e8edc778b465"
 }; // { "chemin": "empreinte" }
 const PREFIXE = "langues-";
 const CACHE = PREFIXE + VERSION;

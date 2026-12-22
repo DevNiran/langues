@@ -158,6 +158,7 @@ Tapez « nihao » **sans les tons** : l'iPhone propose 你好, touchez-le. Il ex
 
 ## Comment l'apprendre
 Lisez d'abord avec le **pinyin**, il est affiché sous chaque mot. Apprenez les caractères **un par un**, avec les mots des leçons, en les traçant quelques fois. Et ne sautez pas la leçon sur les tons.`,
+  trace: [{"nom":"Premiers traits","lettres":[["一","yī · un"],["二","èr · deux"],["三","sān · trois"],["十","shí · dix"],["人","rén · personne"],["大","dà · grand"],["小","xiǎo · petit"],["口","kǒu · bouche"]]},{"nom":"Dessins","lettres":[["日","rì · soleil, jour"],["月","yuè · lune, mois"],["山","shān · montagne"],["川","chuān · rivière"],["水","shuǐ · eau"],["火","huǒ · feu"],["木","mù · arbre, bois"],["女","nǚ · femme"],["马","mǎ · cheval"]]},{"nom":"Assemblages","lettres":[["中","zhōng · milieu"],["明","míng · lumineux"],["林","lín · bois"],["休","xiū · se reposer"],["好","hǎo · bien"],["妈","mā · maman"],["你","nǐ · tu"],["我","wǒ · je"]]}],
   exercices: [
     { type: "qcm", sansRom: true, consigne: "Le chinois a-t-il un alphabet ?", question: "汉字", options: ["non : un caractère = une syllabe + un sens","oui, de 26 lettres","oui, de 214 lettres"], reponse: "non : un caractère = une syllabe + un sens" },
     { type: "paires", sansRom: true, consigne: "Associez chaque caractère à son sens", paires: [["一","un"],["二","deux"],["三","trois"],["十","dix"],["人","personne"],["口","bouche"]] },

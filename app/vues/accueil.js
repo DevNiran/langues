@@ -92,6 +92,9 @@
 
       // --- Fiches déjà vues ---
       const nbFiches = App.fiches.vues().length;
+      const ecriture = Cours.obtenirLecon(App.langue().id, "a1-u00-l01");
+      const tracer = App.tracer.bouton(ecriture, "accueil-tracer");
+      if (tracer) c.append(tracer);
       c.append(el("a", { class: "lien-fiches", href: "#/fiches" }, A().icone("livre"),
         el("span", { class: "texte" }, el("strong", {}, "Mes fiches"),
           el("span", {}, nbFiches ? nbFiches + (nbFiches > 1 ? " fiches à relire quand vous voulez" : " fiche à relire quand vous voulez") : "Les fiches vues en leçon seront gardées ici")),

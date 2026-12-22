@@ -72,6 +72,7 @@
         const suite = el("button", { class: "principal", onclick: () => (!dernier ? decouverte(i + 1) : ficheDabord ? pratique() : grammaire()) },
           !dernier ? "Suivant" : ficheDabord ? "C'est parti pour les exercices" : "Voir la fiche");
         corps.append(el("div", { class: "actions" }, i > 0 ? el("button", { onclick: () => decouverte(i - 1) }, "Précédent") : ficheDabord ? el("button", { onclick: () => grammaire() }, "Revoir la fiche") : null, suite));
+        if (dernier) { const t = App.tracer.bouton(lecon); if (t) corps.append(t); }
         suite.focus();
       }
 
