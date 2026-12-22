@@ -54,9 +54,11 @@
           const demandees = new Set(cle(v));
           const syn = Object.values(vocab).filter((x) => cle(x).some((k) => demandees.has(k)));
           const tous = [v, ...syn];
+          // « vu (see) » : la précision entre parenthèses n'a pas à être tapée.
+          const sansPrecision = (l) => [...l, ...l.map((x) => x.replace(/\s*\([^)]*\)/g, "").trim()).filter(Boolean)];
           const r = versAnglais
-            ? App.correction.comparerCible(champ.value, tous.flatMap((x) => variantes(x.en)), tous.flatMap((x) => variantes(x.rom || App.rom(x.en))), App.langue().id)
-            : App.correction.comparer(champ.value, [...new Set(tous.flatMap((x) => variantes(x.fr)))]);
+            ? App.correction.comparerCible(champ.value, sansPrecision(tous.flatMap((x) => variantes(x.en))), tous.flatMap((x) => variantes(x.rom || App.rom(x.en))), App.langue().id)
+            : App.correction.comparer(champ.value, [...new Set(sansPrecision(tous.flatMap((x) => variantes(x.fr))))]);
           const juste = r.statut !== "faux";
           pied.className = "pied " + (r.statut === "presque" ? "presque" : juste ? "juste" : "faux");
           (juste ? A().sons.juste : A().sons.faux)();
