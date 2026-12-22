@@ -6,6 +6,7 @@
 const L = (id, titre, fichier) => (fichier ? { id, titre, fichier: id + ".js" } : { id, titre });
 
 Cours.parcours("anglais", {
+  toutOuvert: true, // toutes les leçons écrites sont accessibles, dans n'importe quel ordre
   niveaux: [
     {
       id: "A1", titre: "Débutant",

@@ -259,6 +259,10 @@ a.lien-etape:hover { background: var(--fond); }
 .texte-etape .sous { font-size: .8rem; color: var(--doux); font-weight: 600; }
 .etape.disponible .sous { color: var(--u); }
 .etape.disponible .lien-etape { background: var(--u-clair); }
+/* Parcours tout ouvert : seule la leçon suggérée est mise en avant. */
+.etape.ouverte .rond { background: var(--u-clair); color: var(--u); box-shadow: none; animation: none; }
+.etape.ouverte .lien-etape { background: none; }
+.etape.ouverte .sous { color: var(--doux); }
 .etape.verrouillee .nom, .etape.a-venir .nom { color: var(--tres-doux); }
 .etoiles { color: var(--ambre); font-size: .85rem; letter-spacing: .08em; }
 
@@ -327,6 +331,7 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .indice { display: inline-block; background: var(--u-clair); color: var(--u-encre); font-size: .88rem; font-weight: 700; padding: .2rem .7rem; border-radius: 10px; margin: 0 0 .4rem; }
 .saisie { font: inherit; font-size: 1.2rem; width: 100%; padding: .9rem 1rem; border: 1.5px solid var(--bord); border-radius: 16px; background: var(--saisie); color: var(--texte); -webkit-appearance: none; appearance: none; }
 .saisie:focus { border-color: var(--u); outline: none; background: var(--carte); box-shadow: 0 0 0 4px var(--u-clair); }
+.aide-saisie { margin: .6rem 0 0; color: var(--doux); font-size: .92rem; }
 .saisie.trou { width: 9rem; display: inline-block; padding: .3rem .6rem; margin: 0 .3rem; font-size: 1.3rem; text-align: center; border-style: dashed; }
 .form-reponse .question { margin-bottom: 0; }
 .options { display: grid; gap: .6rem; }

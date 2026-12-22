@@ -141,16 +141,18 @@
           const chemin = el("ol", { class: "chemin" });
           u.lecons.forEach((l, i) => {
             const s = st[i];
+            const ouverte = parcours.toutOuvert && s === "disponible" && l.id !== suivanteId;
             const cliquable = s === "terminee" || s === "disponible";
             const score = etat.lecons[l.id] && etat.lecons[l.id].meilleurScore;
             const ico = s === "terminee" ? "coche" : s === "disponible" ? "lecture" : s === "a-venir" ? "sablier" : "cadenas";
             const etoiles = score ? (score >= 0.95 ? 3 : score >= 0.88 ? 2 : 1) : 0;
-            chemin.append(el("li", { class: "etape " + s },
+            chemin.append(el("li", { class: "etape " + s + (ouverte ? " ouverte" : "") },
               el(cliquable ? "a" : "div", { class: "lien-etape", href: cliquable ? "#/lecon/" + l.id : null },
                 el("span", { class: "rond" }, A().icone(ico)),
                 el("span", { class: "texte-etape" },
                   el("span", { class: "nom" }, l.titre),
-                  s === "disponible" ? el("span", { class: "sous" }, faites === 0 && i === 0 ? "Commencer ici" : "À faire maintenant")
+                  ouverte ? el("span", { class: "sous" }, "Accès libre")
+                    : s === "disponible" ? el("span", { class: "sous" }, parcours.toutOuvert ? "Suggérée" : faites === 0 && i === 0 ? "Commencer ici" : "À faire maintenant")
                     : s === "terminee" ? el("span", { class: "etoiles", "aria-label": etoiles + " étoiles sur 3" }, "★".repeat(etoiles) + "☆".repeat(3 - etoiles))
                     : s === "a-venir" ? el("span", { class: "sous" }, "Bientôt") : el("span", { class: "sous" }, "Verrouillée")),
                 cliquable ? A().icone("droite") : null)));

@@ -19,7 +19,7 @@
     const l = ordre[i];
     if (estAVenir(l, leconExiste)) return "a-venir";
     if (etat.lecons[leconId] && etat.lecons[leconId].terminee) return "terminee";
-    if (l.libre) return "disponible";
+    if (l.libre || parcours.toutOuvert) return "disponible";
     // La leçon précédente qui existe doit être terminée (une leçon prévue mais pas écrite, ou libre, est sautée).
     let j = i - 1;
     while (j >= 0 && (estAVenir(ordre[j], leconExiste) || ordre[j].libre)) j--;
@@ -45,6 +45,11 @@
     if (depuis >= 0 && ordre[depuis].libre) {
       const l = ordre.slice(depuis + 1).find(libreAFaire) || ordre.find(libreAFaire);
       return l ? l.id : null;
+    }
+    // Parcours tout ouvert : on enchaîne d'abord sur ce qui suit la leçon choisie, même si on a sauté les précédentes.
+    if (depuis >= 0 && parcours.toutOuvert) {
+      const l = ordre.slice(depuis + 1).find((x) => !x.libre && statutLecon(parcours, etat, x.id, leconExiste) === "disponible");
+      if (l) return l.id;
     }
     for (const l of ordre) {
       if (l.libre) continue;

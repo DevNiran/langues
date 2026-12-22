@@ -53,8 +53,10 @@
           const cle = (x) => variantes(versAnglais ? x.fr : x.en).map(norm);
           const demandees = new Set(cle(v));
           const syn = Object.values(vocab).filter((x) => cle(x).some((k) => demandees.has(k)));
-          const acceptees = [...new Set([v, ...syn].flatMap((x) => versAnglais ? [...variantes(x.en), ...variantes(x.rom)] : variantes(x.fr)))];
-          const r = App.correction.comparer(champ.value, acceptees);
+          const tous = [v, ...syn];
+          const r = versAnglais
+            ? App.correction.comparerCible(champ.value, tous.flatMap((x) => variantes(x.en)), tous.flatMap((x) => variantes(x.rom || App.rom(x.en))), App.langue().id)
+            : App.correction.comparer(champ.value, [...new Set(tous.flatMap((x) => variantes(x.fr)))]);
           const juste = r.statut !== "faux";
           pied.className = "pied " + (r.statut === "presque" ? "presque" : juste ? "juste" : "faux");
           (juste ? A().sons.juste : A().sons.faux)();
@@ -92,7 +94,8 @@
           if (note === 0) file.push(maj);
           suivante();
         };
-        corps.append(q, el("form", { class: "form-reponse", onsubmit: (e) => { e.preventDefault(); if (!champ.disabled) verifier(); } }, champ), pied);
+        corps.append(q, el("form", { class: "form-reponse", onsubmit: (e) => { e.preventDefault(); if (!champ.disabled) verifier(); } }, champ),
+          versAnglais && App.langue().reponse ? el("p", { class: "aide-saisie" }, "Répondez " + App.langue().reponse + ", au choix.") : "", pied);
         actions.append(el("button", { class: "principal", onclick: () => !champ.disabled && verifier() }, "Vérifier"));
         setTimeout(() => champ.focus(), 50);
       }

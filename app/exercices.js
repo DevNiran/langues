@@ -26,19 +26,15 @@
     return typeof c === "function" ? c() : c;
   }
 
-  // Développe chaque réponse acceptée « a / b » en variantes.
-  // Réponses acceptées, y compris leur romanisation (on peut répondre en lettres latines).
-  function acceptees(ex) {
-    const liste = (ex.reponses || []).flatMap(variantes);
-    const rom = App.rom ? liste.flatMap((r) => variantes(App.rom(r) || "")) : [];
-    // « kyō » se tape aussi « kyou » ou « kyoo » ; « Anna-imnida » aussi « annaimnida ».
-    const longues = { "ā": "aa", "ī": "ii", "ū": "uu", "ē": "ee", "ō": "ou" };
-    rom.slice().forEach((r) => {
-      rom.push(r.replace(/[āīūēō]/g, (c) => longues[c]), r.replace(/ō/g, "oo"), r.replace(/-/g, ""), r.replace(/[\s-]/g, ""));
-    });
-    return [...new Set([...liste, ...rom])];
+  // Développe chaque réponse acceptée « a / b » en variantes, avec leurs romanisations à part.
+  function ecritures(ex) { return (ex.reponses || []).flatMap(variantes); }
+  function romsDe(ex) {
+    if (!App.rom) return [];
+    // Réponse entière d'abord : « 百万 / ひゃくまん » n'a qu'une romanisation pour les deux écritures.
+    return [...new Set([...(ex.reponses || []), ...ecritures(ex)].flatMap((r) => variantes(App.rom(r) || "")))];
   }
-
+  // Tout ce qui est accepté, y compris en lettres latines.
+  function acceptees(ex) { return [...new Set([...ecritures(ex), ...romsDe(ex).flatMap(App.correction.romanisations)])]; }
 
   function afficher(c, ex, surReponse) {
     let fini = false;
@@ -80,6 +76,12 @@
       return el("input", { type: "text", class: "saisie", autocomplete: "off", autocapitalize: "off", spellcheck: "false", placeholder: placeholder || "Votre réponse" });
     }
 
+    // Langues à écriture propre : rappelle qu'on peut répondre dans les deux systèmes.
+    function aideSaisie() {
+      const t = App.langue && App.langue().reponse;
+      return t ? el("p", { class: "aide-saisie" }, "Répondez " + t + ", au choix.") : "";
+    }
+
     function formulaire(champ, verifier) {
       const f = el("form", { class: "form-reponse", onsubmit: (e) => { e.preventDefault(); if (!fini) verifier(); } }, champ);
       actions.append(el("button", { class: "principal", onclick: () => !fini && verifier() }, "Valider"));
@@ -87,7 +89,7 @@
     }
 
     function verifierTexte(champ) {
-      const r = App.correction.comparer(champ.value, acceptees(ex));
+      const r = App.correction.comparerCible(champ.value, ecritures(ex), ex.sens === "en-fr" ? [] : romsDe(ex), App.langue().id);
       if (!App.correction.normaliser(champ.value)) { champ.focus(); return; }
       conclure(r.statut !== "faux", r.statut, r.attendue, champ.value);
     }
@@ -135,6 +137,7 @@
         zone.append(q);
         const champ = champTexte(ex.sens === "fr-en" ? (App.langue ? App.langue() : { dans: "en anglais", voix: "anglaise" }).dans.replace(/^e/, "E") + "…" : "En français…");
         zone.append(formulaire(champ, () => verifierTexte(champ)));
+        if (ex.sens === "fr-en") zone.append(aideSaisie());
         setTimeout(() => champ.focus(), 50);
         break;
       }
@@ -143,6 +146,7 @@
         zone.append(lecteur(ex.audio));
         const champ = champTexte("Ce que vous entendez…");
         zone.append(formulaire(champ, () => verifierTexte(champ)));
+        zone.append(aideSaisie());
         setTimeout(() => champ.focus(), 50);
         break;
       }
@@ -154,7 +158,7 @@
         const phrase = el("p", { class: "question" });
         morceaux.forEach((m, i) => { phrase.append(m); if (i < morceaux.length - 1) phrase.append(champ); });
         if (ex.indice) zone.append(el("p", { class: "indice" }, App.ambiance.icone("ampoule"), " " + ex.indice));
-        zone.append(formulaire(phrase, () => verifierTexte(champ)));
+        zone.append(formulaire(phrase, () => verifierTexte(champ)), aideSaisie());
         setTimeout(() => champ.focus(), 50);
         break;
       }
