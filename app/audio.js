@@ -61,13 +61,17 @@
   // la langue, sans imposer de voix, pour laisser iOS prendre celle cochée dans ses réglages.
   const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   function voixSysteme() {
-    if (!IOS) return false;
+    if (!IOS || (sansVoix() && !liste().length)) return false;
     const choix = App.etat && (App.etat.reglages.voix || {})[langueId];
     if (choix === "systeme") return true;
     const l = liste();
     if (choix && l.some((v) => v.voiceURI === choix)) return false;
     return !l.length || qualite(l[0]) < 3;
   }
+
+  // Langue sans voix sur les appareils (laotien) : seuls les textes enregistrés peuvent être lus.
+  function sansVoix() { return !!(App.langue && App.langue().sansVoix); }
+  function peutDire(texte) { return !sansVoix() || !!fichier(texte) || liste().length > 0; }
 
   function enregistre() { return Object.keys(table()).length > 0; }
   function disponible() { return enregistre() || !!(window.speechSynthesis && (choisirVoix() || voixSysteme())); }
@@ -124,6 +128,7 @@
 
   // Bouton haut-parleur réutilisable.
   function bouton(texte, classe) {
+    if (!peutDire(texte)) return App.outils.el("span", { hidden: "" });
     return App.outils.el("button", {
       class: "audio" + (classe ? " " + classe : ""), type: "button",
       title: "Écouter (cliquer encore : plus lentement)", "aria-label": "Écouter",
@@ -133,11 +138,12 @@
 
   // Bouton « Lentement » explicite.
   function boutonLent(texte, classe) {
+    if (!peutDire(texte)) return App.outils.el("span", { hidden: "" });
     return App.outils.el("button", {
       class: "audio lent" + (classe ? " " + classe : ""), type: "button", title: "Écouter lentement", "aria-label": "Écouter lentement",
       onclick: (e) => { e.preventDefault(); dernier = { texte, quand: Date.now(), lent: true }; if (!parler(texte, { lent: true })) indisponible(e.currentTarget); },
     }, App.ambiance.icone("tortue"), "Lent");
   }
 
-  App.audio = { init, IOS, voixSysteme, synthese, liste, qualite, choisirVoix, disponible, enregistre, fichier, parler, jouer, arreter, bouton, boutonLent, LENT };
+  App.audio = { init, IOS, voixSysteme, synthese, liste, qualite, choisirVoix, disponible, peutDire, sansVoix, enregistre, fichier, parler, jouer, arreter, bouton, boutonLent, LENT };
 })();

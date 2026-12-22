@@ -605,3 +605,8 @@ button.carte-langue:hover { transform: translateY(-1px); border-color: var(--u-m
 .carte-lettre .legende em.parlable { border: none; font-size: 1.05rem; font-weight: 600; display: block; }
 .carte-lettre .mention { font-size: .7rem; font-weight: 600; color: var(--ambre-encre); background: var(--ambre-clair); border-radius: 6px; padding: 1px 6px; margin-top: 3px; }
 .fiche-lecture hr { border: none; border-top: 1.5px solid var(--bord); margin: 1.6rem 0; }
+
+/* Mot sans enregistrement ni voix (laotien) : même aspect, mais pas touchable. */
+.grammaire em.muette { font-style: normal; font-weight: 700; color: var(--u); }
+.carte-lettre .legende em.muette { font-size: 1.05rem; font-weight: 600; display: block; }
+.carte-lettre .glyphe em.muette { color: inherit; font-weight: inherit; }

@@ -103,7 +103,7 @@
       // 3. Pratique
       function pratique() {
         const dispo = App.audio.disponible();
-        const file = exercicesLecon().map((ex, i) => ({ ex: App.exercices.adapter(ex, dispo), i, reprise: false }));
+        const file = exercicesLecon().map((ex, i) => ({ ex: App.exercices.adapter(ex, dispo && (!ex.audio || App.audio.peutDire(ex.audio))), i, reprise: false }));
         let justes = 0, faits = 0;
         const reprises = [];
         function suivant() {
@@ -111,7 +111,7 @@
           const item = file.shift() || reprises.shift();
           if (!item) return bilan(nbEx ? justes / nbEx : 1);
           corps.append(el("p", { class: "compteur-fiche" }, item.reprise ? "Deuxième essai · ne compte pas dans le score" : "Exercice " + (faits + 1) + " / " + nbEx));
-          if (!dispo && item.ex.adapte) corps.append(el("p", { class: "note" }, A().icone("son"), el("span", {}, "Voix " + App.langue().voix + " indisponible : l'exercice d'écoute est remplacé par une traduction.")));
+          if (item.ex.adapte) corps.append(el("p", { class: "note" }, A().icone("son"), el("span", {}, "Voix " + App.langue().voix + " indisponible : l'exercice d'écoute est remplacé par une traduction.")));
           App.exercices.afficher(corps, item.ex, (juste) => {
             if (!item.reprise) {
               faits++;

@@ -114,7 +114,8 @@
 
     const actuelle = () => groupes[g].lettres[i];
     const cle = () => g + "/" + i;
-    const dire = () => App.audio.parler(actuelle()[2] || actuelle()[0]);
+    const dire = () => App.audio.parler(texte());
+    const texte = () => actuelle()[2] || actuelle()[0];
 
     function dessiner() {
       const x = ardoise.getContext("2d"), style = getComputedStyle(boite);
@@ -157,7 +158,7 @@
     function lettre(k, muet) {
       i = k;
       lecture.innerHTML = "";
-      lecture.append(el("strong", {}, actuelle()[1]), el("button", { type: "button", class: "audio petit", title: "Écouter", "aria-label": "Écouter", onclick: dire }, A().icone("son")));
+      lecture.append(el("strong", {}, actuelle()[1]), !App.audio.peutDire(texte()) ? "" : el("button", { type: "button", class: "audio petit", title: "Écouter", "aria-label": "Écouter", onclick: dire }, A().icone("son")));
       marquer(); effacer();
       if (!muet) dire();
     }

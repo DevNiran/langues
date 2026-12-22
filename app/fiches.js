@@ -71,6 +71,7 @@
     const masquee = App.etat.reglages.romanisation === false;
     bloc.querySelectorAll("em").forEach((em) => {
       const dit = em.textContent.replace(/\s*(→|\/|\+|=)\s*/g, ", ");
+      if (!App.audio.peutDire(dit)) { em.classList.add("muette"); return; }
       em.classList.add("parlable");
       em.title = "Toucher pour écouter";
       em.onclick = () => App.audio.parler(dit);
@@ -81,7 +82,7 @@
     });
     // Toute la carte d'une lettre se touche, pas seulement le mot.
     bloc.querySelectorAll(".carte-lettre").forEach((carte) => {
-      carte.onclick = (e) => { if (e.target.tagName !== "EM") carte.querySelector("em").click(); };
+      carte.onclick = (e) => { if (e.target.tagName !== "EM") (carte.querySelector("em").onclick || (() => {}))(); };
     });
     return bloc;
   }
