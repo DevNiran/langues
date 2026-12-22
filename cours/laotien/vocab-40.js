@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Sport, arts, loisirs) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u40-l01",
+  titre: "Sport, arts, loisirs 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ບານເຕະ, ບານບ້ວງ, ບານສົ່ງ…"],
+  vocabulaire: [
+    { id: "lo.d.baan-te", en: "ບານເຕະ", fr: "football", rom: "bàan-té" },
+    { id: "lo.d.baan-buang", en: "ບານບ້ວງ", fr: "basket", rom: "bàan-bûang" },
+    { id: "lo.d.baan-song", en: "ບານສົ່ງ", fr: "volley", rom: "bàan-song" },
+    { id: "lo.d.ka-taaw", en: "ກະຕໍ້", fr: "sepak takraw (jeu de balle au pied)", rom: "ká-tâaw" },
+    { id: "lo.d.pee-tang", en: "ເປຕັງ", fr: "pétanque", rom: "pèe-tàng" },
+    { id: "lo.d.daawk-piik-kai", en: "ດອກປີກໄກ່", fr: "badminton", rom: "dȁawk-pȉik-kai" },
+    { id: "lo.d.muay", en: "ມວຍ", fr: "boxe", rom: "múay" },
+    { id: "lo.d.laaen-aawk-kam-lang", en: "ແລ່ນອອກກຳລັງ", fr: "courir pour le sport", rom: "laaen-ȁawk-kàm-láng" },
+    { id: "lo.d.thiim", en: "ທີມ", fr: "équipe", rom: "thíim" },
+    { id: "lo.d.khaaeng-khan", en: "ແຂ່ງຂັນ", fr: "concourir", rom: "khaaeng-khǎn" },
+    { id: "lo.d.laang-van", en: "ລາງວັນ", fr: "prix / récompense", rom: "láang-ván" },
+    { id: "lo.d.sai-sa-na", en: "ໄຊຊະນະ", fr: "victoire", rom: "sái-sa-na" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u40-l02",
+  titre: "Sport, arts, loisirs 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ເສຍໄຊ, ຫຼຽນຄຳ, ກີຕ້າ…"],
+  vocabulaire: [
+    { id: "lo.d.sia-sai", en: "ເສຍໄຊ", fr: "perdre (un match)", rom: "sǐa-sái" },
+    { id: "lo.d.lian-kham", en: "ຫຼຽນຄຳ", fr: "médaille d'or", rom: "lǐan-khám" },
+    { id: "lo.d.kii-taa", en: "ກີຕ້າ", fr: "guitare", rom: "kìi-tâa" },
+    { id: "lo.d.kaawng-2", en: "ກອງ", fr: "tambour", rom: "kàawng" },
+    { id: "lo.d.khuy", en: "ຂຸ່ຍ", fr: "flûte", rom: "khuy" },
+    { id: "lo.d.la-naat", en: "ລະນາດ", fr: "xylophone laotien", rom: "la-nâat" },
+    { id: "lo.d.khaawn-sooet", en: "ຄອນເສີດ", fr: "concert", rom: "kháawn-sȍoet" },
+    { id: "lo.d.nak-don-tii", en: "ນັກດົນຕີ", fr: "musicien", rom: "nak-dòn-tìi" },
+    { id: "lo.d.si-la-pa", en: "ສິລະປະ", fr: "art", rom: "sí-la-pá" },
+    { id: "lo.d.si-la-pin", en: "ສິລະປິນ", fr: "artiste", rom: "sí-la-pìn" },
+    { id: "lo.d.huup-taaem", en: "ຮູບແຕ້ມ", fr: "dessin / tableau", rom: "hûup-tâaem" },
+    { id: "lo.d.huup-pan", en: "ຮູບປັ້ນ", fr: "sculpture", rom: "hûup-pân" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u40-l03",
+  titre: "Sport, arts, loisirs 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ລະຄອນ, ນະວະນິຍາຍ, ກາຕູນ…"],
+  vocabulaire: [
+    { id: "lo.d.la-khaawn", en: "ລະຄອນ", fr: "théâtre / série", rom: "la-kháawn" },
+    { id: "lo.d.na-va-ni-nyaai", en: "ນະວະນິຍາຍ", fr: "roman", rom: "na-va-ni-nyáai" },
+    { id: "lo.d.kaa-tuun", en: "ກາຕູນ", fr: "dessin animé / BD", rom: "kàa-tùun" },
+    { id: "lo.d.ten", en: "ເຕັ້ນ", fr: "danser (moderne)", rom: "tên" },
+    { id: "lo.d.tuek-bet", en: "ຕຶກເບັດ", fr: "pêcher à la ligne", rom: "túek-bét" },
+    { id: "lo.d.tang-khaaem", en: "ຕັ້ງແຄ້ມ", fr: "camper", rom: "tâng-khâaem" },
+    { id: "lo.d.piin-phuu", en: "ປີນພູ", fr: "faire de la randonnée en montagne", rom: "pìin-phúu" },
+    { id: "lo.d.tam-huuk", en: "ຕ່ຳຫູກ", fr: "tisser", rom: "tam-hȕuk" },
+    { id: "lo.d.lin-phai", en: "ຫຼິ້ນໄພ້", fr: "jouer aux cartes", rom: "lȉn-phâi" },
+    { id: "lo.d.huay-2", en: "ຫວຍ", fr: "loterie", rom: "hǔay" },
+    { id: "lo.d.ngaan-liang", en: "ງານລ້ຽງ", fr: "réception / banquet", rom: "ngáan-lîang" },
+    { id: "lo.d.van-phak-phaawn", en: "ວັນພັກຜ່ອນ", fr: "vacances", rom: "ván-phak-phaawn" },
+  ],
+});

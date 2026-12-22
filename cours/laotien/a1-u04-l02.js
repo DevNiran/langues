@@ -18,7 +18,7 @@ Cours.lecon("laotien", {
   ],
   romanisation: {"ອັນນີ້ລາຄາເທົ່າໃດ": "àn-nîi láa-kháa thao-dài", "ອັນນີ້": "àn-nîi", "ລາຄາ": "láa-kháa", "ເທົ່າໃດ": "thao-dài", "ອັນນີ້ ລາຄາ ເທົ່າໃດ": "àn-nîi láa-kháa thao-dài", "ສອງໝື່ນກີບ": "sǎawng muuen kȉip", "ສອງ": "sǎawng", "ໝື່ນ": "muuen", "ກີບ": "kȉip", "ສອງ ໝື່ນ ກີບ": "sǎawng muuen kȉip", "ໝາສອງໂຕ": "mǎa sǎawng tòo", "ໝາ": "mǎa", "ໂຕ": "tòo", "ໝາ ສອງ ໂຕ": "mǎa sǎawng tòo", "ລູກສາມຄົນ": "lûuk sǎam khón", "ລູກ": "lûuk", "ສາມ": "sǎam", "ຄົນ": "khón", "ລູກ ສາມ ຄົນ": "lûuk sǎam khón", "ນ້ຳສອງແກ້ວ": "nâm sǎawng kâaeo", "ນ້ຳ": "nâm", "ແກ້ວ": "kâaeo", "ນ້ຳ ສອງ ແກ້ວ": "nâm sǎawng kâaeo", "ຫ້າໝື່ນ": "hȁa muuen", "ຄັນ": "khán"},
   grammaire: `## Compter des choses
-L'ordre est : **nom + nombre + classificateur**.
+L'ordre est : **nom + nombre + classificateur**. Avec « un », le nombre passe volontiers à la fin : *ຄົນໜຶ່ງ* (khón nueng), une personne.
 
 | Classificateur | Pour | Exemple |
 |---|---|---|

@@ -1,0 +1,63 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Émotions et relations) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u39-l01",
+  titre: "Émotions et relations 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ຄວາມສຸກ, ຄວາມທຸກ, ຄວາມໂກດ…"],
+  vocabulaire: [
+    { id: "lo.d.khwaam-suk", en: "ຄວາມສຸກ", fr: "bonheur", rom: "khwáam-súk" },
+    { id: "lo.d.khwaam-thuk", en: "ຄວາມທຸກ", fr: "souffrance", rom: "khwáam-thuk" },
+    { id: "lo.d.khwaam-koot", en: "ຄວາມໂກດ", fr: "colère", rom: "khwáam-kȍot" },
+    { id: "lo.d.khwaam-yaan", en: "ຄວາມຢ້ານ", fr: "peur", rom: "khwáam-yâan" },
+    { id: "lo.d.khwaam-kang-von", en: "ຄວາມກັງວົນ", fr: "inquiétude", rom: "khwáam-kàng-vón" },
+    { id: "lo.d.khwaam-phuum-jai", en: "ຄວາມພູມໃຈ", fr: "fierté", rom: "khwáam-phúum-jài" },
+    { id: "lo.d.khwaam-vai-jai", en: "ຄວາມໄວ້ໃຈ", fr: "confiance", rom: "khwáam-vâi-jài" },
+    { id: "lo.d.vai-jai", en: "ໄວ້ໃຈ", fr: "faire confiance", rom: "vâi-jài" },
+    { id: "lo.d.khwaam-ot-thon", en: "ຄວາມອົດທົນ", fr: "patience", rom: "khwáam-ót-thón" },
+    { id: "lo.d.khwaam-it-saa", en: "ຄວາມອິດສາ", fr: "jalousie", rom: "khwáam-ít-sǎa" },
+    { id: "lo.d.aa-lom", en: "ອາລົມ", fr: "humeur", rom: "àa-lóm" },
+    { id: "lo.d.jit-jai", en: "ຈິດໃຈ", fr: "moral / esprit", rom: "jít-jài" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u39-l02",
+  titre: "Émotions et relations 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : ອົກຫັກ, ຕົກຫຼຸມຮັກ, ເລີກກັນ…"],
+  vocabulaire: [
+    { id: "lo.d.ok-hak", en: "ອົກຫັກ", fr: "avoir le cœur brisé", rom: "ók-hák" },
+    { id: "lo.d.tok-lum-hak", en: "ຕົກຫຼຸມຮັກ", fr: "tomber amoureux", rom: "tók-lǔm-hak" },
+    { id: "lo.d.looek-kan", en: "ເລີກກັນ", fr: "se séparer", rom: "lôoek-kàn" },
+    { id: "lo.d.khuuen-dii-kan", en: "ຄືນດີກັນ", fr: "se réconcilier", rom: "khúuen-dìi-kàn" },
+    { id: "lo.d.thiang-kan", en: "ຖຽງກັນ", fr: "se quereller", rom: "thǐang-kàn" },
+    { id: "lo.d.nyaawng-nyaaw", en: "ຍ້ອງຍໍ", fr: "complimenter", rom: "nyâawng-nyáaw" },
+    { id: "lo.d.ti", en: "ຕິ", fr: "critiquer", rom: "tí" },
+    { id: "lo.d.ti-tian", en: "ຕິຕຽນ", fr: "reprocher", rom: "tí-tìan" },
+    { id: "lo.d.paawp-jai", en: "ປອບໃຈ", fr: "consoler", rom: "pȁawp-jài" },
+    { id: "lo.d.hai-kam-lang-jai", en: "ໃຫ້ກຳລັງໃຈ", fr: "encourager", rom: "hȁi-kàm-láng-jài" },
+    { id: "lo.d.kam-lang-jai", en: "ກຳລັງໃຈ", fr: "soutien moral", rom: "kàm-láng-jài" },
+    { id: "lo.d.laawk-luang", en: "ຫຼອກລວງ", fr: "tromper / duper", rom: "lȁawk-lúang" },
+    { id: "lo.d.tua", en: "ຕົວະ", fr: "mentir (à quelqu'un)", rom: "túa" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u39-l03",
+  titre: "Émotions et relations 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ນິນທາ, ເຍາະເຍີ້ຍ, ເຄົາລົບ…"],
+  vocabulaire: [
+    { id: "lo.d.nin-thaa", en: "ນິນທາ", fr: "médire", rom: "nín-tháa" },
+    { id: "lo.d.nyaw-nyooey", en: "ເຍາະເຍີ້ຍ", fr: "se moquer", rom: "nyaw-nyôoey" },
+    { id: "lo.d.khao-lop", en: "ເຄົາລົບ", fr: "respecter", rom: "kháo-lop" },
+    { id: "lo.d.duu-laae", en: "ດູແລ", fr: "prendre soin de", rom: "dùu-láae" },
+    { id: "lo.d.pen-huang", en: "ເປັນຫ່ວງ", fr: "se faire du souci", rom: "pèn-huang" },
+    { id: "lo.d.sao-2", en: "ເສົ້າ", fr: "triste", rom: "sȁo" },
+    { id: "lo.d.hen-jai", en: "ເຫັນໃຈ", fr: "compatir", rom: "hěn-jài" },
+    { id: "lo.d.song-saan", en: "ສົງສານ", fr: "avoir pitié", rom: "sǒng-sǎan" },
+    { id: "lo.d.man-maai", en: "ໝັ້ນໝາຍ", fr: "se fiancer", rom: "mȁn-mǎai" },
+    { id: "lo.d.ngaan-taaeng-ngaan", en: "ງານແຕ່ງງານ", fr: "mariage (fête)", rom: "ngáan-taaeng-ngáan" },
+    { id: "lo.d.ngaan-sop", en: "ງານສົບ", fr: "funérailles", rom: "ngáan-sóp" },
+    { id: "lo.d.van-khop-haawp", en: "ວັນຄົບຮອບ", fr: "anniversaire (événement)", rom: "ván-khop-hâawp" },
+  ],
+});

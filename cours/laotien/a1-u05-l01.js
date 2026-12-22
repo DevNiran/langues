@@ -17,7 +17,7 @@ Cours.lecon("laotien", {
     { id: "lo.khaawng", en: "ຂອງ", rom: "khǎawng", fr: "de (possession)" },
     { id: "lo.mii", en: "ມີ", rom: "míi", fr: "avoir / il y a" },
   ],
-  romanisation: {"ນີ້ແມ່ນແມ່ຂອງຂ້ອຍ": "nîi maaen maae khǎawng khȁawy", "ນີ້": "nîi", "ແມ່ນ": "maaen", "ແມ່": "maae", "ຂອງ": "khǎawng", "ຂ້ອຍ": "khȁawy", "ນີ້ ແມ່ນ ແມ່ ຂອງ ຂ້ອຍ": "nîi maaen maae khǎawng khȁawy", "ຂ້ອຍມີອ້າຍໜຶ່ງຄົນ": "khȁawy míi âai nueng khón", "ມີ": "míi", "ອ້າຍ": "âai", "ໜຶ່ງ": "nueng", "ຄົນ": "khón", "ຂ້ອຍ ມີ ອ້າຍ ໜຶ່ງ ຄົນ": "khȁawy míi âai nueng khón", "ເຈົ້າມີລູກບໍ່": "jâo míi lûuk baaw", "ເຈົ້າ": "jâo", "ລູກ": "lûuk", "ບໍ່": "baaw", "ເຈົ້າ ມີ ລູກ ບໍ່": "jâo míi lûuk baaw", "ຂ້ອຍບໍ່ມີລູກ": "khȁawy baaw míi lûuk", "ຂ້ອຍ ບໍ່ ມີ ລູກ": "khȁawy baaw míi lûuk", "ຄອບຄົວຂອງຂ້ອຍມີຫ້າຄົນ": "khâawp-khúa khǎawng khȁawy míi hȁa khón", "ຄອບຄົວ": "khâawp-khúa", "ຫ້າ": "hȁa", "ຄອບຄົວ ຂອງ ຂ້ອຍ ມີ ຫ້າ ຄົນ": "khâawp-khúa khǎawng khȁawy míi hȁa khón", "ເອື້ອຍ": "ûeay", "ນ້ອງ": "nâawng", "ແມ່ຕູ້": "maae-tûu"},
+  romanisation: {"ນີ້ແມ່ນແມ່ຂອງຂ້ອຍ": "nîi maaen maae khǎawng khȁawy", "ນີ້": "nîi", "ແມ່ນ": "maaen", "ແມ່": "maae", "ຂອງ": "khǎawng", "ຂ້ອຍ": "khȁawy", "ນີ້ ແມ່ນ ແມ່ ຂອງ ຂ້ອຍ": "nîi maaen maae khǎawng khȁawy", "ຂ້ອຍມີອ້າຍຄົນໜຶ່ງ": "khȁawy míi âai khón nueng", "ມີ": "míi", "ອ້າຍ": "âai", "ຄົນ": "khón", "ໜຶ່ງ": "nueng", "ຂ້ອຍ ມີ ອ້າຍ ຄົນ ໜຶ່ງ": "khȁawy míi âai khón nueng", "ເຈົ້າມີລູກບໍ່": "jâo míi lûuk baaw", "ເຈົ້າ": "jâo", "ລູກ": "lûuk", "ບໍ່": "baaw", "ເຈົ້າ ມີ ລູກ ບໍ່": "jâo míi lûuk baaw", "ຂ້ອຍບໍ່ມີລູກ": "khȁawy baaw míi lûuk", "ຂ້ອຍ ບໍ່ ມີ ລູກ": "khȁawy baaw míi lûuk", "ຄອບຄົວຂອງຂ້ອຍມີຫ້າຄົນ": "khâawp-khúa khǎawng khȁawy míi hȁa khón", "ຄອບຄົວ": "khâawp-khúa", "ຫ້າ": "hȁa", "ຄອບຄົວ ຂອງ ຂ້ອຍ ມີ ຫ້າ ຄົນ": "khâawp-khúa khǎawng khȁawy míi hȁa khón", "ເອື້ອຍ": "ûeay", "ນ້ອງ": "nâawng", "ແມ່ຕູ້": "maae-tûu"},
   grammaire: `## Mon, ton, son : ຂອງ
 **Nom + ຂອງ + personne** : *ແມ່ຂອງຂ້ອຍ* (maae khǎawng khȁawy) — ma mère. À l'oral, on dit souvent sans ຂອງ : *ແມ່ຂ້ອຍ* (maae khȁawy).
 
@@ -36,12 +36,12 @@ On s'appelle par des mots de famille, selon l'âge : *ອ້າຍ* (âai) et *�
     { type: "paires", paires: [["ຜົວ", "mari"], ["ອ້າຍ", "grand frère"], ["ແມ່", "mère"], ["ມີ", "avoir"]] },
     { type: "qcm", consigne: "Une serveuse semble un peu plus âgée que vous. Comment l'appeler ?", question: "S'adresser à elle", options: ["ເອື້ອຍ", "ນ້ອງ", "ແມ່ຕູ້"], reponse: "ເອື້ອຍ", explication: "ເອື້ອຍ, grande sœur : poli et chaleureux." },
     { type: "traduction", sens: "en-fr", question: "ນີ້ແມ່ນແມ່ຂອງຂ້ອຍ", reponses: ["C'est ma mère. / Voici ma mère."] },
-    { type: "ecoute", audio: "ຂ້ອຍມີອ້າຍໜຶ່ງຄົນ", traduction: "J'ai un grand frère.", options: ["ຂ້ອຍມີອ້າຍໜຶ່ງຄົນ", "ຄອບຄົວຂອງຂ້ອຍມີຫ້າຄົນ", "ເຈົ້າມີລູກບໍ່"], reponse: "ຂ້ອຍມີອ້າຍໜຶ່ງຄົນ" },
+    { type: "ecoute", audio: "ຂ້ອຍມີອ້າຍຄົນໜຶ່ງ", traduction: "J'ai un grand frère.", options: ["ຂ້ອຍມີອ້າຍຄົນໜຶ່ງ", "ຄອບຄົວຂອງຂ້ອຍມີຫ້າຄົນ", "ເຈົ້າມີລູກບໍ່"], reponse: "ຂ້ອຍມີອ້າຍຄົນໜຶ່ງ" },
     { type: "ordre", question: "Avez-vous des enfants ?", mots: ["ເຈົ້າ", "ມີ", "ລູກ", "ບໍ່"], reponses: ["ເຈົ້າ ມີ ລູກ ບໍ່"] },
     { type: "paires", paires: [["ພໍ່", "père"], ["ຂອງ", "de (possession)"], ["ພໍ່ຕູ້", "grand-père"], ["ເອື້ອຍ", "grande sœur"]] },
     { type: "traduction", sens: "en-fr", question: "ຂ້ອຍບໍ່ມີລູກ", reponses: ["Je n'ai pas d'enfants. / Je n'ai pas d'enfant."] },
     { type: "ordre", question: "C'est ma mère.", mots: ["ນີ້", "ແມ່ນ", "ແມ່", "ຂອງ", "ຂ້ອຍ"], reponses: ["ນີ້ ແມ່ນ ແມ່ ຂອງ ຂ້ອຍ"] },
-    { type: "traduction", sens: "fr-en", question: "J'ai un grand frère.", reponses: ["ຂ້ອຍມີອ້າຍໜຶ່ງຄົນ"] },
+    { type: "traduction", sens: "fr-en", question: "J'ai un grand frère.", reponses: ["ຂ້ອຍມີອ້າຍຄົນໜຶ່ງ"] },
     { type: "dictee", audio: "ເຈົ້າມີລູກບໍ່", traduction: "Avez-vous des enfants ?", reponses: ["ເຈົ້າມີລູກບໍ່"] },
     { type: "trous", question: "ຄອບຄົວ___ຂ້ອຍມີຫ້າຄົນ (Dans ma famille, nous sommes cinq.)", indice: "de (possession)", reponses: ["ຂອງ"] },
     { type: "traduction", sens: "fr-en", question: "Je n'ai pas d'enfants.", reponses: ["ຂ້ອຍບໍ່ມີລູກ"] },

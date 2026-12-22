@@ -61,16 +61,26 @@ Cours.parcours("laotien", {
         ] },
         { id: "a2-u03", titre: "3. Les verbes en série", description: "ໄປ, ມາ, ໃຫ້.", lecons: [
           L("a2-u03-l01", "Enchaîner les verbes", true),
+          L("a2-u03-l02", "Compter tout : les classificateurs", true),
         ] },
         { id: "a2-u04", titre: "4. Relier les idées", description: "ເພາະ, ແຕ່, ຖ້າ.", lecons: [
           L("a2-u04-l01", "Relier les idées", true),
+          L("a2-u04-l02", "Quand, avant, depuis, jusqu'à", true),
         ] },
         { id: "a2-u05", titre: "5. Le ton de la phrase", description: "ແດ່, ເດີ, ເນາະ, ເທາະ.", lecons: [
           L("a2-u05-l01", "Les petits mots de la conversation", true),
+          L("a2-u05-l02", "Au téléphone et par message", true),
         ] },
         { id: "a2-u06", titre: "6. Au Laos", description: "Voyage et santé.", lecons: [
           L("a2-u06-l01", "En voyage", true),
           L("a2-u06-l02", "Chez le médecin", true),
+        ] },
+        { id: "a2-u07", titre: "7. Vivre et travailler", description: "Se loger, travailler.", lecons: [
+          L("a2-u07-l01", "Se loger", true),
+          L("a2-u07-l02", "Au travail", true),
+        ] },
+        { id: "a2-u08", titre: "8. Quantités", description: "Tout, rien, chacun, la plupart.", lecons: [
+          L("a2-u08-l01", "Tout, chaque, rien, personne", true),
         ] },
       ],
     },
@@ -85,9 +95,25 @@ Cours.parcours("laotien", {
         ] },
         { id: "b1-u03", titre: "3. Donner son avis", description: "ຄິດວ່າ, ອາດຈະ.", lecons: [
           L("b1-u03-l01", "Donner son avis", true),
+          L("b1-u03-l02", "Argumenter et nuancer", true),
         ] },
         { id: "b1-u04", titre: "4. Laotien et thaï", description: "Ressemblances, différences et faux amis.", lecons: [
           L("b1-u04-l01", "Laotien et thaï : les différences utiles", true),
+        ] },
+        { id: "b1-u05", titre: "5. Supposer et rapporter", description: "Hypothèses, regrets, paroles rapportées.", lecons: [
+          L("b1-u05-l01", "Suppositions et regrets", true),
+          L("b1-u05-l02", "Rapporter des paroles", true),
+        ] },
+        { id: "b1-u06", titre: "6. Préciser l'action", description: "Résultat et manière.", lecons: [
+          L("b1-u06-l01", "Aller au bout de l'action", true),
+          L("b1-u06-l02", "Dire comment : la manière", true),
+        ] },
+        { id: "b1-u07", titre: "7. Se raconter", description: "Sa vie, les fêtes et les traditions.", lecons: [
+          L("b1-u07-l01", "Raconter sa vie", true),
+          L("b1-u07-l02", "Fêtes et traditions", true),
+        ] },
+        { id: "b1-u08", titre: "8. Régler un problème", description: "Réclamer, déclarer, trouver une solution.", lecons: [
+          L("b1-u08-l01", "Régler un problème", true),
         ] },
       ],
     },
@@ -100,6 +126,18 @@ Cours.parcours("laotien", {
         { id: "b2-u02", titre: "2. Mots savants", description: "Origine pali et sanskrite.", lecons: [
           L("b2-u02-l01", "Les mots savants", true),
         ] },
+        { id: "b2-u03", titre: "3. Débattre et comprendre la société", description: "Points de vue, école, travail.", lecons: [
+          L("b2-u03-l01", "Débattre", true),
+          L("b2-u03-l02", "École, travail, société", true),
+        ] },
+        { id: "b2-u04", titre: "4. Nature et économie", description: "Environnement, chiffres et prix.", lecons: [
+          L("b2-u04-l01", "Nature et environnement", true),
+          L("b2-u04-l02", "Économie et chiffres", true),
+        ] },
+        { id: "b2-u05", titre: "5. Démarches et langue parlée", description: "Papiers officiels, puis laotien parlé vite.", lecons: [
+          L("b2-u05-l01", "Papiers et démarches", true),
+          L("b2-u05-l02", "Le laotien de tous les jours, parlé vite", true),
+        ] },
       ],
     },
     {
@@ -107,9 +145,21 @@ Cours.parcours("laotien", {
       unites: [
         { id: "c1-u01", titre: "1. Les registres", description: "Courant, soutenu, langue des moines.", lecons: [
           L("c1-u01-l01", "Les registres", true),
+          L("c1-u01-l02", "Écrire : du message à la lettre officielle", true),
         ] },
         { id: "c1-u02", titre: "2. Expressions", description: "Le cœur, ໃຈ, dans tous ses états.", lecons: [
           L("c1-u02-l01", "Expressions et images", true),
+        ] },
+        { id: "c1-u03", titre: "3. Parler en public et institutions", description: "Discours et vie politique.", lecons: [
+          L("c1-u03-l01", "Prendre la parole en public", true),
+          L("c1-u03-l02", "Institutions et politique", true),
+        ] },
+        { id: "c1-u04", titre: "4. Croyances et précision", description: "Bouddhisme, mot juste.", lecons: [
+          L("c1-u04-l01", "Bouddhisme et croyances", true),
+          L("c1-u04-l02", "Choisir le mot juste", true),
+        ] },
+        { id: "c1-u05", titre: "5. Proverbes", description: "La sagesse populaire.", lecons: [
+          L("c1-u05-l01", "Proverbes et sagesse", true),
         ] },
       ],
     },
@@ -118,6 +168,15 @@ Cours.parcours("laotien", {
       unites: [
         { id: "c2-u01", titre: "1. Littérature", description: "Contes, épopée et chant.", lecons: [
           L("c2-u01-l01", "Lire et écouter la littérature", true),
+          L("c2-u01-l02", "Lire un article entier", true),
+        ] },
+        { id: "c2-u02", titre: "2. Droit et poésie", description: "Contrats, images et chansons.", lecons: [
+          L("c2-u02-l01", "Contrats et textes de loi", true),
+          L("c2-u02-l02", "Images, poésie et chansons", true),
+        ] },
+        { id: "c2-u03", titre: "3. Penser en laotien", description: "Dire l'idée plutôt que les mots, puis le bilan.", lecons: [
+          L("c2-u03-l01", "Penser en laotien", true),
+          L("c2-u03-l02", "Bilan : tout mettre ensemble", true),
         ] },
       ],
     },
@@ -226,6 +285,129 @@ Cours.parcours("laotien", {
         ] },
         { id: "voc-u24", titre: "24. Langage familier", description: "11 mots, 1 leçon. Accès libre, dans l'ordre qui vous plaît.", lecons: [
           { id: "voc-u24-l01", titre: "ມ່ວນຫຼາຍ, ໂອ້ຍ, ໄປໃສມາ…", fichier: "vocab-24.js", libre: true },
+        ] },
+        { id: "voc-u25", titre: "25. Mots outils de l'écrit", description: "112 mots, 8 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u25-l01", titre: "ວ່າ, ສາມາດ, ຢ່າງ…", fichier: "vocab-25.js", libre: true },
+          { id: "voc-u25-l02", titre: "ພາຍໃນ, ຄື, ສ່ວນ…", fichier: "vocab-25.js", libre: true },
+          { id: "voc-u25-l03", titre: "ເທົ່ານັ້ນ, ເອງ, ສະນັ້ນ…", fichier: "vocab-25.js", libre: true },
+          { id: "voc-u25-l04", titre: "ຫຼັງຈາກນັ້ນ, ຂ້ອນຂ້າງ, ຍິ່ງ…", fichier: "vocab-25.js", libre: true },
+          { id: "voc-u25-l05", titre: "ກະທັນຫັນ, ດົນນານ, ຊຶ່ງ…", fichier: "vocab-25.js", libre: true },
+          { id: "voc-u25-l06", titre: "ແຕ່ວ່າ, ວ່າດ້ວຍ, ໂດຍຜ່ານ…", fichier: "vocab-25.js", libre: true },
+          { id: "voc-u25-l07", titre: "ຈົ່ງ, ປະຈຳ, ປະຈຳປີ…", fichier: "vocab-25.js", libre: true },
+          { id: "voc-u25-l08", titre: "ບາງຢ່າງ, ຕໍ່ໜ້າ, ຕົ້ນຕໍ…", fichier: "vocab-25.js", libre: true },
+        ] },
+        { id: "voc-u26", titre: "26. Verbes 3", description: "105 mots, 7 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u26-l01", titre: "ຈັດ, ສະແດງ, ນຳໃຊ້…", fichier: "vocab-26.js", libre: true },
+          { id: "voc-u26-l02", titre: "ປະກາດ, ຮຽກຮ້ອງ, ສະໜອງ…", fichier: "vocab-26.js", libre: true },
+          { id: "voc-u26-l03", titre: "ຂະຫຍາຍ, ແລກປ່ຽນ, ຈັດການ…", fichier: "vocab-26.js", libre: true },
+          { id: "voc-u26-l04", titre: "ຮັບຮູ້, ແຕກ, ຫັກ…", fichier: "vocab-26.js", libre: true },
+          { id: "voc-u26-l05", titre: "ຕັດສິນ, ສັງເກດ, ຟື້ນຟູ…", fichier: "vocab-26.js", libre: true },
+          { id: "voc-u26-l06", titre: "ຫົດ, ແລ່, ຈົ່ມ…", fichier: "vocab-26.js", libre: true },
+          { id: "voc-u26-l07", titre: "ໂອນ, ຖອນ, ກູ້ຢືມ…", fichier: "vocab-26.js", libre: true },
+        ] },
+        { id: "voc-u27", titre: "27. Idées et notions", description: "72 mots, 5 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u27-l01", titre: "ສິ່ງ, ເລື່ອງ, ແບບ…", fichier: "vocab-27.js", libre: true },
+          { id: "voc-u27-l02", titre: "ຄວາມສາມາດ, ມູນຄ່າ, ຄຸນຄ່າ…", fichier: "vocab-27.js", libre: true },
+          { id: "voc-u27-l03", titre: "ປະສິດທິພາບ, ລາຍລະອຽດ, ຄວາມຮູ້…", fichier: "vocab-27.js", libre: true },
+          { id: "voc-u27-l04", titre: "ຄວາມພະຍາຍາມ, ຄວາມເຂົ້າໃຈ, ຄວາມຮັບຜິດຊອບ…", fichier: "vocab-27.js", libre: true },
+          { id: "voc-u27-l05", titre: "ຄວາມຜິດ, ຄວາມລັບ, ຄວາມກ້າວໜ້າ…", fichier: "vocab-27.js", libre: true },
+        ] },
+        { id: "voc-u28", titre: "28. Personnes et rôles", description: "56 mots, 4 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u28-l01", titre: "ຜູ້, ນາງ, ທ້າວ…", fichier: "vocab-28.js", libre: true },
+          { id: "voc-u28-l02", titre: "ຜູ້ຈັດການ, ຜູ້ອຳນວຍການ, ເລຂາ…", fichier: "vocab-28.js", libre: true },
+          { id: "voc-u28-l03", titre: "ຍາມ, ຊ່າງໄຟ, ຊ່າງແປງລົດ…", fichier: "vocab-28.js", libre: true },
+          { id: "voc-u28-l04", titre: "ຍິງສາວ, ເຈົ້າບ່າວ, ເຈົ້າສາວ…", fichier: "vocab-28.js", libre: true },
+        ] },
+        { id: "voc-u29", titre: "29. Santé et médecine", description: "53 mots, 4 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u29-l01", titre: "ໂຣກ, ອາການ, ເຊື້ອພະຍາດ…", fichier: "vocab-29.js", libre: true },
+          { id: "voc-u29-l02", titre: "ໄຂ້ຍຸງ, ໄຂ້ເລືອດອອກ, ເບົາຫວານ…", fichier: "vocab-29.js", libre: true },
+          { id: "voc-u29-l03", titre: "ຄາງກະໄຕ, ຄາງ, ແກ້ມ…", fichier: "vocab-29.js", libre: true },
+          { id: "voc-u29-l04", titre: "ບວມ, ໝົດສະຕິ, ອ່ອນເພຍ…", fichier: "vocab-29.js", libre: true },
+        ] },
+        { id: "voc-u30", titre: "30. À table", description: "67 mots, 5 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u30-l01", titre: "ເຂົ້າປຽກ, ເຂົ້າຂົ້ວ, ເຂົ້າປຽກເສັ້ນ…", fichier: "vocab-30.js", libre: true },
+          { id: "voc-u30-l02", titre: "ຂ່າ, ຂີງ, ໃບຂີ້ຫູດ…", fichier: "vocab-30.js", libre: true },
+          { id: "voc-u30-l03", titre: "ໄຂ່ຈືນ, ໄຂ່ດາວ, ໄຂ່ຕົ້ມ…", fichier: "vocab-30.js", libre: true },
+          { id: "voc-u30-l04", titre: "ລິ້ນຈີ່, ໝາກສີດາ, ອະງຸ່ນ…", fichier: "vocab-30.js", libre: true },
+          { id: "voc-u30-l05", titre: "ຈືດ, ຝາດ, ຫອມ…", fichier: "vocab-30.js", libre: true },
+        ] },
+        { id: "voc-u31", titre: "31. Maison et objets", description: "52 mots, 4 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u31-l01", titre: "ອຸປະກອນ, ເຄື່ອງມື, ເຄື່ອງໃຊ້…", fichier: "vocab-31.js", libre: true },
+          { id: "voc-u31-l02", titre: "ກະຕ່າ, ກ່ອງ, ຂວດ…", fichier: "vocab-31.js", libre: true },
+          { id: "voc-u31-l03", titre: "ປັກສຽບ, ກະດານ, ກະຈົກ…", fichier: "vocab-31.js", libre: true },
+          { id: "voc-u31-l04", titre: "ເຕົາລີດ, ລີດຜ້າ, ແປງຖູແຂ້ວ…", fichier: "vocab-31.js", libre: true },
+        ] },
+        { id: "voc-u32", titre: "32. Ville, transports, téléphone", description: "52 mots, 4 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u32-l01", titre: "ຖະໜົນໃຫຍ່, ຮ່ອມ, ວົງວຽນ…", fichier: "vocab-32.js", libre: true },
+          { id: "voc-u32-l02", titre: "ໝວກກັນກະທົບ, ຢາງລົດ, ຢາງແຕກ…", fichier: "vocab-32.js", libre: true },
+          { id: "voc-u32-l03", titre: "ຮ້ານຕັດຜົມ, ໂຮງຮູບເງົາ, ສະໜາມກິລາ…", fichier: "vocab-32.js", libre: true },
+          { id: "voc-u32-l04", titre: "ໜ້າຈໍ, ສາຍສາກ, ສາກໄຟ…", fichier: "vocab-32.js", libre: true },
+        ] },
+        { id: "voc-u33", titre: "33. Nature, temps, animaux", description: "68 mots, 5 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u33-l01", titre: "ໂລກຮ້ອນ, ອຸນຫະພູມ, ອົງສາ…", fichier: "vocab-33.js", libre: true },
+          { id: "voc-u33-l02", titre: "ຖ້ຳ, ຫ້ວຍ, ທະເລສາບ…", fichier: "vocab-33.js", libre: true },
+          { id: "voc-u33-l03", titre: "ແກ່ນ, ໜາມ, ໄມ້ສັກ…", fichier: "vocab-33.js", libre: true },
+          { id: "voc-u33-l04", titre: "ນົກເຂົາ, ນົກເຄົ້າ, ກາ…", fichier: "vocab-33.js", libre: true },
+          { id: "voc-u33-l05", titre: "ແມງວັນ, ແມງກະເບື້ອ, ແມງສາບ…", fichier: "vocab-33.js", libre: true },
+        ] },
+        { id: "voc-u34", titre: "34. Études et savoir", description: "42 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u34-l01", titre: "ວິຊາ, ວິຊາຄະນິດສາດ, ເຄມີ…", fichier: "vocab-34.js", libre: true },
+          { id: "voc-u34-l02", titre: "ສະກົດ, ບົດຝຶກຫັດ, ວຽກບ້ານ…", fichier: "vocab-34.js", libre: true },
+          { id: "voc-u34-l03", titre: "ໄມ້ບັນທັດ, ແຕ້ມ, ຄັດລອກ…", fichier: "vocab-34.js", libre: true },
+        ] },
+        { id: "voc-u35", titre: "35. Argent et travail", description: "43 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u35-l01", titre: "ງານ, ວຽກງານ, ໜ້າວຽກ…", fichier: "vocab-35.js", libre: true },
+          { id: "voc-u35-l02", titre: "ທຶນ, ລົງທຶນ, ຂາດທຶນ…", fichier: "vocab-35.js", libre: true },
+          { id: "voc-u35-l03", titre: "ສາງ, ຂົນສົ່ງ, ການບໍລິການ…", fichier: "vocab-35.js", libre: true },
+        ] },
+        { id: "voc-u36", titre: "36. Actualité et État", description: "50 mots, 4 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u36-l01", titre: "ສະຫະລັດ, ແຫ່ງຊາດ, ສາກົນ…", fichier: "vocab-36.js", libre: true },
+          { id: "voc-u36-l02", titre: "ລະເບີດ, ລະເບີດບໍ່ທັນແຕກ, ຄວາມສະຫງົບ…", fichier: "vocab-36.js", libre: true },
+          { id: "voc-u36-l03", titre: "ອາຊຽນ, ປະເທດເພື່ອນບ້ານ, ປະຊາກອນ…", fichier: "vocab-36.js", libre: true },
+          { id: "voc-u36-l04", titre: "ຈັບກຸມ, ນັກໂທດ, ຍຸຕິທຳ…", fichier: "vocab-36.js", libre: true },
+        ] },
+        { id: "voc-u37", titre: "37. Pays et lieux du Laos", description: "38 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u37-l01", titre: "ຫຼວງພະບາງ, ວັງວຽງ, ສະຫວັນນະເຂດ…", fichier: "vocab-37.js", libre: true },
+          { id: "voc-u37-l02", titre: "ບໍລິຄຳໄຊ, ສາລະວັນ, ເຊກອງ…", fichier: "vocab-37.js", libre: true },
+          { id: "voc-u37-l03", titre: "ອີຕາລີ, ສະເປນ, ລັດເຊຍ…", fichier: "vocab-37.js", libre: true },
+        ] },
+        { id: "voc-u38", titre: "38. Adjectifs, qualités et défauts", description: "62 mots, 5 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u38-l01", titre: "ສະດວກ, ສະດວກສະບາຍ, ຊັດເຈນ…", fichier: "vocab-38.js", libre: true },
+          { id: "voc-u38-l02", titre: "ສັບສົນ, ຮຸນແຮງ, ຮ້າຍແຮງ…", fichier: "vocab-38.js", libre: true },
+          { id: "voc-u38-l03", titre: "ນິຍົມ, ສວຍງາມ, ໜ້າຮັກ…", fichier: "vocab-38.js", libre: true },
+          { id: "voc-u38-l04", titre: "ມື່ນ, ໜຽວ, ຂຸ່ນ…", fichier: "vocab-38.js", libre: true },
+          { id: "voc-u38-l05", titre: "ເບີກບານ, ຕະຫຼົກ, ອົບອຸ່ນ…", fichier: "vocab-38.js", libre: true },
+        ] },
+        { id: "voc-u39", titre: "39. Émotions et relations", description: "37 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u39-l01", titre: "ຄວາມສຸກ, ຄວາມທຸກ, ຄວາມໂກດ…", fichier: "vocab-39.js", libre: true },
+          { id: "voc-u39-l02", titre: "ອົກຫັກ, ຕົກຫຼຸມຮັກ, ເລີກກັນ…", fichier: "vocab-39.js", libre: true },
+          { id: "voc-u39-l03", titre: "ນິນທາ, ເຍາະເຍີ້ຍ, ເຄົາລົບ…", fichier: "vocab-39.js", libre: true },
+        ] },
+        { id: "voc-u40", titre: "40. Sport, arts, loisirs", description: "36 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u40-l01", titre: "ບານເຕະ, ບານບ້ວງ, ບານສົ່ງ…", fichier: "vocab-40.js", libre: true },
+          { id: "voc-u40-l02", titre: "ເສຍໄຊ, ຫຼຽນຄຳ, ກີຕ້າ…", fichier: "vocab-40.js", libre: true },
+          { id: "voc-u40-l03", titre: "ລະຄອນ, ນະວະນິຍາຍ, ກາຕູນ…", fichier: "vocab-40.js", libre: true },
+        ] },
+        { id: "voc-u41", titre: "41. Quantités, temps, repères", description: "47 mots, 4 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u41-l01", titre: "ຊຸມປີ, ທົດສະວັດ, ເຄິ່ງປີ…", fichier: "vocab-41.js", libre: true },
+          { id: "voc-u41-l02", titre: "ທ່ຽງຄືນ, ຕອນກາງເວັນ, ຮຸ່ງເຊົ້າ…", fichier: "vocab-41.js", libre: true },
+          { id: "voc-u41-l03", titre: "ໜ້ອຍກວ່າ, ເກີນໄປ, ເທົ່າກັນ…", fichier: "vocab-41.js", libre: true },
+          { id: "voc-u41-l04", titre: "ທາງໜ້າ, ທາງຫຼັງ, ທາງນອກ…", fichier: "vocab-41.js", libre: true },
+        ] },
+        { id: "voc-u42", titre: "42. Verbes de l'actualité et du travail", description: "65 mots, 5 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u42-l01", titre: "ຮັບປະກັນ, ກວດກາ, ຮັກສາ…", fichier: "vocab-42.js", libre: true },
+          { id: "voc-u42-l02", titre: "ປະຕິບັດຕາມ, ເຜີຍແຜ່, ປົກປ້ອງ…", fichier: "vocab-42.js", libre: true },
+          { id: "voc-u42-l03", titre: "ກວດສອບ, ຊີ້ນຳ, ເນັ້ນ…", fichier: "vocab-42.js", libre: true },
+          { id: "voc-u42-l04", titre: "ທ້າທາຍ, ລົບ, ບວກ…", fichier: "vocab-42.js", libre: true },
+          { id: "voc-u42-l05", titre: "ຄາດຄະເນ, ຄັດເລືອກ, ຍົກລະດັບ…", fichier: "vocab-42.js", libre: true },
+        ] },
+        { id: "voc-u43", titre: "43. Noms de l'actualité et du travail", description: "86 mots, 6 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u43-l01", titre: "ການຈັດຕັ້ງ, ພາກສ່ວນ, ພາກພື້ນ…", fichier: "vocab-43.js", libre: true },
+          { id: "voc-u43-l02", titre: "ການສື່ສານ, ການກໍ່ສ້າງ, ການປົກຄອງ…", fichier: "vocab-43.js", libre: true },
+          { id: "voc-u43-l03", titre: "ລາຍຊື່, ເນື້ອຫາ, ເນື້ອໃນ…", fichier: "vocab-43.js", libre: true },
+          { id: "voc-u43-l04", titre: "ອັນດັບ, ຊະນິດ, ຍຸກ…", fichier: "vocab-43.js", libre: true },
+          { id: "voc-u43-l05", titre: "ຜິວ, ຄວາມຮູ້ສຶກ, ຄວາມຍາກຈົນ…", fichier: "vocab-43.js", libre: true },
+          { id: "voc-u43-l06", titre: "ເອກະຊົນ, ເຕັກໂນໂລຢີ, ເຕັກນິກ…", fichier: "vocab-43.js", libre: true },
         ] },
       ],
     },

@@ -47,7 +47,11 @@ def lire_dictionnaire():
 def mots_des_lecons():
     vus = set()
     for f in glob.glob(os.path.join(DOSSIER, "a*-u*-l*.js")):
-        for m in re.finditer(r'\{ id: "[^"]+", en: "((?:[^"\\]|\\.)*)"', open(f, encoding="utf-8").read()):
+        texte = open(f, encoding="utf-8").read()
+        # Leçon ajoutée après la publication du vocabulaire : retirer ses mots ferait disparaître des identifiants.
+        if texte.startswith("// Le vocabulaire de cette leçon reste"):
+            continue
+        for m in re.finditer(r'\{ id: "[^"]+", en: "((?:[^"\\]|\\.)*)"', texte):
             for v in json.loads('"' + m.group(1) + '"').split(" / "):
                 vus.add(norm(v))
     return vus

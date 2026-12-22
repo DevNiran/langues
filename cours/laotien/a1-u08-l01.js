@@ -21,7 +21,7 @@ Cours.lecon("laotien", {
   romanisation: {"ຂໍເຂົ້າໜຽວແດ່": "khǎaw khȁo-nǐau daae", "ຂໍ": "khǎaw", "ເຂົ້າໜຽວ": "khȁo-nǐau", "ແດ່": "daae", "ຂໍ ເຂົ້າໜຽວ ແດ່": "khǎaw khȁo-nǐau daae", "ຂ້ອຍເອົາລາບໄກ່": "khȁawy ào lâap kai", "ຂ້ອຍ": "khȁawy", "ເອົາ": "ào", "ລາບ": "lâap", "ໄກ່": "kai", "ຂ້ອຍ ເອົາ ລາບ ໄກ່": "khȁawy ào lâap kai", "ບໍ່ເຜັດເດີ": "baaw phét dòoe", "ບໍ່": "baaw", "ເຜັດ": "phét", "ເດີ": "dòoe", "ບໍ່ ເຜັດ ເດີ": "baaw phét dòoe", "ແຊບຫຼາຍ": "sâaep lǎai", "ແຊບ": "sâaep", "ຫຼາຍ": "lǎai", "ແຊບ ຫຼາຍ": "sâaep lǎai", "ໄລ່ເງິນແດ່": "lai ngóen daae", "ໄລ່": "lai", "ເງິນ": "ngóen", "ໄລ່ ເງິນ ແດ່": "lai ngóen daae", "ຂໍນ້ຳແດ່": "khǎaw nâm daae", "ເຈົ້ານ້ຳບໍ່": "jâo nâm baaw", "ນ້ຳແຊບຫຼາຍ": "nâm sâaep lǎai"},
   grammaire: `## Commander
 - **ຂໍ … ແດ່** : *ຂໍເບຍແດ່* (khǎaw bìa daae) — une bière, s'il vous plaît.
-- **ເອົາ …** : *ເອົາເຝີໜຶ່ງຖ້ວຍ* (ào fǒoe nueng thȕay) — je prends un bol de soupe.
+- **ເອົາ …** : *ເອົາເຝີຖ້ວຍໜຶ່ງ* (ào fǒoe thȕay nueng) — je prends un bol de soupe.
 
 ## Régler le piment
 - *ບໍ່ເຜັດ* (baaw phét) — pas épicé

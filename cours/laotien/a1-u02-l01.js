@@ -33,18 +33,18 @@ Changer le ton, c'est changer de mot : *ມາ* (máa) venir, *ໝາ* (mǎa) ch
 ## Trouver le ton
 Regardez d'abord s'il y a un **signe**, puis la **classe** de la consonne.
 
-| Consonne | Sans signe | ◌່ | ◌້ |
+| Consonne | Seule | ◌່ | ◌້ |
 |---|---|---|---|
 | haute | montant ǎ | moyen a | bas desc. ȁ |
-| moyenne | bas à | moyen a | descendant â |
-| basse | haut á | moyen a | descendant â |
+| moyenne | bas à | moyen a | desc. â |
+| basse | haut á | moyen a | desc. â |
 
 ## Les syllabes « fermées »
 Une syllabe qui finit par **k, t, p**, ou par une voyelle courte seule, suit une autre règle :
 
-| Consonne | Voyelle courte | Voyelle longue |
+| Consonne | Courte | Longue |
 |---|---|---|
-| haute ou moyenne | haut á | bas descendant ȁ |
+| haute, moyenne | haut á | bas desc. ȁ |
 | basse | moyen a | descendant â |
 
 *ຮັກ* (hak) aimer, *ມາກ* (mâak) beaucoup (soutenu), *ປາກ* (pȁak) bouche.

@@ -12,7 +12,7 @@ Cours.lecon("laotien", {
     { id: "lo.nak-hian", en: "ນັກຮຽນ", rom: "nak-hían", fr: "élève" },
     { id: "lo.nak-suek-saa", en: "ນັກສຶກສາ", rom: "nak-súek-sǎa", fr: "étudiant" },
     { id: "lo.maaw", en: "ໝໍ", rom: "mǎaw", fr: "médecin" },
-    { id: "lo.puem", en: "ປຶ້ມ", rom: "pûem", fr: "livre" },
+    { id: "lo.puem", en: "ປຶ້ມ", rom: "pûem", fr: "livre", note: "S'écrit aussi ປື້ມ (pûuem) : les deux sont courants." },
     { id: "lo.huean", en: "ເຮືອນ", rom: "húean", fr: "maison" },
     { id: "lo.viang-jan", en: "ວຽງຈັນ", rom: "Víang-Jàn", fr: "Vientiane" },
   ],
@@ -25,7 +25,7 @@ Cours.lecon("laotien", {
 | **ຢູ່** | lieu | *ຂ້ອຍຢູ່ເຮືອນ* (khȁawy yuu húean) — je suis à la maison |
 
 ## Dire non
-- Pour ແມ່ນ et ເປັນ : **ບໍ່ແມ່ນ**. *ຂ້ອຍບໍ່ແມ່ນຄູ* (khȁawy baaw maaen khúu) — je ne suis pas professeur.
+- Pour ແມ່ນ et ເປັນ : **ບໍ່ແມ່ນ**. *ຂ້ອຍບໍ່ແມ່ນຄູ* (khȁawy baaw maaen khúu) — je ne suis pas professeur. On entend aussi *ບໍ່ໄດ້ເປັນ* (baaw dâi pèn).
 - Pour ຢູ່ : **ບໍ່ຢູ່**. *ລາວບໍ່ຢູ່* (láao baaw yuu) — il n'est pas là.
 
 ## Avec un adjectif, pas de verbe « être »
