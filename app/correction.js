@@ -50,10 +50,49 @@
       .replace(/([aeiou])\1+/g, "$1");
   }
 
+  // Japonais : kana tapés alors que la réponse est en kanji. On lit les kana en rōmaji et on compare aux
+  // romanisations, en repliant les voyelles longues et les particules は, へ, を.
+  const KANA = {};
+  "あa いi うu えe おo かka きki くku けke こko さsa しshi すsu せse そso たta ちchi つtsu てte とto なna にni ぬnu ねne のno はha ひhi ふfu へhe ほho まma みmi むmu めme もmo やya ゆyu よyo らra りri るru れre ろro わwa をo んn がga ぎgi ぐgu げge ごgo ざza じji ずzu ぜze ぞzo だda ぢji づzu でde どdo ばba びbi ぶbu べbe ぼbo ぱpa ぴpi ぷpu ぺpe ぽpo ゔvu"
+    .split(" ").forEach((x) => { KANA[x[0]] = x.slice(1); });
+  function kanaRomaji(s) {
+    const h = s.normalize("NFC").replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96)).replace(/[\sー]/g, "");
+    if (!/^[\u3041-\u3096]+$/.test(h)) return null;
+    let r = "";
+    for (const c of h) {
+      const petit = { "ゃ": "ya", "ゅ": "yu", "ょ": "yo", "ぁ": "a", "ぃ": "i", "ぅ": "u", "ぇ": "e", "ぉ": "o" }[c];
+      if (c === "っ") r += "*";
+      else if (petit) r = r.replace(/[iueo]$/, "") + (petit.length > 1 && /(sh|ch|j)$/.test(r.replace(/i$/, "")) ? petit.slice(1) : petit);
+      else r += KANA[c] || "?";
+    }
+    return r.replace(/\*(.)/g, (m, c) => (c === "c" ? "t" : c) + c).replace(/\*/g, "");
+  }
+  function plierRomaji(s) {
+    return normaliser(String(s).replace(/[āīūēō]/g, (c) => ({ "ā": "a", "ī": "i", "ū": "u", "ē": "e", "ō": "o" }[c])))
+      .replace(/[\s']/g, "").replace(/wa/g, "ha").replace(/he/g, "e").replace(/wo/g, "o")
+      .replace(/ou/g, "o").replace(/([aeiou])\1+/g, "$1");
+  }
+  // Kanji tapés (le clavier convertit tout seul) alors que la réponse est en kana : les kana doivent
+  // correspondre, chaque suite de kanji remplace quelques kana.
+  function kanjiPourKana(saisie, ecritures) {
+    const net = (x) => normaliser(x).normalize("NFC").replace(/\s/g, "");
+    const s = net(saisie), kana = s.replace(/[^\u3041-\u30ff]/g, ""), kanji = s.replace(/[^\u3400-\u9fff々]/g, "");
+    if (!kanji || kana.length < 2 || kana.length < kanji.length || kana.length + kanji.length !== s.length) return null;
+    const motif = new RegExp("^" + s.replace(/[\u3400-\u9fff々]+/g, (k) => "[\\u3041-\\u3096]{" + k.length + "," + k.length * 4 + "}") + "$");
+    return ecritures.find((e) => motif.test(net(e)));
+  }
+
   // Réponse en langue cible : écriture d'origine ou romanisation.
   function comparerCible(saisie, ecritures, roms, langueId) {
     const liste = [...ecritures, ...roms.flatMap(romanisations)];
     const r = comparer(saisie, liste);
+    if (r.statut === "correct") return r;
+    if (langueId === "japonais") {
+      const lu = kanaRomaji(normaliser(saisie));
+      if (lu && roms.some((x) => plierRomaji(x) === plierRomaji(lu))) return { statut: "correct", attendue: ecritures[0] };
+      const kana = kanjiPourKana(saisie, ecritures);
+      if (kana && r.statut === "faux") return { statut: "presque", attendue: kana };
+    }
     if (r.statut !== "faux" || !/[a-z]/i.test(saisie)) return r;
     // Pinyin avec les tons en chiffres : « ni3 hao3 ».
     if (langueId === "mandarin" && /[a-zü][1-5]/i.test(saisie)) return comparer(saisie.replace(/([a-zü])[1-5]/gi, "$1"), liste);
