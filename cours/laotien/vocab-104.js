@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Villes, lieux et transports : niveau 3) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u104-l01",
+  titre: "Villes, lieux et transports : niveau 3 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ທາງເໜືອ, ບ່ອນນອນ, ຝາຍ…"],
+  vocabulaire: [
+    { id: "lo.d.thaang-nuea", en: "ທາງເໜືອ", fr: "le nord / côté nord", rom: "tháang-nǔea" },
+    { id: "lo.d.baawn-naawn", en: "ບ່ອນນອນ", fr: "endroit pour dormir", rom: "baawn-náawn" },
+    { id: "lo.d.faai-3", en: "ຝາຍ", fr: "barrage (petit)", rom: "fǎai" },
+    { id: "lo.d.sen-thaang-luang", en: "ເສັ້ນທາງຫຼວງ", fr: "grande route", rom: "sȅn-tháang-lǔang" },
+    { id: "lo.d.thaang-baan", en: "ທາງບ້ານ", fr: "à la maison / au village", rom: "tháang-bâan" },
+    { id: "lo.d.thaang-lot", en: "ທາງລົດ", fr: "route carrossable", rom: "tháang-lot" },
+    { id: "lo.d.thaa-kam-pan", en: "ທ່າກຳປັ່ນ", fr: "port (maritime)", rom: "thaa-kàm-pan" },
+    { id: "lo.d.phaa-ha-na-khon-song", en: "ພາຫະນະຂົນສົ່ງ", fr: "moyen de transport", rom: "pháa-há-na-khǒn-song" },
+    { id: "lo.d.daan-khwaa", en: "ດ້ານຂວາ", fr: "à droite", rom: "dâan-khwǎa" },
+    { id: "lo.d.kaang-mueang", en: "ກາງເມືອງ", fr: "au centre-ville", rom: "kàang-múeang" },
+    { id: "lo.d.thoeng-phuu", en: "ເທິງພູ", fr: "en montagne", rom: "thóeng-phúu" },
+    { id: "lo.d.san-kaang", en: "ຊັ້ນກາງ", fr: "niveau moyen / classe moyenne", rom: "sân-kàang" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u104-l02",
+  titre: "Villes, lieux et transports : niveau 3 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ຊັ້ນຕົ້ນ, ທັດສະນີຍະພາບ, ໄຟຂຽວ…"],
+  vocabulaire: [
+    { id: "lo.d.san-ton", en: "ຊັ້ນຕົ້ນ", fr: "premier niveau / au début", rom: "sân-tôn" },
+    { id: "lo.d.that-sa-nii-nya-phaap", en: "ທັດສະນີຍະພາບ", fr: "panorama", rom: "that-sá-níi-nya-phâap" },
+    { id: "lo.d.fai-khiau", en: "ໄຟຂຽວ", fr: "feu vert", rom: "fái-khǐau" },
+    { id: "lo.d.saam-nyaaek", en: "ສາມແຍກ", fr: "embranchement en T", rom: "sǎam-nyâaek" },
+    { id: "lo.d.thaang-maa-laai", en: "ທາງມ້າລາຍ", fr: "passage piéton", rom: "tháang-mâa-láai" },
+    { id: "lo.d.phuang-maa-lai", en: "ພວງມາໄລ", fr: "volant / guirlande de fleurs", rom: "phúang-máa-lái" },
+    { id: "lo.d.laaw-2", en: "ລໍ້", fr: "roue / charrette", rom: "lâaw" },
+    { id: "lo.d.lot-fai-khwaam-vai-suung", en: "ລົດໄຟຄວາມໄວສູງ", fr: "train à grande vitesse", rom: "lot-fái-khwáam-vái-sǔung" },
+    { id: "lo.d.paai-lot-mee", en: "ປ້າຍລົດເມ", fr: "arrêt de bus", rom: "pâai-lot-mée" },
+    { id: "lo.d.pii-lot", en: "ປີ້ລົດ", fr: "ticket de bus", rom: "pîi-lot" },
+    { id: "lo.d.pii-pai-kap", en: "ປີ້ໄປກັບ", fr: "billet aller-retour", rom: "pîi-pài-káp" },
+    { id: "lo.d.haawng-vaang", en: "ຫ້ອງວ່າງ", fr: "chambre libre", rom: "hȁawng-vaang" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u104-l03",
+  titre: "Villes, lieux et transports : niveau 3 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ໂຮງໜັງ, ສູນການຄ້າ, ສະຖານີຕຳຫຼວດ…"],
+  vocabulaire: [
+    { id: "lo.d.hoong-nang", en: "ໂຮງໜັງ", fr: "cinéma", rom: "hóong-nǎng" },
+    { id: "lo.d.suun-kaan-khaa", en: "ສູນການຄ້າ", fr: "centre commercial", rom: "sǔun-kàan-khâa" },
+    { id: "lo.d.sa-thaa-nii-tam-luat", en: "ສະຖານີຕຳຫຼວດ", fr: "commissariat", rom: "sá-thǎa-níi-tàm-lȕat" },
+    { id: "lo.d.khua-mit-ta-phaap", en: "ຂົວມິດຕະພາບ", fr: "pont de l'Amitié", rom: "khǔa-mit-tá-phâap" },
+    { id: "lo.d.suan-sa-nuk", en: "ສວນສະໜຸກ", fr: "parc d'attractions", rom: "sǔan-sá-núk" },
+    { id: "lo.d.jaawng-haawng", en: "ຈອງຫ້ອງ", fr: "réserver une chambre", rom: "jàawng-hȁawng" },
+    { id: "lo.d.liau-saai", en: "ລ້ຽວຊ້າຍ", fr: "tourner à gauche", rom: "lîau-sâai" },
+    { id: "lo.d.liau-khwaa", en: "ລ້ຽວຂວາ", fr: "tourner à droite", rom: "lîau-khwǎa" },
+    { id: "lo.d.tuuem-nam-man", en: "ຕື່ມນ້ຳມັນ", fr: "faire le plein", rom: "tuuem-nâm-mán" },
+    { id: "lo.d.khii-lot-thiip", en: "ຂີ່ລົດຖີບ", fr: "faire du vélo", rom: "khii-lot-thȉip" },
+    { id: "lo.d.khii-lot-jak", en: "ຂີ່ລົດຈັກ", fr: "aller à moto", rom: "khii-lot-ják" },
+    { id: "lo.d.pian-lot", en: "ປ່ຽນລົດ", fr: "changer de véhicule", rom: "pian-lot" },
+  ],
+});

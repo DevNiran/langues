@@ -1,0 +1,46 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Verbes d'idées et de parole : niveau 3) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u96-l01",
+  titre: "Verbes d'idées et de parole : niveau 3 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : ທຳທ່າ, ຕົວະຍົວະ, ບອກຕໍ່…"],
+  vocabulaire: [
+    { id: "lo.d.tham-thaa", en: "ທຳທ່າ", fr: "faire semblant", rom: "thám-thaa" },
+    { id: "lo.d.tua-nyua", en: "ຕົວະຍົວະ", fr: "mentir / tromper", rom: "túa-nyua" },
+    { id: "lo.d.baawk-taaw", en: "ບອກຕໍ່", fr: "transmettre (dire à d'autres)", rom: "bȁawk-taaw" },
+    { id: "lo.d.khit-haa", en: "ຄິດຫາ", fr: "penser à (quelqu'un)", rom: "khit-hǎa" },
+    { id: "lo.d.sang-saawn", en: "ສັ່ງສອນ", fr: "enseigner / instruire", rom: "sang-sǎawn" },
+    { id: "lo.d.sa-nooe-nae", en: "ສະເໜີແນະ", fr: "recommander / suggérer", rom: "sá-nǒoe-nae" },
+    { id: "lo.d.fan-hen", en: "ຝັນເຫັນ", fr: "rêver de", rom: "fǎn-hěn" },
+    { id: "lo.d.saap-saaeng", en: "ສາບແຊ່ງ", fr: "maudire", rom: "sȁap-saaeng" },
+    { id: "lo.d.tai-taawng", en: "ໄຕ່ຕອງ", fr: "méditer / réfléchir", rom: "tai-tàawng" },
+    { id: "lo.d.laaw-luang", en: "ລໍ້ລວງ", fr: "tromper / séduire", rom: "lâaw-lúang" },
+    { id: "lo.d.vaa-pai", en: "ວ່າໄປ", fr: "continuer à parler", rom: "vaa-pài" },
+    { id: "lo.d.baawk-lao", en: "ບອກເລົ່າ", fr: "raconter", rom: "bȁawk-lao" },
+    { id: "lo.d.phooe", en: "ເຜີ", fr: "oublier par mégarde", rom: "phǒoe" },
+    { id: "lo.d.nyaaeng-3", en: "ແຍ້ງ", fr: "contredire", rom: "nyâaeng" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u96-l02",
+  titre: "Verbes d'idées et de parole : niveau 3 2",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : ອະພິປາຍ, ບໍ່ໄດ້ວ່າ, ຕົກລົງກັບ…"],
+  vocabulaire: [
+    { id: "lo.d.a-phi-paai", en: "ອະພິປາຍ", fr: "débattre / discuter", rom: "á-phi-pàai" },
+    { id: "lo.d.baaw-dai-vaa", en: "ບໍ່ໄດ້ວ່າ", fr: "ne pas avoir dit", rom: "baaw-dâi-vaa" },
+    { id: "lo.d.tok-long-kap", en: "ຕົກລົງກັບ", fr: "se mettre d'accord avec", rom: "tók-lóng-káp" },
+    { id: "lo.d.jot-jaaw", en: "ຈົດຈໍ່", fr: "se concentrer sur", rom: "jót-jaaw" },
+    { id: "lo.d.thaam-thoeng", en: "ຖາມເຖິງ", fr: "prendre des nouvelles de", rom: "thǎam-thǒeng" },
+    { id: "lo.d.taaw-vaa", en: "ຕໍ່ວ່າ", fr: "protester / faire des reproches", rom: "taaw-vaa" },
+    { id: "lo.d.suea-jai", en: "ເຊື່ອໃຈ", fr: "avoir confiance en", rom: "suea-jài" },
+    { id: "lo.d.san-nyaa-vai", en: "ສັນຍາໄວ້", fr: "avoir promis", rom: "sǎn-nyáa-vâi" },
+    { id: "lo.d.nyaawm-hap-phit", en: "ຍອມຮັບຜິດ", fr: "admettre sa faute", rom: "nyáawm-hap-phít" },
+    { id: "lo.d.khaaw-sa-nooe-2", en: "ຂໍສະເໜີ", fr: "proposer", rom: "khǎaw-sá-nǒoe" },
+    { id: "lo.d.khaan-2", en: "ຄ້ານ", fr: "être paresseux", rom: "khâan" },
+    { id: "lo.d.sam-phaat-2", en: "ສັມພາດ", fr: "interviewer", rom: "sǎm-phâat" },
+    { id: "lo.d.khian-bot-khwaam", en: "ຂຽນບົດຄວາມ", fr: "écrire un article", rom: "khǐan-bót-khwáam" },
+    { id: "lo.d.long-ma-ti", en: "ລົງມະຕິ", fr: "voter une résolution", rom: "lóng-ma-tí" },
+  ],
+});
