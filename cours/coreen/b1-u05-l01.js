@@ -3,12 +3,12 @@ Cours.lecon("coreen", {
   titre: "Le passif : être vu, s'ouvrir",
   objectifs: ["Reconnaître les verbes passifs", "Dire par qui", "Employer 아지다 et 되다"],
   vocabulaire: [
-    { id: "ko.boida", en: "보이다", rom: "boida", fr: "être visible / se voir", exemple: { en: "여기서바다가보여요.", rom: "yeogiseo badaga boyeoyo.", fr: "D'ici, on voit la mer." } },
-    { id: "ko.deullida", en: "들리다", rom: "deullida", fr: "s'entendre", exemple: { en: "소리가안들려요.", rom: "soriga an deullyeoyo.", fr: "On n'entend pas le son." } },
-    { id: "ko.japida", en: "잡히다", rom: "japida", fr: "être attrapé", exemple: { en: "도둑이경찰에게잡혔어요.", rom: "dodugi gyeongcharege japyeosseoyo.", fr: "Le voleur a été attrapé par la police." } },
-    { id: "ko.yeollida", en: "열리다", rom: "yeollida", fr: "s'ouvrir", exemple: { en: "문이저절로열렸어요.", rom: "muni jeojeollo yeollyeosseoyo.", fr: "La porte s'est ouverte toute seule." } },
-    { id: "ko.pallida", en: "팔리다", rom: "pallida", fr: "se vendre", exemple: { en: "이책은잘팔려요.", rom: "i chaegeun jal pallyeoyo.", fr: "Ce livre se vend bien." } },
-    { id: "ko.mandeureojida", en: "만들어지다", rom: "mandeureojida", fr: "être fabriqué", exemple: { en: "이치즈는프랑스에서만들어졌어요.", rom: "i chijeuneun peurangseueseo mandeureojyeosseoyo.", fr: "Ce fromage a été fabriqué en France." } },
+    { id: "ko.boida", en: "보이다", rom: "boida", fr: "être visible / se voir", exemple: { en: "여기서 바다가 보여요.", rom: "yeogiseo badaga boyeoyo.", fr: "D'ici, on voit la mer." } },
+    { id: "ko.deullida", en: "들리다", rom: "deullida", fr: "s'entendre", exemple: { en: "소리가 안 들려요.", rom: "soriga an deullyeoyo.", fr: "On n'entend pas le son." } },
+    { id: "ko.japida", en: "잡히다", rom: "japida", fr: "être attrapé", exemple: { en: "도둑이 경찰에게 잡혔어요.", rom: "dodugi gyeongcharege japyeosseoyo.", fr: "Le voleur a été attrapé par la police." } },
+    { id: "ko.yeollida", en: "열리다", rom: "yeollida", fr: "s'ouvrir", exemple: { en: "문이 저절로 열렸어요.", rom: "muni jeojeollo yeollyeosseoyo.", fr: "La porte s'est ouverte toute seule." } },
+    { id: "ko.pallida", en: "팔리다", rom: "pallida", fr: "se vendre", exemple: { en: "이 책은 잘 팔려요.", rom: "i chaegeun jal pallyeoyo.", fr: "Ce livre se vend bien." } },
+    { id: "ko.mandeureojida", en: "만들어지다", rom: "mandeureojida", fr: "être fabriqué", exemple: { en: "이 치즈는 프랑스에서 만들어졌어요.", rom: "i chijeuneun peurangseueseo mandeureojyeosseoyo.", fr: "Ce fromage a été fabriqué en France." } },
   ],
   grammaire: `## Un petit suffixe : 이, 히, 리, 기
 | Actif | Passif |
@@ -42,11 +42,11 @@ L'auteur prend *에게 / 한테* (personne) ou *에* (chose) : *바람**에** �
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« être attrapé »", options: ["잡히다", "잡다", "잡게 하다"], reponse: "잡히다" },
     { type: "ordre", question: "D'ici, on voit la mer.", mots: ["여기서", "바다가", "보여요."], reponses: ["여기서 바다가 보여요."] },
     { type: "trous", question: "소리가 안 ___. (들리다)", indice: "s'entend", reponses: ["들려요"] },
-    { type: "dictee", audio: "소리가안들려요.", traduction: "On n'entend pas le son.", reponses: ["소리가안들려요."] },
+    { type: "dictee", audio: "소리가 안 들려요.", traduction: "On n'entend pas le son.", reponses: ["소리가 안 들려요."] },
     { type: "trous", question: "문이 저절로 ___. (열리다, passé)", indice: "s'est ouverte", reponses: ["열렸어요"] },
-    { type: "ecoute", audio: "도둑이경찰에게잡혔어요.", traduction: "Le voleur a été attrapé par la police.", options: ["도둑이경찰에게잡혔어요.", "문이저절로열렸어요.", "이책은잘팔려요."], reponse: "도둑이경찰에게잡혔어요." },
+    { type: "ecoute", audio: "도둑이 경찰에게 잡혔어요.", traduction: "Le voleur a été attrapé par la police.", options: ["도둑이 경찰에게 잡혔어요.", "문이 저절로 열렸어요.", "이 책은 잘 팔려요."], reponse: "도둑이 경찰에게 잡혔어요." },
     { type: "traduction", sens: "fr-en", question: "D'ici, on voit la mer.", reponses: ["여기서 바다가 보여요. / 여기에서 바다가 보여요."] },
     { type: "ordre", question: "Ce fromage a été fabriqué en France.", mots: ["이", "치즈는", "프랑스에서", "만들어졌어요."], reponses: ["이 치즈는 프랑스에서 만들어졌어요."] },
-    { type: "dictee", audio: "이책은잘팔려요.", traduction: "Ce livre se vend bien.", reponses: ["이책은잘팔려요."] },
+    { type: "dictee", audio: "이 책은 잘 팔려요.", traduction: "Ce livre se vend bien.", reponses: ["이 책은 잘 팔려요."] },
   ],
 });

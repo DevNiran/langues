@@ -3,12 +3,12 @@ Cours.lecon("coreen", {
   titre: "Le causatif : faire faire",
   objectifs: ["Faire faire quelque chose", "Employer 게 하다", "Employer 시키다"],
   vocabulaire: [
-    { id: "ko.meogida", en: "먹이다", rom: "meogida", fr: "faire manger / nourrir", exemple: { en: "아기에게밥을먹여요.", rom: "agiege babeul meogyeoyo.", fr: "Je donne à manger au bébé." } },
-    { id: "ko.ge-hada", en: "〜게 하다", rom: "ge hada", fr: "faire faire / laisser", exemple: { en: "엄마가숙제를하게했어요.", rom: "eommaga sukjereul hage haesseoyo.", fr: "Maman m'a fait faire mes devoirs." } },
-    { id: "ko.ipida", en: "입히다", rom: "ipida", fr: "habiller (quelqu'un)", exemple: { en: "아이에게코트를입혔어요.", rom: "aiege koteureul ipyeosseoyo.", fr: "J'ai mis son manteau à l'enfant." } },
-    { id: "ko.utgida", en: "웃기다", rom: "utgida", fr: "faire rire", exemple: { en: "그친구는항상저를웃겨요.", rom: "geu chinguneun hangsang jeoreul utgyeoyo.", fr: "Cet ami me fait toujours rire." } },
-    { id: "ko.kkaeuda", en: "깨우다", rom: "kkaeuda", fr: "réveiller", exemple: { en: "일곱시에깨워주세요.", rom: "ilgop sie kkaewo juseyo.", fr: "Réveillez-moi à sept heures." } },
-    { id: "ko.sikida", en: "시키다", rom: "sikida", fr: "faire faire / commander", exemple: { en: "부장님이일을시켰어요.", rom: "bujangnimi ireul sikyeosseoyo.", fr: "Le chef m'a donné du travail à faire." } },
+    { id: "ko.meogida", en: "먹이다", rom: "meogida", fr: "faire manger / nourrir", exemple: { en: "아기에게 밥을 먹여요.", rom: "agiege babeul meogyeoyo.", fr: "Je donne à manger au bébé." } },
+    { id: "ko.ge-hada", en: "〜게 하다", rom: "ge hada", fr: "faire faire / laisser", exemple: { en: "엄마가 숙제를 하게 했어요.", rom: "eommaga sukjereul hage haesseoyo.", fr: "Maman m'a fait faire mes devoirs." } },
+    { id: "ko.ipida", en: "입히다", rom: "ipida", fr: "habiller (quelqu'un)", exemple: { en: "아이에게 코트를 입혔어요.", rom: "aiege koteureul ipyeosseoyo.", fr: "J'ai mis son manteau à l'enfant." } },
+    { id: "ko.utgida", en: "웃기다", rom: "utgida", fr: "faire rire", exemple: { en: "그 친구는 항상 저를 웃겨요.", rom: "geu chinguneun hangsang jeoreul utgyeoyo.", fr: "Cet ami me fait toujours rire." } },
+    { id: "ko.kkaeuda", en: "깨우다", rom: "kkaeuda", fr: "réveiller", exemple: { en: "일곱 시에 깨워 주세요.", rom: "ilgop sie kkaewo juseyo.", fr: "Réveillez-moi à sept heures." } },
+    { id: "ko.sikida", en: "시키다", rom: "sikida", fr: "faire faire / commander", exemple: { en: "부장님이 일을 시켰어요.", rom: "bujangnimi ireul sikyeosseoyo.", fr: "Le chef m'a donné du travail à faire." } },
   ],
   grammaire: `## Un suffixe : 이, 히, 리, 기, 우
 | Verbe | Faire… |
@@ -38,11 +38,11 @@ Il marche avec **tous** les verbes : faire faire, ou laisser faire.
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Vous l'habillez vous-même :", options: ["입혔어요", "입었어요", "입게 했어요"], reponse: "입혔어요" },
     { type: "ordre", question: "Je donne à manger au bébé.", mots: ["아기에게", "밥을", "먹여요."], reponses: ["아기에게 밥을 먹여요."] },
     { type: "trous", question: "엄마가 숙제를 하___ 했어요.", indice: "(fait faire)", reponses: ["게"] },
-    { type: "dictee", audio: "엄마가숙제를하게했어요.", traduction: "Maman m'a fait faire mes devoirs.", reponses: ["엄마가숙제를하게했어요."] },
+    { type: "dictee", audio: "엄마가 숙제를 하게 했어요.", traduction: "Maman m'a fait faire mes devoirs.", reponses: ["엄마가 숙제를 하게 했어요."] },
     { type: "trous", question: "일곱 시에 ___ 주세요.", indice: "réveiller", reponses: ["깨워"] },
-    { type: "ecoute", audio: "아이에게코트를입혔어요.", traduction: "J'ai mis son manteau à l'enfant.", options: ["아이에게코트를입혔어요.", "그친구는항상저를웃겨요.", "일곱시에깨워주세요."], reponse: "아이에게코트를입혔어요." },
+    { type: "ecoute", audio: "아이에게 코트를 입혔어요.", traduction: "J'ai mis son manteau à l'enfant.", options: ["아이에게 코트를 입혔어요.", "그 친구는 항상 저를 웃겨요.", "일곱 시에 깨워 주세요."], reponse: "아이에게 코트를 입혔어요." },
     { type: "traduction", sens: "fr-en", question: "Cet ami me fait toujours rire.", reponses: ["그 친구는 항상 저를 웃겨요. / 그 친구는 항상 나를 웃겨요."] },
     { type: "ordre", question: "Le chef m'a donné du travail à faire.", mots: ["부장님이", "일을", "시켰어요."], reponses: ["부장님이 일을 시켰어요."] },
-    { type: "dictee", audio: "일곱시에깨워주세요.", traduction: "Réveillez-moi à sept heures.", reponses: ["일곱시에깨워주세요."] },
+    { type: "dictee", audio: "일곱 시에 깨워 주세요.", traduction: "Réveillez-moi à sept heures.", reponses: ["일곱 시에 깨워 주세요."] },
   ],
 });

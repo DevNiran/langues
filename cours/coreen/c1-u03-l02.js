@@ -3,12 +3,12 @@ Cours.lecon("coreen", {
   titre: "Les expressions du corps",
   objectifs: ["Comprendre les expressions avec 발, 손, 눈, 입", "Décrire un caractère", "Ne plus traduire mot à mot"],
   vocabulaire: [
-    { id: "ko.bari-neolda", en: "발이 넓다", rom: "bari neolda", fr: "connaître beaucoup de monde", note: "« avoir le pied large ».", exemple: { en: "그사람은발이넓어요.", rom: "geu sarameun bari neolbeoyo.", fr: "Cette personne connaît du monde." } },
-    { id: "ko.soni-keuda", en: "손이 크다", rom: "soni keuda", fr: "voir grand, être généreux (en cuisine)", exemple: { en: "우리할머니는손이크세요.", rom: "uri halmeonineun soni keuseyo.", fr: "Ma grand-mère cuisine toujours pour dix." } },
-    { id: "ko.ibi-mugeopda", en: "입이 무겁다", rom: "ibi mugeopda", fr: "savoir garder un secret", exemple: { en: "걱정마,나입이무거워.", rom: "geokjeong ma, na ibi mugeowo.", fr: "Ne t'inquiète pas, je sais garder un secret." } },
-    { id: "ko.nuni-nopda", en: "눈이 높다", rom: "nuni nopda", fr: "être exigeant", exemple: { en: "제동생은눈이너무높아요.", rom: "je dongsaengeun nuni neomu nopayo.", fr: "Mon petit frère est trop exigeant." } },
-    { id: "ko.gwiga-yalda", en: "귀가 얇다", rom: "gwiga yalda", fr: "se laisser influencer", note: "« avoir l'oreille fine ».", exemple: { en: "저는귀가얇아서자꾸사요.", rom: "jeoneun gwiga yalbaseo jakku sayo.", fr: "Je me laisse influencer, alors j'achète sans arrêt." } },
-    { id: "ko.baega-apeuda", en: "배가 아프다", rom: "baega apeuda", fr: "être jaloux (d'un succès)", note: "Au sens propre : avoir mal au ventre.", exemple: { en: "친구가합격해서배가아파요.", rom: "chinguga hapgyeokaeseo baega apayo.", fr: "Mon ami a réussi et ça me rend jaloux." } },
+    { id: "ko.bari-neolda", en: "발이 넓다", rom: "bari neolda", fr: "connaître beaucoup de monde", note: "« avoir le pied large ».", exemple: { en: "그 사람은 발이 넓어요.", rom: "geu sarameun bari neolbeoyo.", fr: "Cette personne connaît du monde." } },
+    { id: "ko.soni-keuda", en: "손이 크다", rom: "soni keuda", fr: "voir grand, être généreux (en cuisine)", exemple: { en: "우리 할머니는 손이 크세요.", rom: "uri halmeonineun soni keuseyo.", fr: "Ma grand-mère cuisine toujours pour dix." } },
+    { id: "ko.ibi-mugeopda", en: "입이 무겁다", rom: "ibi mugeopda", fr: "savoir garder un secret", exemple: { en: "걱정 마, 나 입이 무거워.", rom: "geokjeong ma, na ibi mugeowo.", fr: "Ne t'inquiète pas, je sais garder un secret." } },
+    { id: "ko.nuni-nopda", en: "눈이 높다", rom: "nuni nopda", fr: "être exigeant", exemple: { en: "제 동생은 눈이 너무 높아요.", rom: "je dongsaengeun nuni neomu nopayo.", fr: "Mon petit frère est trop exigeant." } },
+    { id: "ko.gwiga-yalda", en: "귀가 얇다", rom: "gwiga yalda", fr: "se laisser influencer", note: "« avoir l'oreille fine ».", exemple: { en: "저는 귀가 얇아서 자꾸 사요.", rom: "jeoneun gwiga yalbaseo jakku sayo.", fr: "Je me laisse influencer, alors j'achète sans arrêt." } },
+    { id: "ko.baega-apeuda", en: "배가 아프다", rom: "baega apeuda", fr: "être jaloux (d'un succès)", note: "Au sens propre : avoir mal au ventre.", exemple: { en: "친구가 합격해서 배가 아파요.", rom: "chinguga hapgyeokaeseo baega apayo.", fr: "Mon ami a réussi et ça me rend jaloux." } },
   ],
   grammaire: `## Du pied à la tête
 | Expression | Mot à mot | Sens |
@@ -36,11 +36,11 @@ L'adjectif se conjugue normalement : *발이 넓**은** 사람* (bari neolbeun s
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 귀가 얇다 »", options: ["se laisser influencer", "avoir l'ouïe fine", "avoir froid"], reponse: "se laisser influencer" },
     { type: "ordre", question: "Cette personne connaît du monde.", mots: ["그", "사람은", "발이", "넓어요."], reponses: ["그 사람은 발이 넓어요."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Quelqu'un qui a du cran :", options: ["간이 크다", "손이 빠르다", "눈이 높다"], reponse: "간이 크다" },
-    { type: "dictee", audio: "우리할머니는손이크세요.", traduction: "Ma grand-mère cuisine toujours pour dix.", reponses: ["우리할머니는손이크세요."] },
+    { type: "dictee", audio: "우리 할머니는 손이 크세요.", traduction: "Ma grand-mère cuisine toujours pour dix.", reponses: ["우리 할머니는 손이 크세요."] },
     { type: "trous", question: "그 사람은 ___이 넓어요.", indice: "(connaît du monde)", reponses: ["발"] },
-    { type: "ecoute", audio: "걱정마,나입이무거워.", traduction: "Ne t'inquiète pas, je sais garder un secret.", options: ["걱정마,나입이무거워.", "제동생은눈이너무높아요.", "저는귀가얇아서자꾸사요."], reponse: "걱정마,나입이무거워." },
+    { type: "ecoute", audio: "걱정 마, 나 입이 무거워.", traduction: "Ne t'inquiète pas, je sais garder un secret.", options: ["걱정 마, 나 입이 무거워.", "제 동생은 눈이 너무 높아요.", "저는 귀가 얇아서 자꾸 사요."], reponse: "걱정 마, 나 입이 무거워." },
     { type: "traduction", sens: "fr-en", question: "Mon petit frère est trop exigeant.", reponses: ["제 동생은 눈이 너무 높아요. / 내 동생은 눈이 너무 높아요."] },
     { type: "ordre", question: "Mon ami a réussi et ça me rend jaloux.", mots: ["친구가", "합격해서", "배가", "아파요."], reponses: ["친구가 합격해서 배가 아파요."] },
-    { type: "dictee", audio: "저는귀가얇아서자꾸사요.", traduction: "Je me laisse influencer, alors j'achète sans arrêt.", reponses: ["저는귀가얇아서자꾸사요."] },
+    { type: "dictee", audio: "저는 귀가 얇아서 자꾸 사요.", traduction: "Je me laisse influencer, alors j'achète sans arrêt.", reponses: ["저는 귀가 얇아서 자꾸 사요."] },
   ],
 });

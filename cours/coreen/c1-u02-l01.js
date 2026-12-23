@@ -3,12 +3,12 @@ Cours.lecon("coreen", {
   titre: "L'argot des jeunes",
   objectifs: ["Comprendre l'argot courant", "Décoder les mots raccourcis", "Savoir avec qui l'employer"],
   vocabulaire: [
-    { id: "ko.daebak", en: "대박", rom: "daebak", fr: "génial / carton plein", exemple: { en: "와,완전대박이다!", rom: "wa, wanjeon daebagida!", fr: "Waouh, c'est carrément génial !" } },
-    { id: "ko.heol", en: "헐", rom: "heol", fr: "oh là là / quoi ?!", exemple: { en: "헐,진짜야?", rom: "heol, jinjjaya?", fr: "Oh là là, c'est vrai ?" } },
-    { id: "ko.kkuljaem", en: "꿀잼", rom: "kkuljaem", fr: "hyper marrant", note: "« miel + amusant » ; contraire : 노잼 (nojaem).", exemple: { en: "어제드라마꿀잼이었어.", rom: "eoje deurama kkuljaemieosseo.", fr: "L'épisode d'hier était génial." } },
-    { id: "ko.chimaek", en: "치맥", rom: "chimaek", fr: "poulet frit et bière", note: "치킨 + 맥주.", exemple: { en: "오늘저녁에치맥어때?", rom: "oneul jeonyeoge chimaek eottae?", fr: "Un poulet-bière ce soir ?" } },
-    { id: "ko.selka", en: "셀카", rom: "selka", fr: "selfie", exemple: { en: "우리셀카찍자!", rom: "uri selka jjikja!", fr: "On fait un selfie !" } },
-    { id: "ko.nunchi-eopda", en: "눈치 없다", rom: "nunchi eopda", fr: "manquer de tact", exemple: { en: "걔는진짜눈치없어.", rom: "gyaeneun jinjja nunchi eopseo.", fr: "Il manque vraiment de tact." } },
+    { id: "ko.daebak", en: "대박", rom: "daebak", fr: "génial / carton plein", exemple: { en: "와, 완전 대박이다!", rom: "wa, wanjeon daebagida!", fr: "Waouh, c'est carrément génial !" } },
+    { id: "ko.heol", en: "헐", rom: "heol", fr: "oh là là / quoi ?!", exemple: { en: "헐, 진짜야?", rom: "heol, jinjjaya?", fr: "Oh là là, c'est vrai ?" } },
+    { id: "ko.kkuljaem", en: "꿀잼", rom: "kkuljaem", fr: "hyper marrant", note: "« miel + amusant » ; contraire : 노잼 (nojaem).", exemple: { en: "어제 드라마 꿀잼이었어.", rom: "eoje deurama kkuljaemieosseo.", fr: "L'épisode d'hier était génial." } },
+    { id: "ko.chimaek", en: "치맥", rom: "chimaek", fr: "poulet frit et bière", note: "치킨 + 맥주.", exemple: { en: "오늘 저녁에 치맥 어때?", rom: "oneul jeonyeoge chimaek eottae?", fr: "Un poulet-bière ce soir ?" } },
+    { id: "ko.selka", en: "셀카", rom: "selka", fr: "selfie", exemple: { en: "우리 셀카 찍자!", rom: "uri selka jjikja!", fr: "On fait un selfie !" } },
+    { id: "ko.nunchi-eopda", en: "눈치 없다", rom: "nunchi eopda", fr: "manquer de tact", exemple: { en: "걔는 진짜 눈치 없어.", rom: "gyaeneun jinjja nunchi eopseo.", fr: "Il manque vraiment de tact." } },
   ],
   grammaire: `## On colle les premières syllabes
 | Complet | Court |
@@ -35,11 +35,11 @@ Entre amis du même âge. L'argot se démode vite : **écoutez** avant d'employe
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 남친 »", options: ["petit ami", "petit frère", "ami du Sud"], reponse: "petit ami" },
     { type: "ordre", question: "Waouh, c'est carrément génial !", mots: ["와,", "완전", "대박이다!"], reponses: ["와, 완전 대박이다!"] },
     { type: "trous", question: "우리 ___ 찍자!", indice: "selfie", reponses: ["셀카"] },
-    { type: "dictee", audio: "어제드라마꿀잼이었어.", traduction: "L'épisode d'hier était génial.", reponses: ["어제드라마꿀잼이었어."] },
+    { type: "dictee", audio: "어제 드라마 꿀잼이었어.", traduction: "L'épisode d'hier était génial.", reponses: ["어제 드라마 꿀잼이었어."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 치맥 » réunit", options: ["poulet et bière", "fromage et bière", "riz et kimchi"], reponse: "poulet et bière" },
-    { type: "ecoute", audio: "오늘저녁에치맥어때?", traduction: "Un poulet-bière ce soir ?", options: ["오늘저녁에치맥어때?", "우리셀카찍자!", "걔는진짜눈치없어."], reponse: "오늘저녁에치맥어때?" },
+    { type: "ecoute", audio: "오늘 저녁에 치맥 어때?", traduction: "Un poulet-bière ce soir ?", options: ["오늘 저녁에 치맥 어때?", "우리 셀카 찍자!", "걔는 진짜 눈치 없어."], reponse: "오늘 저녁에 치맥 어때?" },
     { type: "traduction", sens: "fr-en", question: "Oh là là, c'est vrai ?", reponses: ["헐, 진짜야? / 헐, 진짜?"] },
     { type: "ordre", question: "Il manque vraiment de tact.", mots: ["걔는", "진짜", "눈치", "없어."], reponses: ["걔는 진짜 눈치 없어."] },
-    { type: "dictee", audio: "우리셀카찍자!", traduction: "On fait un selfie !", reponses: ["우리셀카찍자!"] },
+    { type: "dictee", audio: "우리 셀카 찍자!", traduction: "On fait un selfie !", reponses: ["우리 셀카 찍자!"] },
   ],
 });

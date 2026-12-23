@@ -3,12 +3,12 @@ Cours.lecon("coreen", {
   titre: "Proverbes et quatre caractères",
   objectifs: ["Comprendre des proverbes", "Employer des sajaseongeo", "En expliquer un"],
   vocabulaire: [
-    { id: "ko.sokdam", en: "속담", rom: "sokdam", fr: "proverbe", exemple: { en: "이속담은무슨뜻이에요?", rom: "i sokdameun museun tteusieyo?", fr: "Que veut dire ce proverbe ?" } },
-    { id: "ko.sijagi-banida", en: "시작이 반이다", rom: "sijagi banida", fr: "commencer, c'est la moitié du travail", exemple: { en: "시작이반이다.힘내!", rom: "sijagi banida. himnae!", fr: "Commencer, c'est déjà la moitié. Courage !" } },
-    { id: "ko.sigeun-juk-meokgi", en: "식은 죽 먹기", rom: "sigeun juk meokgi", fr: "un jeu d'enfant", note: "« manger de la bouillie refroidie ».", exemple: { en: "그시험은식은죽먹기였어.", rom: "geu siheomeun sigeun juk meokgiyeosseo.", fr: "Cet examen était un jeu d'enfant." } },
-    { id: "ko.ilseogijo", en: "일석이조", rom: "ilseogijo", fr: "faire d'une pierre deux coups", exemple: { en: "운동도되고일석이조예요.", rom: "undongdo doego ilseogijoyeyo.", fr: "Ça fait aussi du sport, c'est d'une pierre deux coups." } },
-    { id: "ko.jaksimsamil", en: "작심삼일", rom: "jaksimsamil", fr: "bonnes résolutions qui durent trois jours", exemple: { en: "다이어트는늘작심삼일이야.", rom: "daieoteuneun neul jaksimsamiriya.", fr: "Mes régimes ne durent jamais que trois jours." } },
-    { id: "ko.tikkeul-moa-taesan", en: "티끌 모아 태산", rom: "tikkeul moa taesan", fr: "les petits ruisseaux font les grandes rivières", exemple: { en: "티끌모아태산이니까매일저축해요.", rom: "tikkeul moa taesaninikka maeil jeochukaeyo.", fr: "Les petits ruisseaux font les grandes rivières, alors j'épargne chaque jour." } },
+    { id: "ko.sokdam", en: "속담", rom: "sokdam", fr: "proverbe", exemple: { en: "이 속담은 무슨 뜻이에요?", rom: "i sokdameun museun tteusieyo?", fr: "Que veut dire ce proverbe ?" } },
+    { id: "ko.sijagi-banida", en: "시작이 반이다", rom: "sijagi banida", fr: "commencer, c'est la moitié du travail", exemple: { en: "시작이 반이다. 힘내!", rom: "sijagi banida. himnae!", fr: "Commencer, c'est déjà la moitié. Courage !" } },
+    { id: "ko.sigeun-juk-meokgi", en: "식은 죽 먹기", rom: "sigeun juk meokgi", fr: "un jeu d'enfant", note: "« manger de la bouillie refroidie ».", exemple: { en: "그 시험은 식은 죽 먹기였어.", rom: "geu siheomeun sigeun juk meokgiyeosseo.", fr: "Cet examen était un jeu d'enfant." } },
+    { id: "ko.ilseogijo", en: "일석이조", rom: "ilseogijo", fr: "faire d'une pierre deux coups", exemple: { en: "운동도 되고 일석이조예요.", rom: "undongdo doego ilseogijoyeyo.", fr: "Ça fait aussi du sport, c'est d'une pierre deux coups." } },
+    { id: "ko.jaksimsamil", en: "작심삼일", rom: "jaksimsamil", fr: "bonnes résolutions qui durent trois jours", exemple: { en: "다이어트는 늘 작심삼일이야.", rom: "daieoteuneun neul jaksimsamiriya.", fr: "Mes régimes ne durent jamais que trois jours." } },
+    { id: "ko.tikkeul-moa-taesan", en: "티끌 모아 태산", rom: "tikkeul moa taesan", fr: "les petits ruisseaux font les grandes rivières", exemple: { en: "티끌 모아 태산이니까 매일 저축해요.", rom: "tikkeul moa taesaninikka maeil jeochukaeyo.", fr: "Les petits ruisseaux font les grandes rivières, alors j'épargne chaque jour." } },
   ],
   grammaire: `## Proverbes
 | Coréen | Mot à mot | Équivalent |
@@ -35,11 +35,11 @@ On les cite souvent avec *-(이)라는 말이 있다* : *시작이 반**이라�
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 동문서답 »", options: ["répondre à côté", "faire deux choses à la fois", "voyager partout"], reponse: "répondre à côté" },
     { type: "ordre", question: "Que veut dire ce proverbe ?", mots: ["이", "속담은", "무슨", "뜻이에요?"], reponses: ["이 속담은 무슨 뜻이에요?"] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 원숭이도 나무에서 떨어진다 »", options: ["l'erreur est humaine", "on récolte ce qu'on sème", "quand on parle du loup"], reponse: "l'erreur est humaine" },
-    { type: "dictee", audio: "시작이반이다.힘내!", traduction: "Commencer, c'est déjà la moitié. Courage !", reponses: ["시작이반이다.힘내!"] },
+    { type: "dictee", audio: "시작이 반이다. 힘내!", traduction: "Commencer, c'est déjà la moitié. Courage !", reponses: ["시작이 반이다. 힘내!"] },
     { type: "trous", question: "시작이 ___이다.", indice: "la moitié", reponses: ["반"] },
-    { type: "ecoute", audio: "그시험은식은죽먹기였어.", traduction: "Cet examen était un jeu d'enfant.", options: ["그시험은식은죽먹기였어.", "운동도되고일석이조예요.", "다이어트는늘작심삼일이야."], reponse: "그시험은식은죽먹기였어." },
+    { type: "ecoute", audio: "그 시험은 식은 죽 먹기였어.", traduction: "Cet examen était un jeu d'enfant.", options: ["그 시험은 식은 죽 먹기였어.", "운동도 되고 일석이조예요.", "다이어트는 늘 작심삼일이야."], reponse: "그 시험은 식은 죽 먹기였어." },
     { type: "traduction", sens: "fr-en", question: "Que veut dire ce proverbe ?", reponses: ["이 속담은 무슨 뜻이에요? / 이 속담이 무슨 뜻이에요?"] },
     { type: "ordre", question: "Les petits ruisseaux font les grandes rivières, alors j'épargne chaque jour.", mots: ["티끌", "모아", "태산이니까", "매일", "저축해요."], reponses: ["티끌 모아 태산이니까 매일 저축해요."] },
-    { type: "dictee", audio: "다이어트는늘작심삼일이야.", traduction: "Mes régimes ne durent jamais que trois jours.", reponses: ["다이어트는늘작심삼일이야."] },
+    { type: "dictee", audio: "다이어트는 늘 작심삼일이야.", traduction: "Mes régimes ne durent jamais que trois jours.", reponses: ["다이어트는 늘 작심삼일이야."] },
   ],
 });

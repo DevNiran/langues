@@ -3,12 +3,12 @@ Cours.lecon("coreen", {
   titre: "Les registres : le mot juste",
   objectifs: ["Choisir un mot selon la personne", "Annoncer une nouvelle grave avec respect", "Passer de l'oral à l'écrit formel"],
   vocabulaire: [
-    { id: "ko.doragasida", en: "돌아가시다", rom: "doragasida", fr: "décéder (respectueux)", note: "Mot à mot : « s'en retourner ».", exemple: { en: "할아버지께서작년에돌아가셨어요.", rom: "harabeojikkeseo jangnyeone doragasyeosseoyo.", fr: "Mon grand-père est décédé l'an dernier." } },
-    { id: "ko.yeojjupda", en: "여쭙다", rom: "yeojjupda", fr: "demander (à un aîné)", exemple: { en: "한가지여쭤봐도될까요?", rom: "han gaji yeojjwobwado doelkkayo?", fr: "Puis-je vous demander quelque chose ?" } },
+    { id: "ko.doragasida", en: "돌아가시다", rom: "doragasida", fr: "décéder (respectueux)", note: "Mot à mot : « s'en retourner ».", exemple: { en: "할아버지께서 작년에 돌아가셨어요.", rom: "harabeojikkeseo jangnyeone doragasyeosseoyo.", fr: "Mon grand-père est décédé l'an dernier." } },
+    { id: "ko.yeojjupda", en: "여쭙다", rom: "yeojjupda", fr: "demander (à un aîné)", exemple: { en: "한 가지 여쭤봐도 될까요?", rom: "han gaji yeojjwobwado doelkkayo?", fr: "Puis-je vous demander quelque chose ?" } },
     { id: "ko.siksahada", en: "식사하다", rom: "siksahada", fr: "prendre un repas (soigné)", exemple: { en: "식사하셨어요?", rom: "siksahasyeosseoyo?", fr: "Avez-vous mangé ?" } },
-    { id: "ko.chia", en: "치아", rom: "chia", fr: "dent (soigné)", note: "Courant : 이.", exemple: { en: "치아가정말고르시네요.", rom: "chiaga jeongmal goreusineyo.", fr: "Vous avez les dents vraiment bien alignées." } },
-    { id: "ko.samanghada", en: "사망하다", rom: "samanghada", fr: "décéder (presse, administration)", exemple: { en: "사고로두명이사망했다.", rom: "sagoro du myeongi samanghaetda.", fr: "Deux personnes sont mortes dans l'accident." } },
-    { id: "ko.gwanhayeo", en: "관하여", rom: "gwanhayeo", fr: "au sujet de (écrit)", exemple: { en: "환경문제에관하여논의했다.", rom: "hwangyeong munjee gwanhayeo nonuihaetda.", fr: "On a débattu de la question de l'environnement." } },
+    { id: "ko.chia", en: "치아", rom: "chia", fr: "dent (soigné)", note: "Courant : 이.", exemple: { en: "치아가 정말 고르시네요.", rom: "chiaga jeongmal goreusineyo.", fr: "Vous avez les dents vraiment bien alignées." } },
+    { id: "ko.samanghada", en: "사망하다", rom: "samanghada", fr: "décéder (presse, administration)", exemple: { en: "사고로 두 명이 사망했다.", rom: "sagoro du myeongi samanghaetda.", fr: "Deux personnes sont mortes dans l'accident." } },
+    { id: "ko.gwanhayeo", en: "관하여", rom: "gwanhayeo", fr: "au sujet de (écrit)", exemple: { en: "환경 문제에 관하여 논의했다.", rom: "hwangyeong munjee gwanhayeo nonuihaetda.", fr: "On a débattu de la question de l'environnement." } },
   ],
   grammaire: `## Un sens, trois niveaux
 | | Courant | Respectueux | Écrit formel |
@@ -37,11 +37,11 @@ Pour un même sens, le mot d'origine chinoise est souvent plus soigné : *나이
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "respectueux de « 집 »", options: ["댁", "방", "주택"], reponse: "댁" },
     { type: "ordre", question: "Mon grand-père est décédé l'an dernier.", mots: ["할아버지께서", "작년에", "돌아가셨어요."], reponses: ["할아버지께서 작년에 돌아가셨어요."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Dans la presse, « deux morts » :", options: ["두 명이 사망했다", "두 명이 돌아가셨어요", "두 명이 가셨다"], reponse: "두 명이 사망했다" },
-    { type: "dictee", audio: "한가지여쭤봐도될까요?", traduction: "Puis-je vous demander quelque chose ?", reponses: ["한가지여쭤봐도될까요?"] },
+    { type: "dictee", audio: "한 가지 여쭤봐도 될까요?", traduction: "Puis-je vous demander quelque chose ?", reponses: ["한 가지 여쭤봐도 될까요?"] },
     { type: "trous", question: "한 가지 ___봐도 될까요?", indice: "demander (respect)", reponses: ["여쭤"] },
-    { type: "ecoute", audio: "치아가정말고르시네요.", traduction: "Vous avez les dents vraiment bien alignées.", options: ["치아가정말고르시네요.", "사고로두명이사망했다.", "환경문제에관하여논의했다."], reponse: "치아가정말고르시네요." },
+    { type: "ecoute", audio: "치아가 정말 고르시네요.", traduction: "Vous avez les dents vraiment bien alignées.", options: ["치아가 정말 고르시네요.", "사고로 두 명이 사망했다.", "환경 문제에 관하여 논의했다."], reponse: "치아가 정말 고르시네요." },
     { type: "traduction", sens: "fr-en", question: "Avez-vous mangé ? (à un aîné)", reponses: ["식사하셨어요? / 진지 드셨어요? / 식사는 하셨어요?"] },
     { type: "ordre", question: "On a débattu de la question de l'environnement.", mots: ["환경", "문제에", "관하여", "논의했다."], reponses: ["환경 문제에 관하여 논의했다."] },
-    { type: "dictee", audio: "사고로두명이사망했다.", traduction: "Deux personnes sont mortes dans l'accident.", reponses: ["사고로두명이사망했다."] },
+    { type: "dictee", audio: "사고로 두 명이 사망했다.", traduction: "Deux personnes sont mortes dans l'accident.", reponses: ["사고로 두 명이 사망했다."] },
   ],
 });

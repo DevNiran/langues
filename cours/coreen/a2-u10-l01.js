@@ -3,12 +3,12 @@ Cours.lecon("coreen", {
   titre: "해야 해요, 해도 돼요, 하면 안 돼요",
   objectifs: ["Dire qu'il faut", "Demander et donner la permission", "Interdire"],
   vocabulaire: [
-    { id: "ko.aya", en: "〜아야 / 어야 해요", rom: "aya / eoya haeyo", fr: "il faut / devoir", exemple: { en: "내일일찍일어나야해요.", rom: "naeil iljjik ireonaya haeyo.", fr: "Demain, je dois me lever tôt." } },
-    { id: "ko.ado-a2-u10-l01", en: "〜아도 / 어도 돼요", rom: "ado / eodo dwaeyo", fr: "on peut (permission)", exemple: { en: "여기앉아도돼요?", rom: "yeogi anjado dwaeyo?", fr: "Je peux m'asseoir ici ?" } },
-    { id: "ko.eumyeon-an-dwaeyo", en: "〜(으)면 안 돼요", rom: "eumyeon an dwaeyo", fr: "il ne faut pas / interdit de", exemple: { en: "여기서담배를피우면안돼요.", rom: "yeogiseo dambaereul piumyeon an dwaeyo.", fr: "Il est interdit de fumer ici." } },
-    { id: "ko.ji-maseyo", en: "〜지 마세요", rom: "ji maseyo", fr: "ne faites pas", exemple: { en: "걱정하지마세요.", rom: "geokjeonghaji maseyo.", fr: "Ne vous inquiétez pas." } },
-    { id: "ko.an-ado-dwaeyo", en: "안 〜아도 돼요", rom: "an ado dwaeyo", fr: "pas besoin de", exemple: { en: "내일은안와도돼요.", rom: "naeireun an wado dwaeyo.", fr: "Demain, ce n'est pas la peine de venir." } },
-    { id: "ko.kkok", en: "꼭", rom: "kkok", fr: "absolument / sans faute", exemple: { en: "이약을꼭먹어야해요.", rom: "i yageul kkok meogeoya haeyo.", fr: "Il faut absolument prendre ce médicament." } },
+    { id: "ko.aya", en: "〜아야 / 어야 해요", rom: "aya / eoya haeyo", fr: "il faut / devoir", exemple: { en: "내일 일찍 일어나야 해요.", rom: "naeil iljjik ireonaya haeyo.", fr: "Demain, je dois me lever tôt." } },
+    { id: "ko.ado-a2-u10-l01", en: "〜아도 / 어도 돼요", rom: "ado / eodo dwaeyo", fr: "on peut (permission)", exemple: { en: "여기 앉아도 돼요?", rom: "yeogi anjado dwaeyo?", fr: "Je peux m'asseoir ici ?" } },
+    { id: "ko.eumyeon-an-dwaeyo", en: "〜(으)면 안 돼요", rom: "eumyeon an dwaeyo", fr: "il ne faut pas / interdit de", exemple: { en: "여기서 담배를 피우면 안 돼요.", rom: "yeogiseo dambaereul piumyeon an dwaeyo.", fr: "Il est interdit de fumer ici." } },
+    { id: "ko.ji-maseyo", en: "〜지 마세요", rom: "ji maseyo", fr: "ne faites pas", exemple: { en: "걱정하지 마세요.", rom: "geokjeonghaji maseyo.", fr: "Ne vous inquiétez pas." } },
+    { id: "ko.an-ado-dwaeyo", en: "안 〜아도 돼요", rom: "an ado dwaeyo", fr: "pas besoin de", exemple: { en: "내일은 안 와도 돼요.", rom: "naeireun an wado dwaeyo.", fr: "Demain, ce n'est pas la peine de venir." } },
+    { id: "ko.kkok", en: "꼭", rom: "kkok", fr: "absolument / sans faute", exemple: { en: "이 약을 꼭 먹어야 해요.", rom: "i yageul kkok meogeoya haeyo.", fr: "Il faut absolument prendre ce médicament." } },
   ],
   grammaire: `## Trois modèles
 | Sens | Forme | Exemple |
@@ -41,11 +41,11 @@ Cours.lecon("coreen", {
     { type: "trous", question: "여기 앉아___ 돼요?", indice: "(permission)", reponses: ["도"] },
     { type: "ordre", question: "Demain, je dois me lever tôt.", mots: ["내일", "일찍", "일어나야", "해요."], reponses: ["내일 일찍 일어나야 해요."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Tu n'es pas obligé de venir. »", options: ["안 와도 돼요.", "오면 안 돼요.", "와야 해요."], reponse: "안 와도 돼요." },
-    { type: "dictee", audio: "여기앉아도돼요?", traduction: "Je peux m'asseoir ici ?", reponses: ["여기앉아도돼요?"] },
+    { type: "dictee", audio: "여기 앉아도 돼요?", traduction: "Je peux m'asseoir ici ?", reponses: ["여기 앉아도 돼요?"] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 먹으면 안 돼요 »", options: ["il ne faut pas en manger", "on peut en manger", "il faut en manger"], reponse: "il ne faut pas en manger" },
-    { type: "ecoute", audio: "여기서담배를피우면안돼요.", traduction: "Il est interdit de fumer ici.", options: ["여기서담배를피우면안돼요.", "내일은안와도돼요.", "이약을꼭먹어야해요."], reponse: "여기서담배를피우면안돼요." },
+    { type: "ecoute", audio: "여기서 담배를 피우면 안 돼요.", traduction: "Il est interdit de fumer ici.", options: ["여기서 담배를 피우면 안 돼요.", "내일은 안 와도 돼요.", "이 약을 꼭 먹어야 해요."], reponse: "여기서 담배를 피우면 안 돼요." },
     { type: "traduction", sens: "fr-en", question: "Ne vous inquiétez pas.", reponses: ["걱정하지 마세요. / 걱정 마세요."] },
     { type: "ordre", question: "Il faut absolument prendre ce médicament.", mots: ["이", "약을", "꼭", "먹어야", "해요."], reponses: ["이 약을 꼭 먹어야 해요."] },
-    { type: "dictee", audio: "내일은안와도돼요.", traduction: "Demain, ce n'est pas la peine de venir.", reponses: ["내일은안와도돼요."] },
+    { type: "dictee", audio: "내일은 안 와도 돼요.", traduction: "Demain, ce n'est pas la peine de venir.", reponses: ["내일은 안 와도 돼요."] },
   ],
 });
