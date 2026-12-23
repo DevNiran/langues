@@ -23,13 +23,15 @@ Cours.parcours("allemand", {
           L("a1-u02-l04", "Pays, nationalités, langues", true),
           L("a1-u02-l05", "L'alphabet et épeler", true),
         ] },
-        { id: "a1-u03", titre: "3. Nombres et âge", description: "Compter jusqu'à 100 (à l'envers !) et dire son âge.", lecons: [
+        { id: "a1-u03", titre: "3. Les nombres et l'âge", description: "Compter jusqu'à mille, puis dire son âge.", lecons: [
           L("a1-u03-l01", "Les nombres de 0 à 20", true),
-          L("a1-u03-l02", "De 20 à 100 et l'âge", true),
+          L("a1-u03-l02", "Les nombres de 20 à 1000", true),
+          L("a1-u03-l03", "Ich bin zwanzig : l'âge", true),
         ] },
-        { id: "a1-u04", titre: "4. Avoir et ne pas avoir", description: "Haben, l'accusatif, nicht et kein.", lecons: [
-          L("a1-u04-l01", "Ich habe einen Bruder", true),
+        { id: "a1-u04", titre: "4. Avoir, nier", description: "Haben, l'accusatif, nicht et kein.", lecons: [
+          L("a1-u04-l01", "Ich habe : le verbe avoir", true),
           L("a1-u04-l02", "Nicht ou kein ?", true),
+          L("a1-u04-l03", "Den, einen : l'accusatif", true),
         ] },
         { id: "a1-u05", titre: "5. La famille", description: "Les membres de la famille et les possessifs.", lecons: [
           L("a1-u05-l01", "Meine Familie", true),
@@ -50,14 +52,16 @@ Cours.parcours("allemand", {
           L("a1-u08-l01", "Können, müssen, wollen", true),
           L("a1-u08-l02", "Ich möchte…", true),
         ] },
-        { id: "a1-u09", titre: "9. Manger et acheter", description: "Commander, faire des courses, les pluriels.", lecons: [
+        { id: "a1-u09", titre: "9. Manger, acheter", description: "Au restaurant, les prix, dieser, le pluriel.", lecons: [
           L("a1-u09-l01", "Im Restaurant", true),
-          L("a1-u09-l02", "Was kostet das?", true),
+          L("a1-u09-l02", "Was kostet das? : les prix", true),
           L("a1-u09-l03", "Le pluriel des noms", true),
+          L("a1-u09-l04", "Dieser, welcher : montrer et choisir", true),
         ] },
-        { id: "a1-u10", titre: "10. En ville", description: "Le datif, demander son chemin, les transports.", lecons: [
+        { id: "a1-u10", titre: "10. Se déplacer", description: "Le datif, aller quelque part, demander son chemin.", lecons: [
           L("a1-u10-l01", "Mit dem Bus : le datif", true),
           L("a1-u10-l02", "Wo ist…?", true),
+          L("a1-u10-l03", "Nach, zu, bei : aller chez, aller à", true),
         ] },
         { id: "a1-u11", titre: "11. Goûts", description: "Gern, lieber, am liebsten, mögen.", lecons: [
           L("a1-u11-l01", "Ich spiele gern Fußball", true),
@@ -70,12 +74,12 @@ Cours.parcours("allemand", {
         { id: "a2-u01", titre: "1. Ce que j'ai fait", description: "Le parfait avec haben ou sein.", lecons: [
           L("a2-u01-l01", "Ich habe gemacht", true), L("a2-u01-l02", "Ich bin gegangen", true), L("a2-u01-l03", "Les participes irréguliers", true),
         ] },
-        { id: "a2-u02", titre: "2. War, hatte, konnte", description: "Le prétérit des verbes les plus fréquents.", lecons: [L("a2-u02-l01", "War et hatte", true)] },
-        { id: "a2-u03", titre: "3. Wo? Wohin?", description: "Les prépositions mixtes.", lecons: [L("a2-u03-l01", "In die Stadt, in der Stadt", true)] },
-        { id: "a2-u04", titre: "4. Parce que, que, si", description: "Weil, dass, wenn, ob : le verbe à la fin.", lecons: [L("a2-u04-l01", "Weil et dass", true), L("a2-u04-l02", "Wenn et ob", true)] },
-        { id: "a2-u05", titre: "5. Mich, mir, dich, dir", description: "Les pronoms à l'accusatif et au datif.", lecons: [L("a2-u05-l01", "Les pronoms", true)] },
+        { id: "a2-u02", titre: "2. J'étais, je pouvais", description: "War, hatte, puis les modaux au passé.", lecons: [L("a2-u02-l01", "War et hatte", true)] },
+        { id: "a2-u03", titre: "3. Lieu ou direction", description: "Les prépositions mixtes, puis poser et être posé.", lecons: [L("a2-u03-l01", "In die Stadt, in der Stadt", true)] },
+        { id: "a2-u04", titre: "4. Relier ses idées", description: "La cause, dass, les deux « si », les questions indirectes.", lecons: [L("a2-u04-l01", "Weil, denn, deshalb : la cause", true), L("a2-u04-l02", "Wenn ou ob ? : les deux « si »", true)] },
+        { id: "a2-u05", titre: "5. Les pronoms", description: "Me, te, le ; puis à moi, à toi, à lui.", lecons: [L("a2-u05-l01", "Mich, dich, ihn : l'accusatif", true)] },
         { id: "a2-u06", titre: "6. Sich freuen", description: "Les verbes pronominaux.", lecons: [L("a2-u06-l01", "Les verbes pronominaux", true)] },
-        { id: "a2-u07", titre: "7. Comparer", description: "Comparatif et superlatif.", lecons: [L("a2-u07-l01", "Schneller, am schnellsten", true)] },
+        { id: "a2-u07", titre: "7. Comparer", description: "Plus que, aussi que, puis le plus.", lecons: [L("a2-u07-l01", "Schneller als : le comparatif", true)] },
         { id: "a2-u08", titre: "8. Donner des consignes", description: "L'impératif.", lecons: [L("a2-u08-l01", "Komm! Kommen Sie!", true)] },
         { id: "a2-u09", titre: "9. Demain", description: "Le futur avec werden.", lecons: [L("a2-u09-l01", "Ich werde…", true)] },
         { id: "a2-u10", titre: "10. En voyage", description: "Hôtel, santé, logement, faux amis.", lecons: [L("a2-u10-l01", "Im Hotel", true), L("a2-u10-l02", "Beim Arzt", true), L("a2-u10-l03", "Les faux amis", true)] },
@@ -86,6 +90,12 @@ Cours.parcours("allemand", {
       unites: [
         { id: "b1-u01", titre: "1. Les adjectifs déclinés", description: "Der gute Mann, ein guter Mann.", lecons: [
           L("b1-u01-l01", "Les adjectifs déclinés", true),
+          L("a2-u02-l02", "Konnte, musste : les modaux au passé", true),
+          L("a2-u03-l02", "Legen ou liegen ? : poser, être posé", true),
+          L("a2-u04-l03", "Ich glaube, dass… : rapporter une idée", true),
+          L("a2-u04-l04", "Weißt du, wo sie wohnt?", true),
+          L("a2-u05-l02", "Mir, dir, ihm : le datif", true),
+          L("a2-u07-l02", "Am schnellsten : le superlatif", true),
         ] },
         { id: "b1-u02", titre: "2. Le génitif", description: "Des Mannes, wegen, trotz.", lecons: [
           L("b1-u02-l01", "Le génitif", true),

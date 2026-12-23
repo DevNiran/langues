@@ -5,40 +5,40 @@ Cours.lecon("allemand", {
   vocabulaire: [
     { id: "de.in-die-stadt", en: "in die Stadt", fr: "en ville (direction)", exemple: { en: "Wir gehen in die Stadt.", fr: "Nous allons en ville." } },
     { id: "de.in-der-stadt", en: "in der Stadt", fr: "en ville (lieu)", exemple: { en: "Wir sind in der Stadt.", fr: "Nous sommes en ville." } },
-    { id: "de.auf-den-tisch", en: "auf den Tisch", fr: "sur la table (direction)", exemple: { en: "Leg das Buch auf den Tisch.", fr: "Pose le livre sur la table." } },
-    { id: "de.auf-dem-tisch", en: "auf dem Tisch", fr: "sur la table (lieu)", exemple: { en: "Das Buch liegt auf dem Tisch.", fr: "Le livre est sur la table." } },
-    { id: "de.hangen", en: "hängen", fr: "accrocher / être accroché", exemple: { en: "Das Bild hängt an der Wand.", fr: "Le tableau est accroché au mur." } },
-    { id: "de.stellen", en: "stellen", fr: "poser (debout)", exemple: { en: "Er stellt die Flasche in den Kühlschrank.", fr: "Il met la bouteille dans le frigo." } },
+    { id: "de.wohin", en: "wohin", fr: "où (direction)", exemple: { en: "Wohin fahrt ihr im Sommer?", fr: "Où allez-vous cet été ?" } },
+    { id: "de.unter", en: "unter", fr: "sous", exemple: { en: "Die Katze schläft unter dem Bett.", fr: "Le chat dort sous le lit." } },
+    { id: "de.vor", en: "vor", fr: "devant / avant", exemple: { en: "Das Auto steht vor dem Haus.", fr: "La voiture est devant la maison." } },
+    { id: "de.uber", en: "über", fr: "au-dessus de", exemple: { en: "Die Lampe hängt über dem Tisch.", fr: "La lampe est suspendue au-dessus de la table." } },
   ],
   grammaire: `## Une question, un cas
 | Question | Cas | Exemple |
 |---|---|---|
-| ***Wohin?*** (mouvement vers) | accusatif | *Ich gehe **ins** Kino.* |
-| ***Wo?*** (position) | datif | *Ich bin **im** Kino.* |
+| ***Wohin?*** (je change de lieu) | accusatif | *Ich gehe **ins** Kino.* |
+| ***Wo?*** (je suis à un endroit) | datif | *Ich bin **im** Kino.* |
 
 ## Les neuf
-***an, auf, hinter, in, neben, über, unter, vor, zwischen***
+| | | |
+|---|---|---|
+| *in* dans | *an* au bord de, contre | *auf* sur |
+| *über* au-dessus | *unter* sous | *vor* devant |
+| *hinter* derrière | *neben* à côté | *zwischen* entre |
 
-Contractions : *in das = **ins**, in dem = **im**, an das = **ans**, an dem = **am***
+## Les contractions
+*in das = **ins**, in dem = **im**, an das = **ans**, an dem = **am***
 
-## Les verbes vont par paires
-| Mouvement (+ acc.) | Position (+ dat.) |
-|---|---|
-| *legen* poser à plat | *liegen* être à plat |
-| *stellen* poser debout | *stehen* être debout |
-| *setzen* asseoir | *sitzen* être assis |
-| *hängen* accrocher | *hängen* pendre |`,
+## Bouger sans changer de lieu : datif
+*Ich laufe **im** Park.* — Je cours dans le parc (j'y suis déjà). / *Ich laufe **in den** Park.* — J'y entre.`,
   exercices: [
     { type: "trous", question: "Ich gehe ___ Kino. (das)", indice: "au (direction)", reponses: ["ins / in das"] },
-    { type: "paires", paires: [["in die Stadt", "en ville (direction)"], ["in der Stadt", "en ville (lieu)"], ["auf den Tisch", "sur la table (direction)"], ["auf dem Tisch", "sur la table (lieu)"], ["hängen", "accrocher / être accroché"]] },
+    { type: "paires", paires: [["in die Stadt", "en ville (direction)"], ["in der Stadt", "en ville (lieu)"], ["wohin", "où (direction)"], ["unter", "sous"], ["vor", "devant / avant"]] },
     { type: "trous", question: "Ich bin ___ Kino. (das)", indice: "au (lieu)", reponses: ["im / in dem"] },
     { type: "ordre", question: "Nous allons en ville.", mots: ["Wir", "gehen", "in", "die", "Stadt."], reponses: ["Wir gehen in die Stadt."] },
-    { type: "trous", question: "Das Bild hängt an ___ Wand. (die)", indice: "le (mur)", reponses: ["der"] },
+    { type: "trous", question: "Die Katze schläft unter ___ Bett. (das)", indice: "le", reponses: ["dem"] },
     { type: "dictee", audio: "Wir sind in der Stadt.", traduction: "Nous sommes en ville.", reponses: ["Wir sind in der Stadt."] },
-    { type: "traduction", sens: "fr-en", question: "Le livre est sur la table.", reponses: ["Das Buch liegt auf dem Tisch. / Das Buch ist auf dem Tisch."] },
-    { type: "ecoute", audio: "Leg das Buch auf den Tisch.", traduction: "Pose le livre sur la table.", options: ["Leg das Buch auf den Tisch.", "Das Buch liegt auf dem Tisch.", "Das Bild hängt an der Wand."], reponse: "Leg das Buch auf den Tisch." },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Pose le livre sur la table ! »", options: ["Leg das Buch auf den Tisch!", "Lieg das Buch auf dem Tisch!", "Leg das Buch auf dem Tisch!"], reponse: "Leg das Buch auf den Tisch!" },
-    { type: "ordre", question: "Il met la bouteille dans le frigo.", mots: ["Er", "stellt", "die", "Flasche", "in", "den", "Kühlschrank."], reponses: ["Er stellt die Flasche in den Kühlschrank."] },
-    { type: "dictee", audio: "Das Bild hängt an der Wand.", traduction: "Le tableau est accroché au mur.", reponses: ["Das Bild hängt an der Wand."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Nous allons en ville. »", options: ["Wir gehen in die Stadt.", "Wir gehen in der Stadt.", "Wir gehen im Stadt."], reponse: "Wir gehen in die Stadt." },
+    { type: "ecoute", audio: "Wohin fahrt ihr im Sommer?", traduction: "Où allez-vous cet été ?", options: ["Wohin fahrt ihr im Sommer?", "Die Katze schläft unter dem Bett.", "Das Auto steht vor dem Haus."], reponse: "Wohin fahrt ihr im Sommer?" },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Wohin? » demande", options: ["où l'on va", "où l'on est", "d'où l'on vient"], reponse: "où l'on va" },
+    { type: "ordre", question: "La lampe est suspendue au-dessus de la table.", mots: ["Die", "Lampe", "hängt", "über", "dem", "Tisch."], reponses: ["Die Lampe hängt über dem Tisch."] },
+    { type: "dictee", audio: "Das Auto steht vor dem Haus.", traduction: "La voiture est devant la maison.", reponses: ["Das Auto steht vor dem Haus."] },
   ],
 });
