@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "dd46f366c1";
+const VERSION = "6847502d34";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -2566,7 +2566,7 @@ const FICHIERS = {
 "cours/laotien/a2-u07-l01.js": "0debeb82ec8e",
 "cours/laotien/a2-u07-l02.js": "b1bf30674afd",
 "cours/laotien/a2-u08-l01.js": "53fa57461627",
-"cours/laotien/audio/dico.js": "cb6cbf4de265",
+"cours/laotien/audio/dico.js": "628db3d1fa1e",
 "cours/laotien/b1-u01-l01.js": "a56482da5b30",
 "cours/laotien/b1-u02-l01.js": "361b470ff50f",
 "cours/laotien/b1-u03-l01.js": "eefc505f1c8a",
