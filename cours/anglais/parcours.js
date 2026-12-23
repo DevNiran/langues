@@ -174,6 +174,12 @@ Cours.parcours("anglais", {
         { id: "b1-u09", titre: "9. Le rythme de l'anglais", description: "Accent de phrase, enchaînements, intonation des questions.", lecons: [
           L("b1-u09-l01", "Accent, liaisons et intonation", true),
         ] },
+        { id: "b1-u10", titre: "10. Stop doing ou stop to do ?", description: "Quand -ing et to changent le sens ; make, let, get.", lecons: [
+          L("b1-u10-l01", "Remember to call, remember calling", true),
+        ] },
+        { id: "b1-u11", titre: "11. Lire et écouter : perdu à Glasgow", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
+          L("b1-u11-l01", "Texte : perdu à Glasgow", true),
+        ] },
       ],
     },
     {
@@ -211,6 +217,12 @@ Cours.parcours("anglais", {
         { id: "b2-u10", titre: "10. Royaume-Uni et États-Unis", description: "Vocabulaire, orthographe et prononciation des deux variantes.", lecons: [
           L("b2-u10-l01", "Royaume-Uni ou États-Unis ?", true),
         ] },
+        { id: "b2-u11", titre: "11. Walking home, I saw…", description: "Raccourcir ses phrases avec les participes.", lecons: [
+          L("b2-u11-l01", "Walking home, having eaten", true),
+        ] },
+        { id: "b2-u12", titre: "12. Lire et écouter : quitter Londres", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
+          L("b2-u12-l01", "Texte : quitter Londres", true),
+        ] },
       ],
     },
     {
@@ -232,6 +244,9 @@ Cours.parcours("anglais", {
         ] },
         { id: "c1-u05", titre: "5. Les accents du monde", description: "Britannique, américain, australien, irlandais, écossais.", lecons: [
           L("c1-u05-l01", "Les accents du monde", true),
+        ] },
+        { id: "c1-u06", titre: "6. Lire et écouter : deux langues, deux regards", description: "Un texte soutenu, proche d'un article.", lecons: [
+          L("c1-u06-l01", "Texte : parler deux langues", true),
         ] },
       ],
     },

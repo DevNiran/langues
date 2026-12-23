@@ -113,6 +113,12 @@ Cours.parcours("italien", {
         { id: "b1-u08", titre: "8. L'italien de tous les jours", description: "Dai, boh, magari, figurati.", lecons: [
           L("b1-u08-l01", "L'italien de tous les jours", true),
         ] },
+        { id: "b1-u09", titre: "9. Farcela, andarsene, volerci", description: "Les verbes avec ci, ne et la.", lecons: [
+          L("b1-u09-l01", "Ce la faccio, me ne vado", true),
+        ] },
+        { id: "b1-u10", titre: "10. Lire et écouter : perdu à Naples", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
+          L("b1-u10-l01", "Texte : perdu à Naples", true),
+        ] },
       ],
     },
     {
@@ -139,6 +145,12 @@ Cours.parcours("italien", {
         { id: "b2-u07", titre: "7. L'oral rapide", description: "Comprendre à pleine vitesse.", lecons: [
           L("b2-u07-l01", "L'oral rapide", true),
         ] },
+        { id: "b2-u08", titre: "8. Faire faire, laisser, réussir à", description: "Fare, lasciare et les prépositions a, di.", lecons: [
+          L("b2-u08-l01", "Farsi tagliare i capelli", true),
+        ] },
+        { id: "b2-u09", titre: "9. Lire et écouter : quitter Milan", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
+          L("b2-u09-l01", "Texte : quitter Milan", true),
+        ] },
       ],
     },
     {
@@ -158,6 +170,12 @@ Cours.parcours("italien", {
         ] },
         { id: "c1-u05", titre: "5. L'écrit formel", description: "Courriers et rapports.", lecons: [
           L("c1-u05-l01", "L'écrit formel", true),
+        ] },
+        { id: "c1-u06", titre: "6. -ino, -one, -accio", description: "Les suffixes qui colorent les mots.", lecons: [
+          L("c1-u06-l01", "Ragazzino, librone, tempaccio", true),
+        ] },
+        { id: "c1-u07", titre: "7. Lire et écouter : deux langues, deux regards", description: "Un texte soutenu, proche d'un article.", lecons: [
+          L("c1-u07-l01", "Texte : parler deux langues", true),
         ] },
       ],
     },

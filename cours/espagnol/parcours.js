@@ -124,6 +124,12 @@ Cours.parcours("espagnol", {
         { id: "b1-u10", titre: "10. L'espagnol de tous les jours", description: "Expressions et registre familier.", lecons: [
           L("b1-u10-l01", "L'espagnol de tous les jours", true),
         ] },
+        { id: "b1-u11", titre: "11. Se lo digo, dámelo", description: "Deux pronoms ensemble, à leur place.", lecons: [
+          L("b1-u11-l01", "Se lo digo, dámelo", true),
+        ] },
+        { id: "b1-u12", titre: "12. Lire et écouter : perdu à Mexico", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
+          L("b1-u12-l01", "Texte : perdu à Mexico", true),
+        ] },
       ],
     },
     {
@@ -153,6 +159,12 @@ Cours.parcours("espagnol", {
         { id: "b2-u08", titre: "8. Actualité et travail", description: "Vocabulaire spécialisé courant.", lecons: [
           L("b2-u08-l01", "Actualité et travail", true),
         ] },
+        { id: "b2-u09", titre: "9. Cuando llegues, aunque llueva", description: "Subjonctif ou indicatif, selon ce qu'on veut dire.", lecons: [
+          L("b2-u09-l01", "Cuando llegues, para que sepas", true),
+        ] },
+        { id: "b2-u10", titre: "10. Lire et écouter : quitter Madrid", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
+          L("b2-u10-l01", "Texte : quitter Madrid", true),
+        ] },
       ],
     },
     {
@@ -172,6 +184,12 @@ Cours.parcours("espagnol", {
         ] },
         { id: "c1-u05", titre: "5. L'écrit formel", description: "Courriers, rapports, argumentation.", lecons: [
           L("c1-u05-l01", "L'écrit formel", true),
+        ] },
+        { id: "c1-u06", titre: "6. -ito, -ón, -azo", description: "Les suffixes qui colorent les mots.", lecons: [
+          L("c1-u06-l01", "Ahorita, solterón, cabezazo", true),
+        ] },
+        { id: "c1-u07", titre: "7. Lire et écouter : deux langues, deux regards", description: "Un texte soutenu, proche d'un article.", lecons: [
+          L("c1-u07-l01", "Texte : parler deux langues", true),
         ] },
       ],
     },
