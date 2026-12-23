@@ -8,7 +8,7 @@ Cours.lecon("neerlandais", {
     { id: "nl.meegaan", en: "meegaan", fr: "venir avec", exemple: { en: "Ga je mee naar de markt?", fr: "Tu viens au marché ?" } },
     { id: "nl.aankomen", en: "aankomen", fr: "arriver", exemple: { en: "De trein komt om tien uur aan.", fr: "Le train arrive à dix heures." } },
     { id: "nl.schoonmaken", en: "schoonmaken", fr: "nettoyer", exemple: { en: "Zaterdag maak ik het huis schoon.", fr: "Samedi, je nettoie la maison." } },
-    { id: "nl.zich-wassen", en: "zich wassen", fr: "se laver", exemple: { en: "Hij wast zich met koud water.", fr: "Il se lave à l'eau froide." } },
+    { id: "nl.uitgaan", en: "uitgaan", fr: "sortir (le soir)", exemple: { en: "We gaan vanavond uit.", fr: "Nous sortons ce soir." } },
   ],
   grammaire: `## La particule va à la fin
 | Infinitif | Phrase |
@@ -17,16 +17,16 @@ Cours.lecon("neerlandais", {
 | ***mee**gaan* | *Ga je **mee**?* |
 | ***uit**gaan* | *We gaan vanavond **uit**.* |
 
-La particule porte l'**accent** : *ÓPstaan*. Celles en *be-, ge-, ver-, ont-, her-* ne se séparent pas : *Ik **be**taal.*
+## Quelles particules ?
+*op, aan, uit, mee, in, af, terug, weg, schoon…* Elles portent l'**accent** : *ÓPstaan*.
+
+Celles en *be-, ge-, ver-, ont-, her-* ne se séparent pas : *Ik **be**taal.*
 
 ## Avec un modal, tout reste collé
 *Ik moet vroeg **opstaan**.*
 
-## La routine
-*wakker worden* (se réveiller), *ontbijten* (petit-déjeuner), *naar het werk gaan*, *koken* (cuisiner), *naar bed gaan*
-
-## Se laver
-*ik was **me**, jij wast **je**, hij wast **zich**, wij wassen **ons***. *Opstaan* n'est **pas** pronominal.`,
+## La journée
+*wakker worden* (se réveiller), *opstaan*, *ontbijten* (petit-déjeuner), *naar het werk gaan*, *thuiskomen* (rentrer), *koken* (cuisiner), *naar bed gaan*`,
   exercices: [
     { type: "trous", question: "Ik sta om zeven uur ___.", indice: "particule de opstaan", reponses: ["op"] },
     { type: "paires", paires: [["opstaan", "se lever"], ["opbellen", "appeler (téléphone)"], ["meegaan", "venir avec"], ["aankomen", "arriver"], ["schoonmaken", "nettoyer"]] },
@@ -37,7 +37,7 @@ La particule porte l'**accent** : *ÓPstaan*. Celles en *be-, ge-, ver-, ont-, h
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Lequel est séparable ?", options: ["opbellen", "betalen", "vertellen"], reponse: "opbellen" },
     { type: "ecoute", audio: "Ga je mee naar de markt?", traduction: "Tu viens au marché ?", options: ["Ga je mee naar de markt?", "De trein komt om tien uur aan.", "Zaterdag maak ik het huis schoon."], reponse: "Ga je mee naar de markt?" },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Quelle phrase est correcte ?", options: ["Ik moet vroeg opstaan.", "Ik moet vroeg staan op.", "Ik moet op vroeg staan."], reponse: "Ik moet vroeg opstaan." },
-    { type: "ordre", question: "Il se lave à l'eau froide.", mots: ["Hij", "wast", "zich", "met", "koud", "water."], reponses: ["Hij wast zich met koud water."] },
+    { type: "ordre", question: "Nous sortons ce soir.", mots: ["We", "gaan", "vanavond", "uit."], reponses: ["We gaan vanavond uit."] },
     { type: "dictee", audio: "Zaterdag maak ik het huis schoon.", traduction: "Samedi, je nettoie la maison.", reponses: ["Zaterdag maak ik het huis schoon."] },
   ],
 });

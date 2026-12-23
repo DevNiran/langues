@@ -1,14 +1,14 @@
 Cours.lecon("neerlandais", {
   id: "a2-u03-l02",
-  titre: "Als et of",
-  objectifs: ["Exprimer une condition", "Rapporter une question", "Distinguer als et of"],
+  titre: "Als ou of ? : les deux « si »",
+  objectifs: ["Exprimer une condition", "Rapporter une question", "Ne plus confondre les deux"],
   vocabulaire: [
     { id: "nl.als", en: "als", fr: "si / quand", exemple: { en: "Als het regent, lees ik.", fr: "Quand il pleut, je lis." } },
     { id: "nl.of", en: "of", fr: "si (question) / ou", exemple: { en: "Ik weet niet of hij komt.", fr: "Je ne sais pas s'il vient." } },
     { id: "nl.vragen", en: "vragen", fr: "demander", exemple: { en: "Vraag hem of hij tijd heeft.", fr: "Demande-lui s'il a le temps." } },
-    { id: "nl.weten", en: "weten", fr: "savoir", exemple: { en: "Weet je waar ze woont?", fr: "Sais-tu où elle habite ?" } },
     { id: "nl.voordat", en: "voordat", fr: "avant que / avant de", exemple: { en: "Bel me voordat je komt.", fr: "Appelle-moi avant de venir." } },
-    { id: "nl.zeker", en: "zeker", fr: "sûr / certainement", exemple: { en: "Ben je zeker van je antwoord?", fr: "Es-tu sûr de ta réponse ?" } },
+    { id: "nl.twijfelen", en: "twijfelen", fr: "hésiter, douter", exemple: { en: "Ik twijfel of het waar is.", fr: "Je doute que ce soit vrai." } },
+    { id: "nl.het-weer", en: "het weer", fr: "le temps (météo)", exemple: { en: "Als het weer goed is, gaan we fietsen.", fr: "S'il fait beau, nous allons faire du vélo." } },
   ],
   grammaire: `## Deux « si »
 | Mot | Sens | Exemple |
@@ -16,26 +16,27 @@ Cours.lecon("neerlandais", {
 | **als** | condition, « quand » | *Ik kom **als** ik tijd heb.* |
 | **of** | oui ou non ? | *Ik weet niet **of** ik tijd heb.* |
 
-*of* veut aussi dire « ou » : *thee **of** koffie?*
+Le test : si l'on peut ajouter « oui ou non », c'est **of**.
 
-## Question indirecte : verbe à la fin
-*Waar woont ze?* → *Weet je waar ze **woont**?*
+## Le verbe à la fin, dans les deux cas
+*Als je honger **hebt**, **eten** we.* : subordonnée en tête, le verbe principal suit la virgule.
 
-## Savoir ou connaître
-- ***weten*** : un fait — *Ik weet het.*
-- ***kennen*** : une personne, une chose — *Ik ken Tim.*
-- ***kunnen*** : savoir faire — *Ik kan zwemmen.*`,
+## Of veut aussi dire « ou »
+*thee **of** koffie?*
+
+## Of vient d'une question en oui / non
+*Komt hij?* → *Ik weet niet **of** hij komt.*`,
   exercices: [
     { type: "trous", question: "Ik weet niet ___ hij komt.", indice: "si", reponses: ["of"] },
-    { type: "paires", paires: [["als", "si / quand"], ["of", "si (question) / ou"], ["vragen", "demander"], ["weten", "savoir"], ["voordat", "avant que / avant de"]] },
+    { type: "paires", paires: [["als", "si / quand"], ["of", "si (question) / ou"], ["vragen", "demander"], ["voordat", "avant que / avant de"], ["twijfelen", "hésiter, douter"]] },
     { type: "trous", question: "___ het regent, lees ik.", indice: "quand / si", reponses: ["Als / Wanneer"] },
     { type: "ordre", question: "Quand il pleut, je lis.", mots: ["Als", "het", "regent,", "lees", "ik."], reponses: ["Als het regent, lees ik."] },
-    { type: "traduction", sens: "fr-en", question: "Sais-tu où elle habite ?", reponses: ["Weet je waar ze woont? / Weet jij waar zij woont? / Weet je waar zij woont?"] },
+    { type: "trous", question: "Vraag hem ___ hij honger heeft.", indice: "si", reponses: ["of"] },
     { type: "dictee", audio: "Ik weet niet of hij komt.", traduction: "Je ne sais pas s'il vient.", reponses: ["Ik weet niet of hij komt."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Je connais Tim. »", options: ["Ik ken Tim.", "Ik weet Tim.", "Ik kan Tim."], reponse: "Ik ken Tim." },
-    { type: "ecoute", audio: "Vraag hem of hij tijd heeft.", traduction: "Demande-lui s'il a le temps.", options: ["Vraag hem of hij tijd heeft.", "Weet je waar ze woont?", "Bel me voordat je komt."], reponse: "Vraag hem of hij tijd heeft." },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Weet je wanneer… »", options: ["de trein komt", "komt de trein", "de komt trein"], reponse: "de trein komt" },
-    { type: "ordre", question: "Es-tu sûr de ta réponse ?", mots: ["Ben", "je", "zeker", "van", "je", "antwoord?"], reponses: ["Ben je zeker van je antwoord?"] },
-    { type: "dictee", audio: "Bel me voordat je komt.", traduction: "Appelle-moi avant de venir.", reponses: ["Bel me voordat je komt."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« thee of koffie »", options: ["thé ou café", "si thé café", "thé et café"], reponse: "thé ou café" },
+    { type: "ecoute", audio: "Vraag hem of hij tijd heeft.", traduction: "Demande-lui s'il a le temps.", options: ["Vraag hem of hij tijd heeft.", "Bel me voordat je komt.", "Ik twijfel of het waar is."], reponse: "Vraag hem of hij tijd heeft." },
+    { type: "traduction", sens: "fr-en", question: "Je viens si j'ai le temps.", reponses: ["Ik kom als ik tijd heb. / Als ik tijd heb, kom ik."] },
+    { type: "ordre", question: "S'il fait beau, nous allons faire du vélo.", mots: ["Als", "het", "weer", "goed", "is,", "gaan", "we", "fietsen."], reponses: ["Als het weer goed is, gaan we fietsen."] },
+    { type: "dictee", audio: "Ik twijfel of het waar is.", traduction: "Je doute que ce soit vrai.", reponses: ["Ik twijfel of het waar is."] },
   ],
 });

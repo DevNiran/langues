@@ -1,7 +1,7 @@
 Cours.lecon("neerlandais", {
   id: "a1-u02-l03",
   titre: "De ou het ?",
-  objectifs: ["Distinguer de et het", "Repérer des indices", "Choisir deze, dit, die, dat"],
+  objectifs: ["Distinguer de et het", "Repérer des indices", "Employer een"],
   vocabulaire: [
     { id: "nl.de-man", en: "de man", fr: "l'homme / le mari", exemple: { en: "De man leest een boek.", fr: "L'homme lit un livre." } },
     { id: "nl.de-vrouw", en: "de vrouw", fr: "la femme", exemple: { en: "De vrouw drinkt koffie.", fr: "La femme boit du café." } },
@@ -14,7 +14,7 @@ Cours.lecon("neerlandais", {
 - **de** : environ deux noms sur trois (masculins et féminins)
 - **het** : les neutres (souvent prononcé « 't »)
 - pluriel : **toujours de** — *het boek → **de** boeken*
-- « un, une » : **een** pour tous
+- « un, une » : **een** pour tous ; au pluriel, rien : *Ik lees boeken.*
 
 ## Des indices pour het
 | Indice | Exemple |
@@ -24,13 +24,15 @@ Cours.lecon("neerlandais", {
 | langues | *het Nederlands* |
 | ge-, be-, ver- courts | *het gebouw* (bâtiment) |
 
-Personnes et métiers : **de** — *de bakker*.
+## Des indices pour de
+| Indice | Exemple |
+|---|---|
+| personnes, métiers | *de bakker* |
+| **-ing, -heid, -tie** | *de rekening, de vrijheid, de vakantie* |
+| fruits, arbres | *de appel, de boom* |
 
-## Ce… -ci, ce… -là
-| | ici | là |
-|---|---|---|
-| de | *deze* | *die* |
-| het | *dit* | *dat* |`,
+## Le conseil
+Apprenez **toujours** le nom avec son article : *het huis*, pas « huis ».`,
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "la fille (meisje)", options: ["het meisje", "de meisje", "die meisje"], reponse: "het meisje" },
     { type: "paires", paires: [["de man", "l'homme / le mari"], ["de vrouw", "la femme"], ["het kind", "l'enfant"], ["het huis", "la maison"], ["een boek", "un livre"]] },

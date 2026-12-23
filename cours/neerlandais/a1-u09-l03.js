@@ -1,44 +1,47 @@
 Cours.lecon("neerlandais", {
   id: "a1-u09-l03",
-  titre: "Le pluriel et les adjectifs",
-  objectifs: ["Former le pluriel", "Accorder l'adjectif", "Employer het avec un adjectif"],
+  titre: "Boeken, tafels, auto's : le pluriel",
+  objectifs: ["Former le pluriel", "Respecter l'orthographe", "Retenir les irréguliers"],
   vocabulaire: [
     { id: "nl.de-boeken", en: "de boeken", fr: "les livres", exemple: { en: "De boeken liggen op tafel.", fr: "Les livres sont sur la table." } },
     { id: "nl.de-kinderen", en: "de kinderen", fr: "les enfants", exemple: { en: "De kinderen spelen buiten.", fr: "Les enfants jouent dehors." } },
     { id: "nl.de-tafels", en: "de tafels", fr: "les tables", exemple: { en: "Er zijn drie tafels vrij.", fr: "Il y a trois tables libres." } },
-    { id: "nl.een-groot-huis", en: "een groot huis", fr: "une grande maison", exemple: { en: "Zij hebben een groot huis.", fr: "Ils ont une grande maison." } },
-    { id: "nl.een-grote-tuin", en: "een grote tuin", fr: "un grand jardin", exemple: { en: "We hebben een grote tuin.", fr: "Nous avons un grand jardin." } },
-    { id: "nl.mooi", en: "mooi", fr: "beau", exemple: { en: "Wat een mooie dag!", fr: "Quelle belle journée !" } },
+    { id: "nl.de-foto-s", en: "de foto's", fr: "les photos", exemple: { en: "Ik maak veel foto's.", fr: "Je prends beaucoup de photos." } },
+    { id: "nl.de-steden", en: "de steden", fr: "les villes", note: "de stad au singulier.", exemple: { en: "Gent en Brugge zijn mooie steden.", fr: "Gand et Bruges sont de belles villes." } },
+    { id: "nl.veel", en: "veel", fr: "beaucoup de", exemple: { en: "Hij heeft veel vrienden.", fr: "Il a beaucoup d'amis." } },
   ],
-  grammaire: `## Le pluriel
+  grammaire: `## Quatre marques, un seul article : de
 | Marque | Quand | Exemple |
 |---|---|---|
-| **-en** | la plupart | *boek → boeken, huis → hui**z**en* |
+| **-en** | la plupart | *boek → boeken* |
 | **-s** | après -el, -er, -en, -je | *tafel → tafels, meisje → meisjes* |
 | **'s** | après a, i, o, u, y | *auto → auto's, foto → foto's* |
 | **-eren** | quelques-uns | *kind → kinderen, ei → eieren* |
 
-## L'adjectif : + e
-*de grot**e** tuin, het grot**e** huis, grot**e** huizen, een grot**e** tuin*
+## L'orthographe suit le son
+| Son | Exemple |
+|---|---|
+| long : une voyelle suffit | *m**aa**n → m**a**nen* |
+| court : la consonne double | *man → ma**nn**en* |
+| f → v, s → z | *brief → brie**v**en, huis → hui**z**en* |
 
-## L'unique exception
-**een** + nom en **het** : pas de -e → *een **groot** huis*, *een **lief** kind*
+## À part
+*de stad → de **steden***, *het schip → de **schepen***, *de dag → de d**a**gen* (a long !)
 
-Aussi avec *geen, veel* : *geen **groot** huis*.
-
-## Après le verbe
-*Het huis is **groot**.* — jamais de -e.`,
+## Après un nombre : au singulier
+*drie **jaar**, twee **uur**, vijf **euro**, tien **kilo***`,
   exercices: [
-    { type: "trous", question: "een ___ huis (groot, het)", indice: "grande", reponses: ["groot"] },
-    { type: "paires", paires: [["de boeken", "les livres"], ["de kinderen", "les enfants"], ["de tafels", "les tables"], ["een groot huis", "une grande maison"], ["een grote tuin", "un grand jardin"]] },
-    { type: "trous", question: "een ___ auto (groot, de)", indice: "grande", reponses: ["grote"] },
-    { type: "ordre", question: "Les livres sont sur la table.", mots: ["De", "boeken", "liggen", "op", "tafel."], reponses: ["De boeken liggen op tafel."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "pluriel de « foto »", options: ["foto's", "fotos", "fotoen"], reponse: "foto's" },
-    { type: "dictee", audio: "De kinderen spelen buiten.", traduction: "Les enfants jouent dehors.", reponses: ["De kinderen spelen buiten."] },
+    { type: "paires", paires: [["de boeken", "les livres"], ["de kinderen", "les enfants"], ["de tafels", "les tables"], ["de foto's", "les photos"], ["de steden", "les villes"]] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "pluriel de « huis »", options: ["huizen", "huisen", "huiss"], reponse: "huizen" },
-    { type: "ecoute", audio: "Er zijn drie tafels vrij.", traduction: "Il y a trois tables libres.", options: ["Er zijn drie tafels vrij.", "Zij hebben een groot huis.", "We hebben een grote tuin."], reponse: "Er zijn drie tafels vrij." },
-    { type: "traduction", sens: "fr-en", question: "Quelle belle journée !", reponses: ["Wat een mooie dag!"] },
-    { type: "ordre", question: "Quelle belle journée !", mots: ["Wat", "een", "mooie", "dag!"], reponses: ["Wat een mooie dag!"] },
-    { type: "dictee", audio: "We hebben een grote tuin.", traduction: "Nous avons un grand jardin.", reponses: ["We hebben een grote tuin."] },
+    { type: "ordre", question: "Les livres sont sur la table.", mots: ["De", "boeken", "liggen", "op", "tafel."], reponses: ["De boeken liggen op tafel."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "pluriel de « man »", options: ["mannen", "manen", "mans"], reponse: "mannen" },
+    { type: "dictee", audio: "De kinderen spelen buiten.", traduction: "Les enfants jouent dehors.", reponses: ["De kinderen spelen buiten."] },
+    { type: "trous", question: "drie tafel___", indice: "terminaison", reponses: ["s"] },
+    { type: "ecoute", audio: "Er zijn drie tafels vrij.", traduction: "Il y a trois tables libres.", options: ["Er zijn drie tafels vrij.", "Ik maak veel foto's.", "Gent en Brugge zijn mooie steden."], reponse: "Er zijn drie tafels vrij." },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« trois ans »", options: ["drie jaar", "drie jaren", "drie jaars"], reponse: "drie jaar" },
+    { type: "ordre", question: "Il a beaucoup d'amis.", mots: ["Hij", "heeft", "veel", "vrienden."], reponses: ["Hij heeft veel vrienden."] },
+    { type: "traduction", sens: "fr-en", question: "Il a beaucoup d'amis.", reponses: ["Hij heeft veel vrienden."] },
+    { type: "dictee", audio: "Gent en Brugge zijn mooie steden.", traduction: "Gand et Bruges sont de belles villes.", reponses: ["Gent en Brugge zijn mooie steden."] },
   ],
 });

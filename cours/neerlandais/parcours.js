@@ -16,16 +16,18 @@ Cours.parcours("neerlandais", {
           L("a1-u01-l03", "Les sons du néerlandais", true),
           L("a1-u01-l04", "La politesse", true),
         ] },
-        { id: "a1-u02", titre: "2. Se présenter", description: "Zijn, les pronoms, de / het, pays et langues.", lecons: [
+        { id: "a1-u02", titre: "2. Être et présenter", description: "Zijn, de et het, les pays, l'alphabet, montrer.", lecons: [
           L("a1-u02-l01", "Ik ben, jij bent", true),
           L("a1-u02-l02", "Wij, jullie, zij", true),
           L("a1-u02-l03", "De ou het ?", true),
           L("a1-u02-l04", "Pays, nationalités, langues", true),
           L("a1-u02-l05", "L'alphabet et épeler", true),
+          L("a1-u02-l06", "Deze, dit, die, dat : montrer", true),
         ] },
-        { id: "a1-u03", titre: "3. Nombres et âge", description: "Compter jusqu'à 100 (à l'envers !) et dire son âge.", lecons: [
+        { id: "a1-u03", titre: "3. Les nombres et l'âge", description: "Compter jusqu'à mille, puis dire son âge.", lecons: [
           L("a1-u03-l01", "Les nombres de 0 à 20", true),
-          L("a1-u03-l02", "De 20 à 100 et l'âge", true),
+          L("a1-u03-l02", "Les nombres de 20 à 1000", true),
+          L("a1-u03-l03", "Ik ben twintig : l'âge", true),
         ] },
         { id: "a1-u04", titre: "4. Avoir et ne pas avoir", description: "Hebben, niet et geen.", lecons: [
           L("a1-u04-l01", "Ik heb een broer", true),
@@ -48,14 +50,16 @@ Cours.parcours("neerlandais", {
         { id: "a1-u08", titre: "8. Pouvoir, devoir, vouloir", description: "Kunnen, moeten, willen, mogen.", lecons: [
           L("a1-u08-l01", "Kunnen, moeten, willen", true),
         ] },
-        { id: "a1-u09", titre: "9. Manger et acheter", description: "Commander, faire des courses, pluriels et adjectifs.", lecons: [
+        { id: "a1-u09", titre: "9. Manger, acheter", description: "Au café, les prix, le pluriel, les adjectifs.", lecons: [
           L("a1-u09-l01", "In het café", true),
           L("a1-u09-l02", "Hoeveel kost het?", true),
-          L("a1-u09-l03", "Le pluriel et les adjectifs", true),
+          L("a1-u09-l03", "Boeken, tafels, auto's : le pluriel", true),
+          L("a1-u09-l04", "Een groot huis, een grote tuin : les adjectifs", true),
         ] },
-        { id: "a1-u10", titre: "10. En ville", description: "Demander son chemin, le vélo, er is / er zijn.", lecons: [
+        { id: "a1-u10", titre: "10. Se déplacer", description: "Le chemin, les transports, aller quelque part.", lecons: [
           L("a1-u10-l01", "Waar is…?", true),
-          L("a1-u10-l02", "Met de fiets", true),
+          L("a1-u10-l02", "Met de fiets : les transports", true),
+          L("a1-u10-l03", "Naar, in, bij, thuis", true),
         ] },
         { id: "a1-u11", titre: "11. Goûts", description: "Graag, liever, het liefst.", lecons: [
           L("a1-u11-l01", "Ik fiets graag", true),
@@ -69,10 +73,10 @@ Cours.parcours("neerlandais", {
           L("a2-u01-l01", "Ik heb gewerkt", true), L("a2-u01-l02", "Ik ben gegaan", true), L("a2-u01-l03", "Les participes irréguliers", true),
         ] },
         { id: "a2-u02", titre: "2. Was, had, werkte", description: "L'imparfait.", lecons: [L("a2-u02-l01", "L'imparfait", true)] },
-        { id: "a2-u03", titre: "3. Parce que, que, si", description: "Omdat, dat, als, of : le verbe à la fin.", lecons: [L("a2-u03-l01", "Omdat et dat", true), L("a2-u03-l02", "Als et of", true)] },
-        { id: "a2-u04", titre: "4. Mij, jou, hem, haar", description: "Les pronoms compléments.", lecons: [L("a2-u04-l01", "Les pronoms compléments", true)] },
-        { id: "a2-u05", titre: "5. Comparer", description: "Comparatif et superlatif.", lecons: [L("a2-u05-l01", "Groter, het grootst", true)] },
-        { id: "a2-u06", titre: "6. Consignes et futur", description: "L'impératif, gaan et zullen.", lecons: [L("a2-u06-l01", "Kom! Ik ga…", true)] },
+        { id: "a2-u03", titre: "3. Relier ses idées", description: "La cause, dat, les deux « si », les questions indirectes.", lecons: [L("a2-u03-l01", "Omdat, want, daarom : la cause", true), L("a2-u03-l02", "Als ou of ? : les deux « si »", true)] },
+        { id: "a2-u04", titre: "4. Les pronoms", description: "Me, te, le ; puis les verbes réfléchis.", lecons: [L("a2-u04-l01", "Les pronoms compléments", true)] },
+        { id: "a2-u05", titre: "5. Comparer", description: "Plus que, aussi que, puis le plus.", lecons: [L("a2-u05-l01", "Groter dan : le comparatif", true)] },
+        { id: "a2-u06", titre: "6. Ordre, avenir, invitation", description: "L'impératif, les trois futurs, proposer.", lecons: [L("a2-u06-l01", "Kom! Wacht even! : l'impératif", true)] },
         { id: "a2-u07", titre: "7. Le petit mot er", description: "Er is, ik heb er twee, erover.", lecons: [L("a2-u07-l01", "Er", true)] },
         { id: "a2-u08", titre: "8. En voyage", description: "Hôtel, santé, logement, faux amis.", lecons: [L("a2-u08-l01", "In het hotel", true), L("a2-u08-l02", "Bij de dokter", true), L("a2-u08-l03", "Les faux amis", true)] },
       ],
@@ -82,6 +86,12 @@ Cours.parcours("neerlandais", {
       unites: [
         { id: "b1-u01", titre: "1. Les relatives et subordonnées", description: "Die, dat, hoewel, toen, nadat.", lecons: [
           L("b1-u01-l01", "Les relatives et subordonnées", true),
+          L("a2-u03-l03", "Ik denk dat… : rapporter une idée", true),
+          L("a2-u03-l04", "Weet je waar ze woont?", true),
+          L("a2-u04-l02", "Ik vergis me : les verbes réfléchis", true),
+          L("a2-u05-l02", "Het grootst : le superlatif", true),
+          L("a2-u06-l02", "Ik ga, ik zal : le futur", true),
+          L("a2-u06-l03", "Zullen we…? : proposer, inviter", true),
         ] },
         { id: "b1-u02", titre: "2. Wachten op", description: "Verbes à préposition, waarop, erop.", lecons: [
           L("b1-u02-l01", "Wachten op", true),
