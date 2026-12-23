@@ -14,7 +14,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.khaao-ki-laa", en: "ຂ່າວກິລາ", fr: "nouvelles du sport", rom: "khaao-kí-láa" },
     { id: "lo.d.jat-laai-kaan", en: "ຈັດລາຍການ", fr: "programmation (radio, télé)", rom: "ját-láai-kàan" },
     { id: "lo.d.tham-naawng", en: "ທຳນອງ", fr: "mélodie / manière", rom: "thám-náawng" },
-    { id: "lo.d.san-nya-lak", en: "ສັນຍະລັກ", fr: "symbole", rom: "sǎn-nya-lak" },
+    { id: "lo.d.san-nya-lak", en: "ສັນຍະລັກ", fr: "symbole", rom: "sǎn-nya-lak", syn: ["ສັນຍາລັກ"] },
     { id: "lo.d.a-nu-saawn", en: "ອະນຸສອນ", fr: "souvenir / monument", rom: "á-nu-sǎawn" },
     { id: "lo.d.a-nu-saa-va-lii", en: "ອະນຸສາວະລີ", fr: "monument / arc de triomphe", rom: "á-nu-sǎa-va-líi" },
   ],

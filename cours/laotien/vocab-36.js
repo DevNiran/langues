@@ -8,8 +8,8 @@ Cours.lecon("laotien", {
   vocabulaire: [
     { id: "lo.d.sa-ha-lat", en: "ສະຫະລັດ", fr: "États-Unis", rom: "sá-há-lat" },
     { id: "lo.d.haaeng-saat", en: "ແຫ່ງຊາດ", fr: "national", rom: "haaeng-sâat" },
-    { id: "lo.d.saa-kon", en: "ສາກົນ", fr: "international", rom: "sǎa-kòn" },
-    { id: "lo.d.thaang-kaan", en: "ທາງການ", fr: "officiel", rom: "tháang-kàan" },
+    { id: "lo.d.saa-kon", en: "ສາກົນ", fr: "international", rom: "sǎa-kòn", syn: ["ນານາຊາດ"] },
+    { id: "lo.d.thaang-kaan", en: "ທາງການ", fr: "officiel", rom: "tháang-kàan", syn: ["ເປັນທາງການ"] },
     { id: "lo.d.pa-thaa-naa-thi-baaw-dii", en: "ປະທານາທິບໍດີ", fr: "président (république)", rom: "pá-tháa-náa-thi-bàaw-dìi" },
     { id: "lo.d.faai", en: "ຝ່າຍ", fr: "camp / partie", rom: "faai" },
     { id: "lo.d.kha-buan-kaan", en: "ຂະບວນການ", fr: "mouvement (social)", rom: "khá-bùan-kàan" },
@@ -26,7 +26,7 @@ Cours.lecon("laotien", {
   auto: true,
   objectifs: ["Apprendre 13 mots : ລະເບີດ, ລະເບີດບໍ່ທັນແຕກ, ຄວາມສະຫງົບ…"],
   vocabulaire: [
-    { id: "lo.d.la-booet", en: "ລະເບີດ", fr: "bombe", rom: "la-bȍoet" },
+    { id: "lo.d.la-booet", en: "ລະເບີດ", fr: "bombe", rom: "la-bȍoet", syn: ["ລູກລະເບີດ"] },
     { id: "lo.d.la-booet-baaw-than-taaek", en: "ລະເບີດບໍ່ທັນແຕກ", fr: "munition non explosée (UXO)", rom: "la-bȍoet-baaw-thán-tȁaek" },
     { id: "lo.d.khwaam-sa-ngop", en: "ຄວາມສະຫງົບ", fr: "calme / paix", rom: "khwáam-sá-ngóp" },
     { id: "lo.d.ee-ka-laat", en: "ເອກະລາດ", fr: "indépendance", rom: "èe-ká-lâat" },
@@ -78,7 +78,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.khwaam-khuuep-naa", en: "ຄວາມຄືບໜ້າ", fr: "avancée", rom: "khwáam-khûuep-nȁa" },
     { id: "lo.d.vat-sa-du", en: "ວັດສະດຸ", fr: "matériau", rom: "vat-sá-dú" },
     { id: "lo.d.pha-lang-ngaan", en: "ພະລັງງານ", fr: "énergie", rom: "pha-láng-ngáan" },
-    { id: "lo.d.thaang-lot-fai", en: "ທາງລົດໄຟ", fr: "voie ferrée", rom: "tháang-lot-fái" },
+    { id: "lo.d.thaang-lot-fai", en: "ທາງລົດໄຟ", fr: "voie ferrée", rom: "tháang-lot-fái", syn: ["ລາງລົດໄຟ"] },
     { id: "lo.d.thaang-duan", en: "ທາງດ່ວນ", fr: "autoroute", rom: "tháang-duan" },
   ],
 });

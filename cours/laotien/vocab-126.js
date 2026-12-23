@@ -33,7 +33,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.paawt-poong", en: "ປອດໂປ່ງ", fr: "dégagé / sûr", rom: "pȁawt-poong" },
     { id: "lo.d.hom-yen", en: "ຮົ່ມເຢັນ", fr: "paisible / frais", rom: "hom-yèn" },
     { id: "lo.d.loop", en: "ໂລບ", fr: "avide", rom: "lôop" },
-    { id: "lo.d.tham-ma-daa-2", en: "ທັມມະດາ", fr: "ordinaire (écrit)", rom: "thám-ma-dàa" },
+    { id: "lo.d.tham-ma-daa-2", en: "ທັມມະດາ", fr: "ordinaire (écrit)", rom: "thám-ma-dàa", syn: ["ທຳມະດາ", "ສາມັນ"] },
     { id: "lo.d.pueay-kaai", en: "ເປືອຍກາຍ", fr: "nu (tout nu)", rom: "pùeay-kàai" },
     { id: "lo.d.mueak", en: "ເມືອກ", fr: "gluant", rom: "mûeak" },
     { id: "lo.d.fuuet-khueang", en: "ຝືດເຄືອງ", fr: "dans la gêne (financière)", rom: "fȕuet-khúeang" },
@@ -51,7 +51,7 @@ Cours.lecon("laotien", {
   auto: true,
   objectifs: ["Apprendre 14 mots : ສະຫຼັບຊັບຊ້ອນ, ຈຸໃຈ, ຂັດສົນ…"],
   vocabulaire: [
-    { id: "lo.d.sa-lap-sap-saawn-2", en: "ສະຫຼັບຊັບຊ້ອນ", fr: "compliqué", rom: "sá-láp-sap-sâawn" },
+    { id: "lo.d.sa-lap-sap-saawn-2", en: "ສະຫຼັບຊັບຊ້ອນ", fr: "compliqué", rom: "sá-láp-sap-sâawn", syn: ["ສະລັບສັບຊ້ອນ"] },
     { id: "lo.d.ju-jai", en: "ຈຸໃຈ", fr: "comblé / satisfait", rom: "jú-jài" },
     { id: "lo.d.khat-son", en: "ຂັດສົນ", fr: "démuni / en manque", rom: "khát-sǒn" },
     { id: "lo.d.thiam-kan", en: "ທຽມກັນ", fr: "égal (à égalité)", rom: "thíam-kàn" },

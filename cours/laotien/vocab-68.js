@@ -12,7 +12,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.taawm", en: "ຕ່ອມ", fr: "glande", rom: "taawm" },
     { id: "lo.d.phiu-phan", en: "ຜິວພັນ", fr: "teint / peau", rom: "phǐu-phán" },
     { id: "lo.d.lom-haai-jai", en: "ລົມຫາຍໃຈ", fr: "respiration", rom: "lóm-hǎai-jài" },
-    { id: "lo.d.naa-saa", en: "ນາສາ", fr: "nez (littéraire)", rom: "náa-sǎa" },
+    { id: "lo.d.naa-saa", en: "ນາສາ", fr: "nez (littéraire)", rom: "náa-sǎa", syn: ["ດັງ"] },
     { id: "lo.d.sa-dii", en: "ສະດີ", fr: "nombril", rom: "sá-dìi" },
     { id: "lo.d.tam-ni", en: "ຕຳໜິ", fr: "défaut / cicatrice", rom: "tàm-ní" },
     { id: "lo.d.haawy-taaek", en: "ຮອຍແຕກ", fr: "fracture / fissure", rom: "háawy-tȁaek" },
@@ -43,7 +43,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.su-khaa-phi-baan", en: "ສຸຂາພິບານ", fr: "hygiène publique", rom: "sú-khǎa-phi-bàan" },
     { id: "lo.d.at-thi", en: "ອັດຖິ", fr: "os / cendres (d'un défunt)", rom: "át-thí" },
     { id: "lo.d.pa-thom-pha-nyaa-baan", en: "ປະຖົມພະຍາບານ", fr: "premiers secours", rom: "pá-thǒm-pha-nyáa-bàan" },
-    { id: "lo.d.na-laat", en: "ນະລາດ", fr: "front (littéraire)", rom: "na-lâat" },
+    { id: "lo.d.na-laat", en: "ນະລາດ", fr: "front (littéraire)", rom: "na-lâat", syn: ["ໜ້າຜາກ"] },
   ],
 });
 Cours.lecon("laotien", {
@@ -52,7 +52,7 @@ Cours.lecon("laotien", {
   auto: true,
   objectifs: ["Apprendre 15 mots : ເຂົ່າ, ໄຂ້ຫວັດ, ໄຂ້ຫວັດໃຫຍ່…"],
   vocabulaire: [
-    { id: "lo.d.khao", en: "ເຂົ່າ", fr: "genou", rom: "khao" },
+    { id: "lo.d.khao", en: "ເຂົ່າ", fr: "genou", rom: "khao", syn: ["ຫົວເຂົ່າ"] },
     { id: "lo.d.khai-vat", en: "ໄຂ້ຫວັດ", fr: "rhume", rom: "khȁi-vát" },
     { id: "lo.d.khai-vat-nyai", en: "ໄຂ້ຫວັດໃຫຍ່", fr: "grippe", rom: "khȁi-vát-nyai" },
     { id: "lo.d.jep-puay", en: "ເຈັບປ່ວຍ", fr: "tomber malade / maladie", rom: "jép-puay" },
@@ -65,7 +65,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.jep-thaawng", en: "ເຈັບທ້ອງ", fr: "avoir mal au ventre", rom: "jép-thâawng" },
     { id: "lo.d.tit-pha-nyaat", en: "ຕິດພະຍາດ", fr: "attraper une maladie", rom: "tít-pha-nyâat" },
     { id: "lo.d.lueat-aawk", en: "ເລືອດອອກ", fr: "saigner", rom: "lûeat-ȁawk" },
-    { id: "lo.d.nyin", en: "ຍິນ", fr: "entendre (littéraire)", rom: "nyín" },
+    { id: "lo.d.nyin", en: "ຍິນ", fr: "entendre (littéraire)", rom: "nyín", syn: ["ໄດ້ຍິນ"] },
     { id: "lo.d.sa-daaeng-aa-kaan", en: "ສະແດງອາການ", fr: "présenter des symptômes", rom: "sá-dàaeng-àa-kàan" },
   ],
 });

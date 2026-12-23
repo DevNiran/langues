@@ -12,6 +12,6 @@ Cours.lecon("laotien", {
     { id: "lo.d.khwaam-ka-lu-naa", en: "ຄວາມກະລຸນາ", fr: "bonté / gentillesse", rom: "khwáam-ká-lu-náa" },
     { id: "lo.d.sa-ti-la-vang-tua", en: "ສະຕິລະວັງຕົວ", fr: "présence d'esprit / prudence", rom: "sá-tí-la-váng-tùa" },
     { id: "lo.d.khwaam-su-phaap", en: "ຄວາມສຸພາບ", fr: "politesse", rom: "khwáam-sú-phâap" },
-    { id: "lo.d.moo-hoo", en: "ໂມໂຫ", fr: "colère", rom: "móo-hǒo" },
+    { id: "lo.d.moo-hoo", en: "ໂມໂຫ", fr: "colère", rom: "móo-hǒo", syn: ["ຄວາມໂກດ"] },
   ],
 });

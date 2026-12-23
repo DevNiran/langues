@@ -6,7 +6,7 @@ Cours.lecon("laotien", {
   auto: true,
   objectifs: ["Apprendre 12 mots : ບໍລິການ, ຄ່າ, ມູນ…"],
   vocabulaire: [
-    { id: "lo.d.baaw-li-kaan", en: "ບໍລິການ", fr: "service", rom: "bàaw-li-kàan" },
+    { id: "lo.d.baaw-li-kaan", en: "ບໍລິການ", fr: "service", rom: "bàaw-li-kàan", syn: ["ການບໍລິການ"] },
     { id: "lo.d.khaa-5", en: "ຄ່າ", fr: "valeur / coût", rom: "khaa" },
     { id: "lo.d.muun", en: "ມູນ", fr: "valeur / fonds", rom: "múun" },
     { id: "lo.d.kaan-suue", en: "ການຊື້", fr: "achat", rom: "kàan-sûue" },
@@ -31,7 +31,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.sek", en: "ເຊັກ", fr: "chèque", rom: "sek" },
     { id: "lo.d.phon-kam-lai", en: "ຜົນກຳໄລ", fr: "bénéfice", rom: "phǒn-kàm-lái" },
     { id: "lo.d.li-kha-sit", en: "ລິຂະສິດ", fr: "droit d'auteur", rom: "li-khá-sít" },
-    { id: "lo.d.ngoen-thuen", en: "ເງິນທຶນ", fr: "capital / fonds", rom: "ngóen-thúen" },
+    { id: "lo.d.ngoen-thuen", en: "ເງິນທຶນ", fr: "capital / fonds", rom: "ngóen-thúen", syn: ["ທຶນ"] },
     { id: "lo.d.phon-taawp-thaaen", en: "ຜົນຕອບແທນ", fr: "rémunération / contrepartie", rom: "phǒn-tȁawp-tháaen" },
     { id: "lo.d.ngoen-taa-taang-pa-theet", en: "ເງິນຕາຕ່າງປະເທດ", fr: "devises étrangères", rom: "ngóen-tàa-taang-pá-thêet" },
     { id: "lo.d.sa-phaa-kaan-khaa", en: "ສະພາການຄ້າ", fr: "chambre de commerce", rom: "sá-pháa-kàan-khâa" },

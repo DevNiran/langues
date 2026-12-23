@@ -6,7 +6,7 @@ Cours.lecon("laotien", {
   auto: true,
   objectifs: ["Apprendre 12 mots : ຍົນ, ລົດຈັກ, ລົດຖີບ…"],
   vocabulaire: [
-    { id: "lo.d.nyon", en: "ຍົນ", fr: "avion", rom: "nyón" },
+    { id: "lo.d.nyon", en: "ຍົນ", fr: "avion", rom: "nyón", syn: ["ເຄື່ອງບິນ", "ເຮືອບິນ"] },
     { id: "lo.d.lot-jak", en: "ລົດຈັກ", fr: "moto", rom: "lot-ják" },
     { id: "lo.d.lot-thiip", en: "ລົດຖີບ", fr: "vélo", rom: "lot-thȉip" },
     { id: "lo.d.lot-tuk-tuk", en: "ລົດຕຸກຕຸກ", fr: "touk-touk", rom: "lot-túk-túk" },
@@ -33,7 +33,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.thai", en: "ໄທ", fr: "Thaïlande / thaï", rom: "thái" },
     { id: "lo.d.viat-naam", en: "ຫວຽດນາມ", fr: "Vietnam", rom: "vȉat-náam" },
     { id: "lo.d.jiin", en: "ຈີນ", fr: "Chine / chinois", rom: "jìin" },
-    { id: "lo.d.kam-puu-jia", en: "ກຳປູເຈຍ", fr: "Cambodge", rom: "kàm-pùu-jìa" },
+    { id: "lo.d.kam-puu-jia", en: "ກຳປູເຈຍ", fr: "Cambodge", rom: "kàm-pùu-jìa", syn: ["ກັມພູຊາ", "ປະເທດກຳປູເຈຍ"] },
     { id: "lo.d.nyii-pun", en: "ຍີ່ປຸ່ນ", fr: "Japon / japonais", rom: "nyii-pun" },
     { id: "lo.d.ang-kit", en: "ອັງກິດ", fr: "Angleterre / anglais", rom: "àng-kít" },
     { id: "lo.d.aa-mee-li-kaa", en: "ອາເມລິກາ", fr: "Amérique / États-Unis", rom: "àa-mée-li-kàa" },

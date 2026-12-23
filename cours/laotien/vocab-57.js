@@ -10,7 +10,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.kaan-sa-daaeng", en: "ການສະແດງ", fr: "représentation / exposition", rom: "kàan-sá-dàaeng" },
     { id: "lo.d.naaeo-thaang", en: "ແນວທາງ", fr: "orientation / voie", rom: "náaeo-tháang" },
     { id: "lo.d.kaan-hian", en: "ການຮຽນ", fr: "études / apprentissage", rom: "kàan-hían" },
-    { id: "lo.d.naaeo-khwaam-khit", en: "ແນວຄວາມຄິດ", fr: "concept / idée", rom: "náaeo-khwáam-khit" },
+    { id: "lo.d.naaeo-khwaam-khit", en: "ແນວຄວາມຄິດ", fr: "concept / idée", rom: "náaeo-khwáam-khit", syn: ["ແນວຄິດ"] },
     { id: "lo.d.khaao-saan", en: "ຂ່າວສານ", fr: "informations / actualités", rom: "khaao-sǎan" },
     { id: "lo.d.khaaw-kam-not", en: "ຂໍ້ກຳນົດ", fr: "disposition / règle", rom: "khȁaw-kàm-not" },
     { id: "lo.d.ton-sa-bap", en: "ຕົ້ນສະບັບ", fr: "original (manuscrit)", rom: "tôn-sá-báp" },
@@ -36,6 +36,6 @@ Cours.lecon("laotien", {
     { id: "lo.d.pa-thom", en: "ປະຖົມ", fr: "primaire (école)", rom: "pá-thǒm" },
     { id: "lo.d.vaa-la-saan", en: "ວາລະສານ", fr: "magazine / revue", rom: "váa-la-sǎan" },
     { id: "lo.d.jut-maai-paai-thaang", en: "ຈຸດໝາຍປາຍທາງ", fr: "but final", rom: "jút-mǎai-pàai-tháang" },
-    { id: "lo.d.pa-song", en: "ປະສົງ", fr: "intention / but", rom: "pá-sǒng" },
+    { id: "lo.d.pa-song", en: "ປະສົງ", fr: "intention / but", rom: "pá-sǒng", syn: ["ວັດຖຸປະສົງ"] },
   ],
 });

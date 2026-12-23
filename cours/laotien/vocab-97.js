@@ -49,7 +49,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.tit-nii", en: "ຕິດໜີ້", fr: "être endetté", rom: "tít-nȉi" },
     { id: "lo.d.jap-jaawng", en: "ຈັບຈອງ", fr: "réserver / occuper (une place)", rom: "jáp-jàawng" },
     { id: "lo.d.tang-khuen", en: "ຕັ້ງຂຶ້ນ", fr: "créer / dresser", rom: "tâng-khȕen" },
-    { id: "lo.d.phoeng-phaa-aa-sai", en: "ເພິ່ງພາອາໄສ", fr: "compter sur / dépendre de", rom: "phoeng-pháa-àa-sǎi" },
+    { id: "lo.d.phoeng-phaa-aa-sai", en: "ເພິ່ງພາອາໄສ", fr: "compter sur / dépendre de", rom: "phoeng-pháa-àa-sǎi", syn: ["ເພິ່ງ"] },
     { id: "lo.d.thuuek-khuk", en: "ຖືກຄຸກ", fr: "être en prison (enfermé)", rom: "thȕuek-khuk" },
     { id: "lo.d.nat-yut-ngaan", en: "ນັດຢຸດງານ", fr: "faire grève", rom: "nat-yút-ngáan" },
     { id: "lo.d.thaaw-la-nyot", en: "ທໍລະຍົດ", fr: "trahir", rom: "tháaw-la-nyot" },

@@ -11,7 +11,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.jit", en: "ຈິດ", fr: "esprit / âme", rom: "jít" },
     { id: "lo.d.ma-haa", en: "ມະຫາ", fr: "grand (préfixe) / titre religieux", rom: "ma-hǎa" },
     { id: "lo.d.theet", en: "ເທດ", fr: "sermon", rom: "thêet" },
-    { id: "lo.d.vin-nyaan", en: "ວິນຍານ", fr: "esprit / fantôme", rom: "vín-nyáan" },
+    { id: "lo.d.vin-nyaan", en: "ວິນຍານ", fr: "esprit / fantôme", rom: "vín-nyáan", syn: ["ຜີ"] },
     { id: "lo.d.pha-jao", en: "ພະເຈົ້າ", fr: "Bouddha / Dieu", rom: "pha-jâo" },
     { id: "lo.d.khwaam-dii", en: "ຄວາມດີ", fr: "vertu / bien", rom: "khwáam-dìi" },
     { id: "lo.d.hiit-khaawng", en: "ຮີດຄອງ", fr: "traditions / coutumes", rom: "hîit-kháawng" },
@@ -27,7 +27,7 @@ Cours.lecon("laotien", {
   objectifs: ["Apprendre 13 mots : ມານ, ເທວະດາ, ສະມາທິ…"],
   vocabulaire: [
     { id: "lo.d.maan", en: "ມານ", fr: "démon", rom: "máan" },
-    { id: "lo.d.thwe-daa", en: "ເທວະດາ", fr: "divinité / ange", rom: "thwe-dàa" },
+    { id: "lo.d.thwe-daa", en: "ເທວະດາ", fr: "divinité / ange", rom: "thwe-dàa", syn: ["ເທບພະເຈົ້າ"] },
     { id: "lo.d.sa-maa-thi", en: "ສະມາທິ", fr: "méditation / concentration", rom: "sá-máa-thi" },
     { id: "lo.d.pha-baang", en: "ພະບາງ", fr: "le Phra Bang (statue sacrée)", rom: "pha-bàang" },
     { id: "lo.d.saat-sa-naa", en: "ສາດສະໜາ", fr: "religion", rom: "sȁat-sá-nǎa" },

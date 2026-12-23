@@ -11,7 +11,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.phai-an-ta-laai", en: "ໄພອັນຕະລາຍ", fr: "danger / péril", rom: "phái-àn-tá-láai" },
     { id: "lo.d.khueang-u-pa-phook", en: "ເຄື່ອງອຸປະໂພກ", fr: "biens de consommation", rom: "khueang-ú-pá-phôok" },
     { id: "lo.d.ak-khii-phai", en: "ອັກຄີໄພ", fr: "incendie criminel", rom: "ák-khíi-phái" },
-    { id: "lo.d.luuk-la-booet", en: "ລູກລະເບີດ", fr: "bombe", rom: "lûuk-la-bȍoet" },
+    { id: "lo.d.luuk-la-booet", en: "ລູກລະເບີດ", fr: "bombe", rom: "lûuk-la-bȍoet", syn: ["ລະເບີດ"] },
     { id: "lo.d.saawm-hop", en: "ຊ້ອມຮົບ", fr: "exercice militaire", rom: "sâawm-hop" },
     { id: "lo.d.kaawng-haawy", en: "ກອງຮ້ອຍ", fr: "compagnie (militaire)", rom: "kàawng-hâawy" },
     { id: "lo.d.kooet-u-bat-ti-heet", en: "ເກີດອຸບັດຕິເຫດ", fr: "un accident se produit", rom: "kȍoet-ú-bát-tí-hȅet" },

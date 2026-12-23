@@ -78,6 +78,16 @@ def generer(langue):
     for e in tous:
         compte_en[norm(e[0])] = compte_en.get(norm(e[0]), 0) + 1
 
+    # Synonymes : les autres mots de même nature qui ont exactement la même traduction (mention de registre mise à part).
+    REGISTRE = r"\s*\((?:écrit|parlé|littéraire|familier|courant|soutenu|poli|formel|respectueux|thaï / écrit|thaï)\)"
+    def sens(e):
+        return e[2], frozenset(re.sub(REGISTRE, "", norm(re.sub(r"\bthaï / écrit\b", "écrit", e[1]))).split(" / "))
+    par_sens = {}
+    for e in tous:
+        par_sens.setdefault(sens(e), []).append(e[0])
+    def synonymes(e):
+        return sorted({m for m in par_sens[sens(e)] if m != e[0]})
+
     ids = set()
     def ident(e):
         cle = e[0] if re.search(r"[a-zA-Z]", e[0]) or len(e) < 4 or not e[3] else e[3]
@@ -127,6 +137,8 @@ def generer(langue):
                 v = '{ id: %s, en: %s, fr: %s' % (js(ident(e)), js(e[0]), js(e[1]))
                 if len(e) > 3 and e[3]:
                     v += ", rom: %s" % js(e[3])
+                if synonymes(e):
+                    v += ", syn: %s" % js(synonymes(e))
                 if e[2] in NOMS_NATURE:
                     v += ", note: %s" % js(NOMS_NATURE[e[2]] + ".")
                 vocab.append("    " + v + " },")

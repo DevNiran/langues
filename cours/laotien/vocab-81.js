@@ -33,7 +33,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.saa-ma-neen", en: "ສາມະເນນ", fr: "petit novice bouddhiste", rom: "sǎa-ma-néen" },
     { id: "lo.d.phoo-thi", en: "ໂພທິ", fr: "éveil (bouddhisme)", rom: "phóo-thi" },
     { id: "lo.d.vat-vaa-aa-haam", en: "ວັດວາອາຮາມ", fr: "temples et monastères", rom: "vat-váa-àa-háam" },
-    { id: "lo.d.song-sa-kaan", en: "ສົ່ງສະການ", fr: "funérailles", rom: "song-sá-kàan" },
+    { id: "lo.d.song-sa-kaan", en: "ສົ່ງສະການ", fr: "funérailles", rom: "song-sá-kàan", syn: ["ງານສົບ"] },
     { id: "lo.d.su-saan", en: "ສຸສານ", fr: "cimetière", rom: "sú-sǎan" },
     { id: "lo.d.meet-taa", en: "ເມດຕາ", fr: "bonté / compassion", rom: "mêet-tàa" },
     { id: "lo.d.phik-khu", en: "ພິກຂຸ", fr: "moine (bouddhiste)", rom: "phik-khú" },

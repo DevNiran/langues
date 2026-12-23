@@ -12,7 +12,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.thu-la", en: "ທຸລະ", fr: "affaire / occupation", rom: "thu-la" },
     { id: "lo.d.ban-sii-tha-naa-khaan", en: "ບັນຊີທະນາຄານ", fr: "compte bancaire", rom: "bàn-síi-tha-náa-kháan" },
     { id: "lo.d.sap-som-bat", en: "ຊັບສົມບັດ", fr: "biens / propriété", rom: "sap-sǒm-bát" },
-    { id: "lo.d.haang-van", en: "ຮາງວັນ", fr: "récompense / prix", rom: "háang-ván" },
+    { id: "lo.d.haang-van", en: "ຮາງວັນ", fr: "récompense / prix", rom: "háang-ván", syn: ["ລາງວັນ"] },
     { id: "lo.d.khueang-maai-kaan-khaa", en: "ເຄື່ອງໝາຍການຄ້າ", fr: "marque déposée", rom: "khueang-mǎai-kàan-khâa" },
     { id: "lo.d.paai-khoo-sa-naa", en: "ປ້າຍໂຄສະນາ", fr: "panneau publicitaire", rom: "pâai-khóo-sá-náa" },
     { id: "lo.d.phaa-sii-aa-kaawn", en: "ພາສີອາກອນ", fr: "taxes et douanes", rom: "pháa-sǐi-àa-kàawn" },

@@ -7,7 +7,7 @@ Cours.lecon("laotien", {
   objectifs: ["Apprendre 14 mots : ວິຊາ, ວິຊາຄະນິດສາດ, ເຄມີ…"],
   vocabulaire: [
     { id: "lo.d.vi-saa", en: "ວິຊາ", fr: "matière (scolaire)", rom: "vi-sáa" },
-    { id: "lo.d.vi-saa-kha-nit-saat", en: "ວິຊາຄະນິດສາດ", fr: "mathématiques", rom: "vi-sáa-kha-nit-sȁat" },
+    { id: "lo.d.vi-saa-kha-nit-saat", en: "ວິຊາຄະນິດສາດ", fr: "mathématiques", rom: "vi-sáa-kha-nit-sȁat", syn: ["ຄະນິດສາດ"] },
     { id: "lo.d.khee-mii", en: "ເຄມີ", fr: "chimie", rom: "khée-míi" },
     { id: "lo.d.fii-sik", en: "ຟີຊິກ", fr: "physique", rom: "fíi-sik" },
     { id: "lo.d.sii-va-vi-tha-nyaa", en: "ຊີວະວິທະຍາ", fr: "biologie", rom: "síi-va-vi-tha-nyáa" },
@@ -63,6 +63,6 @@ Cours.lecon("laotien", {
     { id: "lo.d.kham-vao", en: "ຄຳເວົ້າ", fr: "parole", rom: "khám-vâo" },
     { id: "lo.d.lam-dap", en: "ລຳດັບ", fr: "ordre / rang", rom: "lám-dáp" },
     { id: "lo.d.thak-sa", en: "ທັກສະ", fr: "compétence", rom: "thak-sá" },
-    { id: "lo.d.sa-ti-pan-nyaa", en: "ສະຕິປັນຍາ", fr: "intelligence", rom: "sá-tí-pàn-nyáa" },
+    { id: "lo.d.sa-ti-pan-nyaa", en: "ສະຕິປັນຍາ", fr: "intelligence", rom: "sá-tí-pàn-nyáa", syn: ["ຄວາມສະຫຼາດ"] },
   ],
 });

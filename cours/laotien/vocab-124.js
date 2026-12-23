@@ -7,10 +7,10 @@ Cours.lecon("laotien", {
   objectifs: ["Apprendre 10 mots : ຄາຖາ, ສັດຈະ, ພະເຍຊູ…"],
   vocabulaire: [
     { id: "lo.d.khaa-thaa", en: "ຄາຖາ", fr: "formule magique (khatha)", rom: "kháa-thǎa" },
-    { id: "lo.d.sat-ja", en: "ສັດຈະ", fr: "vérité", rom: "sát-já" },
+    { id: "lo.d.sat-ja", en: "ສັດຈະ", fr: "vérité", rom: "sát-já", syn: ["ຄວາມຈິງ"] },
     { id: "lo.d.pha-nyee-suu", en: "ພະເຍຊູ", fr: "Jésus", rom: "pha-nyée-súu" },
     { id: "lo.d.vaat-sa-naa", en: "ວາດສະໜາ", fr: "chance (destinée)", rom: "vâat-sá-nǎa" },
-    { id: "lo.d.theep-pha-jao", en: "ເທບພະເຈົ້າ", fr: "ange / divinité", rom: "thêep-pha-jâo" },
+    { id: "lo.d.theep-pha-jao", en: "ເທບພະເຈົ້າ", fr: "ange / divinité", rom: "thêep-pha-jâo", syn: ["ເທວະດາ"] },
     { id: "lo.d.suan-sa-van", en: "ສວນສະຫວັນ", fr: "paradis (jardin)", rom: "sǔan-sá-vǎn" },
     { id: "lo.d.khaao-pa-sooet", en: "ຂ່າວປະເສີດ", fr: "Évangile", rom: "khaao-pá-sȍoet" },
     { id: "lo.d.phii-suea", en: "ຜີເສື້ອ", fr: "esprit / papillon de nuit", rom: "phǐi-sȕea" },

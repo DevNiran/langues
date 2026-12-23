@@ -217,11 +217,14 @@
   // plus un exercice d'association. Les mauvaises réponses proposées viennent des autres mots de la leçon.
   function generer(vocab) {
     const mots = vocab.filter((v) => v.en && v.fr);
+    // « boue » et « boue / vase » : trop proches pour être proposés ensemble.
+    const sens = (v) => v.fr.toLowerCase().replace(/\s*\([^)]*\)/g, "").split(" / ");
+    const memeSens = (w, v) => sens(w).some((x) => sens(v).includes(x));
     const leurres = (v, cle, n) => {
       // Jamais un mot qui serait aussi une bonne réponse (même traduction, ou même mot anglais).
       const autre = cle === "en" ? "fr" : "en";
       const vus = new Set([v[cle]]);
-      return melanger(mots).filter((w) => w[autre] !== v[autre] && !vus.has(w[cle]) && vus.add(w[cle])).slice(0, n).map((w) => w[cle]);
+      return melanger(mots).filter((w) => w[autre] !== v[autre] && !memeSens(w, v) && !vus.has(w[cle]) && vus.add(w[cle])).slice(0, n).map((w) => w[cle]);
     };
     const principal = (v) => variantes(v.en)[0];
     const types = ["qcm", "inverse", "ecoute", "traduction"];
@@ -235,7 +238,7 @@
       } else if (type === "ecoute") {
         res.push({ type: "ecoute", audio: principal(v), traduction: v.fr, options: [v.en, ...leurres(v, "en", 2)], reponse: v.en });
       } else {
-        res.push({ type: "traduction", sens: "fr-en", question: v.fr, reponses: [v.en] });
+        res.push({ type: "traduction", sens: "fr-en", question: v.fr, reponses: [v.en, ...(v.syn || [])] });
       }
     });
     const paires = [];

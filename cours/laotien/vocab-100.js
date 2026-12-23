@@ -6,7 +6,7 @@ Cours.lecon("laotien", {
   auto: true,
   objectifs: ["Apprendre 12 mots : ວົງກົມ, ສານປະກອບ, ສະໜາມແມ່ເຫຼັກ…"],
   vocabulaire: [
-    { id: "lo.d.vong-kom", en: "ວົງກົມ", fr: "cercle", rom: "vóng-kòm" },
+    { id: "lo.d.vong-kom", en: "ວົງກົມ", fr: "cercle", rom: "vóng-kòm", syn: ["ວົງມົນ"] },
     { id: "lo.d.saan-pa-kaawp", en: "ສານປະກອບ", fr: "composé chimique", rom: "sǎan-pá-kȁawp" },
     { id: "lo.d.sa-naam-maae-lek", en: "ສະໜາມແມ່ເຫຼັກ", fr: "champ magnétique", rom: "sá-nǎam-maae-lék" },
     { id: "lo.d.sa-mat-tha-phaap", en: "ສະມັດຖະພາບ", fr: "capacité / efficacité", rom: "sá-mat-thá-phâap" },

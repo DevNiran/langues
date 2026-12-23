@@ -13,7 +13,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.man-ton", en: "ມັນຕົ້ນ", fr: "manioc / patate", rom: "mán-tôn" },
     { id: "lo.d.suan-pa-som", en: "ສ່ວນປະສົມ", fr: "ingrédient", rom: "suan-pá-sǒm" },
     { id: "lo.d.khao-saan", en: "ເຂົ້າສານ", fr: "riz blanc (cru)", rom: "khȁo-sǎan" },
-    { id: "lo.d.sii-daa", en: "ສີດາ", fr: "goyave", rom: "sǐi-dàa" },
+    { id: "lo.d.sii-daa", en: "ສີດາ", fr: "goyave", rom: "sǐi-dàa", syn: ["ໝາກສີດາ"] },
     { id: "lo.d.pa-som", en: "ປະສົມ", fr: "mélanger", rom: "pá-sǒm" },
     { id: "lo.d.thee", en: "ເທ", fr: "verser", rom: "thée" },
     { id: "lo.d.mak", en: "ໝັກ", fr: "mariner / fermenter", rom: "mák" },

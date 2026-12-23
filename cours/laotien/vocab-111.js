@@ -6,7 +6,7 @@ Cours.lecon("laotien", {
   auto: true,
   objectifs: ["Apprendre 12 mots : ນາຍແພດ, ພັກພວກ, ເລືອດເນື້ອ…"],
   vocabulaire: [
-    { id: "lo.d.naai-phaaet", en: "ນາຍແພດ", fr: "médecin (écrit)", rom: "náai-phâaet" },
+    { id: "lo.d.naai-phaaet", en: "ນາຍແພດ", fr: "médecin (écrit)", rom: "náai-phâaet", syn: ["ແພດ"] },
     { id: "lo.d.phak-phuak", en: "ພັກພວກ", fr: "les siens / l'entourage", rom: "phak-phûak" },
     { id: "lo.d.lueat-nuea", en: "ເລືອດເນື້ອ", fr: "chair et sang / parenté", rom: "lûeat-nûea" },
     { id: "lo.d.phuu-saao", en: "ຜູ້ສາວ", fr: "jeune fille (célibataire)", rom: "phȕu-sǎao" },

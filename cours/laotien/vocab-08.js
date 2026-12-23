@@ -17,7 +17,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.siin-ngua", en: "ຊີ້ນງົວ", fr: "bœuf", rom: "sîin ngúa" },
     { id: "lo.d.kung", en: "ກຸ້ງ", fr: "crevette", rom: "kûng" },
     { id: "lo.d.phak", en: "ຜັກ", fr: "légume", rom: "phák" },
-    { id: "lo.d.phak-sa-lat", en: "ຜັກສະຫຼັດ", fr: "salade", rom: "phák-sá-lát" },
+    { id: "lo.d.phak-sa-lat", en: "ຜັກສະຫຼັດ", fr: "salade", rom: "phák-sá-lát", syn: ["ສະຫຼັດ"] },
   ],
 });
 Cours.lecon("laotien", {
@@ -31,12 +31,12 @@ Cours.lecon("laotien", {
     { id: "lo.d.maak-len", en: "ໝາກເລັ່ນ", fr: "tomate", rom: "mȁak-len" },
     { id: "lo.d.maak-phet", en: "ໝາກເຜັດ", fr: "piment", rom: "mȁak-phét" },
     { id: "lo.d.phak-bua", en: "ຜັກບົ່ວ", fr: "oignon", rom: "phák-bua" },
-    { id: "lo.d.ka-thiam", en: "ກະທຽມ", fr: "ail", rom: "ká-thíam" },
+    { id: "lo.d.ka-thiam", en: "ກະທຽມ", fr: "ail", rom: "ká-thíam", syn: ["ຜັກທຽມ"] },
     { id: "lo.d.maak-taaeng", en: "ໝາກແຕງ", fr: "concombre", rom: "mȁak-tàaeng" },
     { id: "lo.d.het", en: "ເຫັດ", fr: "champignon", rom: "hét" },
-    { id: "lo.d.maak-phaao", en: "ໝາກພ້າວ", fr: "noix de coco", rom: "mȁak-phâao" },
+    { id: "lo.d.maak-phaao", en: "ໝາກພ້າວ", fr: "noix de coco", rom: "mȁak-phâao", syn: ["ພ້າວ"] },
     { id: "lo.d.maak-nat", en: "ໝາກນັດ", fr: "ananas", rom: "mȁak-nat" },
-    { id: "lo.d.maak-moo", en: "ໝາກໂມ", fr: "pastèque", rom: "mȁak-móo" },
+    { id: "lo.d.maak-moo", en: "ໝາກໂມ", fr: "pastèque", rom: "mȁak-móo", syn: ["ແຕງໂມ"] },
     { id: "lo.d.maak-kiang", en: "ໝາກກ້ຽງ", fr: "orange", rom: "mȁak-kîang" },
   ],
 });

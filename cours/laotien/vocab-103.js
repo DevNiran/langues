@@ -13,7 +13,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.nyom-ma-laat", en: "ຍົມມະລາດ", fr: "dieu de la mort", rom: "nyóm-ma-lâat" },
     { id: "lo.d.saa-vok", en: "ສາວົກ", fr: "disciple", rom: "sǎa-vok" },
     { id: "lo.d.kham-a-thi-thaan", en: "ຄຳອະທິຖານ", fr: "prière / vœu", rom: "khám-á-thi-thǎan" },
-    { id: "lo.d.saa-sa-naa-phut", en: "ສາສະໜາພຸດ", fr: "bouddhisme", rom: "sǎa-sá-nǎa-phut" },
+    { id: "lo.d.saa-sa-naa-phut", en: "ສາສະໜາພຸດ", fr: "bouddhisme", rom: "sǎa-sá-nǎa-phut", syn: ["ພຸດທະສາສະໜາ"] },
   ],
 });
 Cours.lecon("laotien", {

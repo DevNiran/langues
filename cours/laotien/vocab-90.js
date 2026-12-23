@@ -19,7 +19,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.dek-phuu-saai", en: "ເດັກຜູ້ຊາຍ", fr: "garçon", rom: "dék-phȕu-sáai" },
     { id: "lo.d.jao-muue", en: "ເຈົ້າມື", fr: "tenancier (jeux d'argent)", rom: "jâo-múue" },
     { id: "lo.d.nak-saawp", en: "ນັກສອບ", fr: "candidat (à un examen)", rom: "nak-sȁawp" },
-    { id: "lo.d.saang-thaai-huup", en: "ຊ່າງຖ່າຍຮູບ", fr: "photographe", rom: "saang-thaai-hûup" },
+    { id: "lo.d.saang-thaai-huup", en: "ຊ່າງຖ່າຍຮູບ", fr: "photographe", rom: "saang-thaai-hûup", syn: ["ຊ່າງພາບ"] },
     { id: "lo.d.nak-thoot-kaan-mueang", en: "ນັກໂທດການເມືອງ", fr: "prisonnier politique", rom: "nak-thôot-kàan-múeang" },
   ],
 });

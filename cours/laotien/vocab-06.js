@@ -7,7 +7,7 @@ Cours.lecon("laotien", {
   objectifs: ["Apprendre 14 mots : ຜູ້ຊາຍ, ຜູ້ຍິງ, ເດັກນ້ອຍ…"],
   vocabulaire: [
     { id: "lo.d.phuu-saai", en: "ຜູ້ຊາຍ", fr: "homme", rom: "phȕu-sáai" },
-    { id: "lo.d.phuu-nying", en: "ຜູ້ຍິງ", fr: "femme", rom: "phȕu-nyíng" },
+    { id: "lo.d.phuu-nying", en: "ຜູ້ຍິງ", fr: "femme", rom: "phȕu-nyíng", syn: ["ແມ່ຍິງ"] },
     { id: "lo.d.dek-naawy", en: "ເດັກນ້ອຍ", fr: "enfant (petit)", rom: "dék-nâawy" },
     { id: "lo.d.aae-naawy", en: "ແອນ້ອຍ", fr: "bébé", rom: "àae-nâawy" },
     { id: "lo.d.phuu-nyai", en: "ຜູ້ໃຫຍ່", fr: "adulte", rom: "phȕu-nyai" },
@@ -36,7 +36,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.phan-la-nyaa", en: "ພັນລະຍາ", fr: "épouse (soutenu)", rom: "phán-la-nyáa" },
     { id: "lo.d.phuean-baan", en: "ເພື່ອນບ້ານ", fr: "voisin", rom: "phuean-bâan" },
     { id: "lo.d.khaaek", en: "ແຂກ", fr: "invité", rom: "khȁaek" },
-    { id: "lo.d.khon-taang-pa-theet", en: "ຄົນຕ່າງປະເທດ", fr: "étranger", rom: "khón taang-pá-thêet" },
+    { id: "lo.d.khon-taang-pa-theet", en: "ຄົນຕ່າງປະເທດ", fr: "étranger", rom: "khón taang-pá-thêet", syn: ["ຊາວຕ່າງປະເທດ"] },
     { id: "lo.d.khon-laao", en: "ຄົນລາວ", fr: "Laotien", rom: "khón láao" },
     { id: "lo.d.khon-fa-lang", en: "ຄົນຝະລັ່ງ", fr: "Français", rom: "khón fá-lang" },
     { id: "lo.d.taaeng-ngaan", en: "ແຕ່ງງານ", fr: "se marier", rom: "taaeng-ngáan" },

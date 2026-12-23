@@ -26,7 +26,7 @@ Cours.lecon("laotien", {
   vocabulaire: [
     { id: "lo.d.frii", en: "ຟຣີ", fr: "gratuit", rom: "fríi" },
     { id: "lo.d.doo-laa", en: "ໂດລາ", fr: "dollar", rom: "dòo-láa" },
-    { id: "lo.d.ooe-roo", en: "ເອີໂຣ", fr: "euro", rom: "òoe-róo" },
+    { id: "lo.d.ooe-roo", en: "ເອີໂຣ", fr: "euro", rom: "òoe-róo", syn: ["ເງິນເອີໂຣ"] },
     { id: "lo.d.baat", en: "ບາດ", fr: "baht", rom: "bȁat" },
     { id: "lo.d.kham", en: "ຄຳ", fr: "or (métal)", rom: "khám" },
     { id: "lo.d.ngoen-thaae", en: "ເງິນແທ້", fr: "argent véritable (métal)", rom: "ngóen thâae" },

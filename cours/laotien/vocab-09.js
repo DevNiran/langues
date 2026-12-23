@@ -9,7 +9,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.jaan", en: "ຈານ", fr: "assiette", rom: "jàan" },
     { id: "lo.d.thuay", en: "ຖ້ວຍ", fr: "bol", rom: "thȕay" },
     { id: "lo.d.jaawk", en: "ຈອກ", fr: "verre / tasse", rom: "jȁawk" },
-    { id: "lo.d.buang", en: "ບ່ວງ", fr: "cuillère", rom: "buang" },
+    { id: "lo.d.buang", en: "ບ່ວງ", fr: "cuillère", rom: "buang", syn: ["ຊ້ອນ"] },
     { id: "lo.d.saawm", en: "ສ້ອມ", fr: "fourchette", rom: "sȁawm" },
     { id: "lo.d.miit", en: "ມີດ", fr: "couteau", rom: "mîit" },
     { id: "lo.d.mai-thuu", en: "ໄມ້ທູ່", fr: "baguettes", rom: "mâi-thuu" },

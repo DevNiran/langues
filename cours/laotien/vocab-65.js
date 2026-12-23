@@ -76,7 +76,7 @@ Cours.lecon("laotien", {
   vocabulaire: [
     { id: "lo.d.pen-heet-hai", en: "ເປັນເຫດໃຫ້", fr: "être la cause de", rom: "pèn-hȅet-hȁi" },
     { id: "lo.d.nap-taae-nan-maa", en: "ນັບແຕ່ນັ້ນມາ", fr: "depuis ce moment-là", rom: "nap-taae-nân-máa" },
-    { id: "lo.d.dooy-tong", en: "ໂດຍຕົງ", fr: "directement", rom: "dòoy-tòng" },
+    { id: "lo.d.dooy-tong", en: "ໂດຍຕົງ", fr: "directement", rom: "dòoy-tòng", syn: ["ໂດຍກົງ"] },
     { id: "lo.d.thang-saat", en: "ທັງຊາດ", fr: "de toute la nation", rom: "tháng-sâat" },
     { id: "lo.d.yaang-pooet-phooey", en: "ຢ່າງເປີດເຜີຍ", fr: "ouvertement", rom: "yaang-pȍoet-phǒoey" },
     { id: "lo.d.dooy-bang-ooen", en: "ໂດຍບັງເອີນ", fr: "par hasard", rom: "dòoy-bàng-òoen" },

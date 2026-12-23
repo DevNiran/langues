@@ -13,7 +13,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.sa-ha-phan-rat", en: "ສະຫະພັນຣັດ", fr: "fédération (État)", rom: "sá-há-phán-rat" },
     { id: "lo.d.kam-ma-kaan-2", en: "ກັມມະການ", fr: "comité (membre)", rom: "kàm-ma-kàan" },
     { id: "lo.d.saan-u-thaawn", en: "ສານອຸທອນ", fr: "cour d'appel", rom: "sǎan-ú-tháawn" },
-    { id: "lo.d.see-rii-phaap", en: "ເສຣີພາບ", fr: "liberté", rom: "sěe-ríi-phâap" },
+    { id: "lo.d.see-rii-phaap", en: "ເສຣີພາບ", fr: "liberté", rom: "sěe-ríi-phâap", syn: ["ເສລີພາບ"] },
     { id: "lo.d.ni-khom", en: "ນິຄົມ", fr: "colonie / zone industrielle", rom: "ni-khóm" },
     { id: "lo.d.sin-bon", en: "ສິນບົນ", fr: "pot-de-vin", rom: "sǐn-bòn" },
     { id: "lo.d.song-khaam-look-khang-thii-saawng", en: "ສົງຄາມໂລກຄັ້ງທີສອງ", fr: "Seconde Guerre mondiale", rom: "sǒng-kháam-lôok-khâng-thíi-sǎawng" },

@@ -11,7 +11,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.daan-saai", en: "ດ້ານຊ້າຍ", fr: "à gauche (côté)", rom: "dâan-sâai" },
     { id: "lo.d.suan-kaang", en: "ສ່ວນກາງ", fr: "partie centrale", rom: "suan-kàang" },
     { id: "lo.d.phuu-sii", en: "ພູສີ", fr: "mont Phousi (Luang Prabang)", rom: "phúu-sǐi" },
-    { id: "lo.d.sa-naam-lop", en: "ສະໜາມລົບ", fr: "champ de bataille", rom: "sá-nǎam-lop" },
+    { id: "lo.d.sa-naam-lop", en: "ສະໜາມລົບ", fr: "champ de bataille", rom: "sá-nǎam-lop", syn: ["ສະໜາມຮົບ"] },
     { id: "lo.d.phi-kat", en: "ພິກັດ", fr: "coordonnées (position)", rom: "phi-kát" },
     { id: "lo.d.khaawy-3", en: "ຄ້ອຍ", fr: "pente", rom: "khâawy" },
     { id: "lo.d.naawk-baan", en: "ນອກບ້ານ", fr: "hors du village", rom: "nâawk-bâan" },

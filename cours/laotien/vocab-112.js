@@ -11,7 +11,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.khem-sak-yaa", en: "ເຂັມສັກຢາ", fr: "seringue", rom: "khěm-sák-yàa" },
     { id: "lo.d.hoong-pha-nyaa-baan", en: "ໂຮງພະຍາບານ", fr: "hôpital (thaï / écrit)", rom: "hóong-pha-nyáa-bàan" },
     { id: "lo.d.van-na-look", en: "ວັນນະໂລກ", fr: "tuberculose", rom: "ván-na-lôok" },
-    { id: "lo.d.loo-hit", en: "ໂລຫິດ", fr: "sang (littéraire)", rom: "lóo-hít" },
+    { id: "lo.d.loo-hit", en: "ໂລຫິດ", fr: "sang (littéraire)", rom: "lóo-hít", syn: ["ເລືອດ"] },
     { id: "lo.d.sam-lii", en: "ສຳລີ", fr: "coton hydrophile", rom: "sǎm-líi" },
     { id: "lo.d.suk-kha-phaap", en: "ສຸກຂະພາບ", fr: "santé", rom: "súk-khá-phâap" },
     { id: "lo.d.nam-yen", en: "ນ້ຳເຢັນ", fr: "remède (liquide)", rom: "nâm-yèn" },

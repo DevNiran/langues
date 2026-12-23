@@ -13,7 +13,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.saat-nii", en: "ຊາດນີ້", fr: "cette vie-ci", rom: "sâat-nîi" },
     { id: "lo.d.nuay-nii", en: "ໜ່ວຍນີ້", fr: "celui-ci (objet rond, fruit)", rom: "nuay-nîi" },
     { id: "lo.d.saaeng-aa-lun", en: "ແສງອາລຸນ", fr: "aube", rom: "sǎaeng-àa-lún" },
-    { id: "lo.d.van-kaawn", en: "ວັນກ່ອນ", fr: "l'autre jour", rom: "ván-kaawn" },
+    { id: "lo.d.van-kaawn", en: "ວັນກ່ອນ", fr: "l'autre jour", rom: "ván-kaawn", syn: ["ມື້ກ່ອນ"] },
     { id: "lo.d.saam-thuea", en: "ສາມເທື່ອ", fr: "trois fois (trois reprises)", rom: "sǎam-thuea" },
     { id: "lo.d.muue-khaang-naa", en: "ມື້ຂ້າງໜ້າ", fr: "les jours à venir", rom: "mûue-khȁang-nȁa" },
     { id: "lo.d.suan-saam", en: "ສ່ວນສາມ", fr: "un tiers / trois parts", rom: "suan-sǎam" },

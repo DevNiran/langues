@@ -36,7 +36,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.kaaw-nyaawn-vaa", en: "ກໍ່ຍ້ອນວ່າ", fr: "justement parce que", rom: "kaaw-nyâawn-vaa" },
     { id: "lo.d.laaeo-taae-pen", en: "ແລ້ວແຕ່ເປັນ", fr: "tout dépend de", rom: "lâaeo-taae-pèn" },
     { id: "lo.d.yaang-kaa-haan", en: "ຢ່າງກ້າຫານ", fr: "courageusement", rom: "yaang-kâa-hǎan" },
-    { id: "lo.d.thaaep-2", en: "ແທບ", fr: "presque", rom: "thâaep" },
+    { id: "lo.d.thaaep-2", en: "ແທບ", fr: "presque", rom: "thâaep", syn: ["ເກືອບ"] },
     { id: "lo.d.phiang-khang-diau", en: "ພຽງຄັ້ງດຽວ", fr: "une seule fois", rom: "phíang-khâng-dìau" },
   ],
 });

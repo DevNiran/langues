@@ -11,7 +11,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.tia", en: "ເຕ້ຍ", fr: "petit (taille)", rom: "tîa" },
     { id: "lo.d.tam-2", en: "ຕ່ຳ", fr: "bas", rom: "tam" },
     { id: "lo.d.kwaang", en: "ກວ້າງ", fr: "large", rom: "kwâang" },
-    { id: "lo.d.khaaep", en: "ແຄບ", fr: "étroit", rom: "khâaep" },
+    { id: "lo.d.khaaep", en: "ແຄບ", fr: "étroit", rom: "khâaep", syn: ["ຕີບ"] },
     { id: "lo.d.nak", en: "ໜັກ", fr: "lourd", rom: "nák" },
     { id: "lo.d.bao", en: "ເບົາ", fr: "léger", rom: "bào" },
     { id: "lo.d.naa-2", en: "ໜາ", fr: "épais", rom: "nǎa" },
@@ -34,8 +34,8 @@ Cours.lecon("laotien", {
     { id: "lo.d.sa-aat", en: "ສະອາດ", fr: "propre", rom: "sá-ȁat" },
     { id: "lo.d.puean", en: "ເປື້ອນ", fr: "sale", rom: "pûean" },
     { id: "lo.d.tem", en: "ເຕັມ", fr: "plein", rom: "tèm" },
-    { id: "lo.d.pao", en: "ເປົ່າ", fr: "vide", rom: "pao" },
-    { id: "lo.d.jaaeng", en: "ແຈ້ງ", fr: "clair / lumineux", rom: "jâaeng" },
+    { id: "lo.d.pao", en: "ເປົ່າ", fr: "vide", rom: "pao", syn: ["ວ່າງເປົ່າ"] },
+    { id: "lo.d.jaaeng", en: "ແຈ້ງ", fr: "clair / lumineux", rom: "jâaeng", syn: ["ສະຫວ່າງ"] },
     { id: "lo.d.muuet", en: "ມືດ", fr: "sombre", rom: "mûuet" },
   ],
 });
@@ -47,8 +47,8 @@ Cours.lecon("laotien", {
   vocabulaire: [
     { id: "lo.d.dang-laai", en: "ດັງຫຼາຍ", fr: "très bruyant", rom: "dàng lǎai" },
     { id: "lo.d.ngiap", en: "ງຽບ", fr: "silencieux", rom: "ngîap" },
-    { id: "lo.d.hang", en: "ຮັ່ງ", fr: "riche", rom: "hang" },
-    { id: "lo.d.thuk.pauvre", en: "ທຸກ", fr: "pauvre", rom: "thuk" },
+    { id: "lo.d.hang", en: "ຮັ່ງ", fr: "riche", rom: "hang", syn: ["ຮັ່ງມີ"] },
+    { id: "lo.d.thuk.pauvre", en: "ທຸກ", fr: "pauvre", rom: "thuk", syn: ["ຈົນ"] },
     { id: "lo.d.num", en: "ໜຸ່ມ", fr: "jeune (homme)", rom: "num" },
     { id: "lo.d.kaae", en: "ແກ່", fr: "vieux / foncé", rom: "kaae" },
     { id: "lo.d.yen", en: "ເຢັນ", fr: "frais / froid", rom: "yèn" },
@@ -75,6 +75,6 @@ Cours.lecon("laotien", {
     { id: "lo.d.paawt-phai", en: "ປອດໄພ", fr: "sûr / sans danger", rom: "pȁawt-phái" },
     { id: "lo.d.vun-vaai", en: "ວຸ້ນວາຍ", fr: "agité / chaotique", rom: "vûn-váai" },
     { id: "lo.d.phi-seet", en: "ພິເສດ", fr: "spécial", rom: "phi-sȅet" },
-    { id: "lo.d.tham-ma-daa", en: "ທຳມະດາ", fr: "ordinaire", rom: "thám-ma-dàa" },
+    { id: "lo.d.tham-ma-daa", en: "ທຳມະດາ", fr: "ordinaire", rom: "thám-ma-dàa", syn: ["ທັມມະດາ", "ສາມັນ"] },
   ],
 });

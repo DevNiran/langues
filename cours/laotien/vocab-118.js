@@ -37,7 +37,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.maang-phee", en: "ມ້າງເພ", fr: "saboter / détruire", rom: "mâang-phée" },
     { id: "lo.d.vai-thuk", en: "ໄວ້ທຸກ", fr: "porter le deuil", rom: "vâi-thuk" },
     { id: "lo.d.siang-phai", en: "ສ່ຽງໄພ", fr: "prendre des risques", rom: "siang-phái" },
-    { id: "lo.d.sai-saawy", en: "ໃຊ້ສອຍ", fr: "utiliser / employer", rom: "sâi-sǎawy" },
+    { id: "lo.d.sai-saawy", en: "ໃຊ້ສອຍ", fr: "utiliser / employer", rom: "sâi-sǎawy", syn: ["ນຳໃຊ້"] },
     { id: "lo.d.jaaeng-2", en: "ແຈງ", fr: "répartir / détailler", rom: "jàaeng" },
     { id: "lo.d.a-phai", en: "ອະໄພ", fr: "pardonner (accorder son pardon)", rom: "á-phái" },
     { id: "lo.d.long-kha-naaen", en: "ລົງຄະແນນ", fr: "voter (au scrutin)", rom: "lóng-kha-náaen" },

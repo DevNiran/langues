@@ -6,7 +6,7 @@ Cours.lecon("laotien", {
   auto: true,
   objectifs: ["Apprendre 10 mots : ຈົນວ່າ, ໃນຂະນະນັ້ນ, ສະເໝີມາ…"],
   vocabulaire: [
-    { id: "lo.d.jon-vaa", en: "ຈົນວ່າ", fr: "jusqu'à ce que (parlé)", rom: "jòn-vaa" },
+    { id: "lo.d.jon-vaa", en: "ຈົນວ່າ", fr: "jusqu'à ce que (parlé)", rom: "jòn-vaa", syn: ["ຈົນກວ່າ"] },
     { id: "lo.d.nai-kha-na-nan", en: "ໃນຂະນະນັ້ນ", fr: "à cet instant-là", rom: "nái-khá-na-nân" },
     { id: "lo.d.sa-mooe-maa", en: "ສະເໝີມາ", fr: "régulièrement / depuis toujours", rom: "sá-mǒoe-máa" },
     { id: "lo.d.dooy-som-thop", en: "ໂດຍສົມທົບ", fr: "en coopération avec", rom: "dòoy-sǒm-thop" },

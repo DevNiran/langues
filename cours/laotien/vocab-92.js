@@ -37,7 +37,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.paa-faa", en: "ປາຝາ", fr: "tortue molle", rom: "pàa-fǎa" },
     { id: "lo.d.maa-nai", en: "ໝາໄນ", fr: "chien sauvage", rom: "mǎa-nái" },
     { id: "lo.d.men-2", en: "ເໝັ້ນ", fr: "porc-épic", rom: "mȅn" },
-    { id: "lo.d.nok-nyuung", en: "ນົກຍູງ", fr: "paon", rom: "nok-nyúung" },
+    { id: "lo.d.nok-nyuung", en: "ນົກຍູງ", fr: "paon", rom: "nok-nyúung", syn: ["ນົກຍຸງ"] },
     { id: "lo.d.nok-kaaeo", en: "ນົກແກ້ວ", fr: "perroquet", rom: "nok-kâaeo" },
     { id: "lo.d.nok-ka-jaawk", en: "ນົກກະຈອກ", fr: "moineau", rom: "nok-ká-jȁawk" },
   ],
@@ -58,7 +58,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.ian", en: "ອ່ຽນ", fr: "anguille", rom: "ian" },
     { id: "lo.d.paa-sa-laam", en: "ປາສະຫຼາມ", fr: "requin", rom: "pàa-sá-lǎam" },
     { id: "lo.d.paa-vaan", en: "ປາວານ", fr: "baleine", rom: "pàa-váan" },
-    { id: "lo.d.paa-loo-maa", en: "ປາໂລມາ", fr: "dauphin", rom: "pàa-lóo-máa" },
+    { id: "lo.d.paa-loo-maa", en: "ປາໂລມາ", fr: "dauphin", rom: "pàa-lóo-máa", syn: ["ໂລມາ"] },
     { id: "lo.d.khan-khaak", en: "ຄັນຄາກ", fr: "crapaud", rom: "khán-khâak" },
     { id: "lo.d.tak-taaen", en: "ຕັກແຕນ", fr: "sauterelle", rom: "ták-tàaen" },
     { id: "lo.d.too-maae", en: "ໂຕແມ່", fr: "femelle (animal)", rom: "tòo-maae" },
@@ -82,7 +82,7 @@ Cours.lecon("laotien", {
     { id: "lo.d.met-phan", en: "ເມັດພັນ", fr: "semence / graine", rom: "met-phán" },
     { id: "lo.d.kuay-mai", en: "ກ້ວຍໄມ້", fr: "orchidée", rom: "kûay-mâi" },
     { id: "lo.d.daawk-taa-ven", en: "ດອກຕາເວັນ", fr: "tournesol", rom: "dȁawk-tàa-vén" },
-    { id: "lo.d.hung-kin-nam", en: "ຮຸ້ງກິນນ້ຳ", fr: "arc-en-ciel", rom: "hûng-kìn-nâm" },
+    { id: "lo.d.hung-kin-nam", en: "ຮຸ້ງກິນນ້ຳ", fr: "arc-en-ciel", rom: "hûng-kìn-nâm", syn: ["ຮຸ້ງ"] },
   ],
 });
 Cours.lecon("laotien", {
