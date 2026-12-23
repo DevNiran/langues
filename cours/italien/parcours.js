@@ -93,6 +93,13 @@ Cours.parcours("italien", {
           L("a2-u09-l01", "Non… mai, niente, nessuno", true),
           L("a2-u09-l02", "Lentamente, molto, troppo : les adverbes", true),
         ] },
+        { id: "a2-u10", titre: "10. Relier et situer", description: "La durée, avant et après, les raisons, quelqu'un et chaque.", lecons: [
+          L("a2-u10-l01", "Da, per, fa : la durée", true),
+          L("a2-u10-l02", "Prima, dopo, mentre, appena", true),
+          L("a2-u10-l03", "Perché, quindi, però : relier ses idées", true),
+          L("a2-u10-l04", "Qualcuno, qualche, ogni, tutti", true),
+          L("a2-u10-l05", "Sto per uscire : juste avant, juste après", true),
+        ] },
       ],
     },
     {

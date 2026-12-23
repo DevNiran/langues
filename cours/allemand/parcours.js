@@ -83,6 +83,11 @@ Cours.parcours("allemand", {
         { id: "a2-u08", titre: "8. Donner des consignes", description: "L'impératif.", lecons: [L("a2-u08-l01", "Komm! Kommen Sie!", true)] },
         { id: "a2-u09", titre: "9. Demain", description: "Le futur avec werden.", lecons: [L("a2-u09-l01", "Ich werde…", true)] },
         { id: "a2-u10", titre: "10. En voyage", description: "Hôtel, santé, logement, faux amis.", lecons: [L("a2-u10-l01", "Im Hotel", true), L("a2-u10-l02", "Beim Arzt", true), L("a2-u10-l03", "Les faux amis", true)] },
+        { id: "a2-u11", titre: "11. Situer et préciser", description: "La durée, quelqu'un et personne, zu + infinitif.", lecons: [
+          L("a2-u11-l01", "Seit, vor, für : la durée", true),
+          L("a2-u11-l02", "Jemand, man, alle, nichts", true),
+          L("a2-u11-l03", "Zu + infinitif : j'essaie de", true),
+        ] },
       ],
     },
     {
@@ -102,6 +107,7 @@ Cours.parcours("allemand", {
         { id: "b1-u02", titre: "2. Le génitif", description: "Dire à qui, puis malgré, pendant, à cause de.", lecons: [
           L("b1-u02-l01", "Das Auto des Mannes : le génitif", true),
           L("b1-u02-l02", "Wegen, trotz, während", true),
+          L("b1-u02-l03", "Den Kollegen, dem Herrn : la déclinaison faible", true),
         ] },
         { id: "b1-u03", titre: "3. Les subordonnées", description: "Concession, but, temps, et les trois « quand ».", lecons: [
           L("b1-u03-l01", "Obwohl, damit, bis", true),
@@ -120,6 +126,7 @@ Cours.parcours("allemand", {
         { id: "b1-u07", titre: "7. Raconter à l'écrit", description: "Le prétérit, puis le plus-que-parfait.", lecons: [
           L("b1-u07-l01", "Er ging, sie sagte : le prétérit", true),
           L("b1-u07-l02", "Er war gegangen : le plus-que-parfait", true),
+          L("b1-u07-l03", "Bevor, nachdem, während : avant, après, pendant", true),
         ] },
         { id: "b1-u08", titre: "8. Um… zu", description: "Zu + infinitif.", lecons: [
           L("b1-u08-l01", "Um… zu", true),

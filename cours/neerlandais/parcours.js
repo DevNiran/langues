@@ -79,6 +79,11 @@ Cours.parcours("neerlandais", {
         { id: "a2-u06", titre: "6. Ordre, avenir, invitation", description: "L'impératif, les trois futurs, proposer.", lecons: [L("a2-u06-l01", "Kom! Wacht even! : l'impératif", true)] },
         { id: "a2-u07", titre: "7. Le petit mot er", description: "Er is, ik heb er twee, erover.", lecons: [L("a2-u07-l01", "Er", true)] },
         { id: "a2-u08", titre: "8. En voyage", description: "Hôtel, santé, logement, faux amis.", lecons: [L("a2-u08-l01", "In het hotel", true), L("a2-u08-l02", "Bij de dokter", true), L("a2-u08-l03", "Les faux amis", true)] },
+        { id: "a2-u09", titre: "9. Situer et préciser", description: "La durée, quelqu'un et rien, à moi et soi-même.", lecons: [
+          L("a2-u09-l01", "Sinds, geleden, over : la durée", true),
+          L("a2-u09-l02", "Iemand, niets, alles, men", true),
+          L("a2-u09-l03", "Van mij, zelf, elkaar", true),
+        ] },
       ],
     },
     {

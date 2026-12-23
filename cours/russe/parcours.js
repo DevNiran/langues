@@ -87,6 +87,15 @@ Cours.parcours("russe", {
           L("a2-u06-l03", "В магазине : faire des achats", true),
           L("a2-u06-l04", "У врача : chez le médecin", true),
         ] },
+        { id: "a2-u07", titre: "7. Dire l'essentiel", description: "Permettre, comparer, parler du temps qu'il fait, situer dans le temps.", lecons: [
+          L("a2-u07-l01", "Можно, нужно, нельзя", true),
+          L("a2-u07-l02", "Больше, лучше, самый : comparer", true),
+          L("a2-u07-l03", "Идёт дождь : la météo", true),
+          L("a2-u07-l04", "Мыться, учиться : les verbes en -ся", true),
+          L("a2-u07-l05", "Когда, до, после : situer dans le temps", true),
+          L("a2-u07-l06", "Потому что, поэтому, но, а", true),
+          L("a2-u07-l07", "Он сказал, что… : rapporter des paroles", true),
+        ] },
       ],
     },
     {

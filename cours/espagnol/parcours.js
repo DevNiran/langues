@@ -92,6 +92,13 @@ Cours.parcours("espagnol", {
         { id: "a2-u08", titre: "8. Nier et nuancer", description: "La double négation, ya et todavía, también et tampoco.", lecons: [L("a2-u08-l01", "La double négation", true), L("a2-u08-l02", "Ya, todavía : déjà, encore", true)] },
         { id: "a2-u09", titre: "9. En voyage", description: "Hôtel, santé, logement, imprévus.", lecons: [L("a2-u09-l01", "À l'hôtel", true), L("a2-u09-l02", "Chez le médecin", true)] },
         { id: "a2-u10", titre: "10. Les faux amis", description: "Embarazada, constipado, salir… les pièges qui changent tout.", lecons: [L("a2-u10-l01", "Les faux amis", true)] },
+        { id: "a2-u11", titre: "11. Relier et situer", description: "La durée, avant et après, les raisons, quelqu'un, le mien.", lecons: [
+          L("a2-u11-l01", "Desde, hace, llevo : la durée", true),
+          L("a2-u11-l02", "Antes, después, mientras", true),
+          L("a2-u11-l03", "Porque, como, así que : la cause", true),
+          L("a2-u11-l04", "Alguien, algún, cada, todos", true),
+          L("a2-u11-l05", "El mío, el tuyo : c'est à moi", true),
+        ] },
       ],
     },
     {
