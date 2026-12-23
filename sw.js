@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "005e182851";
+const VERSION = "473ba576c9";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -2566,7 +2566,7 @@ const FICHIERS = {
 "cours/laotien/a2-u07-l01.js": "0debeb82ec8e",
 "cours/laotien/a2-u07-l02.js": "b1bf30674afd",
 "cours/laotien/a2-u08-l01.js": "53fa57461627",
-"cours/laotien/audio/dico.js": "c3a9e8b19472",
+"cours/laotien/audio/dico.js": "3e664bca2b5d",
 "cours/laotien/b1-u01-l01.js": "a56482da5b30",
 "cours/laotien/b1-u02-l01.js": "361b470ff50f",
 "cours/laotien/b1-u03-l01.js": "eefc505f1c8a",
@@ -3158,7 +3158,7 @@ const FICHIERS = {
 "cours/neerlandais/audio/d8341e2776a57c.m4a": "e00447abfbf0",
 "cours/neerlandais/audio/de441241217b56.m4a": "2829f1cade4d",
 "cours/neerlandais/audio/dec229635aa2c3.m4a": "22d2e8974c71",
-"cours/neerlandais/audio/dico.js": "afe556a4c5bf",
+"cours/neerlandais/audio/dico.js": "d882fd7c07e3",
 "cours/neerlandais/audio/e5a1a829f69c98.m4a": "97d93d9d1b16",
 "cours/neerlandais/audio/e6c127ccca55f0.m4a": "69aeb1447322",
 "cours/neerlandais/audio/e6d353a756d4f3.m4a": "47b4ef649981",
