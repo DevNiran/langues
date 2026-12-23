@@ -1,43 +1,46 @@
 Cours.lecon("neerlandais", {
   id: "b2-u03-l01",
-  titre: "Plus-que-parfait et conditionnel passé",
-  objectifs: ["Raconter l'antériorité", "Imaginer un passé différent", "Exprimer un regret"],
+  titre: "Ik had al gegeten : le plus-que-parfait",
+  objectifs: ["Former le plus-que-parfait", "Raconter l'antériorité", "Choisir had ou was"],
   vocabulaire: [
     { id: "nl.had-gegeten", en: "had gegeten", fr: "avais mangé", exemple: { en: "Ik had al gegeten.", fr: "J'avais déjà mangé." } },
     { id: "nl.was-vertrokken", en: "was vertrokken", fr: "était parti", exemple: { en: "De trein was al vertrokken.", fr: "Le train était déjà parti." } },
-    { id: "nl.zou-hebben-gedaan", en: "zou hebben gedaan", fr: "aurais fait", exemple: { en: "Ik zou het anders hebben gedaan.", fr: "Je l'aurais fait autrement." } },
-    { id: "nl.had-ik-maar", en: "had ik maar", fr: "si seulement j'avais", exemple: { en: "Had ik maar meer tijd!", fr: "Si seulement j'avais plus de temps !" } },
-    { id: "nl.bijna", en: "bijna", fr: "presque / failli", exemple: { en: "Ik was bijna gevallen.", fr: "J'ai failli tomber." } },
-    { id: "nl.alsof", en: "alsof", fr: "comme si", exemple: { en: "Hij doet alsof hij slaapt.", fr: "Il fait semblant de dormir." } },
+    { id: "nl.daarvoor-b2-u03-l01", en: "daarvoor", fr: "avant cela", exemple: { en: "Daarvoor had ik nooit gevlogen.", fr: "Avant cela, je n'avais jamais pris l'avion." } },
+    { id: "nl.net", en: "net", fr: "tout juste", exemple: { en: "Zij was net thuisgekomen.", fr: "Elle venait juste de rentrer." } },
+    { id: "nl.nog-nooit", en: "nog nooit", fr: "jamais encore", exemple: { en: "Hij had nog nooit sneeuw gezien.", fr: "Il n'avait encore jamais vu la neige." } },
+    { id: "nl.achteraf", en: "achteraf", fr: "après coup", exemple: { en: "Achteraf had ik gelijk.", fr: "Après coup, j'avais raison." } },
   ],
-  grammaire: `## Plus-que-parfait
-***had / was*** + participe : *Toen ik kwam, **was** hij al **weggegaan**.*
-
-## L'irréel du passé : deux façons
-| Forme | Exemple |
+  grammaire: `## Had ou was + participe
+| Parfait | Plus-que-parfait |
 |---|---|
-| complète | *Als ik het **had geweten**, **zou** ik **gekomen zijn**.* |
-| courte (préférée) | *Als ik het **had geweten**, **was** ik **gekomen**.* |
+| *ik **heb** gegeten* | *ik **had** gegeten* |
+| *ik **ben** gegaan* | *ik **was** gegaan* |
 
-Sans *als*, verbe en tête : ***Had** ik het geweten, dan was ik gekomen.*
+L'auxiliaire est le même qu'au parfait ; seul son temps change.
 
-## Regrets
-- *Had ik maar geluisterd!* — Si seulement j'avais écouté !
-- *Je had moeten bellen.* — Tu aurais dû appeler.
+## Le passé du passé
+| Avant | Ensuite |
+|---|---|
+| *De trein **was vertrokken**.* | *Ik **kwam** aan.* |
 
-## J'ai failli
-*Ik **was bijna** gevallen.*`,
+*Toen ik **aankwam**, **was** de trein al **vertrokken**.*
+
+## Avec nadat
+*Nadat ze **gegeten hadden**, **gingen** ze wandelen.*
+
+## Venir de : net
+*Ik **heb net** gegeten.* — Je viens de manger. *Ik **had net** gegeten.* — Je venais de manger.`,
   exercices: [
     { type: "trous", question: "De trein ___ al vertrokken.", indice: "était", reponses: ["was"] },
-    { type: "paires", paires: [["had gegeten", "avais mangé"], ["was vertrokken", "était parti"], ["zou hebben gedaan", "aurais fait"], ["had ik maar", "si seulement j'avais"], ["bijna", "presque / failli"]] },
-    { type: "trous", question: "Als ik het ___ geweten, was ik gekomen.", indice: "avais", reponses: ["had"] },
+    { type: "paires", paires: [["had gegeten", "avais mangé"], ["was vertrokken", "était parti"], ["daarvoor", "avant cela"], ["net", "tout juste"], ["nog nooit", "jamais encore"]] },
+    { type: "trous", question: "Ik ___ al gegeten.", indice: "avais", reponses: ["had"] },
     { type: "ordre", question: "J'avais déjà mangé.", mots: ["Ik", "had", "al", "gegeten."], reponses: ["Ik had al gegeten."] },
-    { type: "traduction", sens: "fr-en", question: "Tu aurais dû appeler.", reponses: ["Je had moeten bellen. / Jij had moeten bellen."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Elle venait juste de rentrer. »", options: ["Zij was net thuisgekomen.", "Zij komt net thuis.", "Zij had net thuisgekomen."], reponse: "Zij was net thuisgekomen." },
     { type: "dictee", audio: "De trein was al vertrokken.", traduction: "Le train était déjà parti.", reponses: ["De trein was al vertrokken."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« J'ai failli tomber. »", options: ["Ik was bijna gevallen.", "Ik ben bijna vallen.", "Ik heb bijna gevallen."], reponse: "Ik was bijna gevallen." },
-    { type: "ecoute", audio: "Ik zou het anders hebben gedaan.", traduction: "Je l'aurais fait autrement.", options: ["Ik zou het anders hebben gedaan.", "Had ik maar meer tijd!", "Ik was bijna gevallen."], reponse: "Ik zou het anders hebben gedaan." },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Hij doet alsof hij slaapt. »", options: ["Il fait semblant de dormir.", "Il dort comme un loir.", "Il fait la sieste aussi."], reponse: "Il fait semblant de dormir." },
-    { type: "ordre", question: "Il fait semblant de dormir.", mots: ["Hij", "doet", "alsof", "hij", "slaapt."], reponses: ["Hij doet alsof hij slaapt."] },
-    { type: "dictee", audio: "Ik was bijna gevallen.", traduction: "J'ai failli tomber.", reponses: ["Ik was bijna gevallen."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Nadat ze gegeten ___, gingen ze wandelen. »", options: ["hadden", "hebben", "waren"], reponse: "hadden" },
+    { type: "ecoute", audio: "Daarvoor had ik nooit gevlogen.", traduction: "Avant cela, je n'avais jamais pris l'avion.", options: ["Daarvoor had ik nooit gevlogen.", "Zij was net thuisgekomen.", "Hij had nog nooit sneeuw gezien."], reponse: "Daarvoor had ik nooit gevlogen." },
+    { type: "traduction", sens: "fr-en", question: "Le train était déjà parti.", reponses: ["De trein was al vertrokken. / De trein was al weg."] },
+    { type: "ordre", question: "Après coup, j'avais raison.", mots: ["Achteraf", "had", "ik", "gelijk."], reponses: ["Achteraf had ik gelijk."] },
+    { type: "dictee", audio: "Hij had nog nooit sneeuw gezien.", traduction: "Il n'avait encore jamais vu la neige.", reponses: ["Hij had nog nooit sneeuw gezien."] },
   ],
 });

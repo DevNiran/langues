@@ -1,50 +1,46 @@
 Cours.lecon("neerlandais", {
   id: "c2-u04-l01",
-  titre: "Les derniers détails",
-  objectifs: ["Maîtriser d, t et dt", "Former les diminutifs", "Soigner les détails d'écriture"],
+  titre: "Hij wordt : d, t ou dt ?",
+  objectifs: ["Maîtriser d, t et dt", "Utiliser l'astuce de lopen", "Distinguer présent et participe"],
   vocabulaire: [
     { id: "nl.hij-wordt", en: "hij wordt", fr: "il devient", exemple: { en: "Hij wordt morgen dertig.", fr: "Il aura trente ans demain." } },
-    { id: "nl.het-meisje", en: "het meisje", fr: "la fille", exemple: { en: "Het meisje lacht.", fr: "La fille rit." } },
-    { id: "nl.het-biertje", en: "het biertje", fr: "la petite bière", exemple: { en: "We nemen nog een biertje.", fr: "On prend encore une petite bière." } },
-    { id: "nl.het-kopje", en: "het kopje", fr: "la tasse", exemple: { en: "Een kopje thee, graag.", fr: "Une tasse de thé, s'il vous plaît." } },
-    { id: "nl.het-filmpje", en: "het filmpje", fr: "la petite vidéo", exemple: { en: "Heb je het filmpje gezien?", fr: "Tu as vu la petite vidéo ?" } },
     { id: "nl.de-fout", en: "de fout", fr: "la faute", exemple: { en: "Er staat een fout in de tekst.", fr: "Il y a une faute dans le texte." } },
+    { id: "nl.het-gebeurt", en: "het gebeurt", fr: "ça arrive", exemple: { en: "Het gebeurt elke dag.", fr: "Ça arrive tous les jours." } },
+    { id: "nl.is-gebeurd", en: "is gebeurd", fr: "est arrivé", exemple: { en: "Het is gisteren gebeurd.", fr: "C'est arrivé hier." } },
+    { id: "nl.antwoorden", en: "antwoorden", fr: "répondre", exemple: { en: "Zij antwoordt nooit op tijd.", fr: "Elle ne répond jamais à temps." } },
+    { id: "nl.de-spelling", en: "de spelling", fr: "l'orthographe", exemple: { en: "De spelling is best moeilijk.", fr: "L'orthographe est assez difficile." } },
   ],
-  grammaire: `## D, t ou dt ?
+  grammaire: `## La règle
 | Forme | Règle | Exemple |
 |---|---|---|
 | *ik* | radical | *ik wor**d*** |
 | *jij, hij* | radical + t | *hij wor**dt*** |
 | *… jij ?* | radical | *wor**d** jij?* |
-| imparfait | -de / -te | *hij antwoor**dde*** |
-| participe | -d / -t, jamais **dt** | *gewor**den**, gebeur**d*** |
+| imparfait | radical + -de / -te | *hij antwoor**dde*** |
+| participe | -d / -t, jamais **dt** | *gebeur**d**, gewerk**t*** |
 
-L'astuce : remplacez par *lopen*. *Hij loop**t*** → *hij word**t*** ; *ik loop* → *ik wor**d***.
+## L'astuce : remplacez par lopen
+*Hij loop**t*** → *hij word**t*** ; *ik loop* → *ik wor**d*** ; *loop jij?* → *wor**d** jij?*
 
-Même son, sens différent : *Het **gebeurt** vaak* (présent) / *Het is **gebeurd*** (participe).
+## Même son, sens différent
+*Het **gebeurt** vaak* (présent) / *Het is **gebeurd*** (participe)
 
-## Le diminutif, passion nationale
-| Fin du mot | Suffixe | Exemple |
-|---|---|---|
-| cas général | **-je** | *huisje* |
-| voyelle longue, l, n, r | **-tje** | *biertje, stoeltje* |
-| voyelle brève + l, m, n, r, ng | **-etje** | *balletje, mannetje* |
-| m | **-pje** | *filmpje, boompje* |
-| -ing | **-kje** | *koninkje* |
+## Et avec je, jouw ?
+- *Wor**d** je moe?* — *je* = tu, sujet : pas de -t
+- *Wor**dt** je broer moe?* — *je* = ton : le sujet est *je broer*, donc **-dt**
 
-Toujours **het**. Il dit la tendresse, le plaisir, la modestie : *een momentje, een terrasje pakken*.`,
+Les natifs s'y trompent aussi : c'est **la** dictée nationale.`,
   exercices: [
     { type: "trous", question: "Hij wor___ dertig.", indice: "terminaison", reponses: ["dt"] },
-    { type: "paires", paires: [["hij wordt", "il devient"], ["het meisje", "la fille"], ["het biertje", "la petite bière"], ["het kopje", "la tasse"], ["het filmpje", "la petite vidéo"]] },
+    { type: "paires", paires: [["hij wordt", "il devient"], ["de fout", "la faute"], ["het gebeurt", "ça arrive"], ["is gebeurd", "est arrivé"], ["antwoorden", "répondre"]] },
     { type: "trous", question: "Ik wor___ moe.", indice: "terminaison", reponses: ["d"] },
     { type: "ordre", question: "Il aura trente ans demain.", mots: ["Hij", "wordt", "morgen", "dertig."], reponses: ["Hij wordt morgen dertig."] },
     { type: "trous", question: "Het is gebeur___.", indice: "terminaison", reponses: ["d"] },
-    { type: "dictee", audio: "Het meisje lacht.", traduction: "La fille rit.", reponses: ["Het meisje lacht."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "diminutif de « boom »", options: ["boompje", "boomtje", "boometje"], reponse: "boompje" },
-    { type: "ecoute", audio: "We nemen nog een biertje.", traduction: "On prend encore une petite bière.", options: ["We nemen nog een biertje.", "Een kopje thee, graag.", "Heb je het filmpje gezien?"], reponse: "We nemen nog een biertje." },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "diminutif de « stoel »", options: ["stoeltje", "stoelje", "stoeletje"], reponse: "stoeltje" },
-    { type: "ordre", question: "Il y a une faute dans le texte.", mots: ["Er", "staat", "een", "fout", "in", "de", "tekst."], reponses: ["Er staat een fout in de tekst."] },
-    { type: "traduction", sens: "fr-en", question: "Une tasse de thé, s'il vous plaît.", reponses: ["Een kopje thee, graag. / Een kopje thee, alstublieft. / Een kopje thee, alsjeblieft."] },
-    { type: "dictee", audio: "Heb je het filmpje gezien?", traduction: "Tu as vu la petite vidéo ?", reponses: ["Heb je het filmpje gezien?"] },
+    { type: "dictee", audio: "Er staat een fout in de tekst.", traduction: "Il y a une faute dans le texte.", reponses: ["Er staat een fout in de tekst."] },
+    { type: "trous", question: "Het gebeur___ vaak.", indice: "terminaison", reponses: ["t"] },
+    { type: "ecoute", audio: "Het gebeurt elke dag.", traduction: "Ça arrive tous les jours.", options: ["Het gebeurt elke dag.", "Het is gisteren gebeurd.", "Zij antwoordt nooit op tijd."], reponse: "Het gebeurt elke dag." },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« ___ je broer ook leraar? »", options: ["Wordt", "Word", "Wort"], reponse: "Wordt" },
+    { type: "ordre", question: "L'orthographe est assez difficile.", mots: ["De", "spelling", "is", "best", "moeilijk."], reponses: ["De spelling is best moeilijk."] },
+    { type: "dictee", audio: "Zij antwoordt nooit op tijd.", traduction: "Elle ne répond jamais à temps.", reponses: ["Zij antwoordt nooit op tijd."] },
   ],
 });

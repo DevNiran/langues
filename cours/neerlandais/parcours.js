@@ -84,23 +84,26 @@ Cours.parcours("neerlandais", {
     {
       id: "B1", titre: "Intermédiaire",
       unites: [
-        { id: "b1-u01", titre: "1. Les relatives et subordonnées", description: "Die, dat, hoewel, toen, nadat.", lecons: [
-          L("b1-u01-l01", "Les relatives et subordonnées", true),
+        { id: "b1-u01", titre: "1. Les subordonnées", description: "Les relatives, les trois « quand », bien que et afin que.", lecons: [
+          L("b1-u01-l01", "De man die, het boek dat : les relatives", true),
           L("a2-u03-l03", "Ik denk dat… : rapporter une idée", true),
           L("a2-u03-l04", "Weet je waar ze woont?", true),
           L("a2-u04-l02", "Ik vergis me : les verbes réfléchis", true),
           L("a2-u05-l02", "Het grootst : le superlatif", true),
           L("a2-u06-l02", "Ik ga, ik zal : le futur", true),
           L("a2-u06-l03", "Zullen we…? : proposer, inviter", true),
+          L("b1-u01-l02", "Toen, als, wanneer : les trois « quand »", true),
+          L("b1-u01-l03", "Hoewel, zodra, zodat, totdat", true),
         ] },
         { id: "b1-u02", titre: "2. Wachten op", description: "Verbes à préposition, waarop, erop.", lecons: [
           L("b1-u02-l01", "Wachten op", true),
         ] },
-        { id: "b1-u03", titre: "3. Zou…", description: "Le conditionnel.", lecons: [
-          L("b1-u03-l01", "Zou…", true),
+        { id: "b1-u03", titre: "3. Le conditionnel", description: "Souhaiter, demander poliment, puis imaginer avec als.", lecons: [
+          L("b1-u03-l01", "Ik zou graag… : zou", true),
+          L("b1-u03-l02", "Als ik rijk was… : l'hypothèse", true),
         ] },
-        { id: "b1-u04", titre: "4. Om… te", description: "L'infinitif avec te.", lecons: [
-          L("b1-u04-l01", "Om… te", true),
+        { id: "b1-u04", titre: "4. Le but et la manière", description: "Om te, zonder te, in plaats van te.", lecons: [
+          L("b1-u04-l01", "Om te, zonder te, in plaats van te", true),
         ] },
         { id: "b1-u05", titre: "5. Toch, maar, even, hoor", description: "Les particules.", lecons: [
           L("b1-u05-l01", "Toch, maar, even, hoor", true),
@@ -111,8 +114,9 @@ Cours.parcours("neerlandais", {
         { id: "b1-u07", titre: "7. Le néerlandais de tous les jours", description: "Gezellig, lekker, balen.", lecons: [
           L("b1-u07-l01", "Le néerlandais de tous les jours", true),
         ] },
-        { id: "b1-u08", titre: "8. En train de, sur le point de", description: "Aan het, zitten te, staan te.", lecons: [
-          L("b1-u08-l01", "Ik ben aan het koken", true),
+        { id: "b1-u08", titre: "8. L'action en cours", description: "Être en train de, puis avec ou sans te.", lecons: [
+          L("b1-u08-l01", "Ik ben aan het koken : être en train de", true),
+          L("b1-u08-l02", "Beginnen te, blijven, hoeven : avec ou sans te", true),
         ] },
         { id: "b1-u09", titre: "9. Lire et écouter : perdu à Rotterdam", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
           L("b1-u09-l01", "Texte : perdu à Rotterdam", true),
@@ -125,17 +129,21 @@ Cours.parcours("neerlandais", {
         { id: "b2-u01", titre: "1. Le passif", description: "Worden et zijn + participe.", lecons: [
           L("b2-u01-l01", "Le passif", true),
         ] },
-        { id: "b2-u02", titre: "2. Les verbes en fin de phrase", description: "Dat ik het heb kunnen doen.", lecons: [
-          L("b2-u02-l01", "Les verbes en fin de phrase", true),
+        { id: "b2-u02", titre: "2. Plusieurs verbes", description: "L'ordre en fin de phrase, puis laten.", lecons: [
+          L("b2-u02-l01", "Ik heb het kunnen doen : l'ordre des verbes", true),
+          L("b2-u02-l02", "Laten : faire faire, laisser", true),
         ] },
-        { id: "b2-u03", titre: "3. Plus-que-parfait et conditionnel passé", description: "Raconter et imaginer.", lecons: [
-          L("b2-u03-l01", "Plus-que-parfait et conditionnel passé", true),
+        { id: "b2-u03", titre: "3. Le passé du passé, les regrets", description: "Le plus-que-parfait, puis le conditionnel passé.", lecons: [
+          L("b2-u03-l01", "Ik had al gegeten : le plus-que-parfait", true),
+          L("b2-u03-l02", "Had ik het maar geweten! : le conditionnel passé", true),
         ] },
-        { id: "b2-u04", titre: "4. Les mots composés", description: "Formation des mots.", lecons: [
-          L("b2-u04-l01", "Les mots composés", true),
+        { id: "b2-u04", titre: "4. Construire les mots", description: "Les mots composés, puis préfixes et suffixes.", lecons: [
+          L("b2-u04-l01", "Ziekenhuis, handschoen : les mots composés", true),
+          L("b2-u04-l02", "-heid, -loos, -baar, on- : préfixes et suffixes", true),
         ] },
-        { id: "b2-u05", titre: "5. Argumenter", description: "Daarom, bovendien, hoe… hoe.", lecons: [
-          L("b2-u05-l01", "Argumenter", true),
+        { id: "b2-u05", titre: "5. Argumenter", description: "Les connecteurs simples, puis les connecteurs doubles.", lecons: [
+          L("b2-u05-l01", "Bovendien, toch, echter", true),
+          L("b2-u05-l02", "Hoe… hoe, noch… noch : les doubles", true),
         ] },
         { id: "b2-u06", titre: "6. L'oral rapide", description: "Formes réduites et débit réel.", lecons: [
           L("b2-u06-l01", "L'oral rapide", true),
@@ -157,11 +165,13 @@ Cours.parcours("neerlandais", {
         { id: "c1-u02", titre: "2. Les registres", description: "Soutenu, administratif, familier.", lecons: [
           L("c1-u02-l01", "Les registres", true),
         ] },
-        { id: "c1-u03", titre: "3. Expressions et proverbes", description: "Parler comme un natif.", lecons: [
-          L("c1-u03-l01", "Expressions et proverbes", true),
+        { id: "c1-u03", titre: "3. Expressions, proverbes", description: "Les expressions imagées, puis la sagesse populaire.", lecons: [
+          L("c1-u03-l01", "De kat uit de boom kijken : les expressions", true),
+          L("c1-u03-l02", "Les proverbes", true),
         ] },
-        { id: "c1-u04", titre: "4. L'écrit formel", description: "Courriers et rapports.", lecons: [
-          L("c1-u04-l01", "L'écrit formel", true),
+        { id: "c1-u04", titre: "4. L'écrit formel", description: "La lettre, puis le rapport.", lecons: [
+          L("c1-u04-l01", "La lettre formelle", true),
+          L("c1-u04-l02", "Le rapport : chiffres et synthèse", true),
         ] },
         { id: "c1-u05", titre: "5. Ver-, be-, ont-, her-", description: "Les préfixes qui fabriquent le vocabulaire.", lecons: [
           L("c1-u05-l01", "Ver-, be-, ont-, her-", true),
@@ -174,17 +184,20 @@ Cours.parcours("neerlandais", {
     {
       id: "C2", titre: "Maîtrise",
       unites: [
-        { id: "c2-u01", titre: "1. Humour et culture", description: "Gezelligheid, Sinterklaas, franc-parler.", lecons: [
-          L("c2-u01-l01", "Humour et culture", true),
+        { id: "c2-u01", titre: "1. Humour et culture", description: "L'ironie, puis les références que tout le monde partage.", lecons: [
+          L("c2-u01-l01", "Humour, ironie, franc-parler", true),
+          L("c2-u01-l02", "Sinterklaas, borrel, Elfstedentocht : les références", true),
         ] },
-        { id: "c2-u02", titre: "2. Littérature et presse", description: "Lire dans le texte.", lecons: [
-          L("c2-u02-l01", "Littérature et presse", true),
+        { id: "c2-u02", titre: "2. Littérature, presse", description: "Multatuli et les cas anciens, puis les titres.", lecons: [
+          L("c2-u02-l01", "La littérature et les formes anciennes", true),
+          L("c2-u02-l02", "La presse", true),
         ] },
         { id: "c2-u03", titre: "3. Dialectes et accents", description: "Limbourgeois, frison, anversois.", lecons: [
           L("c2-u03-l01", "Dialectes et accents", true),
         ] },
-        { id: "c2-u04", titre: "4. Les derniers détails", description: "Orthographe d / t, diminutifs.", lecons: [
-          L("c2-u04-l01", "Les derniers détails", true),
+        { id: "c2-u04", titre: "4. Les derniers détails", description: "D, t ou dt, puis l'art du diminutif.", lecons: [
+          L("c2-u04-l01", "Hij wordt : d, t ou dt ?", true),
+          L("c2-u04-l02", "Een biertje, een kopje : le diminutif", true),
         ] },
       ],
     },
