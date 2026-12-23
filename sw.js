@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "d449c52a2a";
+const VERSION = "2ac84b1a88";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -1349,6 +1349,19 @@ const FICHIERS = {
 "cours/coreen/a2-u09-l02.js": "1e9cbd23657f",
 "cours/coreen/a2-u09-l03.js": "e41378f46da2",
 "cours/coreen/a2-u10-l01.js": "f65f3e861a51",
+"cours/coreen/a2-u11-l01.js": "21899dae8b03",
+"cours/coreen/a2-u11-l02.js": "834901deff25",
+"cours/coreen/a2-u11-l03.js": "313c87ee3234",
+"cours/coreen/a2-u11-l04.js": "e15672b0b03b",
+"cours/coreen/a2-u11-l05.js": "458ed3a1ad33",
+"cours/coreen/a2-u11-l06.js": "e8eb6a61a8c3",
+"cours/coreen/a2-u12-l01.js": "7799357c3916",
+"cours/coreen/a2-u12-l02.js": "eb60b65bb5a0",
+"cours/coreen/a2-u12-l03.js": "c9d0c887ab70",
+"cours/coreen/a2-u12-l04.js": "61ff74a067e6",
+"cours/coreen/a2-u12-l05.js": "9f25d015df30",
+"cours/coreen/a2-u12-l06.js": "926789dfb804",
+"cours/coreen/a2-u12-l07.js": "8adbbe475381",
 "cours/coreen/audio/00c72610acc883.m4a": "245e2870aa1a",
 "cours/coreen/audio/091b8fc0906ed5.m4a": "fdce2c09ec93",
 "cours/coreen/audio/0a08c1ea805b7e.m4a": "921c86fd0aa6",
@@ -1470,7 +1483,7 @@ const FICHIERS = {
 "cours/coreen/c2-u04-l01.js": "3c2bb32aa071",
 "cours/coreen/dictionnaire.js": "12d3b20272db",
 "cours/coreen/fiches.js": "b4c39bd4cbfb",
-"cours/coreen/parcours.js": "d0d9a5c4337b",
+"cours/coreen/parcours.js": "39dcd83b2936",
 "cours/coreen/vocab-01.js": "f7c0058ed522",
 "cours/coreen/vocab-02.js": "8d0fe43d6e54",
 "cours/coreen/vocab-03.js": "b33a4d23136d",

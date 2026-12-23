@@ -74,6 +74,23 @@ Cours.parcours("coreen", {
         { id: "a2-u10", titre: "10. Il faut, on peut, c'est interdit", description: "Obligation, permission et interdiction.", lecons: [
           L("a2-u10-l01", "해야 해요, 해도 돼요, 하면 안 돼요", true),
         ] },
+        { id: "a2-u11", titre: "11. Le quotidien", description: "À qui c'est, où c'est, le temps qu'il fait, la routine et les goûts.", lecons: [
+          L("a2-u11-l01", "제, 내, 거 : à qui est-ce ?", true),
+          L("a2-u11-l02", "은 / 는 ou 이 / 가 ?", true),
+          L("a2-u11-l03", "위, 아래, 옆 : où est l'objet ?", true),
+          L("a2-u11-l04", "비가 와요 : la météo", true),
+          L("a2-u11-l05", "일어나요, 씻어요 : ma journée", true),
+          L("a2-u11-l06", "좋아해요, 싫어해요 : les goûts", true),
+        ] },
+        { id: "a2-u12", titre: "12. Préciser et organiser", description: "De qui, vers où, rendre service, proposer, la manière, le téléphone.", lecons: [
+          L("a2-u12-l01", "에게, 한테, 부터, 까지, (으)로", true),
+          L("a2-u12-l02", "아 / 어 주세요 : demander un service", true),
+          L("a2-u12-l03", "(으)ㄹ까요 ?, (으)ㅂ시다 : proposer", true),
+          L("a2-u12-l04", "누군가, 아무도, 모두 : quelqu'un, personne, tous", true),
+          L("a2-u12-l05", "빨리, 많이, -게 : la manière et le degré", true),
+          L("a2-u12-l06", "여보세요 : au téléphone et par message", true),
+          L("a2-u12-l07", "백, 천, 만 : les grands nombres", true),
+        ] },
       ],
     },
     {
