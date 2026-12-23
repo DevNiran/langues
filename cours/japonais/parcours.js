@@ -25,10 +25,11 @@ Cours.parcours("japonais", {
           L("a1-u02-l02", "Katakana 1", true),
           L("a1-u02-l03", "Katakana 2 et les mots étrangers", true),
         ] },
-        { id: "a1-u03", titre: "3. Se présenter", description: "X は Y です, la question en か, la négation.", lecons: [
+        { id: "a1-u03", titre: "3. Se présenter", description: "X は Y です, la question en か, la négation, les pays.", lecons: [
           L("a1-u03-l01", "わたしは 〜 です", true),
-          L("a1-u03-l02", "Questions et négation", true),
+          L("a1-u03-l02", "Poser une question : か", true),
           L("a1-u03-l03", "Pays, langues, nationalités", true),
+          L("a1-u03-l04", "じゃないです : dire que non", true),
         ] },
         { id: "a1-u04", titre: "4. Ceci, cela, à qui ?", description: "これ / それ / あれ, この / その / あの, la particule の.", lecons: [
           L("a1-u04-l01", "Kore, sore, are", true),
@@ -36,8 +37,9 @@ Cours.parcours("japonais", {
         ] },
         { id: "a1-u05", titre: "5. Nombres, âge et prix", description: "Les deux séries de nombres, les compteurs, l'argent.", lecons: [
           L("a1-u05-l01", "Les nombres de 1 à 100", true),
-          L("a1-u05-l02", "L'âge et les prix", true),
+          L("a1-u05-l02", "L'âge", true),
           L("a1-u05-l03", "Les compteurs", true),
+          L("a1-u05-l04", "Les prix", true),
         ] },
         { id: "a1-u06", titre: "6. La famille", description: "Sa famille et celle des autres.", lecons: [
           L("a1-u06-l01", "Ma famille, ta famille", true),
@@ -79,17 +81,21 @@ Cours.parcours("japonais", {
         { id: "a2-u04", titre: "4. Parce que, mais", description: "から, ので, けど.", lecons: [L("a2-u04-l01", "Kara et node", true)] },
         { id: "a2-u05", titre: "5. Permis, interdit, obligatoire", description: "〜てもいい, 〜てはいけない, 〜なければならない.", lecons: [L("a2-u05-l01", "Permissions et obligations", true)] },
         { id: "a2-u06", titre: "6. Donner et recevoir", description: "あげる, くれる, もらう.", lecons: [L("a2-u06-l01", "Ageru, kureru, morau", true)] },
-        { id: "a2-u07", titre: "7. Pouvoir et vouloir faire", description: "Forme potentielle, つもり.", lecons: [L("a2-u07-l01", "La forme potentielle", true)] },
-        { id: "a2-u08", titre: "8. Les relatives", description: "わたしが かった ほん.", lecons: [L("a2-u08-l01", "Les relatives", true)] },
+        { id: "a2-u07", titre: "7. Pouvoir, avoir l'intention", description: "Forme potentielle, puis つもり et よてい.", lecons: [L("a2-u07-l01", "La forme potentielle : pouvoir", true)] },
+        { id: "a2-u08", titre: "8. Les relatives, avant et après", description: "わたしが かった ほん, puis とき, まえに, あとで.", lecons: [L("a2-u08-l01", "Les relatives", true)] },
         { id: "a2-u09", titre: "9. Si…", description: "〜たら, 〜と.", lecons: [L("a2-u09-l01", "Tara et to", true)] },
-        { id: "a2-u10", titre: "10. Au Japon", description: "Voyage, santé, logement.", lecons: [L("a2-u10-l01", "En voyage", true), L("a2-u10-l02", "Chez le médecin", true)] },
+        { id: "a2-u10", titre: "10. Au Japon", description: "Les transports, l'hôtel, le médecin.", lecons: [L("a2-u10-l01", "Les transports", true), L("a2-u10-l02", "Chez le médecin", true)] },
       ],
     },
     {
       id: "B1", titre: "Intermédiaire (≈ JLPT N3)",
       unites: [
-        { id: "b1-u01", titre: "1. Passif et causatif", description: "〜られる, 〜させる.", lecons: [
-          L("b1-u01-l01", "Passif et causatif", true),
+        { id: "b1-u01", titre: "1. Le passif, le causatif", description: "〜られる : subir. 〜させる : faire faire.", lecons: [
+          L("b1-u01-l01", "Le passif : 〜られる", true),
+          L("a2-u07-l02", "つもり, よてい, ようと おもう : les projets", true),
+          L("a2-u08-l02", "とき, まえに, あとで : quand, avant, après", true),
+          L("a2-u10-l03", "À l'hôtel", true),
+          L("b1-u01-l02", "Le causatif : 〜させる", true),
         ] },
         { id: "b1-u02", titre: "2. Les conditionnels", description: "〜ば, 〜なら.", lecons: [
           L("b1-u02-l01", "Les conditionnels : ば et なら", true),
@@ -103,8 +109,9 @@ Cours.parcours("japonais", {
         { id: "b1-u05", titre: "5. Premier keigo", description: "お〜になる, お〜する.", lecons: [
           L("b1-u05-l01", "Premier keigo", true),
         ] },
-        { id: "b1-u06", titre: "6. Donner son avis", description: "〜と思う, rapporter des paroles.", lecons: [
-          L("b1-u06-l01", "Donner son avis et rapporter", true),
+        { id: "b1-u06", titre: "6. Donner son avis, rapporter", description: "〜と思う, puis 〜と言う et 〜って.", lecons: [
+          L("b1-u06-l01", "〜と思う : donner son avis", true),
+          L("b1-u06-l02", "〜と言う, 〜って : rapporter des paroles", true),
         ] },
         { id: "b1-u07", titre: "7. Les onomatopées", description: "ドキドキ, ぺこぺこ.", lecons: [
           L("b1-u07-l01", "Les onomatopées", true),
@@ -158,8 +165,9 @@ Cours.parcours("japonais", {
         { id: "c1-u03", titre: "3. Le kansai-ben", description: "Le japonais d'Osaka.", lecons: [
           L("c1-u03-l01", "Le kansai-ben", true),
         ] },
-        { id: "c1-u04", titre: "4. Expressions en 4 kanji", description: "Yojijukugo et idiomes.", lecons: [
+        { id: "c1-u04", titre: "4. Quatre kanji, idiomes", description: "Les yojijukugo, puis les idiomes et les proverbes.", lecons: [
           L("c1-u04-l01", "Expressions en quatre kanji", true),
+          L("c1-u04-l02", "Idiomes et proverbes", true),
         ] },
         { id: "c1-u05", titre: "5. L'écrit formel", description: "Courriels et lettres professionnelles.", lecons: [
           L("c1-u05-l01", "Courriels et lettres", true),
@@ -178,11 +186,13 @@ Cours.parcours("japonais", {
         { id: "c2-u01", titre: "1. L'implicite", description: "Humour, sous-entendus, lire l'atmosphère.", lecons: [
           L("c2-u01-l01", "L'implicite : lire l'atmosphère", true),
         ] },
-        { id: "c2-u02", titre: "2. Littérature et presse", description: "Lire sans aide.", lecons: [
-          L("c2-u02-l01", "Littérature et presse", true),
+        { id: "c2-u02", titre: "2. Littérature, presse", description: "Lire un grand début de roman et un haïku, puis décoder les titres.", lecons: [
+          L("c2-u02-l01", "La littérature", true),
+          L("c2-u02-l02", "La presse", true),
         ] },
-        { id: "c2-u03", titre: "3. Accent de hauteur et dialectes", description: "Hashi : pont ou baguettes.", lecons: [
-          L("c2-u03-l01", "L'accent de hauteur et les dialectes", true),
+        { id: "c2-u03", titre: "3. L'accent, les dialectes", description: "La mélodie de Tokyo, puis le tour des régions.", lecons: [
+          L("c2-u03-l01", "L'accent de hauteur", true),
+          L("c2-u03-l02", "Le tour des dialectes", true),
         ] },
         { id: "c2-u04", titre: "4. Les derniers détails", description: "Kanji rares, noms propres.", lecons: [
           L("c2-u04-l01", "Kanji rares et noms propres", true),

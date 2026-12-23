@@ -6,9 +6,9 @@ Cours.lecon("japonais", {
     { id: "ja.watashi-ga-katta-hon", en: "わたしが かった ほん", rom: "watashi ga katta hon", fr: "le livre que j'ai acheté", exemple: { en: "これは わたしが かった ほんです。", rom: "kore wa watashi ga katta hon desu.", fr: "C'est le livre que j'ai acheté." } },
     { id: "ja.megane-o-kakete-iru-hito", en: "めがねを かけている ひと", rom: "megane o kakete iru hito", fr: "la personne qui porte des lunettes", exemple: { en: "めがねを かけている ひとは だれ？", rom: "megane o kakete iru hito wa dare?", fr: "Qui est la personne à lunettes ?" } },
     { id: "ja.sunde-iru-tokoro", en: "すんでいる ところ", rom: "sunde iru tokoro", fr: "l'endroit où j'habite", exemple: { en: "すんでいる ところは しずかです。", rom: "sunde iru tokoro wa shizuka desu.", fr: "L'endroit où j'habite est calme." } },
-    { id: "ja.toki", en: "とき", rom: "toki", fr: "quand / le moment où", exemple: { en: "こどもの とき、 いなかに すんでいた。", rom: "kodomo no toki, inaka ni sunde ita.", fr: "Quand j'étais enfant, j'habitais à la campagne." } },
-    { id: "ja.mae-ni", en: "まえに", rom: "mae ni", fr: "avant (de)", exemple: { en: "ねる まえに ほんを よむ。", rom: "neru mae ni hon o yomu.", fr: "Je lis avant de dormir." } },
-    { id: "ja.ato-de", en: "あとで", rom: "ato de", fr: "après (avoir)", exemple: { en: "たべた あとで さんぽする。", rom: "tabeta ato de sanpo suru.", fr: "Je me promène après avoir mangé." } },
+    { id: "ja.tsukuru", en: "つくる", rom: "tsukuru", fr: "fabriquer / préparer", exemple: { en: "ははが つくった ケーキです。", rom: "haha ga tsukutta kēki desu.", fr: "C'est un gâteau que ma mère a fait." } },
+    { id: "ja.shitte-iru-hito", en: "しっている ひと", rom: "shitte iru hito", fr: "quelqu'un que je connais", exemple: { en: "しっている ひとが いません。", rom: "shitte iru hito ga imasen.", fr: "Il n'y a personne que je connaisse." } },
+    { id: "ja.utau", en: "うたう", rom: "utau", fr: "chanter", exemple: { en: "うたっている ひとは ゆうめいです。", rom: "utatte iru hito wa yūmei desu.", fr: "La personne qui chante est célèbre." } },
   ],
   grammaire: `## Tout passe devant le nom
 | Japonais | Français |
@@ -25,25 +25,20 @@ Cours.lecon("japonais", {
 ## Une astuce de lecture
 Cherchez le **nom** juste après un verbe neutre : tout ce qui précède le décrit.
 
-## Quand, avant, après
-| | |
-|---|---|
-| *いく **とき*** | au moment d'y aller |
-| *いっ**た とき*** | quand j'y suis allé |
-| *ね**る まえに*** | toujours forme du dictionnaire |
-| *たべ**た あとで*** | toujours passé |`,
-  romanisation: {"が":"ga","の":"no","まえ":"mae","ははが つくった ケーキ":"haha ga tsukutta kēki","ケーキ つくった はは":"kēki tsukutta haha","ははは ケーキを つくった":"haha wa kēki o tsukutta","これは わたしが かった ほんです。":"kore wa watashi ga katta hon desu","わたしが かった ほんです。":"watashi ga katta hon desu"},
+## Avec un adjectif
+- en い : *えきから **ちかい** ホテル* (eki kara chikai hoteru) — un hôtel proche de la gare
+- en な : *わたしが **すきな** うた* (watashi ga suki na uta) — la chanson que j'aime`,
+  romanisation: {"が":"ga","の":"no","よんだ ほん":"yonda hon","ほんを よんだ":"hon o yonda","よみました ほん":"yomimashita hon","これは わたしが かった ほんです。":"kore wa watashi ga katta hon desu.","わたしが かった ほんです。":"watashi ga katta hon desu."},
   exercices: [
-    { type: "trous", question: "わたし___ かった ほん", indice: "(sujet)", reponses: ["が / の"] },
-    { type: "paires", paires: [["わたしが かった ほん", "le livre que j'ai acheté"], ["めがねを かけている ひと", "la personne qui porte des lunettes"], ["すんでいる ところ", "l'endroit où j'habite"], ["とき", "quand / le moment où"], ["まえに", "avant (de)"]] },
-    { type: "trous", question: "ねる ___に ほんを よむ。", indice: "avant", reponses: ["まえ / 前"] },
+    { type: "trous", question: "はは___ つくった ケーキ", indice: "(sujet)", reponses: ["が / の"] },
+    { type: "paires", paires: [["わたしが かった ほん", "le livre que j'ai acheté"], ["めがねを かけている ひと", "la personne qui porte des lunettes"], ["すんでいる ところ", "l'endroit où j'habite"], ["つくる", "fabriquer / préparer"], ["しっている ひと", "quelqu'un que je connais"]] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« le livre que j'ai lu »", options: ["よんだ ほん", "ほんを よんだ", "よみました ほん"], reponse: "よんだ ほん" },
     { type: "ordre", question: "C'est le livre que j'ai acheté.", mots: ["これは", "わたしが", "かった", "ほんです。"], reponses: ["これは わたしが かった ほんです。"] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« le gâteau que ma mère a fait »", options: ["ははが つくった ケーキ", "ケーキ つくった はは", "ははは ケーキを つくった"], reponse: "ははが つくった ケーキ" },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« あそこに いる ひと »", options: ["la personne qui est là-bas", "il y a une personne là-bas", "je suis là-bas"], reponse: "la personne qui est là-bas" },
     { type: "dictee", audio: "めがねを かけている ひとは だれ？", traduction: "Qui est la personne à lunettes ?", reponses: ["めがねを かけている ひとは だれ？"] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« たべた あとで »", options: ["après avoir mangé", "avant de manger", "en mangeant"], reponse: "après avoir mangé" },
-    { type: "ecoute", audio: "すんでいる ところは しずかです。", traduction: "L'endroit où j'habite est calme.", options: ["すんでいる ところは しずかです。", "こどもの とき、 いなかに すんでいた。", "ねる まえに ほんを よむ。"], reponse: "すんでいる ところは しずかです。" },
     { type: "traduction", sens: "fr-en", question: "C'est le livre que j'ai acheté.", reponses: ["これは わたしが かった ほんです。 / これは私が買った本です / わたしが かった ほんです。"] },
-    { type: "ordre", question: "Je me promène après avoir mangé.", mots: ["たべた", "あとで", "さんぽする。"], reponses: ["たべた あとで さんぽする。"] },
-    { type: "dictee", audio: "ねる まえに ほんを よむ。", traduction: "Je lis avant de dormir.", reponses: ["ねる まえに ほんを よむ。"] },
+    { type: "ecoute", audio: "すんでいる ところは しずかです。", traduction: "L'endroit où j'habite est calme.", options: ["すんでいる ところは しずかです。", "ははが つくった ケーキです。", "しっている ひとが いません。"], reponse: "すんでいる ところは しずかです。" },
+    { type: "ordre", question: "La personne qui chante est célèbre.", mots: ["うたっている", "ひとは", "ゆうめいです。"], reponses: ["うたっている ひとは ゆうめいです。"] },
+    { type: "dictee", audio: "しっている ひとが いません。", traduction: "Il n'y a personne que je connaisse.", reponses: ["しっている ひとが いません。"] },
   ],
 });

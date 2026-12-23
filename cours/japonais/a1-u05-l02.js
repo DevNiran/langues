@@ -1,50 +1,48 @@
 Cours.lecon("japonais", {
   id: "a1-u05-l02",
-  titre: "L'âge et les prix",
-  objectifs: ["Demander et dire l'âge", "Demander un prix", "Compter jusqu'à 10 000"],
+  titre: "L'âge",
+  objectifs: ["Demander l'âge", "Dire son âge", "Connaître les lectures irrégulières"],
   vocabulaire: [
     { id: "ja.nansai", en: "なんさい", rom: "nansai", fr: "quel âge", exemple: { en: "おとうとさんは なんさいですか。", rom: "otōto-san wa nansai desu ka.", fr: "Quel âge a votre petit frère ?" } },
     { id: "ja.hatachi", en: "はたち", rom: "hatachi", fr: "vingt ans", note: "Lecture irrégulière !", exemple: { en: "わたしは はたちです。", rom: "watashi wa hatachi desu.", fr: "J'ai vingt ans." } },
-    { id: "ja.ikura", en: "いくら", rom: "ikura", fr: "combien (prix)", exemple: { en: "この くつは いくらですか。", rom: "kono kutsu wa ikura desu ka.", fr: "Combien coûtent ces chaussures ?" } },
-    { id: "ja.en", en: "えん", rom: "en", fr: "yen", exemple: { en: "これは ごひゃくえんです。", rom: "kore wa gohyakuen desu.", fr: "Ça coûte cinq cents yens." } },
-    { id: "ja.sen", en: "せん", rom: "sen", fr: "mille", exemple: { en: "せんえんで たりますか。", rom: "sen'en de tarimasu ka.", fr: "Est-ce que mille yens suffisent ?" } },
-    { id: "ja.man", en: "まん", rom: "man", fr: "dix mille", exemple: { en: "ホテルは いちまんえんです。", rom: "hoteru wa ichiman'en desu.", fr: "L'hôtel coûte dix mille yens." } },
+    { id: "ja.sai", en: "さい", rom: "sai", fr: "an(s) (âge)", exemple: { en: "あねは さんじゅっさいです。", rom: "ane wa sanjussai desu.", fr: "Ma grande sœur a trente ans." } },
+    { id: "ja.wakai", en: "わかい", rom: "wakai", fr: "jeune", exemple: { en: "せんせいは とても わかいです。", rom: "sensei wa totemo wakai desu.", fr: "Le professeur est très jeune." } },
+    { id: "ja.otona", en: "おとな", rom: "otona", fr: "adulte", exemple: { en: "おとなは せんえんです。", rom: "otona wa sen'en desu.", fr: "Pour les adultes, c'est mille yens." } },
+    { id: "ja.toshiue", en: "としうえ", rom: "toshiue", fr: "plus âgé", exemple: { en: "かれは ふたつ としうえです。", rom: "kare wa futatsu toshiue desu.", fr: "Il a deux ans de plus que moi." } },
   ],
-  grammaire: `## L'âge : nombre + さい
+  grammaire: `## Nombre + さい
 | Âge | Lecture |
 |---|---|
 | 1 | *いっさい* issai |
 | 8 | *はっさい* hassai |
 | 10 | *じゅっさい* jussai |
+| 18 | *じゅうはっさい* jūhassai |
 | 20 | ***はたち*** hatachi |
 | 25 | *にじゅうごさい* nijūgosai |
 
-Plus poli : *おいくつですか。* (oikutsu desu ka)
+Pas de verbe « avoir » : on **est** vingt-cinq ans. *にじゅうごさい**です**。*
 
-## Les centaines, trois pièges
-300 *さん**び**ゃく* (sanbyaku), 600 *ろっ**ぴ**ゃく* (roppyaku), 800 *はっ**ぴ**ゃく* (happyaku)
-
-## Les milliers
-3 000 *さん**ぜ**ん* (sanzen), 8 000 *はっせん* (hassen)
-
-## Le japonais compte par dix mille
-| | |
+## Demander
+| À qui | Question |
 |---|---|
-| 10 000 | *いちまん* (ichiman) |
-| 100 000 | *じゅうまん* (jūman) = 10 × 10 000 |
-| 1 000 000 | *ひゃくまん* (hyakuman) |`,
-  romanisation: {"はたち":"hatachi","にじゅう":"nijū","にさい":"nisai","さんびゃく":"sanbyaku","さんひゃく":"sanhyaku","さんぴゃく":"sanpyaku","いくらですか。":"ikura desu ka","これは いくらですか。":"kore wa ikura desu ka","いちまんえん":"ichiman'en","なんさい":"nansai"},
+| un enfant, un ami | *なんさいですか。* |
+| avec respect | *おいくつですか。* (oikutsu desu ka) |
+
+On évite de demander son âge à quelqu'un qu'on connaît peu.
+
+## Plus vieux, plus jeune
+*としうえ* (toshiue) plus âgé, *としした* (toshishita) plus jeune, *おないどし* (onaidoshi) du même âge.`,
+  romanisation: {"はたち":"hatachi","にじゅう":"nijū","にさい":"nisai","はっさい":"hassai","はちさい":"hachisai","はつさい":"hatsusai","なんさい":"nansai","おいくつ":"oikutsu","にじゅうごさいです。":"nijūgosai desu.","わたしは にじゅうごさいです。":"watashi wa nijūgosai desu."},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« vingt ans »", options: ["はたち", "にじゅう", "にさい"], reponse: "はたち" },
-    { type: "paires", paires: [["なんさい", "quel âge"], ["はたち", "vingt ans"], ["いくら", "combien (prix)"], ["えん", "yen"], ["せん", "mille"]] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "300", options: ["さんびゃく", "さんひゃく", "さんぴゃく"], reponse: "さんびゃく" },
-    { type: "ordre", question: "Combien coûtent ces chaussures ?", mots: ["この", "くつは", "いくらですか。"], reponses: ["この くつは いくらですか。"] },
-    { type: "traduction", sens: "fr-en", question: "Combien ça coûte ?", reponses: ["いくらですか。 / これは いくらですか。"] },
-    { type: "dictee", audio: "おとうとさんは なんさいですか。", traduction: "Quel âge a votre petit frère ?", reponses: ["おとうとさんは なんさいですか。"] },
-    { type: "traduction", sens: "fr-en", question: "dix mille yens", reponses: ["いちまんえん / 一万円 / 1万円"] },
-    { type: "ecoute", audio: "わたしは はたちです。", traduction: "J'ai vingt ans.", options: ["わたしは はたちです。", "これは ごひゃくえんです。", "せんえんで たりますか。"], reponse: "わたしは はたちです。" },
-    { type: "trous", question: "おとうとさんは ___ですか。", indice: "quel âge", reponses: ["なんさい / 何歳"] },
-    { type: "ordre", question: "Est-ce que mille yens suffisent ?", mots: ["せんえんで", "たりますか。"], reponses: ["せんえんで たりますか。"] },
-    { type: "dictee", audio: "これは ごひゃくえんです。", traduction: "Ça coûte cinq cents yens.", reponses: ["これは ごひゃくえんです。"] },
+    { type: "paires", paires: [["なんさい", "quel âge"], ["はたち", "vingt ans"], ["さい", "an(s) (âge)"], ["わかい", "jeune"], ["おとな", "adulte"]] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "8 ans", options: ["はっさい", "はちさい", "はつさい"], reponse: "はっさい" },
+    { type: "ordre", question: "Le professeur est très jeune.", mots: ["せんせいは", "とても", "わかいです。"], reponses: ["せんせいは とても わかいです。"] },
+    { type: "trous", question: "おとうとさんは ___ですか。", indice: "quel âge", reponses: ["なんさい / 何歳 / おいくつ"] },
+    { type: "dictee", audio: "かれは ふたつ としうえです。", traduction: "Il a deux ans de plus que moi.", reponses: ["かれは ふたつ としうえです。"] },
+    { type: "traduction", sens: "fr-en", question: "J'ai vingt-cinq ans.", reponses: ["にじゅうごさいです。 / わたしは にじゅうごさいです。 / 二十五歳です / 25歳です"] },
+    { type: "ecoute", audio: "おとうとさんは なんさいですか。", traduction: "Quel âge a votre petit frère ?", options: ["おとうとさんは なんさいですか。", "わたしは はたちです。", "あねは さんじゅっさいです。"], reponse: "おとうとさんは なんさいですか。" },
+    { type: "ordre", question: "Ma grande sœur a trente ans.", mots: ["あねは", "さんじゅっさいです。"], reponses: ["あねは さんじゅっさいです。"] },
+    { type: "dictee", audio: "わたしは はたちです。", traduction: "J'ai vingt ans.", reponses: ["わたしは はたちです。"] },
   ],
 });
