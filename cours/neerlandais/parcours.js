@@ -101,6 +101,12 @@ Cours.parcours("neerlandais", {
         { id: "b1-u07", titre: "7. Le néerlandais de tous les jours", description: "Gezellig, lekker, balen.", lecons: [
           L("b1-u07-l01", "Le néerlandais de tous les jours", true),
         ] },
+        { id: "b1-u08", titre: "8. En train de, sur le point de", description: "Aan het, zitten te, staan te.", lecons: [
+          L("b1-u08-l01", "Ik ben aan het koken", true),
+        ] },
+        { id: "b1-u09", titre: "9. Lire et écouter : perdu à Rotterdam", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
+          L("b1-u09-l01", "Texte : perdu à Rotterdam", true),
+        ] },
       ],
     },
     {
@@ -124,6 +130,12 @@ Cours.parcours("neerlandais", {
         { id: "b2-u06", titre: "6. L'oral rapide", description: "Formes réduites et débit réel.", lecons: [
           L("b2-u06-l01", "L'oral rapide", true),
         ] },
+        { id: "b2-u07", titre: "7. Ermee, waarover, daarop", description: "Les pronoms avec préposition.", lecons: [
+          L("b2-u07-l01", "Ermee, waarover, daarop", true),
+        ] },
+        { id: "b2-u08", titre: "8. Lire et écouter : quitter Amsterdam", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
+          L("b2-u08-l01", "Texte : quitter Amsterdam", true),
+        ] },
       ],
     },
     {
@@ -140,6 +152,12 @@ Cours.parcours("neerlandais", {
         ] },
         { id: "c1-u04", titre: "4. L'écrit formel", description: "Courriers et rapports.", lecons: [
           L("c1-u04-l01", "L'écrit formel", true),
+        ] },
+        { id: "c1-u05", titre: "5. Ver-, be-, ont-, her-", description: "Les préfixes qui fabriquent le vocabulaire.", lecons: [
+          L("c1-u05-l01", "Ver-, be-, ont-, her-", true),
+        ] },
+        { id: "c1-u06", titre: "6. Lire et écouter : deux langues, deux regards", description: "Un texte soutenu, proche d'un article.", lecons: [
+          L("c1-u06-l01", "Texte : parler deux langues", true),
         ] },
       ],
     },
