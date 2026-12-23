@@ -21,7 +21,7 @@ Cours.lecon("italien", {
 | loro | *parl**ano*** |
 
 ## L'accent
-À la 3ᵉ personne du pluriel, il reste **tôt** : *PARlano*, *asCOLtano*, *aBItano*.
+À la 3ᵉ personne du pluriel, il reste **tôt** : *PARlano*, *asCOLtano*, *Abitano*.
 
 ## Garder le son
 - *cercare → tu cerc**hi**, noi cerc**hi**amo* ; *pagare → tu pag**hi*** : le **h** garde le son dur

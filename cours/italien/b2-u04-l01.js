@@ -17,7 +17,7 @@ Cours.lecon("italien", {
 | venire | action, habitude | *La porta **viene** chiusa alle otto.* |
 | andare | **obligation** | *La porta **va** chiusa.* |
 
-*venire* et *andare* : seulement aux temps **simples**.
+*venire* et *andare* : seulement aux temps **simples** (sauf *andare perso, smarrito* : *sono andati persi*).
 
 ## Par = da
 *scritto **da** Calvino, **dal** direttore, **dagli** studenti*

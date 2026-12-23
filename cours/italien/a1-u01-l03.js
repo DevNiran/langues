@@ -43,7 +43,7 @@ Une consonne double se **tient plus longtemps**, avec une petite pause avant :
 ## Voyelles et accent tonique
 - Toutes les voyelles se prononcent, **le e final aussi** ; **u** = « ou ».
 - L'accent tombe le plus souvent sur l'**avant-dernière** syllabe : *a-MI-co*, *ra-GAZ-zo*.
-- Parfois plus tôt, sans signe : *TE-le-fo-no*, *MAC-chi-na*. On les apprend avec le mot.
+- Parfois plus tôt, sans signe : *te-LE-fo-no*, *MAC-chi-na*. On les apprend avec le mot.
 - Un accent écrit marque une **finale** forte : *cit-TÀ*, *caf-FÈ*, *per-CHÉ*.
 
 Le **r** est roulé, comme en espagnol.`,

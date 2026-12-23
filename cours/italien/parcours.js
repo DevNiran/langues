@@ -16,16 +16,18 @@ Cours.parcours("italien", {
           L("a1-u01-l03", "Les sons de l'italien", true),
           L("a1-u01-l04", "La politesse", true),
         ] },
-        { id: "a1-u02", titre: "2. Se présenter", description: "Essere, les pronoms, les articles, pays et nationalités.", lecons: [
+        { id: "a1-u02", titre: "2. Être et présenter", description: "Essere, les articles, le pluriel, les adjectifs, les pays.", lecons: [
           L("a1-u02-l01", "Sono, sei, è", true),
           L("a1-u02-l02", "Noi, voi, loro", true),
           L("a1-u02-l03", "Il, lo, la, l' : les articles", true),
-          L("a1-u02-l04", "Masculin, féminin, pluriel", true),
+          L("a1-u02-l04", "Le pluriel des noms", true),
           L("a1-u02-l05", "Pays et nationalités", true),
+          L("a1-u02-l06", "Les adjectifs : rosso, grande", true),
         ] },
-        { id: "a1-u03", titre: "3. Nombres et âge", description: "Compter jusqu'à 100 et dire son âge avec avere.", lecons: [
+        { id: "a1-u03", titre: "3. Les nombres et l'âge", description: "Compter jusqu'à 100, puis avere et l'âge.", lecons: [
           L("a1-u03-l01", "Les nombres de 0 à 20", true),
-          L("a1-u03-l02", "De 20 à 100, avere et l'âge", true),
+          L("a1-u03-l02", "Les nombres de 20 à 100", true),
+          L("a1-u03-l03", "Avere : avoir, et dire son âge", true),
         ] },
         { id: "a1-u04", titre: "4. La famille", description: "Les membres de la famille, possessifs, c'è / ci sono.", lecons: [
           L("a1-u04-l01", "La mia famiglia", true),
@@ -51,9 +53,11 @@ Cours.parcours("italien", {
           L("a1-u08-l01", "Mi piace, mi piacciono", true),
           L("a1-u08-l02", "Vorrei…", true),
         ] },
-        { id: "a1-u09", titre: "9. Manger et acheter", description: "Au bar, au restaurant, les courses, les prix.", lecons: [
+        { id: "a1-u09", titre: "9. Manger, acheter", description: "Au bar, dans les magasins, montrer du doigt, du pain et de l'eau.", lecons: [
           L("a1-u09-l01", "Al bar e al ristorante", true),
-          L("a1-u09-l02", "Quanto costa?", true),
+          L("a1-u09-l02", "Quanto costa? : les prix", true),
+          L("a1-u09-l03", "Questo e quello : ce…-ci, ce…-là", true),
+          L("a1-u09-l04", "Del pane, dell'acqua : du, de la, des", true),
         ] },
         { id: "a1-u10", titre: "10. En ville", description: "Demander son chemin, prépositions de lieu, transports.", lecons: [
           L("a1-u10-l01", "Dov'è…?", true),
@@ -62,10 +66,11 @@ Cours.parcours("italien", {
         { id: "a1-u11", titre: "11. En ce moment", description: "Stare + gérondif.", lecons: [
           L("a1-u11-l01", "Sto mangiando", true),
         ] },
-        { id: "a1-u12", titre: "12. Lo, la, gli, ne, ci", description: "Les pronoms compléments.", lecons: [
+        { id: "a1-u12", titre: "12. Les pronoms", description: "Le, la, les, lui, leur, en, y.", lecons: [
           L("a1-u12-l01", "Lo, la, li, le", true),
           L("a1-u12-l02", "Mi, ti, gli, le", true),
-          L("a1-u12-l03", "Ne et ci", true),
+          L("a1-u12-l03", "Ne : en", true),
+          L("a1-u12-l04", "Ci : y", true),
         ] },
       ],
     },
@@ -81,9 +86,13 @@ Cours.parcours("italien", {
         { id: "a2-u03", titre: "3. Demain et si…", description: "Le futur simple et le conditionnel.", lecons: [L("a2-u03-l01", "Andrò, farò", true), L("a2-u03-l02", "Vorrei, potrei", true)] },
         { id: "a2-u04", titre: "4. Comparer", description: "Comparatifs, superlatifs, -issimo.", lecons: [L("a2-u04-l01", "Più di, meno di, bellissimo", true)] },
         { id: "a2-u05", titre: "5. Donner des consignes", description: "L'impératif et les pronoms collés.", lecons: [L("a2-u05-l01", "Vieni, dimmi, fallo", true)] },
-        { id: "a2-u06", titre: "6. Ne, ci et les pronoms combinés", description: "Ne ho due, ci vado, glielo.", lecons: [L("a2-u06-l01", "Ne ho due, ci vado", true), L("a2-u06-l02", "Me lo, glielo", true)] },
+        { id: "a2-u06", titre: "6. Les pronoms, niveau 2", description: "Ne au passé, deux pronoms ensemble, les verbes avec ci.", lecons: [L("a2-u06-l01", "Ne ho comprati due : ne au passé", true), L("a2-u06-l02", "Me lo, glielo", true)] },
         { id: "a2-u07", titre: "7. En voyage", description: "Hôtel, santé, logement, imprévus.", lecons: [L("a2-u07-l01", "In albergo", true), L("a2-u07-l02", "Dal medico", true)] },
         { id: "a2-u08", titre: "8. Les faux amis", description: "Camera, burro, salire… les pièges qui changent tout.", lecons: [L("a2-u08-l01", "Les faux amis", true)] },
+        { id: "a2-u09", titre: "9. Nier et préciser", description: "Non… mai, niente, nessuno, puis les adverbes.", lecons: [
+          L("a2-u09-l01", "Non… mai, niente, nessuno", true),
+          L("a2-u09-l02", "Lentamente, molto, troppo : les adverbes", true),
+        ] },
       ],
     },
     {
@@ -91,6 +100,7 @@ Cours.parcours("italien", {
       unites: [
         { id: "b1-u01", titre: "1. Le subjonctif présent", description: "Penso che, voglio che, benché.", lecons: [
           L("b1-u01-l01", "Le subjonctif présent", true),
+          L("a2-u06-l03", "Ci credo, ci tengo : les verbes avec ci", true),
         ] },
         { id: "b1-u02", titre: "2. Le subjonctif passé", description: "Penso che sia stato…", lecons: [
           L("b1-u02-l01", "Le subjonctif passé", true),
@@ -124,20 +134,23 @@ Cours.parcours("italien", {
     {
       id: "B2", titre: "Intermédiaire avancé",
       unites: [
-        { id: "b2-u01", titre: "1. Se avessi…", description: "Subjonctif imparfait et conditionnel passé.", lecons: [
-          L("b2-u01-l01", "Se avessi…", true),
+        { id: "b2-u01", titre: "1. Rêver, regretter", description: "Le subjonctif imparfait, puis le conditionnel passé.", lecons: [
+          L("b2-u01-l01", "Se avessi… : le subjonctif imparfait", true),
+          L("b2-u01-l02", "Avrei voluto : le conditionnel passé", true),
         ] },
         { id: "b2-u02", titre: "2. Les hypothèses", description: "Toutes les phrases avec se.", lecons: [
           L("b2-u02-l01", "Les hypothèses", true),
         ] },
-        { id: "b2-u03", titre: "3. La concordance des temps", description: "Au subjonctif.", lecons: [
+        { id: "b2-u03", titre: "3. Accorder les temps", description: "La concordance des temps, puis le futur antérieur.", lecons: [
           L("b2-u03-l01", "La concordance des temps", true),
+          L("b2-u03-l02", "Avrò finito : le futur antérieur", true),
         ] },
         { id: "b2-u04", titre: "4. Le passif", description: "Essere, venire, andare + participe.", lecons: [
           L("b2-u04-l01", "Le passif", true),
         ] },
-        { id: "b2-u05", titre: "5. Gérondif et participes", description: "Les formes non conjuguées.", lecons: [
-          L("b2-u05-l01", "Gérondif et participes", true),
+        { id: "b2-u05", titre: "5. Gérondif, participe, infinitif", description: "En lisant, puis le travail fini, après avoir mangé.", lecons: [
+          L("b2-u05-l01", "Leggendo : le gérondif", true),
+          L("b2-u05-l02", "Finito il lavoro, dopo aver mangiato", true),
         ] },
         { id: "b2-u06", titre: "6. Argumenter", description: "Connecteurs et écrit structuré.", lecons: [
           L("b2-u06-l01", "Argumenter", true),
@@ -145,8 +158,9 @@ Cours.parcours("italien", {
         { id: "b2-u07", titre: "7. L'oral rapide", description: "Comprendre à pleine vitesse.", lecons: [
           L("b2-u07-l01", "L'oral rapide", true),
         ] },
-        { id: "b2-u08", titre: "8. Faire faire, laisser, réussir à", description: "Fare, lasciare et les prépositions a, di.", lecons: [
-          L("b2-u08-l01", "Farsi tagliare i capelli", true),
+        { id: "b2-u08", titre: "8. Faire faire, essayer, réussir", description: "Fare + infinitif, puis les verbes suivis de a ou di.", lecons: [
+          L("b2-u08-l01", "Farsi tagliare i capelli : faire faire", true),
+          L("b2-u08-l02", "Riuscire a, cercare di : a ou di ?", true),
         ] },
         { id: "b2-u09", titre: "9. Lire et écouter : quitter Milan", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
           L("b2-u09-l01", "Texte : quitter Milan", true),
@@ -165,8 +179,9 @@ Cours.parcours("italien", {
         { id: "c1-u03", titre: "3. La mise en relief", description: "Ordre des mots expressif.", lecons: [
           L("c1-u03-l01", "La mise en relief", true),
         ] },
-        { id: "c1-u04", titre: "4. Expressions et proverbes", description: "Parler comme un natif.", lecons: [
-          L("c1-u04-l01", "Expressions et proverbes", true),
+        { id: "c1-u04", titre: "4. Expressions, proverbes", description: "Les expressions imagées, puis la sagesse populaire.", lecons: [
+          L("c1-u04-l01", "Les expressions imagées", true),
+          L("c1-u04-l02", "Les proverbes", true),
         ] },
         { id: "c1-u05", titre: "5. L'écrit formel", description: "Courriers et rapports.", lecons: [
           L("c1-u05-l01", "L'écrit formel", true),
@@ -182,17 +197,21 @@ Cours.parcours("italien", {
     {
       id: "C2", titre: "Maîtrise",
       unites: [
-        { id: "c2-u01", titre: "1. Humour et ironie", description: "Références culturelles et gestes.", lecons: [
+        { id: "c2-u01", titre: "1. Humour, gestes", description: "L'ironie, puis ce que disent les mains.", lecons: [
           L("c2-u01-l01", "Humour et ironie", true),
+          L("c2-u01-l02", "Parler avec les mains", true),
         ] },
-        { id: "c2-u02", titre: "2. Littérature et presse", description: "Lire dans le texte.", lecons: [
-          L("c2-u02-l01", "Littérature et presse", true),
+        { id: "c2-u02", titre: "2. Littérature, presse", description: "Dante et les formes littéraires, puis les titres des journaux.", lecons: [
+          L("c2-u02-l01", "La littérature", true),
+          L("c2-u02-l02", "La presse", true),
         ] },
         { id: "c2-u03", titre: "3. Les dialectes", description: "Napolitain, sicilien, vénitien : l'essentiel.", lecons: [
           L("c2-u03-l01", "Les dialectes", true),
         ] },
-        { id: "c2-u04", titre: "4. Les derniers détails", description: "Voyelles ouvertes et fermées, raddoppiamento.", lecons: [
-          L("c2-u04-l01", "Les derniers détails", true),
+        { id: "c2-u04", titre: "4. Prononciation fine", description: "Voyelles ouvertes et fermées, consonnes doublées, accents.", lecons: [
+          L("c2-u04-l01", "Voyelles ouvertes et fermées", true),
+          L("c2-u04-l02", "Arroma, evvero : la consonne qui double", true),
+          L("c2-u04-l03", "L'accent : ancora ou ancora ?", true),
         ] },
       ],
     },

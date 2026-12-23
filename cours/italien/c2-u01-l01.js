@@ -1,42 +1,46 @@
 Cours.lecon("italien", {
   id: "c2-u01-l01",
   titre: "Humour et ironie",
-  objectifs: ["Saisir l'ironie", "Comprendre les gestes", "Reconnaître des références"],
+  objectifs: ["Saisir l'ironie", "Répondre avec humour", "Reconnaître des références"],
   vocabulaire: [
     { id: "it.la-battuta", en: "la battuta", fr: "la blague / la réplique", exemple: { en: "Era solo una battuta.", fr: "C'était juste une blague." } },
     { id: "it.bravo-furbo", en: "bravo furbo", fr: "gros malin (ironique)", exemple: { en: "Bravo furbo, e adesso?", fr: "Gros malin, et maintenant ?" } },
-    { id: "it.il-gesto", en: "il gesto", fr: "le geste", exemple: { en: "Gli italiani parlano con i gesti.", fr: "Les Italiens parlent avec des gestes." } },
     { id: "it.gattopardesco", en: "gattopardesco", fr: "qui change tout pour ne rien changer", exemple: { en: "È una riforma gattopardesca.", fr: "C'est une réforme où tout change pour que rien ne change." } },
-    { id: "it.la-bella-figura", en: "la bella figura", fr: "la bonne impression", exemple: { en: "Vuole fare bella figura.", fr: "Il veut faire bonne impression." } },
     { id: "it.figuriamoci", en: "figuriamoci", fr: "tu parles / pensez donc", exemple: { en: "Lui puntuale? Figuriamoci!", fr: "Lui, ponctuel ? Tu parles !" } },
+    { id: "it.la-presa-in-giro", en: "la presa in giro", fr: "la moquerie", note: "De « prendere in giro ».", exemple: { en: "Sembra una presa in giro.", fr: "On dirait une plaisanterie." } },
+    { id: "it.scherzare", en: "scherzare", fr: "plaisanter", exemple: { en: "Dai, stavo scherzando!", fr: "Allez, je plaisantais !" } },
   ],
-  grammaire: `## L'ironie
-- ***Bella** roba!* — C'est du joli !
-- ***Complimenti!*** — Bravo… (reproche)
-- *Sei **un genio**.* — Quel génie… (à celui qui a tout cassé)
-- *Se mia nonna avesse le ruote, sarebbe una carriola.* — Avec des si, on mettrait Paris en bouteille. (littéralement : si ma grand-mère avait des roues, ce serait une brouette)
-
-## Les gestes
-| Geste | Sens |
+  grammaire: `## Dire le contraire
+| Phrase | Sens réel |
 |---|---|
-| doigts réunis vers le haut | *Ma che vuoi?* — Mais qu'est-ce que tu veux ? |
-| doigt qui tourne dans la joue | *Buono!* — Délicieux ! |
-| main sous le menton, vers l'avant | *Non me ne frega niente.* — Je m'en fiche. |
-| toucher du **fer** | contre le mauvais sort (*toccare ferro*) |
+| ***Bella** roba!* | C'est du joli ! |
+| ***Complimenti!*** | Bravo… (reproche) |
+| *Sei **un genio**.* | Quel génie… (à celui qui a tout cassé) |
+| ***Ci mancava solo questa!*** | Il ne manquait plus que ça ! |
+
+## L'absurde
+*Se mia nonna avesse le ruote, sarebbe una carriola.* — Avec des si, on mettrait Paris en bouteille. (littéralement : si ma grand-mère avait des roues, ce serait une brouette)
 
 ## Références
-*Il Gattopardo* (Tomasi di Lampedusa), *Fantozzi* (l'employé malchanceux), *Pinocchio* : *Hai il naso lungo!*`,
+| Référence | Ce qu'on en dit |
+|---|---|
+| *Il Gattopardo* (Tomasi di Lampedusa) | *gattopardesco* : tout change, rien ne change |
+| *Fantozzi* | l'employé malchanceux : *una giornata **fantozziana*** |
+| *Pinocchio* | *Hai il naso lungo!* — Tu mens ! |
+
+## Comment la repérer ?
+Un adjectif trop beau, une voix traînante, un *eh* final : *Bravo, eh!*`,
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Bella roba! »", options: ["C'est du joli !", "Belle robe !", "Beau vol !"], reponse: "C'est du joli !" },
-    { type: "paires", paires: [["la battuta", "la blague / la réplique"], ["bravo furbo", "gros malin (ironique)"], ["il gesto", "le geste"], ["gattopardesco", "qui change tout pour ne rien changer"], ["la bella figura", "la bonne impression"]] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« fare bella figura »", options: ["faire bonne impression", "faire un beau dessin", "avoir un beau visage"], reponse: "faire bonne impression" },
+    { type: "paires", paires: [["la battuta", "la blague / la réplique"], ["bravo furbo", "gros malin (ironique)"], ["gattopardesco", "qui change tout pour ne rien changer"], ["figuriamoci", "tu parles / pensez donc"], ["la presa in giro", "la moquerie"]] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« una giornata fantozziana »", options: ["une journée où tout rate", "une journée fantastique", "une journée de repos"], reponse: "une journée où tout rate" },
     { type: "ordre", question: "C'était juste une blague.", mots: ["Era", "solo", "una", "battuta."], reponses: ["Era solo una battuta."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Pour conjurer le sort, un Italien touche", options: ["du fer", "du bois seulement", "sa tête"], reponse: "du fer" },
-    { type: "dictee", audio: "Bravo furbo, e adesso?", traduction: "Gros malin, et maintenant ?", reponses: ["Bravo furbo, e adesso?"] },
     { type: "trous", question: "Lui puntuale? ___!", indice: "tu parles", reponses: ["Figuriamoci"] },
-    { type: "ecoute", audio: "Gli italiani parlano con i gesti.", traduction: "Les Italiens parlent avec des gestes.", options: ["Gli italiani parlano con i gesti.", "È una riforma gattopardesca.", "Vuole fare bella figura."], reponse: "Gli italiani parlano con i gesti." },
+    { type: "dictee", audio: "Bravo furbo, e adesso?", traduction: "Gros malin, et maintenant ?", reponses: ["Bravo furbo, e adesso?"] },
     { type: "traduction", sens: "fr-en", question: "C'était juste une blague.", reponses: ["Era solo una battuta. / Era solo uno scherzo."] },
-    { type: "ordre", question: "Lui, ponctuel ? Tu parles !", mots: ["Lui", "puntuale?", "Figuriamoci!"], reponses: ["Lui puntuale? Figuriamoci!"] },
-    { type: "dictee", audio: "Vuole fare bella figura.", traduction: "Il veut faire bonne impression.", reponses: ["Vuole fare bella figura."] },
+    { type: "ecoute", audio: "È una riforma gattopardesca.", traduction: "C'est une réforme où tout change pour que rien ne change.", options: ["È una riforma gattopardesca.", "Lui puntuale? Figuriamoci!", "Sembra una presa in giro."], reponse: "È una riforma gattopardesca." },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Ci mancava solo questa! »", options: ["Il ne manquait plus que ça !", "Elle seule me manquait !", "Il en manque une !"], reponse: "Il ne manquait plus que ça !" },
+    { type: "ordre", question: "Allez, je plaisantais !", mots: ["Dai,", "stavo", "scherzando!"], reponses: ["Dai, stavo scherzando!"] },
+    { type: "dictee", audio: "Sembra una presa in giro.", traduction: "On dirait une plaisanterie.", reponses: ["Sembra una presa in giro."] },
   ],
 });
