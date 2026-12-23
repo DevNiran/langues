@@ -44,7 +44,7 @@ C'est la grande particularité du coréen : on choisit selon **qui part**.
 On ajoute **씨** après le prénom des **autres** : *민수 씨*. Jamais pour soi-même.
 
 ## Comment lire le coréen ?
-Le coréen s'écrit en **hangul**, un alphabet de 24 lettres groupées en **syllabes** : *안* = ㅇ + ㅏ + ㄴ. Sous chaque mot, vous voyez sa lecture en lettres latines : vous pouvez **répondre en romanisation**. Dès la leçon suivante, on apprend à lire le hangul.`,
+Le coréen s'écrit en **hangul**, un alphabet dont les lettres sont groupées en **syllabes** : *안* = ㅇ + ㅏ + ㄴ. Sous chaque mot, vous voyez sa lecture en lettres latines : vous pouvez **répondre en romanisation**. Dès la leçon suivante, on apprend à lire le hangul.`,
   exercices: [
     { type: "paires", paires: [["안녕하세요", "bonjour"], ["잘 자요", "bonne nuit"], ["반갑습니다", "enchanté"], ["네", "oui"]] },
     { type: "qcm", question: "안녕하세요", audio: "안녕하세요", options: ["bonjour", "au revoir", "merci"], reponse: "bonjour" },

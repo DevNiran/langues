@@ -16,7 +16,7 @@ Cours.lecon("coreen", {
 | affirmation, verbe | *간**다고** 해요* | *간**대요*** |
 | affirmation, adjectif | *좋**다고** 해요* | *좋**대요*** |
 | nom | *학생**이라고** 해요* | *학생**이래요*** |
-| question | *가**냐고** 해요* | *가**내요*** |
+| question | *가**냐고** 해요* | *가**냬요*** |
 | ordre | *가**라고** 해요* | *가**래요*** |
 | proposition | *가**자고** 해요* | *가**재요*** |
 

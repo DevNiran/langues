@@ -70,7 +70,10 @@ Cours.parcours("coreen", {
         { id: "a2-u06", titre: "6. Le livre que je lis", description: "Les déterminants verbaux.", lecons: [L("a2-u06-l01", "-는, -(으)ㄴ, -(으)ㄹ", true)] },
         { id: "a2-u07", titre: "7. Les honorifiques", description: "-(으)시-, 드세요, 계세요.", lecons: [L("a2-u07-l01", "Parler avec respect", true)] },
         { id: "a2-u08", titre: "8. Comparer", description: "보다, 더, 제일.", lecons: [L("a2-u08-l01", "Plus que, le plus", true)] },
-        { id: "a2-u09", titre: "9. En Corée", description: "Voyage, santé, logement.", lecons: [L("a2-u09-l01", "En voyage", true), L("a2-u09-l02", "Chez le médecin", true)] },
+        { id: "a2-u09", titre: "9. Se débrouiller", description: "Les transports, chez le médecin, à l'hôtel.", lecons: [L("a2-u09-l01", "Les transports", true), L("a2-u09-l02", "Chez le médecin", true)] },
+        { id: "a2-u10", titre: "10. Il faut, on peut, c'est interdit", description: "Obligation, permission et interdiction.", lecons: [
+          L("a2-u10-l01", "해야 해요, 해도 돼요, 하면 안 돼요", true),
+        ] },
       ],
     },
     {
@@ -78,6 +81,7 @@ Cours.parcours("coreen", {
       unites: [
         { id: "b1-u01", titre: "1. Si…, même si…", description: "-(으)면, -아도 / 어도.", lecons: [
           L("b1-u01-l01", "Si…, même si…", true),
+          L("a2-u09-l03", "À l'hôtel", true),
         ] },
         { id: "b1-u02", titre: "2. Il a dit que…", description: "Le discours rapporté.", lecons: [
           L("b1-u02-l01", "Le discours rapporté", true),
@@ -143,8 +147,9 @@ Cours.parcours("coreen", {
         { id: "c1-u01", titre: "1. Les hanja", description: "Les caractères derrière le vocabulaire.", lecons: [
           L("c1-u01-l01", "Les hanja derrière les mots", true),
         ] },
-        { id: "c1-u02", titre: "2. Registres et argot", description: "ㅋㅋ, 대박 et compagnie.", lecons: [
-          L("c1-u02-l01", "Registres et argot", true),
+        { id: "c1-u02", titre: "2. Argot et registres", description: "Les mots des jeunes, puis le mot juste selon la personne.", lecons: [
+          L("c1-u02-l01", "L'argot des jeunes", true),
+          L("c1-u02-l02", "Les registres : le mot juste", true),
         ] },
         { id: "c1-u03", titre: "3. Proverbes", description: "Expressions à 4 caractères.", lecons: [
           L("c1-u03-l01", "Proverbes et expressions à 4 caractères", true),
@@ -166,11 +171,13 @@ Cours.parcours("coreen", {
         { id: "c2-u01", titre: "1. L'implicite", description: "Nunchi, humour, sous-entendus.", lecons: [
           L("c2-u01-l01", "L'implicite : le nunchi", true),
         ] },
-        { id: "c2-u02", titre: "2. Littérature et presse", description: "Lire sans aide.", lecons: [
-          L("c2-u02-l01", "Littérature et presse", true),
+        { id: "c2-u02", titre: "2. Littérature, presse", description: "Lire des vers, puis décoder un titre de journal.", lecons: [
+          L("c2-u02-l01", "La littérature", true),
+          L("c2-u02-l02", "La presse", true),
         ] },
-        { id: "c2-u03", titre: "3. Dialectes et détails", description: "Tous les accents, voyelles longues.", lecons: [
-          L("c2-u03-l01", "Dialectes et détails de prononciation", true),
+        { id: "c2-u03", titre: "3. Dialectes, prononciation fine", description: "Reconnaître les accents, puis soigner le sien.", lecons: [
+          L("c2-u03-l01", "Le tour des dialectes", true),
+          L("c2-u03-l02", "La prononciation fine", true),
         ] },
         { id: "c2-u04", titre: "4. L'humour et la langue d'Internet", description: "Messages, abréviations, taquineries.", lecons: [
           L("c2-u04-l01", "ㅋㅋㅋ et compagnie", true),
