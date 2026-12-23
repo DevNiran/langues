@@ -80,6 +80,22 @@ Cours.parcours("mandarin", {
         { id: "a2-u05", titre: "5. 把, puis 被", description: "Agir sur l'objet, puis le subir : première approche.", lecons: [L("a2-u05-l01", "把 : que fait-on à l'objet ?", true)] },
         { id: "a2-u06", titre: "6. Projets", description: "要…了, 打算.", lecons: [L("a2-u06-l01", "Parler de l'avenir", true)] },
         { id: "a2-u07", titre: "7. En Chine", description: "Voyage, santé, logement.", lecons: [L("a2-u07-l01", "En voyage", true), L("a2-u07-l02", "Chez le médecin", true)] },
+        { id: "a2-u08", titre: "8. Préciser son idée", description: "Le 的, les prépositions, le temps, les degrés, tout et rien.", lecons: [
+          L("a2-u08-l01", "的 : à qui, lequel", true),
+          L("a2-u08-l02", "以前, 以后, 的时候 : situer dans le temps", true),
+          L("a2-u08-l03", "给, 跟, 对, 离 : les prépositions", true),
+          L("a2-u08-l04", "有点儿, 一点儿, 太 : le degré", true),
+          L("a2-u08-l05", "又, 再, 还 : encore", true),
+          L("a2-u08-l06", "有人, 谁都, 什么都 : quelqu'un, tous, rien", true),
+          L("a2-u08-l07", "地, 的, 得 : trois « de »", true),
+        ] },
+        { id: "a2-u09", titre: "9. Le quotidien", description: "La météo, la routine, les goûts, demander et interdire, le téléphone.", lecons: [
+          L("a2-u09-l01", "下雨了 : la météo", true),
+          L("a2-u09-l02", "起床, 洗澡 : ma journée", true),
+          L("a2-u09-l03", "喜欢, 爱, 觉得 : les goûts", true),
+          L("a2-u09-l04", "请, 帮, 别 : demander et interdire", true),
+          L("a2-u09-l05", "喂 : au téléphone et par message", true),
+        ] },
       ],
     },
     {

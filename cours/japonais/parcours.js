@@ -85,6 +85,21 @@ Cours.parcours("japonais", {
         { id: "a2-u08", titre: "8. Les relatives, avant et après", description: "わたしが かった ほん, puis とき, まえに, あとで.", lecons: [L("a2-u08-l01", "Les relatives", true)] },
         { id: "a2-u09", titre: "9. Si…", description: "〜たら, 〜と.", lecons: [L("a2-u09-l01", "Tara et to", true)] },
         { id: "a2-u10", titre: "10. Au Japon", description: "Les transports, l'hôtel, le médecin.", lecons: [L("a2-u10-l01", "Les transports", true), L("a2-u10-l02", "Chez le médecin", true)] },
+        { id: "a2-u11", titre: "11. Préciser son idée", description: "En train de, déjà et encore, quelqu'un, seulement, la manière, trop, les conseils.", lecons: [
+          L("a2-u11-l01", "〜ています : en train de", true),
+          L("a2-u11-l02", "もう, まだ : déjà, pas encore", true),
+          L("a2-u11-l03", "だれか, だれも, だれでも", true),
+          L("a2-u11-l04", "だけ, しか, も, まで", true),
+          L("a2-u11-l05", "はやく, しずかに : la manière", true),
+          L("a2-u11-l06", "〜すぎる : trop", true),
+          L("a2-u11-l07", "〜たほうがいい : conseiller", true),
+          L("a2-u11-l08", "あく, あける : tout seul ou par quelqu'un", true),
+        ] },
+        { id: "a2-u12", titre: "12. Le quotidien", description: "Le temps qu'il fait, la routine, le téléphone.", lecons: [
+          L("a2-u12-l01", "てんき : la météo", true),
+          L("a2-u12-l02", "まいあさ : ma journée", true),
+          L("a2-u12-l03", "もしもし : au téléphone", true),
+        ] },
       ],
     },
     {
