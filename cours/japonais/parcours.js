@@ -109,6 +109,15 @@ Cours.parcours("japonais", {
         { id: "b1-u07", titre: "7. Les onomatopées", description: "ドキドキ, ぺこぺこ.", lecons: [
           L("b1-u07-l01", "Les onomatopées", true),
         ] },
+        { id: "b1-u08", titre: "8. Tout le système de la forme en て", description: "ている, てある, ておく, てしまう, てみる, てくる.", lecons: [
+          L("b1-u08-l01", "ておく, てしまう, てみる", true),
+        ] },
+        { id: "b1-u09", titre: "9. Afin de, de façon à, décider", description: "ために, ように, ことにする, ことになる.", lecons: [
+          L("b1-u09-l01", "ために, ように, ことにする", true),
+        ] },
+        { id: "b1-u10", titre: "10. Lire et écouter : le mauvais train", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
+          L("b1-u10-l01", "Texte : le mauvais train", true),
+        ] },
       ],
     },
     {
@@ -125,6 +134,15 @@ Cours.parcours("japonais", {
         ] },
         { id: "b2-u04", titre: "4. L'oral rapide", description: "Contractions et débit réel.", lecons: [
           L("b2-u04-l01", "L'oral rapide", true),
+        ] },
+        { id: "b2-u05", titre: "5. Relier ses idées", description: "にもかかわらず, おかげで, せいで, 一方で.", lecons: [
+          L("b2-u05-l01", "せいで, にもかかわらず, 一方で", true),
+        ] },
+        { id: "b2-u06", titre: "6. Les particules composées", description: "について, によって, にとって, として…", lecons: [
+          L("b2-u06-l01", "について, によって, にとって", true),
+        ] },
+        { id: "b2-u07", titre: "7. Lire et écouter : quitter Tokyo", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
+          L("b2-u07-l01", "Texte : quitter Tokyo", true),
         ] },
       ],
     },
@@ -146,6 +164,12 @@ Cours.parcours("japonais", {
         { id: "c1-u05", titre: "5. L'écrit formel", description: "Courriels et lettres professionnelles.", lecons: [
           L("c1-u05-l01", "Courriels et lettres", true),
         ] },
+        { id: "c1-u06", titre: "6. Argumenter à l'écrit", description: "Exposer, nuancer, conclure, comme au JLPT N1.", lecons: [
+          L("c1-u06-l01", "Rédiger un essai (小論文)", true),
+        ] },
+        { id: "c1-u07", titre: "7. Lire et écouter : deux langues, deux regards", description: "Un texte soutenu, proche d'un article.", lecons: [
+          L("c1-u07-l01", "Texte : parler deux langues", true),
+        ] },
       ],
     },
     {
@@ -162,6 +186,9 @@ Cours.parcours("japonais", {
         ] },
         { id: "c2-u04", titre: "4. Les derniers détails", description: "Kanji rares, noms propres.", lecons: [
           L("c2-u04-l01", "Kanji rares et noms propres", true),
+        ] },
+        { id: "c2-u05", titre: "5. L'humour et la langue d'Internet", description: "草, 了解, なるほど : messages et second degré.", lecons: [
+          L("c2-u05-l01", "草, ダジャレ, ツッコミ", true),
         ] },
       ],
     },

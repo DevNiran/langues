@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "58c97ed186";
+const VERSION = "7404d9b101";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -2262,22 +2262,31 @@ const FICHIERS = {
 "cours/japonais/b1-u05-l01.js": "d590ec2db151",
 "cours/japonais/b1-u06-l01.js": "4be3919e3e28",
 "cours/japonais/b1-u07-l01.js": "66337a042bbd",
+"cours/japonais/b1-u08-l01.js": "f1779f0ed31f",
+"cours/japonais/b1-u09-l01.js": "1b701bd07944",
+"cours/japonais/b1-u10-l01.js": "603714e2153b",
 "cours/japonais/b2-u01-l01.js": "cc256bf8de1a",
 "cours/japonais/b2-u02-l01.js": "784180de4389",
 "cours/japonais/b2-u03-l01.js": "0ed88a0d879e",
 "cours/japonais/b2-u04-l01.js": "5af8180ea487",
+"cours/japonais/b2-u05-l01.js": "d7c228f075ed",
+"cours/japonais/b2-u06-l01.js": "0ef3c545d49f",
+"cours/japonais/b2-u07-l01.js": "e4018cef2649",
 "cours/japonais/c1-u01-l01.js": "898d3ddba481",
 "cours/japonais/c1-u02-l01.js": "43f70401ba5a",
 "cours/japonais/c1-u03-l01.js": "8667ca18fb31",
 "cours/japonais/c1-u04-l01.js": "920888ff5f6a",
 "cours/japonais/c1-u05-l01.js": "df9009feaa33",
+"cours/japonais/c1-u06-l01.js": "76a11cbebfad",
+"cours/japonais/c1-u07-l01.js": "fabe512f7cbf",
 "cours/japonais/c2-u01-l01.js": "6a2ef4e77655",
 "cours/japonais/c2-u02-l01.js": "7ddb590e34d9",
 "cours/japonais/c2-u03-l01.js": "36db73c0ff6a",
 "cours/japonais/c2-u04-l01.js": "31aca6ac3c0a",
+"cours/japonais/c2-u05-l01.js": "5f880d2474ab",
 "cours/japonais/dictionnaire.js": "cf03d4c06e8f",
 "cours/japonais/fiches.js": "e03fbcce05ba",
-"cours/japonais/parcours.js": "cbc660bfd6d0",
+"cours/japonais/parcours.js": "d6ed8e013073",
 "cours/japonais/vocab-01.js": "876452c23fd9",
 "cours/japonais/vocab-02.js": "2c4c1aeba704",
 "cours/japonais/vocab-03.js": "c54334afd4d7",
