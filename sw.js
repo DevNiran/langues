@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "6611945464";
+const VERSION = "dd46f366c1";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -2050,7 +2050,7 @@ const FICHIERS = {
 "cours/italien/audio/d94cebc9ad475b.m4a": "0f9b2701f4af",
 "cours/italien/audio/de384eea9fffb0.m4a": "2d383b1881cf",
 "cours/italien/audio/dec24502970489.m4a": "e224abd55c61",
-"cours/italien/audio/dico.js": "d93b68af1da8",
+"cours/italien/audio/dico.js": "1595759ba9bc",
 "cours/italien/audio/e00d218732e248.m4a": "733d022a9396",
 "cours/italien/audio/e0f75a53c94d51.m4a": "c4dc30aa8fdc",
 "cours/italien/audio/e33ec9ab176ca8.m4a": "6cf9d2f9f26f",
@@ -3158,7 +3158,7 @@ const FICHIERS = {
 "cours/neerlandais/audio/d8341e2776a57c.m4a": "e00447abfbf0",
 "cours/neerlandais/audio/de441241217b56.m4a": "2829f1cade4d",
 "cours/neerlandais/audio/dec229635aa2c3.m4a": "22d2e8974c71",
-"cours/neerlandais/audio/dico.js": "d882fd7c07e3",
+"cours/neerlandais/audio/dico.js": "6c7b103ecb0e",
 "cours/neerlandais/audio/e5a1a829f69c98.m4a": "97d93d9d1b16",
 "cours/neerlandais/audio/e6c127ccca55f0.m4a": "69aeb1447322",
 "cours/neerlandais/audio/e6d353a756d4f3.m4a": "47b4ef649981",
@@ -3572,6 +3572,7 @@ const FICHIERS = {
 "cours/thai/audio/d76bd705918813.m4a": "90a0b95bf0b2",
 "cours/thai/audio/d9a22571463a28.m4a": "7cddb02c00c6",
 "cours/thai/audio/de7b60ee880f5a.m4a": "5e2f8baba05f",
+"cours/thai/audio/dico.js": "e13f67f3903e",
 "cours/thai/audio/e3bf2f25feb42c.m4a": "e85831861d74",
 "cours/thai/audio/e5055ce5850fad.m4a": "3699dda0ce52",
 "cours/thai/audio/e8fb69c73718ba.m4a": "098020bb5ec7",
