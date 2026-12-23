@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "28371123be";
+const VERSION = "5d383d952d";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -2050,7 +2050,7 @@ const FICHIERS = {
 "cours/italien/audio/d94cebc9ad475b.m4a": "0f9b2701f4af",
 "cours/italien/audio/de384eea9fffb0.m4a": "2d383b1881cf",
 "cours/italien/audio/dec24502970489.m4a": "e224abd55c61",
-"cours/italien/audio/dico.js": "13b35a908618",
+"cours/italien/audio/dico.js": "d93b68af1da8",
 "cours/italien/audio/e00d218732e248.m4a": "733d022a9396",
 "cours/italien/audio/e0f75a53c94d51.m4a": "c4dc30aa8fdc",
 "cours/italien/audio/e33ec9ab176ca8.m4a": "6cf9d2f9f26f",
@@ -2566,7 +2566,7 @@ const FICHIERS = {
 "cours/laotien/a2-u07-l01.js": "0debeb82ec8e",
 "cours/laotien/a2-u07-l02.js": "b1bf30674afd",
 "cours/laotien/a2-u08-l01.js": "53fa57461627",
-"cours/laotien/audio/dico.js": "3a1ec09a7feb",
+"cours/laotien/audio/dico.js": "28922d84b74f",
 "cours/laotien/b1-u01-l01.js": "a56482da5b30",
 "cours/laotien/b1-u02-l01.js": "361b470ff50f",
 "cours/laotien/b1-u03-l01.js": "eefc505f1c8a",
