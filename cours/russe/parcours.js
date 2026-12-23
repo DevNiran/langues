@@ -102,6 +102,24 @@ Cours.parcours("russe", {
         { id: "b1-u04", titre: "4. Les participes et gérondifs", description: "Les reconnaître à l'écrit.", lecons: [
           L("b1-u04-l01", "Participes et gérondifs", true),
         ] },
+        { id: "b1-u05", titre: "5. Compter et dater", description: "Два стола, пять столов, в 2020 году : le nombre commande le cas.", lecons: [
+          L("b1-u05-l01", "Два стола, пять столов", true),
+        ] },
+        { id: "b1-u06", titre: "6. Свой, себя, сам", description: "Les mots qui renvoient au sujet.", lecons: [
+          L("b1-u06-l01", "Свой, себя, сам", true),
+        ] },
+        { id: "b1-u07", titre: "7. Который : les relatives", description: "Relier deux phrases avec « qui, que, dont, où ».", lecons: [
+          L("b1-u07-l01", "Который : qui, que, dont, où", true),
+        ] },
+        { id: "b1-u08", titre: "8. Demander, conseiller, interdire", description: "L'impératif, l'aspect et la politesse.", lecons: [
+          L("b1-u08-l01", "Скажите, не забудьте : l'impératif", true),
+        ] },
+        { id: "b1-u09", titre: "9. Donner son avis", description: "По-моему, я считаю, согласен.", lecons: [
+          L("b1-u09-l01", "По-моему, я согласен", true),
+        ] },
+        { id: "b1-u10", titre: "10. Lire et écouter : une journée ratée", description: "Un vrai texte suivi à écouter phrase par phrase.", lecons: [
+          L("b1-u10-l01", "Texte : une journée ratée", true),
+        ] },
       ],
     },
     {
@@ -112,6 +130,24 @@ Cours.parcours("russe", {
         ] },
         { id: "b2-u02", titre: "2. Registres et expressions", description: "Familier, soutenu, expressions idiomatiques.", lecons: [
           L("b2-u02-l01", "Registres et expressions", true),
+        ] },
+        { id: "b2-u03", titre: "3. Построен, открыт, рад", description: "Les formes courtes et le passif.", lecons: [
+          L("b2-u03-l01", "Был построен : formes courtes et passif", true),
+        ] },
+        { id: "b2-u04", titre: "4. Relier ses idées", description: "Cause, conséquence, concession, but.", lecons: [
+          L("b2-u04-l01", "Несмотря на, благодаря, из-за", true),
+        ] },
+        { id: "b2-u05", titre: "5. Quelqu'un, n'importe qui, personne", description: "-то, -нибудь, ни-, не-.", lecons: [
+          L("b2-u05-l01", "Кто-то, кто-нибудь, никто, некого", true),
+        ] },
+        { id: "b2-u06", titre: "6. Же, ведь, разве", description: "Les petits mots qui font parler vrai.", lecons: [
+          L("b2-u06-l01", "Же, ведь, разве, неужели", true),
+        ] },
+        { id: "b2-u07", titre: "7. Lire et écouter : la ville ou la campagne ?", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
+          L("b2-u07-l01", "Texte : quitter la grande ville", true),
+        ] },
+        { id: "b2-u08", titre: "8. Les verbes et leurs cas", description: "Quel cas après quel verbe ?", lecons: [
+          L("b2-u08-l01", "Бояться чего, помогать кому", true),
         ] },
       ],
     },
@@ -124,6 +160,18 @@ Cours.parcours("russe", {
         { id: "c1-u02", titre: "2. Littérature", description: "Lire les classiques dans le texte.", lecons: [
           L("c1-u02-l01", "Lire les classiques", true),
         ] },
+        { id: "c1-u03", titre: "3. Écrire en russe soigné", description: "Courriels, lettres, administration.", lecons: [
+          L("c1-u03-l01", "Уважаемый Иван Петрович !", true),
+        ] },
+        { id: "c1-u04", titre: "4. Котик, домище", description: "Les suffixes qui colorent les mots.", lecons: [
+          L("c1-u04-l01", "Котик, домище : les suffixes", true),
+        ] },
+        { id: "c1-u05", titre: "5. Parler en images", description: "Les expressions que tout Russe emploie.", lecons: [
+          L("c1-u05-l01", "Вешать лапшу на уши", true),
+        ] },
+        { id: "c1-u06", titre: "6. Lire et écouter : le bilinguisme", description: "Un texte soutenu, proche d'un article.", lecons: [
+          L("c1-u06-l01", "Texte : parler deux langues", true),
+        ] },
       ],
     },
     {
@@ -131,6 +179,12 @@ Cours.parcours("russe", {
       unites: [
         { id: "c2-u01", titre: "1. Finitions", description: "Argot, proverbes, prononciation fine.", lecons: [
           L("c2-u01-l01", "Argot, proverbes, prononciation", true),
+        ] },
+        { id: "c2-u02", titre: "2. Lire entre les lignes", description: "Ironie, sous-entendus et références partagées.", lecons: [
+          L("c2-u02-l01", "Ну да, конечно : ironie et références", true),
+        ] },
+        { id: "c2-u03", titre: "3. Le style : dire la même chose autrement", description: "Passer du parlé à l'écrit et retour.", lecons: [
+          L("c2-u03-l01", "Une idée, quatre registres", true),
         ] },
       ],
     },

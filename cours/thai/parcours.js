@@ -79,6 +79,21 @@ Cours.parcours("thai", {
         { id: "b1-u04", titre: "4. Toute l'écriture", description: "Lettres rares, chiffres thaïs.", lecons: [
           L("b1-u04-l01", "Toute l'écriture", true),
         ] },
+        { id: "b1-u05", titre: "5. Compter les choses et dater", description: "Les classificateurs, les dates, l'ère bouddhique.", lecons: [
+          L("b1-u05-l01", "สองคน สามตัว : les classificateurs", true),
+        ] },
+        { id: "b1-u06", titre: "6. Si, même si", description: "ถ้า, แม้ว่า, นอกจาก : poser des conditions.", lecons: [
+          L("b1-u06-l01", "ถ้า…ก็, ถึง…ก็", true),
+        ] },
+        { id: "b1-u07", titre: "7. Pouvoir, réussir, arriver à", description: "ได้, เป็น, ไหว, ทัน, ออก : cinq façons de « pouvoir ».", lecons: [
+          L("b1-u07-l01", "ได้ เป็น ไหว ทัน ออก", true),
+        ] },
+        { id: "b1-u08", titre: "8. Rapporter des paroles", description: "บอกว่า, ถามว่า, สงสัยว่า.", lecons: [
+          L("b1-u08-l01", "บอกว่า ถามว่า", true),
+        ] },
+        { id: "b1-u09", titre: "9. Lire et écouter : perdu à Bangkok", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
+          L("b1-u09-l01", "Texte : perdu à Bangkok", true),
+        ] },
       ],
     },
     {
@@ -92,6 +107,18 @@ Cours.parcours("thai", {
         ] },
         { id: "b2-u03", titre: "3. L'oral rapide", description: "Débit réel et contractions.", lecons: [
           L("b2-u03-l01", "L'oral rapide", true),
+        ] },
+        { id: "b2-u04", titre: "4. Fabriquer des noms", description: "การ, ความ, นัก, ผู้ : passer à l'écrit.", lecons: [
+          L("b2-u04-l01", "การ ความ นัก ผู้", true),
+        ] },
+        { id: "b2-u05", titre: "5. Relier ses idées", description: "Cause, conséquence, but, contraste.", lecons: [
+          L("b2-u05-l01", "เนื่องจาก ดังนั้น ในขณะที่", true),
+        ] },
+        { id: "b2-u06", titre: "6. Au travail", description: "Réunions, courriels, hiérarchie.", lecons: [
+          L("b2-u06-l01", "ประชุม ส่งอีเมล ขอลา", true),
+        ] },
+        { id: "b2-u07", titre: "7. Lire et écouter : ville ou province ?", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
+          L("b2-u07-l01", "Texte : rentrer au village", true),
         ] },
       ],
     },
@@ -107,6 +134,12 @@ Cours.parcours("thai", {
         { id: "c1-u03", titre: "3. Isan et Nord", description: "Comprendre les dialectes.", lecons: [
           L("c1-u03-l01", "Isan et Nord", true),
         ] },
+        { id: "c1-u04", titre: "4. Argumenter à l'écrit", description: "Exposer, nuancer, conclure comme dans un essai.", lecons: [
+          L("c1-u04-l01", "ในความเห็นของผม : argumenter", true),
+        ] },
+        { id: "c1-u05", titre: "5. Lire et écouter : deux langues, deux regards", description: "Un texte soutenu, proche d'un article.", lecons: [
+          L("c1-u05-l01", "Texte : parler deux langues", true),
+        ] },
       ],
     },
     {
@@ -117,6 +150,12 @@ Cours.parcours("thai", {
         ] },
         { id: "c2-u02", titre: "2. Littérature", description: "Lire sans aide.", lecons: [
           L("c2-u02-l01", "Lire la littérature", true),
+        ] },
+        { id: "c2-u03", titre: "3. Le vocabulaire des moines et des rois", description: "Comprendre les cérémonies, les temples et les nouvelles.", lecons: [
+          L("c2-u03-l01", "ราชาศัพท์ : moines et famille royale", true),
+        ] },
+        { id: "c2-u04", titre: "4. L'humour et la langue d'Internet", description: "555, จุก, ปัง : la langue vivante.", lecons: [
+          L("c2-u04-l01", "555 et compagnie", true),
         ] },
       ],
     },
