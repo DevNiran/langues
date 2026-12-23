@@ -1,51 +1,50 @@
 Cours.lecon("anglais", {
   id: "b2-u06-l01",
-  titre: "Construire les mots : préfixes et suffixes",
-  objectifs: ["Deviner un mot inconnu", "Former le contraire", "Passer du verbe au nom et à l'adjectif"],
+  titre: "Un-, mis-, re- : les préfixes",
+  objectifs: ["Former le contraire", "Deviner un mot inconnu", "Choisir entre un-, in- et dis-"],
   vocabulaire: [
     { id: "en.unhappy", en: "unhappy", fr: "malheureux", exemple: { en: "She looks unhappy today.", fr: "Elle a l'air malheureuse aujourd'hui." } },
     { id: "en.impossible", en: "impossible", fr: "impossible", exemple: { en: "Nothing is impossible with time.", fr: "Rien n'est impossible avec du temps." } },
     { id: "en.misunderstand", en: "misunderstand", fr: "mal comprendre", exemple: { en: "I think you misunderstood me.", fr: "Je crois que tu m'as mal compris." } },
-    { id: "en.useless", en: "useless", fr: "inutile", exemple: { en: "This map is completely useless.", fr: "Cette carte est complètement inutile." } },
-    { id: "en.careful-b2-u06-l01", en: "careful", fr: "prudent", exemple: { en: "Be careful on the stairs.", fr: "Fais attention dans l'escalier." } },
-    { id: "en.improvement", en: "improvement", fr: "amélioration", exemple: { en: "There has been a great improvement.", fr: "Il y a eu une grande amélioration." } },
     { id: "en.rewrite", en: "rewrite", fr: "réécrire", exemple: { en: "I had to rewrite the whole page.", fr: "J'ai dû réécrire toute la page." } },
-    { id: "en.ability", en: "ability", fr: "capacité", exemple: { en: "He has the ability to listen.", fr: "Il a la capacité d'écouter." } },
+    { id: "en.disappear", en: "disappear", fr: "disparaître", exemple: { en: "My keys have disappeared again.", fr: "Mes clés ont encore disparu." } },
+    { id: "en.underestimate", en: "underestimate", fr: "sous-estimer", exemple: { en: "Never underestimate your opponent.", fr: "Ne sous-estime jamais ton adversaire." } },
   ],
   grammaire: `## Les préfixes changent le sens
 | Préfixe | Idée | Exemples |
 |---|---|---|
-| un- | contraire | *unhappy*, *unlock* |
-| in-, im-, il-, ir- | contraire | *incorrect*, *impossible*, *illegal*, *irregular* |
+| un- | contraire | *unhappy*, *unlock* (déverrouiller) |
 | dis- | contraire | *disagree*, *disappear* |
-| mis- | mal | *misunderstand* |
-| re- | à nouveau | *rewrite* |
-| over- / under- | trop / pas assez | *overwork*, *underpaid* |
+| mis- | mal | *misunderstand*, *mislead* (induire en erreur) |
+| re- | à nouveau | *rewrite*, *rebuild* |
+| over- | trop | *overwork*, *overcooked* |
+| under- | pas assez | *underpaid*, *underestimate* |
+| pre- | avant | *preview*, *prepaid* |
 
-## Les suffixes changent la nature
-| Suffixe | Donne | Exemples |
+## In- s'adapte à la lettre suivante
+| Devant | Forme | Exemple |
 |---|---|---|
-| -ment, -tion, -ness, -ity | un nom | *improvement*, *kindness*, *ability* |
-| -er, -or | la personne | *teacher*, *actor* |
-| -ful / -less | avec / sans | *careful*, *careless* |
-| -able | qu'on peut | *readable* |
-| -ly | un adverbe | *slowly* |
+| cas général | in- | *incorrect* |
+| m, p | im- | *impossible* |
+| l | il- | *illegal* |
+| r | ir- | *irregular* |
 
-## Une famille entière
-*success* (nom), *succeed* (verbe), *successful* (adjectif), *successfully* (adverbe), *unsuccessful*`,
+## L'accent ne bouge pas
+Le préfixe est léger ; l'accent reste sur le mot de base : *unHAPpy, misunderSTAND*.
+
+## Faux contraires
+*invaluable* = inestimable, **pas** « sans valeur » ; *flammable* = *inflammable*, inflammable !`,
   exercices: [
     { type: "trous", question: "The opposite of happy is ___.", indice: "malheureux", reponses: ["unhappy"] },
-    { type: "paires", paires: [["unhappy", "malheureux"], ["impossible", "impossible"], ["misunderstand", "mal comprendre"], ["useless", "inutile"], ["careful", "prudent"]] },
-    { type: "trous", question: "Be ___ (care)! The floor is wet.", indice: "prudent", reponses: ["careful"] },
-    { type: "ordre", question: "Elle a l'air malheureuse aujourd'hui.", mots: ["She", "looks", "unhappy", "today."], reponses: ["She looks unhappy today."] },
-    { type: "trous", question: "He failed. He wasn't ___ (success).", indice: "qui réussit", reponses: ["successful"] },
-    { type: "dictee", audio: "Nothing is impossible with time.", traduction: "Rien n'est impossible avec du temps.", reponses: ["Nothing is impossible with time."] },
+    { type: "paires", paires: [["unhappy", "malheureux"], ["impossible", "impossible"], ["misunderstand", "mal comprendre"], ["rewrite", "réécrire"], ["disappear", "disparaître"]] },
     { type: "traduction", sens: "fr-en", question: "Je crois que tu m'as mal compris.", reponses: ["I think you misunderstood me. / I think you've misunderstood me. / I think you misunderstood. / I think you have misunderstood me."] },
-    { type: "ecoute", audio: "I think you misunderstood me.", traduction: "Je crois que tu m'as mal compris.", options: ["I think you misunderstood me.", "This map is completely useless.", "Be careful on the stairs."], reponse: "I think you misunderstood me." },
+    { type: "ordre", question: "Elle a l'air malheureuse aujourd'hui.", mots: ["She", "looks", "unhappy", "today."], reponses: ["She looks unhappy today."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "contraire de « legal »", options: ["illegal", "unlegal", "dislegal"], reponse: "illegal" },
-    { type: "ordre", question: "Il a la capacité d'écouter.", mots: ["He", "has", "the", "ability", "to", "listen."], reponses: ["He has the ability to listen."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« careless » veut dire", options: ["négligent", "prudent", "affectueux"], reponse: "négligent" },
-    { type: "dictee", audio: "I had to rewrite the whole page.", traduction: "J'ai dû réécrire toute la page.", reponses: ["I had to rewrite the whole page."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "nom formé sur « kind »", options: ["kindness", "kindment", "kindity"], reponse: "kindness" },
+    { type: "dictee", audio: "Nothing is impossible with time.", traduction: "Rien n'est impossible avec du temps.", reponses: ["Nothing is impossible with time."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "contraire de « agree »", options: ["disagree", "unagree", "misagree"], reponse: "disagree" },
+    { type: "ecoute", audio: "I think you misunderstood me.", traduction: "Je crois que tu m'as mal compris.", options: ["I think you misunderstood me.", "I had to rewrite the whole page.", "My keys have disappeared again."], reponse: "I think you misunderstood me." },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« underpaid »", options: ["sous-payé", "payé en dessous de la table", "impayé"], reponse: "sous-payé" },
+    { type: "ordre", question: "Ne sous-estime jamais ton adversaire.", mots: ["Never", "underestimate", "your", "opponent."], reponses: ["Never underestimate your opponent."] },
+    { type: "dictee", audio: "My keys have disappeared again.", traduction: "Mes clés ont encore disparu.", reponses: ["My keys have disappeared again."] },
   ],
 });

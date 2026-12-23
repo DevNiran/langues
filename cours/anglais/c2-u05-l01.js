@@ -1,18 +1,16 @@
 Cours.lecon("anglais", {
   id: "c2-u05-l01",
-  titre: "Finitions : ponctuation, dialectes, spécialités",
-  objectifs: ["Maîtriser la ponctuation anglaise", "Reconnaître des formes dialectales", "Aborder le vocabulaire de spécialité"],
+  titre: "La ponctuation",
+  objectifs: ["Maîtriser la ponctuation anglaise", "Placer l'apostrophe", "Sentir la virgule qui change le sens"],
   vocabulaire: [
     { id: "en.comma", en: "comma", fr: "virgule", exemple: { en: "You need a comma after this word.", fr: "Il faut une virgule après ce mot." } },
     { id: "en.semicolon", en: "semicolon", fr: "point-virgule", exemple: { en: "A semicolon links two related sentences.", fr: "Un point-virgule relie deux phrases proches." } },
     { id: "en.its", en: "its", fr: "son / sa / ses (chose, animal)", note: "It's = it is ou it has.", exemple: { en: "The dog hurt its leg.", fr: "Le chien s'est blessé à la patte." } },
-    { id: "en.aye", en: "aye", fr: "oui (Écosse, nord de l'Angleterre)", exemple: { en: "Aye, that's right.", fr: "Oui, c'est ça." } },
-    { id: "en.plaintiff", en: "plaintiff", fr: "plaignant (droit)", exemple: { en: "The plaintiff won the case.", fr: "Le plaignant a gagné le procès." } },
-    { id: "en.side-effect", en: "side effect", fr: "effet secondaire (médecine)", exemple: { en: "This drug has several side effects.", fr: "Ce médicament a plusieurs effets secondaires." } },
-    { id: "en.revenue", en: "revenue", fr: "chiffre d'affaires / recettes", exemple: { en: "Our revenue doubled last year.", fr: "Notre chiffre d'affaires a doublé l'année dernière." } },
     { id: "en.proofread", en: "proofread", fr: "relire (corriger)", exemple: { en: "Could you proofread my report?", fr: "Pourrais-tu relire mon rapport ?" } },
+    { id: "en.full-stop", en: "full stop", fr: "point (final)", note: "États-Unis : period.", exemple: { en: "Put a full stop at the end.", fr: "Mets un point à la fin." } },
+    { id: "en.a-capital-letter", en: "a capital letter", fr: "une majuscule", exemple: { en: "Start with a capital letter.", fr: "Commence par une majuscule." } },
   ],
-  grammaire: `## La ponctuation
+  grammaire: `## Les signes
 | Signe | À savoir |
 |---|---|
 | **: ; ! ?** | pas d'espace avant, contrairement au français |
@@ -25,34 +23,28 @@ Cours.lecon("anglais", {
 - *My brother**,** who lives in Rome**,** is a doctor.* — J'ai un seul frère.
 - *My brother **who lives in Rome** is a doctor.* — J'en ai plusieurs.
 
+## L'erreur la plus reprochée
+Deux phrases ne se relient pas par une simple virgule :
+- ✘ *It was late, we left.*
+- ✔ *It was late**;** we left.* / *It was late**, so** we left.*
+
 ## Its, it's ; whose, who's ; their, there, they're
 L'apostrophe marque ici une **contraction**, jamais la possession : *it's* = *it is*.
 
-## Dialectes
-- Yorkshire : *nowt* (rien), *summat* (quelque chose)
-- Écosse : *aye* (oui), *bairn* (enfant)
-- Sud des États-Unis : *y'all*, *fixing to* (être sur le point de)
-
-## Les mots de spécialité
-| Domaine | Termes |
-|---|---|
-| droit | *lawsuit*, *plaintiff*, *defendant* |
-| médecine | *side effect*, *symptom*, *surgery* |
-| affaires | *revenue*, *profit*, *stakeholder* |
-
-Apprenez ceux de **votre** domaine : ce sont ceux que vous utiliserez.`,
+## Les majuscules
+Jours, mois, langues, nationalités, et *I* : *on **M**onday, in **F**rench*.`,
   exercices: [
     { type: "trous", question: "The dog hurt ___ leg.", indice: "sa", reponses: ["its"] },
-    { type: "paires", paires: [["comma", "virgule"], ["semicolon", "point-virgule"], ["its", "son / sa / ses (chose, animal)"], ["aye", "oui (Écosse, nord de l'Angleterre)"], ["plaintiff", "plaignant (droit)"]] },
+    { type: "paires", paires: [["comma", "virgule"], ["semicolon", "point-virgule"], ["its", "son / sa / ses (chose, animal)"], ["proofread", "relire (corriger)"], ["full stop", "point (final)"]] },
     { type: "trous", question: "___ raining again.", indice: "il pleut", reponses: ["It's / It is"] },
     { type: "ordre", question: "Il faut une virgule après ce mot.", mots: ["You", "need", "a", "comma", "after", "this", "word."], reponses: ["You need a comma after this word."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "1 234,5 s'écrit", options: ["1,234.5", "1.234,5", "1 234;5"], reponse: "1,234.5" },
     { type: "dictee", audio: "A semicolon links two related sentences.", traduction: "Un point-virgule relie deux phrases proches.", reponses: ["A semicolon links two related sentences."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "la chambre des garçons (plusieurs)", options: ["the boys' room", "the boy's room", "the boys room's"], reponse: "the boys' room" },
-    { type: "ecoute", audio: "The dog hurt its leg.", traduction: "Le chien s'est blessé à la patte.", options: ["The dog hurt its leg.", "The plaintiff won the case.", "This drug has several side effects."], reponse: "The dog hurt its leg." },
+    { type: "ecoute", audio: "The dog hurt its leg.", traduction: "Le chien s'est blessé à la patte.", options: ["The dog hurt its leg.", "Could you proofread my report?", "Put a full stop at the end."], reponse: "The dog hurt its leg." },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« My brother, who lives in Rome, is a doctor. »", options: ["J'ai un seul frère.", "J'ai plusieurs frères.", "Je n'ai pas de frère."], reponse: "J'ai un seul frère." },
-    { type: "ordre", question: "Pourrais-tu relire mon rapport ?", mots: ["Could", "you", "proofread", "my", "report?"], reponses: ["Could you proofread my report?"] },
-    { type: "traduction", sens: "fr-en", question: "Pourrais-tu relire mon rapport ?", reponses: ["Could you proofread my report? / Can you proofread my report? / Could you proofread my paper?"] },
-    { type: "dictee", audio: "Our revenue doubled last year.", traduction: "Notre chiffre d'affaires a doublé l'année dernière.", reponses: ["Our revenue doubled last year."] },
+    { type: "ordre", question: "Commence par une majuscule.", mots: ["Start", "with", "a", "capital", "letter."], reponses: ["Start with a capital letter."] },
+    { type: "traduction", sens: "fr-en", question: "Pourrais-tu relire mon rapport ?", reponses: ["Could you proofread my report? / Can you proofread my report?"] },
+    { type: "dictee", audio: "Put a full stop at the end.", traduction: "Mets un point à la fin.", reponses: ["Put a full stop at the end."] },
   ],
 });

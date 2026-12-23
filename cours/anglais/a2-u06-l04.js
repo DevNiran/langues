@@ -12,11 +12,12 @@ Cours.lecon("anglais", {
     { id: "en.everything", en: "everything", fr: "tout", note: "Suivi du singulier.", exemple: { en: "Everything is ready for the party.", fr: "Tout est prêt pour la fête." } },
   ],
   grammaire: `## Le tableau
-| | some- | any- | no- | every- |
-|---|---|---|---|---|
-| personne | *someone* | *anyone* | *no one* | *everyone* |
-| chose | *something* | *anything* | *nothing* | *everything* |
-| lieu | *somewhere* | *anywhere* | *nowhere* | *everywhere* |
+| | personne | chose | lieu |
+|---|---|---|---|
+| some- | *someone* | *something* | *somewhere* |
+| any- | *anyone* | *anything* | *anywhere* |
+| no- | *no one* | *nothing* | *nowhere* |
+| every- | *everyone* | *everything* | *everywhere* |
 
 *-one* et *-body* sont équivalents : *someone = somebody*.
 

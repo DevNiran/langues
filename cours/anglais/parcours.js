@@ -162,6 +162,7 @@ Cours.parcours("anglais", {
         ] },
         { id: "b1-u02", titre: "2. Habitudes passées", description: "Used to, would.", lecons: [
           L("b1-u02-l01", "Used to et would : les habitudes d'autrefois", true),
+          L("b1-u02-l02", "Be used to, get used to : être habitué", true),
         ] },
         { id: "b1-u03", titre: "3. Imaginer", description: "Le deuxième conditionnel.", lecons: [
           L("b1-u03-l01", "If I were rich : le deuxième conditionnel", true),
@@ -169,26 +170,31 @@ Cours.parcours("anglais", {
         { id: "b1-u04", titre: "4. Le passif", description: "Au présent, au prétérit, au present perfect.", lecons: [
           L("b1-u04-l01", "Le passif : it was built in 1900", true),
         ] },
-        { id: "b1-u05", titre: "5. Rapporter des paroles", description: "Le discours rapporté.", lecons: [
-          L("b1-u05-l01", "Il a dit que… : le discours rapporté", true),
+        { id: "b1-u05", titre: "5. Rapporter des paroles", description: "Il a dit que, il a demandé si, puis demander indirectement.", lecons: [
+          L("b1-u05-l01", "He said that… : rapporter une phrase", true),
+          L("b1-u05-l02", "He asked if, he told me to : questions et ordres", true),
+          L("b1-u05-l03", "Could you tell me where… ? La question polie", true),
         ] },
         { id: "b1-u06", titre: "6. Supposer", description: "Must be, might be, can't be.", lecons: [
           L("b1-u06-l01", "It must be, it might be : supposer", true),
         ] },
-        { id: "b1-u07", titre: "7. Converser naturellement", description: "Question tags, so do I, donner son avis, nuancer.", lecons: [
-          L("b1-u07-l01", "Isn't it? So do I! : converser", true),
+        { id: "b1-u07", titre: "7. Converser naturellement", description: "N'est-ce pas ?, donner son avis, puis moi aussi, moi non plus.", lecons: [
+          L("b1-u07-l01", "Isn't it? Don't you? Les question tags", true),
           L("b1-u07-l02", "Donner son avis et nuancer", true),
+          L("b1-u07-l03", "So do I, neither do I : moi aussi, moi non plus", true),
         ] },
         { id: "b1-u08", titre: "8. Les bons mots ensemble", description: "Collocations, verbes à particule, bored / boring, so / such.", lecons: [
           L("b1-u08-l01", "Les mots qui vont ensemble", true),
-          L("b1-u08-l02", "Bored ou boring ? So ou such ?", true),
+          L("b1-u08-l02", "Bored ou boring ? -ed et -ing", true),
           L("b1-u08-l03", "Verbes à particule au quotidien", true),
+          L("b1-u08-l04", "So ou such ? Si, tellement", true),
         ] },
         { id: "b1-u09", titre: "9. Le rythme de l'anglais", description: "Accent de phrase, enchaînements, intonation des questions.", lecons: [
           L("b1-u09-l01", "Accent, liaisons et intonation", true),
         ] },
-        { id: "b1-u10", titre: "10. Stop doing ou stop to do ?", description: "Quand -ing et to changent le sens ; make, let, get.", lecons: [
+        { id: "b1-u10", titre: "10. Remember to call, make him wait", description: "Le verbe qui suit : -ing ou to, puis make, let, get.", lecons: [
           L("b1-u10-l01", "Remember to call, remember calling", true),
+          L("b1-u10-l02", "Make, let, get : faire faire à quelqu'un", true),
         ] },
         { id: "b1-u11", titre: "11. Lire et écouter : perdu à Glasgow", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
           L("b1-u11-l01", "Texte : perdu à Glasgow", true),
@@ -201,21 +207,25 @@ Cours.parcours("anglais", {
         { id: "b2-u01", titre: "1. Le passé dans le passé", description: "Le plus-que-parfait.", lecons: [
           L("b2-u01-l01", "I had already left : le plus-que-parfait", true),
         ] },
-        { id: "b2-u02", titre: "2. Regrets et hypothèses", description: "Troisième conditionnel, conditionnels mixtes, wish, if only.", lecons: [
+        { id: "b2-u02", titre: "2. Regrets et hypothèses", description: "If I had known, I wish, puis I'd rather et it's time.", lecons: [
           L("b2-u02-l01", "If I had known : le troisième conditionnel", true),
-          L("b2-u02-l02", "I wish, if only : regrets et souhaits", true),
+          L("b2-u02-l02", "I wish, if only : souhaits et regrets", true),
+          L("b2-u02-l03", "I'd rather, it's time, would you mind", true),
         ] },
         { id: "b2-u03", titre: "3. Les modaux au passé", description: "Should have, could have, must have, needn't have.", lecons: [
           L("b2-u03-l01", "You should have told me : les modaux au passé", true),
         ] },
-        { id: "b2-u04", titre: "4. Faire faire", description: "Le passif avancé, have / get something done.", lecons: [
-          L("b2-u04-l01", "Have something done : faire faire", true),
+        { id: "b2-u04", titre: "4. Faire faire, passif avancé", description: "Have something done, puis on dit que, être censé.", lecons: [
+          L("b2-u04-l01", "Have something done : faire faire quelque chose", true),
+          L("b2-u04-l02", "He is said to be rich : on dit que, être censé", true),
         ] },
         { id: "b2-u05", titre: "5. Le futur en détail", description: "Futur continu, futur antérieur.", lecons: [
-          L("b2-u05-l01", "I'll be working, I'll have finished : le futur en détail", true),
+          L("b2-u05-l01", "I'll be working : le futur continu", true),
+          L("b2-u05-l02", "I'll have finished by Friday : le futur antérieur", true),
         ] },
-        { id: "b2-u06", titre: "6. Construire les mots", description: "Préfixes, suffixes, familles de mots.", lecons: [
-          L("b2-u06-l01", "Construire les mots : préfixes et suffixes", true),
+        { id: "b2-u06", titre: "6. Construire les mots", description: "Les préfixes, puis les suffixes.", lecons: [
+          L("b2-u06-l01", "Un-, mis-, re- : les préfixes", true),
+          L("b2-u06-l02", "-ment, -ful, -less : les suffixes", true),
         ] },
         { id: "b2-u07", titre: "7. Parler comme un natif", description: "Verbes à particule avancés, expressions idiomatiques.", lecons: [
           L("b2-u07-l01", "Les expressions idiomatiques", true),
@@ -245,15 +255,18 @@ Cours.parcours("anglais", {
           L("c1-u01-l01", "Never have I seen… : l'inversion", true),
           L("c1-u01-l02", "What I need is… : mettre en relief", true),
         ] },
-        { id: "c1-u02", titre: "2. Dire moins pour dire mieux", description: "Ellipse, substitution, atténuation, politesse indirecte.", lecons: [
-          L("c1-u02-l01", "Dire moins : ellipse et atténuation", true),
+        { id: "c1-u02", titre: "2. Dire moins pour dire mieux", description: "Ne pas répéter, puis adoucir.", lecons: [
+          L("c1-u02-l01", "I think so, the red one : ne pas répéter", true),
+          L("c1-u02-l02", "Sort of, slightly, tend to : adoucir", true),
         ] },
         { id: "c1-u03", titre: "3. Nuances du vocabulaire", description: "Synonymes, collocations avancées, argot courant.", lecons: [
           L("c1-u03-l01", "Les nuances du vocabulaire", true),
           L("c1-u03-l02", "L'argot courant", true),
         ] },
-        { id: "c1-u04", titre: "4. Écrire", description: "Essais, rapports, lettres formelles.", lecons: [
-          L("c1-u04-l01", "Écrire : essai, rapport, lettre formelle", true),
+        { id: "c1-u04", titre: "4. Écrire", description: "L'essai, la lettre formelle, puis le rapport.", lecons: [
+          L("c1-u04-l01", "Écrire un essai", true),
+          L("c1-u04-l02", "La lettre formelle", true),
+          L("c1-u04-l03", "Le rapport : décrire des chiffres", true),
         ] },
         { id: "c1-u05", titre: "5. Les accents du monde", description: "Britannique, américain, australien, irlandais, écossais.", lecons: [
           L("c1-u05-l01", "Les accents du monde", true),
@@ -266,20 +279,26 @@ Cours.parcours("anglais", {
     {
       id: "C2", titre: "Bilingue",
       unites: [
-        { id: "c2-u01", titre: "1. Tournures soutenues", description: "Le subjonctif, les structures littéraires.", lecons: [
-          L("c2-u01-l01", "Le subjonctif et les tournures soutenues", true),
+        { id: "c2-u01", titre: "1. Tournures soutenues", description: "Le subjonctif, puis les formules et les « if » sans if.", lecons: [
+          L("c2-u01-l01", "I suggest that he see : le subjonctif", true),
+          L("c2-u01-l02", "Should you need help : formules et « if » sans if", true),
         ] },
-        { id: "c2-u02", titre: "2. Les subtilités des articles et prépositions", description: "In hospital / in the hospital, on time / in time…", lecons: [
-          L("c2-u02-l01", "In hospital, in the hospital : articles et prépositions", true),
+        { id: "c2-u02", titre: "2. Les subtilités des articles et prépositions", description: "In hospital ou in the hospital, puis les prépositions qui résistent.", lecons: [
+          L("c2-u02-l01", "In hospital, in the hospital : l'article", true),
+          L("c2-u02-l02", "On time, in time : les prépositions qui résistent", true),
         ] },
         { id: "c2-u03", titre: "3. Prononciation fine", description: "Assimilation, élision, déplacement d'accent, intonation de l'attitude.", lecons: [
           L("c2-u03-l01", "Prononciation fine", true),
         ] },
-        { id: "c2-u04", titre: "4. Lire entre les lignes", description: "Ironie, euphémisme, humour, références culturelles.", lecons: [
-          L("c2-u04-l01", "Lire entre les lignes : ironie et euphémisme", true),
+        { id: "c2-u04", titre: "4. Lire entre les lignes", description: "L'ironie, l'euphémisme, puis les références.", lecons: [
+          L("c2-u04-l01", "L'ironie et le second degré", true),
+          L("c2-u04-l02", "L'euphémisme : dire sans heurter", true),
+          L("c2-u04-l03", "Les références que tout le monde partage", true),
         ] },
-        { id: "c2-u05", titre: "5. Finitions", description: "Ponctuation, dialectes, vocabulaire de spécialité.", lecons: [
-          L("c2-u05-l01", "Finitions : ponctuation, dialectes, spécialités", true),
+        { id: "c2-u05", titre: "5. Finitions", description: "La ponctuation, les dialectes, puis les mots de spécialité.", lecons: [
+          L("c2-u05-l01", "La ponctuation", true),
+          L("c2-u05-l02", "Les dialectes", true),
+          L("c2-u05-l03", "Droit, médecine, affaires : les mots de spécialité", true),
         ] },
       ],
     },
