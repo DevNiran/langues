@@ -98,6 +98,18 @@ Cours.parcours("mandarin", {
         { id: "b1-u05", titre: "5. Donner son avis", description: "我觉得, 对我来说.", lecons: [
           L("b1-u05-l01", "Donner son avis", true),
         ] },
+        { id: "b1-u06", titre: "6. Si, même si, à moins que", description: "如果, 只要, 只有, 即使 : poser ses conditions.", lecons: [
+          L("b1-u06-l01", "如果, 只要, 只有, 即使", true),
+        ] },
+        { id: "b1-u07", titre: "7. De plus en plus, l'un comme l'autre", description: "越来越, 越…越…, 跟…一样, 不如.", lecons: [
+          L("b1-u07-l01", "越来越, 不如, 比较", true),
+        ] },
+        { id: "b1-u08", titre: "8. En train de, déjà, encore", description: "着, 正在, 过, 起来, 下去 : l'aspect complet.", lecons: [
+          L("b1-u08-l01", "着, 过, 起来, 下去", true),
+        ] },
+        { id: "b1-u09", titre: "9. Lire et écouter : perdu à Chengdu", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
+          L("b1-u09-l01", "Texte : perdu à Chengdu", true),
+        ] },
       ],
     },
     {
@@ -114,6 +126,15 @@ Cours.parcours("mandarin", {
         ] },
         { id: "b2-u04", titre: "4. Actualité et travail", description: "Le vocabulaire des médias.", lecons: [
           L("b2-u04-l01", "Actualité et travail", true),
+        ] },
+        { id: "b2-u05", titre: "5. Relier ses idées", description: "不但…而且, 尽管, 因此, 与其…不如.", lecons: [
+          L("b2-u05-l01", "尽管, 因此, 与其, 不但", true),
+        ] },
+        { id: "b2-u06", titre: "6. L'ordre des mots avancé", description: "Thème en tête, phrases d'existence, longs compléments.", lecons: [
+          L("b2-u06-l01", "Thème d'abord : 这本书我看过", true),
+        ] },
+        { id: "b2-u07", titre: "7. Lire et écouter : quitter Shanghai", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
+          L("b2-u07-l01", "Texte : quitter Shanghai", true),
         ] },
       ],
     },
@@ -132,6 +153,12 @@ Cours.parcours("mandarin", {
         { id: "c1-u04", titre: "4. Chengyu et xiehouyu", description: "Les expressions imagées.", lecons: [
           L("c1-u04-l01", "Chengyu et xiehouyu", true),
         ] },
+        { id: "c1-u05", titre: "5. Argumenter à l'écrit", description: "Exposer, nuancer, conclure, comme au HSK 6.", lecons: [
+          L("c1-u05-l01", "Rédiger un essai", true),
+        ] },
+        { id: "c1-u06", titre: "6. Lire et écouter : deux langues, deux regards", description: "Un texte soutenu, proche d'un article.", lecons: [
+          L("c1-u06-l01", "Texte : parler deux langues", true),
+        ] },
       ],
     },
     {
@@ -145,6 +172,9 @@ Cours.parcours("mandarin", {
         ] },
         { id: "c2-u03", titre: "3. Accents régionaux", description: "Et notions de cantonais.", lecons: [
           L("c2-u03-l01", "Accents régionaux et notions de cantonais", true),
+        ] },
+        { id: "c2-u04", titre: "4. L'humour et la langue d'Internet", description: "Homophones, chiffres, ironie.", lecons: [
+          L("c2-u04-l01", "666, 哈哈, 呵呵", true),
         ] },
       ],
     },

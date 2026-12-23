@@ -94,6 +94,18 @@ Cours.parcours("coreen", {
         { id: "b1-u06", titre: "6. Donner son avis", description: "Argumenter simplement.", lecons: [
           L("b1-u06-l01", "Donner son avis", true),
         ] },
+        { id: "b1-u07", titre: "7. Parce que, trois façons", description: "-아서/어서, -(으)니까, -기 때문에.", lecons: [
+          L("b1-u07-l01", "아서, 니까, 기 때문에", true),
+        ] },
+        { id: "b1-u08", titre: "8. Pendant que, dès que, au milieu de", description: "-(으)면서, -자마자, -다가, -기 전에.", lecons: [
+          L("b1-u08-l01", "면서, 자마자, 다가", true),
+        ] },
+        { id: "b1-u09", titre: "9. Supposer, être sûr", description: "-(으)ㄴ/는/(으)ㄹ 것 같다, -(으)ㄹ지도 모르다, -겠-.", lecons: [
+          L("b1-u09-l01", "것 같아요, 지도 몰라요", true),
+        ] },
+        { id: "b1-u10", titre: "10. Lire et écouter : le mauvais bus", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
+          L("b1-u10-l01", "Texte : le mauvais bus", true),
+        ] },
       ],
     },
     {
@@ -110,6 +122,18 @@ Cours.parcours("coreen", {
         ] },
         { id: "b2-u04", titre: "4. L'oral rapide", description: "Contractions et débit réel.", lecons: [
           L("b2-u04-l01", "L'oral rapide", true),
+        ] },
+        { id: "b2-u05", titre: "5. Se souvenir : -던, -더라고요", description: "Raconter ce qu'on a vu et ce qu'on faisait.", lecons: [
+          L("b2-u05-l01", "던, 았던, 더라고요", true),
+        ] },
+        { id: "b2-u06", titre: "6. Relier ses idées", description: "Bien que, tandis que, au lieu de, afin de.", lecons: [
+          L("b2-u06-l01", "에도 불구하고, 반면에, 위해서", true),
+        ] },
+        { id: "b2-u07", titre: "7. Transformer un verbe en nom", description: "-기, -(으)ㅁ, -는 것.", lecons: [
+          L("b2-u07-l01", "기, 음, 는 것", true),
+        ] },
+        { id: "b2-u08", titre: "8. Lire et écouter : quitter Séoul", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
+          L("b2-u08-l01", "Texte : quitter Séoul", true),
         ] },
       ],
     },
@@ -128,6 +152,12 @@ Cours.parcours("coreen", {
         { id: "c1-u04", titre: "4. Le dialecte de Busan", description: "Le coréen du sud-est.", lecons: [
           L("c1-u04-l01", "Le dialecte de Busan", true),
         ] },
+        { id: "c1-u05", titre: "5. Argumenter à l'écrit", description: "Exposer, nuancer, conclure, comme au TOPIK II.", lecons: [
+          L("c1-u05-l01", "Rédiger un essai", true),
+        ] },
+        { id: "c1-u06", titre: "6. Lire et écouter : deux langues, deux regards", description: "Un texte soutenu, proche d'un article.", lecons: [
+          L("c1-u06-l01", "Texte : parler deux langues", true),
+        ] },
       ],
     },
     {
@@ -141,6 +171,9 @@ Cours.parcours("coreen", {
         ] },
         { id: "c2-u03", titre: "3. Dialectes et détails", description: "Tous les accents, voyelles longues.", lecons: [
           L("c2-u03-l01", "Dialectes et détails de prononciation", true),
+        ] },
+        { id: "c2-u04", titre: "4. L'humour et la langue d'Internet", description: "Messages, abréviations, taquineries.", lecons: [
+          L("c2-u04-l01", "ㅋㅋㅋ et compagnie", true),
         ] },
       ],
     },
