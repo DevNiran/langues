@@ -1,18 +1,26 @@
 Cours.lecon("coreen", {
   id: "b1-u03-l01",
-  titre: "Expérience et intention",
-  objectifs: ["Parler de ses expériences", "Exprimer une intention", "Dire qu'on essaie"],
+  titre: "-(으)ㄴ 적이 있다 : l'expérience",
+  objectifs: ["Parler de ses expériences", "Dire qu'on essaie", "Dire qu'on ne l'a jamais fait"],
   vocabulaire: [
-    { id: "ko.eun-jeogi-itda", en: "〜(으)ㄴ 적이 있다", rom: "eun jeogi itda", fr: "avoir déjà fait", exemple: { en: "제주도에 가 본 적이 있어요?", rom: "jejudoe ga bon jeogi isseoyo?", fr: "Êtes-vous déjà allé à Jeju ?" } },
-    { id: "ko.euryeogo", en: "〜(으)려고", rom: "euryeogo", fr: "avec l'intention de", exemple: { en: "살을 빼려고 운동해요.", rom: "sareul ppaeryeogo undonghaeyo.", fr: "Je fais du sport pour maigrir." } },
-    { id: "ko.a", en: "〜아 / 어 보다", rom: "a / eo boda", fr: "essayer de", exemple: { en: "이 옷 한번 입어 보세요.", rom: "i ot hanbeon ibeo boseyo.", fr: "Essayez donc ce vêtement." } },
-    { id: "ko.giro-haesseoyo", en: "〜기로 했어요", rom: "giro haesseoyo", fr: "avoir décidé de", exemple: { en: "술을 끊기로 했어요.", rom: "sureul kkeunkiro haesseoyo.", fr: "J'ai décidé d'arrêter l'alcool." } },
-    { id: "ko.gyehoek", en: "계획", rom: "gyehoek", fr: "projet", exemple: { en: "여름 휴가 계획이 있어요?", rom: "yeoreum hyuga gyehoegi isseoyo?", fr: "As-tu des projets pour les vacances d'été ?" } },
-    { id: "ko.eureo", en: "〜(으)러", rom: "eureo", fr: "(aller) pour", exemple: { en: "책을 빌리러 도서관에 가요.", rom: "chaegeul billireo doseogwane gayo.", fr: "Je vais à la bibliothèque emprunter un livre." } },
+    { id: "ko.eun-jeogi-itda", en: "〜(으)ㄴ 적이 있다", rom: "eun jeogi itda", fr: "avoir déjà fait", exemple: { en: "제주도에가본적이있어요?", rom: "jejudoe ga bon jeogi isseoyo?", fr: "Êtes-vous déjà allé à Jeju ?" } },
+    { id: "ko.a", en: "〜아 / 어 보다", rom: "a / eo boda", fr: "essayer de", exemple: { en: "이옷한번입어보세요.", rom: "i ot hanbeon ibeo boseyo.", fr: "Essayez donc ce vêtement." } },
+    { id: "ko.han-beondo", en: "한 번도", rom: "han beondo", fr: "pas une seule fois", exemple: { en: "한번도먹어본적이없어요.", rom: "han beondo meogeo bon jeogi eopseoyo.", fr: "Je n'en ai jamais mangé, pas une fois." } },
+    { id: "ko.gyeongheom", en: "경험", rom: "gyeongheom", fr: "expérience", exemple: { en: "정말좋은경험이었어요.", rom: "jeongmal joeun gyeongheomieosseoyo.", fr: "C'était vraiment une bonne expérience." } },
+    { id: "ko.cheoeum", en: "처음", rom: "cheoeum", fr: "la première fois", exemple: { en: "한국음식은오늘처음이에요.", rom: "hanguk eumsigeun oneul cheoeumieyo.", fr: "C'est la première fois aujourd'hui que je mange coréen." } },
+    { id: "ko.yejeone", en: "예전에", rom: "yejeone", fr: "autrefois / avant", exemple: { en: "예전에부산에산적이있어요.", rom: "yejeone busane san jeogi isseoyo.", fr: "J'ai déjà habité à Busan autrefois." } },
   ],
   grammaire: `## Avoir déjà fait
-passé en *-(으)ㄴ* + *적이 있어요 / 없어요* :
-*먹**은 적이 있어요*** ; souvent avec *보다* : *먹어 **본 적이 있어요*** (meogeo bon jeogi isseoyo).
+Verbe au passé en *-(으)ㄴ* + *적이 있어요 / 없어요* :
+| Radical | Forme |
+|---|---|
+| consonne *먹-* | *먹**은 적이 있어요*** |
+| voyelle *가-* | *간 **적이 있어요*** |
+
+On ajoute souvent *보다* (essayer) : *먹어 **본 적이 있어요*** (meogeo bon jeogi isseoyo).
+
+## Jamais
+*간 적이 **없어요**.* (gan jeogi eopseoyo) — Je n'y suis jamais allé. Plus fort : ***한 번도** 간 적이 없어요*.
 
 ## Essayer : 아 / 어 보다
 | | |
@@ -20,30 +28,19 @@ passé en *-(으)ㄴ* + *적이 있어요 / 없어요* :
 | *먹**어 보세요*** | goûtez |
 | *가 **봤어요*** | j'y suis (déjà) allé, pour voir |
 
-## Pour, avec l'intention de
-| | 러 | 려고 |
-|---|---|---|
-| verbe suivant | *가다, 오다, 다니다* | n'importe lequel |
-| ordre ou proposition après | ✔ | ✘ |
-
-*밥 먹**으러** 가자!* (bap meogeureo gaja) — Allons manger !
-
-## Projets
-- *가**려고 해요*** (garyeogo haeyo) — je compte y aller
-- *가**기로 했어요*** — j'ai décidé d'y aller
-- *갈 **생각이에요*** (gal saenggagieyo) — je pense y aller`,
-  romanisation: {"적":"jeok","으러":"eureo","제주도에 가 본 적이 있어요?":"jejudoe ga bon jeogi isseoyo","제주도에 간 적이 있어요?":"jejudoe gan jeogi isseoyo","제주도에 가 봤어요?":"jejudoe ga bwasseoyo"},
+## Attention
+*적이 있어요* parle d'une expérience **marquante** ou lointaine, jamais d'hier ni d'un geste de tous les jours : *어제 커피를 마신 적이 있어요* ✘`,
+  romanisation: {"적":"jeok","간 적이 없어요.":"gan jeogi eopseoyo.","갈 적이 없어요.":"gal jeogi eopseoyo.","가는 적이 있어요.":"ganeun jeogi isseoyo.","제주도에 가 본 적이 있어요?":"jejudoe ga bon jeogi isseoyo?","제주도에 간 적이 있어요?":"jejudoe gan jeogi isseoyo?","제주도에 가 봤어요?":"jejudoe ga bwasseoyo?"},
   exercices: [
     { type: "trous", question: "가 본 ___이 있어요?", indice: "(expérience)", reponses: ["적"] },
-    { type: "paires", paires: [["〜(으)ㄴ 적이 있다", "avoir déjà fait"], ["〜(으)려고", "avec l'intention de"], ["〜아 / 어 보다", "essayer de"], ["〜기로 했어요", "avoir décidé de"], ["계획", "projet"]] },
-    { type: "trous", question: "밥 먹___ 가자!", indice: "pour (aller)", reponses: ["으러"] },
-    { type: "ordre", question: "Êtes-vous déjà allé à Jeju ?", mots: ["제주도에", "가", "본", "적이", "있어요?"], reponses: ["제주도에 가 본 적이 있어요?"] },
+    { type: "paires", paires: [["〜(으)ㄴ 적이 있다", "avoir déjà fait"], ["〜아 / 어 보다", "essayer de"], ["한 번도", "pas une seule fois"], ["경험", "expérience"], ["처음", "la première fois"]] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 입어 보세요 »", options: ["essayez-le (vêtement)", "regardez-le", "enlevez-le"], reponse: "essayez-le (vêtement)" },
-    { type: "dictee", audio: "살을 빼려고 운동해요.", traduction: "Je fais du sport pour maigrir.", reponses: ["살을 빼려고 운동해요."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 끊기로 했어요 »", options: ["j'ai décidé d'arrêter", "j'ai essayé d'arrêter", "j'arrête toujours"], reponse: "j'ai décidé d'arrêter" },
-    { type: "ecoute", audio: "이 옷 한번 입어 보세요.", traduction: "Essayez donc ce vêtement.", options: ["이 옷 한번 입어 보세요.", "술을 끊기로 했어요.", "여름 휴가 계획이 있어요?"], reponse: "이 옷 한번 입어 보세요." },
+    { type: "ordre", question: "Êtes-vous déjà allé à Jeju ?", mots: ["제주도에", "가", "본", "적이", "있어요?"], reponses: ["제주도에 가 본 적이 있어요?"] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Je n'y suis jamais allé. »", options: ["간 적이 없어요.", "갈 적이 없어요.", "가는 적이 있어요."], reponse: "간 적이 없어요." },
+    { type: "dictee", audio: "이옷한번입어보세요.", traduction: "Essayez donc ce vêtement.", reponses: ["이옷한번입어보세요."] },
     { type: "traduction", sens: "fr-en", question: "Êtes-vous déjà allé à Jeju ?", reponses: ["제주도에 가 본 적이 있어요? / 제주도에 간 적이 있어요? / 제주도에 가 봤어요?"] },
-    { type: "ordre", question: "Je vais à la bibliothèque emprunter un livre.", mots: ["책을", "빌리러", "도서관에", "가요."], reponses: ["책을 빌리러 도서관에 가요."] },
-    { type: "dictee", audio: "여름 휴가 계획이 있어요?", traduction: "As-tu des projets pour les vacances d'été ?", reponses: ["여름 휴가 계획이 있어요?"] },
+    { type: "ecoute", audio: "한번도먹어본적이없어요.", traduction: "Je n'en ai jamais mangé, pas une fois.", options: ["한번도먹어본적이없어요.", "정말좋은경험이었어요.", "한국음식은오늘처음이에요."], reponse: "한번도먹어본적이없어요." },
+    { type: "ordre", question: "J'ai déjà habité à Busan autrefois.", mots: ["예전에", "부산에", "산", "적이", "있어요."], reponses: ["예전에 부산에 산 적이 있어요."] },
+    { type: "dictee", audio: "한국음식은오늘처음이에요.", traduction: "C'est la première fois aujourd'hui que je mange coréen.", reponses: ["한국음식은오늘처음이에요."] },
   ],
 });

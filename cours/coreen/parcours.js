@@ -86,14 +86,16 @@ Cours.parcours("coreen", {
         { id: "b1-u02", titre: "2. Il a dit que…", description: "Le discours rapporté.", lecons: [
           L("b1-u02-l01", "Le discours rapporté", true),
         ] },
-        { id: "b1-u03", titre: "3. Expérience et intention", description: "-(으)ㄴ 적이 있다, -(으)려고.", lecons: [
-          L("b1-u03-l01", "Expérience et intention", true),
+        { id: "b1-u03", titre: "3. Expérience, intention", description: "Dire ce qu'on a déjà vécu, puis ce qu'on compte faire.", lecons: [
+          L("b1-u03-l01", "-(으)ㄴ 적이 있다 : l'expérience", true),
+          L("b1-u03-l02", "-(으)려고, -기로 했다 : l'intention", true),
         ] },
         { id: "b1-u04", titre: "4. -네요, -지요, -잖아요", description: "Les terminaisons de la conversation.", lecons: [
           L("b1-u04-l01", "네요, 지요, 잖아요 : le ton de la conversation", true),
         ] },
-        { id: "b1-u05", titre: "5. Passif et causatif", description: "Faire faire, être fait.", lecons: [
-          L("b1-u05-l01", "Passif et causatif", true),
+        { id: "b1-u05", titre: "5. Le passif, le causatif", description: "Être fait, puis faire faire.", lecons: [
+          L("b1-u05-l01", "Le passif : être vu, s'ouvrir", true),
+          L("b1-u05-l02", "Le causatif : faire faire", true),
         ] },
         { id: "b1-u06", titre: "6. Donner son avis", description: "Argumenter simplement.", lecons: [
           L("b1-u06-l01", "Donner son avis", true),
@@ -151,8 +153,9 @@ Cours.parcours("coreen", {
           L("c1-u02-l01", "L'argot des jeunes", true),
           L("c1-u02-l02", "Les registres : le mot juste", true),
         ] },
-        { id: "c1-u03", titre: "3. Proverbes", description: "Expressions à 4 caractères.", lecons: [
-          L("c1-u03-l01", "Proverbes et expressions à 4 caractères", true),
+        { id: "c1-u03", titre: "3. Proverbes, expressions", description: "Les proverbes et les quatre caractères, puis les expressions du corps.", lecons: [
+          L("c1-u03-l01", "Proverbes et quatre caractères", true),
+          L("c1-u03-l02", "Les expressions du corps", true),
         ] },
         { id: "c1-u04", titre: "4. Le dialecte de Busan", description: "Le coréen du sud-est.", lecons: [
           L("c1-u04-l01", "Le dialecte de Busan", true),
