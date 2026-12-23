@@ -3,9 +3,9 @@ Cours.lecon("thai", {
   titre: "L'oral rapide",
   objectifs: ["Reconnaître les sons avalés", "Comprendre les contractions", "Employer les mots du quotidien"],
   vocabulaire: [
-    { id: "th.mai-b2-u03-l01", en: "มั้ย", rom: "mái", fr: "(question, oral de ไหม)", exemple: { en: "ไปด้วยกันมั้ย", rom: "pai dûai gan mái", fr: "On y va ensemble ?" } },
+    { id: "th.mai-b2-u03-l01", en: "มั้ย", rom: "mái", fr: "(question, oral de ไหม)", exemple: { en: "ไปด้วยกันมั้ย", rom: "pai dûai kan mái", fr: "On y va ensemble ?" } },
     { id: "th.yang-ngai", en: "ยังไง", rom: "yang-ngai", fr: "comment (oral)", note: "Écrit : อย่างไร.", exemple: { en: "เป็นยังไงบ้าง", rom: "pen yang-ngai bâang", fr: "Alors, comment ça va ?" } },
-    { id: "th.ngan", en: "งั้น", rom: "ngán", fr: "dans ce cas / alors", exemple: { en: "งั้นไปก่อนนะ", rom: "ngán pai gàawn ná", fr: "Bon, alors j'y vais." } },
+    { id: "th.ngan", en: "งั้น", rom: "ngán", fr: "dans ce cas / alors", exemple: { en: "งั้นไปก่อนนะ", rom: "ngán pai kàawn ná", fr: "Bon, alors j'y vais." } },
     { id: "th.paaep-nueng", en: "แป๊บนึง", rom: "páaep nueng", fr: "une seconde / un instant", exemple: { en: "รอแป๊บนึงนะ", rom: "raaw páaep nueng ná", fr: "Attends une seconde." } },
     { id: "th.noe", en: "เนอะ", rom: "nóe", fr: "hein (accord)", exemple: { en: "วันนี้ร้อนเนอะ", rom: "wan-níi ráawn nóe", fr: "Il fait chaud aujourd'hui, hein ?" } },
     { id: "th.rai-a", en: "ไรอะ", rom: "rai à", fr: "quoi ? (très familier)", note: "= ทำอะไร.", exemple: { en: "ทำไรอะ", rom: "tham rai à", fr: "Tu fais quoi ?" } },
@@ -29,12 +29,12 @@ Au quotidien, **r → l** : *รัก* « lák », *เรียน* « lian »
 | | |
 |---|---|
 | *เรา* rao | je / nous, doux |
-| *แก, เธอ* gaae, thooe | tu |
-| *กู, มึง* guu, mueng | je, tu : **vulgaire**, entre amis intimes |
+| *แก, เธอ* kaae, thooe | tu |
+| *กู, มึง* kuu, mueng | je, tu : **vulgaire**, entre amis intimes |
 
 ## Réagir
 *จริงดิ* (jing dì) sérieux ?, *เออ* (ooe) ouais, *อ๋อ* (ǎaw) ah d'accord, *ตลกอะ* (tà-lòk à) trop drôle`,
-  romanisation: {"นึง":"nueng","หนึ่ง":"nùeng","ไปด้วยกันมั้ย":"pai dûai gan mái","ไปด้วยกันไหม":"pai dûai gan mái","ไปด้วยกันไหมครับ":"pai dûai gan mái khráp","ไปด้วยกันไหมคะ":"pai dûai gan mái khá"},
+  romanisation: {"นึง":"nueng","หนึ่ง":"nùeng","ไปด้วยกันมั้ย":"pai dûai kan mái","ไปด้วยกันไหม":"pai dûai kan mái","ไปด้วยกันไหมครับ":"pai dûai kan mái khráp","ไปด้วยกันไหมคะ":"pai dûai kan mái khá"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« งั้น »", options: ["dans ce cas", "une seconde", "où"], reponse: "dans ce cas" },
     { type: "paires", paires: [["มั้ย", "(question, oral de ไหม)"], ["ยังไง", "comment (oral)"], ["งั้น", "dans ce cas / alors"], ["แป๊บนึง", "une seconde / un instant"], ["เนอะ", "hein (accord)"]] },

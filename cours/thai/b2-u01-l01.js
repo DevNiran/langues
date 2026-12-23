@@ -4,11 +4,11 @@ Cours.lecon("thai", {
   objectifs: ["Lire un titre de presse", "Connaître les verbes de l'information", "Reconnaître le style écrit"],
   vocabulaire: [
     { id: "th.khaao-b2-u01-l01", en: "ข่าว", rom: "khàao", fr: "nouvelle / information", exemple: { en: "วันนี้มีข่าวดี", rom: "wan-níi mii khàao dii", fr: "Il y a une bonne nouvelle aujourd'hui." } },
-    { id: "th.rat-tha-baan", en: "รัฐบาล", rom: "rát-thà-baan", fr: "gouvernement", exemple: { en: "รัฐบาลประกาศมาตรการใหม่", rom: "rát-thà-baan prà-gàat mâat-trà-gaan mài", fr: "Le gouvernement annonce de nouvelles mesures." } },
+    { id: "th.rat-tha-baan", en: "รัฐบาล", rom: "rát-thà-baan", fr: "gouvernement", exemple: { en: "รัฐบาลประกาศมาตรการใหม่", rom: "rát-thà-baan prà-kàat mâat-trà-kaan mài", fr: "Le gouvernement annonce de nouvelles mesures." } },
     { id: "th.naa-yok", en: "นายก", rom: "naa-yók", fr: "Premier ministre (abrégé)", exemple: { en: "นายกเดินทางไปญี่ปุ่น", rom: "naa-yók dooen-thaang pai yîi-pùn", fr: "Le Premier ministre se rend au Japon." } },
     { id: "th.nueang-jaak", en: "เนื่องจาก", rom: "nûeang-jàak", fr: "en raison de", exemple: { en: "ปิดถนนเนื่องจากน้ำท่วม", rom: "pìt thà-nǒn nûeang-jàak náam thûam", fr: "Route fermée en raison des inondations." } },
-    { id: "th.dang-nan", en: "ดังนั้น", rom: "dang-nán", fr: "par conséquent", exemple: { en: "ดังนั้นเราต้องช่วยกัน", rom: "dang-nán rao tâawng chûai gan", fr: "Par conséquent, nous devons nous entraider." } },
-    { id: "th.seet-tha-git", en: "เศรษฐกิจ", rom: "sèet-thà-gìt", fr: "économie", exemple: { en: "เศรษฐกิจไทยฟื้นตัวช้า", rom: "sèet-thà-gìt thai fúuen tua cháa", fr: "L'économie thaïlandaise se redresse lentement." } },
+    { id: "th.dang-nan", en: "ดังนั้น", rom: "dang-nán", fr: "par conséquent", exemple: { en: "ดังนั้นเราต้องช่วยกัน", rom: "dang-nán rao tâawng chûai kan", fr: "Par conséquent, nous devons nous entraider." } },
+    { id: "th.seet-tha-git", en: "เศรษฐกิจ", rom: "sèet-thà-kìt", fr: "économie", exemple: { en: "เศรษฐกิจไทยฟื้นตัวช้า", rom: "sèet-thà-kìt thai fúuen tua cháa", fr: "L'économie thaïlandaise se redresse lentement." } },
   ],
   grammaire: `## Parlé → écrit
 | Parlé | Écrit |
@@ -24,7 +24,7 @@ Cours.lecon("thai", {
 ## Transformer un verbe en nom
 | Préfixe | Exemple |
 |---|---|
-| *การ* gaan (action) | ***การ**เรียน* les études |
+| *การ* kaan (action) | ***การ**เรียน* les études |
 | *ความ* khwaam (idée, état) | ***ความ**รัก* l'amour, ***ความ**สุข* le bonheur |
 
 ## Les titres
@@ -33,7 +33,7 @@ Cours.lecon("thai", {
 - **surnoms** des personnalités, mots choc : *โหด* (hòot, cruel), *ด่วน* (dùan, urgent), *รวบ* (rûap, arrêté)
 
 ## Selon
-*ตามรายงาน* (taam raai-ngaan) selon les informations, *กล่าวว่า* (glàao wâa) a déclaré que`,
+*ตามรายงาน* (taam raai-ngaan) selon les informations, *กล่าวว่า* (klàao wâa) a déclaré que`,
   romanisation: {"สุนัข":"sù-nák","แมว":"maaew","สัตว์":"sàt","ดังนั้น":"dang-nán","วันนี้มีข่าวดี":"wan-níi mii khàao dii","วันนี้มีข่าวดีครับ":"wan-níi mii khàao dii khráp","วันนี้มีข่าวดีค่ะ":"wan-níi mii khàao dii khâ"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "mot écrit pour « หมา »", options: ["สุนัข", "แมว", "สัตว์"], reponse: "สุนัข" },

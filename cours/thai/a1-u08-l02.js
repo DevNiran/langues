@@ -7,7 +7,7 @@ Cours.lecon("thai", {
     { id: "th.lot", en: "ลด", rom: "lót", fr: "baisser (un prix)", exemple: { en: "ลดได้ไหมคะ", rom: "lót dâi mái khá", fr: "Pouvez-vous baisser le prix ?" } },
     { id: "th.thuuk", en: "ถูก", rom: "thùuk", fr: "bon marché / correct", exemple: { en: "ร้านนี้ถูกมาก", rom: "ráan níi thùuk mâak", fr: "Ce magasin est très bon marché." } },
     { id: "th.suue", en: "ซื้อ", rom: "súue", fr: "acheter", note: "Aussi : chemisier, t-shirt.", exemple: { en: "ฉันอยากซื้อเสื้อ", rom: "chǎn yàak súue sûea", fr: "Je voudrais acheter une chemise." } },
-    { id: "th.yai-gwaa", en: "ใหญ่กว่า", rom: "yài gwàa", fr: "plus grand", exemple: { en: "มีไซส์ใหญ่กว่านี้ไหม", rom: "mii sái yài gwàa níi mái", fr: "Y a-t-il une taille au-dessus ?" } },
+    { id: "th.yai-gwaa", en: "ใหญ่กว่า", rom: "yài kwàa", fr: "plus grand", exemple: { en: "มีไซส์ใหญ่กว่านี้ไหม", rom: "mii sái yài kwàa níi mái", fr: "Y a-t-il une taille au-dessus ?" } },
     { id: "th.sii", en: "สี", rom: "sǐi", fr: "couleur", exemple: { en: "มีสีอื่นไหมครับ", rom: "mii sǐi ùuen mái khráp", fr: "Y a-t-il une autre couleur ?" } },
   ],
   grammaire: `## Au marché
@@ -20,7 +20,7 @@ Cours.lecon("thai", {
 Toujours avec le **sourire**. Pas dans les centres commerciaux.
 
 ## Trop : adjectif + (เกิน)ไป
-*แพง**ไป***, *ใหญ่**เกินไป*** (yài gooen pai) — trop grand
+*แพง**ไป***, *ใหญ่**เกินไป*** (yài kooen pai) — trop grand
 
 ## Les couleurs : สี +
 | | |
@@ -33,8 +33,8 @@ Toujours avec le **sourire**. Pas dans les centres commerciaux.
 | *สีเหลือง* sǐi lǔeang | jaune |
 
 ## Je regarde seulement
-*ดูก่อนนะครับ* (duu gàawn ná khráp)`,
-  romanisation: {"ลด":"lót","แพงไป":"phaaeng pai","แพงเกินไป":"phaaeng gooen pai","แพงไปครับ":"phaaeng pai khráp","แพงไปค่ะ":"phaaeng pai khâ","ลดได้ไหม":"lót dâi mái","ลดได้ไหมครับ":"lót dâi mái khráp","ลดได้ไหมคะ":"lót dâi mái khá","ลดราคาได้ไหม":"lót raa-khaa dâi mái"},
+*ดูก่อนนะครับ* (duu kàawn ná khráp)`,
+  romanisation: {"ลด":"lót","แพงไป":"phaaeng pai","แพงเกินไป":"phaaeng kooen pai","แพงไปครับ":"phaaeng pai khráp","แพงไปค่ะ":"phaaeng pai khâ","ลดได้ไหม":"lót dâi mái","ลดได้ไหมครับ":"lót dâi mái khráp","ลดได้ไหมคะ":"lót dâi mái khá","ลดราคาได้ไหม":"lót raa-khaa dâi mái"},
   exercices: [
     { type: "trous", question: "___ได้ไหมคะ", indice: "baisser", reponses: ["ลด"] },
     { type: "paires", paires: [["แพง", "cher"], ["ลด", "baisser (un prix)"], ["ถูก", "bon marché / correct"], ["ซื้อ", "acheter"], ["ใหญ่กว่า", "plus grand"]] },

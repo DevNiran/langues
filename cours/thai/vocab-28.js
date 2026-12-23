@@ -7,7 +7,7 @@ Cours.lecon("thai", {
   objectifs: ["Apprendre 12 mots : แป้ง, โยเกิร์ต, ครีม…"],
   vocabulaire: [
     { id: "th.d.paaeng", en: "แป้ง", fr: "farine", rom: "pâaeng" },
-    { id: "th.d.yoo-goet", en: "โยเกิร์ต", fr: "yaourt", rom: "yoo-gòet" },
+    { id: "th.d.yoo-goet", en: "โยเกิร์ต", fr: "yaourt", rom: "yoo-kòet" },
     { id: "th.d.khriim", en: "ครีม", fr: "crème", rom: "khriim" },
     { id: "th.d.nam-phueng", en: "น้ำผึ้ง", fr: "miel", rom: "nám-phûeng" },
     { id: "th.d.yaaem", en: "แยม", fr: "confiture", rom: "yaaem" },
@@ -17,7 +17,7 @@ Cours.lecon("thai", {
     { id: "th.d.phit-saa", en: "พิซซ่า", fr: "pizza", rom: "phít-sâa" },
     { id: "th.d.fren-frai", en: "เฟรนช์ฟรายส์", fr: "frites", rom: "fren-frai" },
     { id: "th.d.haaem", en: "แฮม", fr: "jambon", rom: "haaem" },
-    { id: "th.d.sai-graawk", en: "ไส้กรอก", fr: "saucisse", rom: "sâi-gràawk" },
+    { id: "th.d.sai-graawk", en: "ไส้กรอก", fr: "saucisse", rom: "sâi-kràawk" },
   ],
 });
 Cours.lecon("thai", {
@@ -29,8 +29,8 @@ Cours.lecon("thai", {
     { id: "th.d.plaa-saaen-maawn", en: "ปลาแซลมอน", fr: "saumon", rom: "plaa saaen-maawn" },
     { id: "th.d.thua", en: "ถั่ว", fr: "haricots", rom: "thùa" },
     { id: "th.d.thua-lan-tao", en: "ถั่วลันเตา", fr: "petits pois", rom: "thùa lan-tao" },
-    { id: "th.d.ga-lam-plii", en: "กะหล่ำปลี", fr: "chou", rom: "gà-làm-plii" },
-    { id: "th.d.taaeng-gwaa", en: "แตงกวา", fr: "concombre", rom: "taaeng-gwaa" },
+    { id: "th.d.ga-lam-plii", en: "กะหล่ำปลี", fr: "chou", rom: "kà-làm-plii" },
+    { id: "th.d.taaeng-gwaa", en: "แตงกวา", fr: "concombre", rom: "taaeng-kwaa" },
     { id: "th.d.phrik-yuak", en: "พริกหยวก", fr: "poivron", rom: "phrík-yùak" },
     { id: "th.d.ma-khuea-yaao", en: "มะเขือยาว", fr: "aubergine", rom: "má-khǔea-yaao" },
     { id: "th.d.khaao-phoot", en: "ข้าวโพด", fr: "maïs", rom: "khâao-phôot" },
@@ -51,7 +51,7 @@ Cours.lecon("thai", {
     { id: "th.d.thua-waawn-nat", en: "ถั่ว / วอลนัท", fr: "noix", rom: "thùa / waawn-nát" },
     { id: "th.d.thua-li-song", en: "ถั่วลิสง", fr: "cacahuète", rom: "thùa-lí-sǒng" },
     { id: "th.d.nam-soo-daa", en: "น้ำโซดา", fr: "eau gazeuse", rom: "nám-soo-daa" },
-    { id: "th.d.lao-aen-gaaw-haaw", en: "เหล้า / แอลกอฮอล์", fr: "alcool", rom: "lâo / aen-gaaw-haaw" },
+    { id: "th.d.lao-aen-gaaw-haaw", en: "เหล้า / แอลกอฮอล์", fr: "alcool", rom: "lâo / aen-kaaw-haaw" },
     { id: "th.d.suut-aa-haan", en: "สูตรอาหาร", fr: "recette", rom: "sùut aa-hǎan" },
     { id: "th.d.khaawng-waan", en: "ของหวาน", fr: "dessert", rom: "khǎawng-wǎan" },
     { id: "th.d.tom", en: "ต้ม", fr: "faire bouillir", rom: "tôm" },

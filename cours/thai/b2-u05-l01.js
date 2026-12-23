@@ -3,7 +3,7 @@ Cours.lecon("thai", {
   titre: "เนื่องจาก ดังนั้น ในขณะที่",
   objectifs: ["Exprimer cause et conséquence", "Opposer deux idées", "Structurer un exposé"],
   vocabulaire: [
-    { id: "th.nuueang-jaak", en: "เนื่องจาก", rom: "nûueang-jàak", fr: "étant donné que, en raison de", exemple: { en: "เนื่องจากฝนตกงานจึงเลื่อน", rom: "nûueang-jàak fǒn tòk ngaan jueng lûuean", fr: "En raison de la pluie, l'événement est reporté." } },
+    { id: "th.nuueang-jaak", en: "เนื่องจาก", rom: "nûeang-jàak", fr: "étant donné que, en raison de", exemple: { en: "เนื่องจากฝนตกงานจึงเลื่อน", rom: "nûeang-jàak fǒn tòk ngaan jueng lûuean", fr: "En raison de la pluie, l'événement est reporté." } },
     { id: "th.dang-nan", en: "ดังนั้น", rom: "dang-nán", fr: "par conséquent", exemple: { en: "เขาป่วยดังนั้นจึงไม่มา", rom: "khǎo pùai dang-nán jueng mâi maa", fr: "Il est malade ; par conséquent, il ne vient pas." } },
     { id: "th.phuuea", en: "เพื่อ", rom: "phûuea", fr: "pour, afin de", exemple: { en: "เขาออมเงินเพื่อซื้อบ้าน", rom: "khǎo aawm ngooen phûuea súue bâan", fr: "Il économise pour acheter une maison." } },
     { id: "th.nai-kha-na-thii", en: "ในขณะที่", rom: "nai khà-nà thîi", fr: "tandis que", exemple: { en: "พี่ชอบทะเลในขณะที่น้องชอบภูเขา", rom: "phîi châwp thá-lee nai khà-nà thîi náawng châwp phuu-khǎo", fr: "L'aîné aime la mer, tandis que le cadet aime la montagne." } },
@@ -29,7 +29,7 @@ Ils se mettent **après le sujet**, avant le verbe : *รถติด เขา*
 3. *ยกตัวอย่างเช่น* (yók tua-yàang chên) — par exemple
 4. *กล่าวคือ* (klàao khuue) — c'est-à-dire
 5. *สรุปแล้ว* (sà-rùp láaeo) — en conclusion`,
-  romanisation: {"เนื่องจาก":"nûueang-jàak","ก็เลย":"kâaw looei","เพื่อ":"phûuea","เลย":"looei","เขาป่วย ดังนั้นจึงไม่มา":"khǎo pùai dang-nán jueng mâi maa","เขาป่วยจึงไม่มา":"khǎo pùai jueng mâi maa"},
+  romanisation: {"เนื่องจาก":"nûeang-jàak","ก็เลย":"kâaw looei","เพื่อ":"phûuea","เลย":"looei","เขาป่วย ดังนั้นจึงไม่มา":"khǎo pùai dang-nán jueng mâi maa","เขาป่วยจึงไม่มา":"khǎo pùai jueng mâi maa"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Version écrite de « เพราะ » :", options: ["เนื่องจาก", "ก็เลย", "เพื่อ"], reponse: "เนื่องจาก" },
     { type: "paires", paires: [["เนื่องจาก", "étant donné que, en raison de"], ["ดังนั้น", "par conséquent"], ["เพื่อ", "pour, afin de"], ["ในขณะที่", "tandis que"], ["นอกจากนี้", "en outre"]] },

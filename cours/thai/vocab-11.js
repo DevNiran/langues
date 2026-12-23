@@ -15,6 +15,6 @@ Cours.lecon("thai", {
     { id: "th.d.daawk-maai", en: "ดอกไม้", fr: "fleur", rom: "dàawk-máai" },
     { id: "th.d.phuu-khao", en: "ภูเขา", fr: "montagne", rom: "phuu-khǎo" },
     { id: "th.d.nok.oiseau", en: "นก", fr: "oiseau", rom: "nók" },
-    { id: "th.d.aa-gaat.temps-meteo", en: "อากาศ", fr: "temps (météo)", rom: "aa-gàat" },
+    { id: "th.d.aa-gaat.temps-meteo", en: "อากาศ", fr: "temps (météo)", rom: "aa-kàat" },
   ],
 });

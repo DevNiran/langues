@@ -5,9 +5,9 @@ Cours.lecon("thai", {
   vocabulaire: [
     { id: "th.thao-rai", en: "เท่าไร", rom: "thâo-rai", fr: "combien (prix)", note: "Aussi écrit เท่าไหร่.", exemple: { en: "อันนี้ราคาเท่าไร", rom: "an níi raa-khaa thâo-rai", fr: "Combien coûte celui-ci ?" } },
     { id: "th.baat", en: "บาท", rom: "bàat", fr: "baht", exemple: { en: "ทั้งหมดห้าสิบบาท", rom: "tháng-mòt hâa-sìp bàat", fr: "Cinquante bahts en tout." } },
-    { id: "th.khon", en: "คน", rom: "khon", fr: "personne (et son classificateur)", exemple: { en: "มากันกี่คนคะ", rom: "maa gan gìi khon khá", fr: "Vous êtes combien ?" } },
+    { id: "th.khon", en: "คน", rom: "khon", fr: "personne (et son classificateur)", exemple: { en: "มากันกี่คนคะ", rom: "maa kan kìi khon khá", fr: "Vous êtes combien ?" } },
     { id: "th.tua", en: "ตัว", rom: "tua", fr: "(classificateur : animaux, vêtements)", exemple: { en: "ผมมีหมาสองตัว", rom: "phǒm mii mǎa sǎawng tua", fr: "J'ai deux chiens." } },
-    { id: "th.gaaew", en: "แก้ว", rom: "gâaew", fr: "verre", exemple: { en: "ขอน้ำส้มหนึ่งแก้ว", rom: "khǎaw náam sôm nùeng gâaew", fr: "Un verre de jus d'orange, s'il vous plaît." } },
+    { id: "th.gaaew", en: "แก้ว", rom: "kâaew", fr: "verre", exemple: { en: "ขอน้ำส้มหนึ่งแก้ว", rom: "khǎaw náam sôm nùeng kâaew", fr: "Un verre de jus d'orange, s'il vous plaît." } },
     { id: "th.aa-yu", en: "อายุ", rom: "aa-yú", fr: "âge", exemple: { en: "คุณอายุเท่าไร", rom: "khun aa-yú thâo-rai", fr: "Quel âge as-tu ?" } },
   ],
   grammaire: `## Nom + nombre + classificateur
@@ -23,7 +23,7 @@ Cours.lecon("thai", {
 | *ตัว* tua | animaux, vêtements, tables |
 | *อัน* an | petits objets, **passe-partout** |
 | *ขวด* khùat | bouteilles |
-| *แก้ว* gâaew | verres |
+| *แก้ว* kâaew | verres |
 | *จาน* jaan | assiettes |
 | *คัน* khan | véhicules, parapluies |
 | *เล่ม* lêm | livres |
@@ -34,7 +34,7 @@ Cours.lecon("thai", {
 
 ## L'âge
 *ผมอายุ**ยี่สิบห้าปี*** (phǒm aa-yú yîi-sìp-hâa pii) — J'ai 25 ans.
-*กี่* (gìi) + classificateur = « combien de » : *กี่คน, กี่ปี*`,
+*กี่* (kìi) + classificateur = « combien de » : *กี่คน, กี่ปี*`,
   romanisation: {"ตัว":"tua","ขวด":"khùat","สองคน":"sǎawng khon","สองตัว":"sǎawng tua","คนสอง":"khon sǎawng","เท่าไร":"thâo-rai","อันนี้เท่าไร":"an níi thâo-rai","ราคาเท่าไร":"raa-khaa thâo-rai","เท่าไหร่":"thâo-rài","อันนี้เท่าไรครับ":"an níi thâo-rai khráp","อันนี้เท่าไรคะ":"an níi thâo-rai khá","อัน":"an","คัน":"khan","เล่ม":"lêm"},
   exercices: [
     { type: "trous", question: "ผมมีหมาสอง___", indice: "(animaux)", reponses: ["ตัว"] },

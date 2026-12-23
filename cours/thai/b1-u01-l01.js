@@ -3,8 +3,8 @@ Cours.lecon("thai", {
   titre: "Subir et faire faire : ถูก, โดน, ให้",
   objectifs: ["Former le passif", "Employer ให้", "Distinguer faire et laisser"],
   vocabulaire: [
-    { id: "th.thuuk-b1-u01-l01", en: "ถูก", rom: "thùuk", fr: "(passif : être…)", exemple: { en: "กระเป๋าถูกขโมย", rom: "grà-pǎo thùuk khà-mooi", fr: "Le sac a été volé." } },
-    { id: "th.doon", en: "โดน", rom: "doon", fr: "se faire (passif oral)", exemple: { en: "ผมโดนยุงกัด", rom: "phǒm doon yung gàt", fr: "Je me suis fait piquer par un moustique." } },
+    { id: "th.thuuk-b1-u01-l01", en: "ถูก", rom: "thùuk", fr: "(passif : être…)", exemple: { en: "กระเป๋าถูกขโมย", rom: "krà-pǎo thùuk khà-mooi", fr: "Le sac a été volé." } },
+    { id: "th.doon", en: "โดน", rom: "doon", fr: "se faire (passif oral)", exemple: { en: "ผมโดนยุงกัด", rom: "phǒm doon yung kàt", fr: "Je me suis fait piquer par un moustique." } },
     { id: "th.hai", en: "ให้", rom: "hâi", fr: "donner / faire faire / pour", exemple: { en: "แม่ให้ฉันล้างจาน", rom: "mâae hâi chǎn láang jaan", fr: "Maman me fait faire la vaisselle." } },
     { id: "th.tham-hai", en: "ทำให้", rom: "tham hâi", fr: "rendre / causer", exemple: { en: "เพลงนี้ทำให้ผมคิดถึงบ้าน", rom: "phleeng níi tham hâi phǒm khít-thǔeng bâan", fr: "Cette chanson me donne le mal du pays." } },
     { id: "th.dai-rap", en: "ได้รับ", rom: "dâi-ráp", fr: "recevoir", exemple: { en: "เขาได้รับรางวัล", rom: "khǎo dâi-ráp raang-wan", fr: "Il a reçu un prix." } },
@@ -34,7 +34,7 @@ Pour du **positif** : *ได้รับ* + nom. Souvent, la phrase active suff
 
 ## Rendre + adjectif : ทำให้
 *ทำให้เสียใจ* rendre triste`,
-  romanisation: {"ถูก":"thùuk","โดน":"doon","ให้":"hâi","กระเป๋าถูกขโมย":"grà-pǎo thùuk khà-mooi","กระเป๋าโดนขโมย":"grà-pǎo doon khà-mooi","ได้รับรางวัล":"dâi-ráp raang-wan","โดนรางวัล":"doon raang-wan","ถูกให้":"thùuk hâi"},
+  romanisation: {"ถูก":"thùuk","โดน":"doon","ให้":"hâi","กระเป๋าถูกขโมย":"krà-pǎo thùuk khà-mooi","กระเป๋าโดนขโมย":"krà-pǎo doon khà-mooi","ได้รับรางวัล":"dâi-ráp raang-wan","โดนรางวัล":"doon raang-wan","ถูกให้":"thùuk hâi"},
   exercices: [
     { type: "trous", question: "กระเป๋า___ขโมย", indice: "a été", reponses: ["ถูก / โดน"] },
     { type: "paires", paires: [["ถูก", "(passif : être…)"], ["โดน", "se faire (passif oral)"], ["ให้", "donner / faire faire / pour"], ["ทำให้", "rendre / causer"], ["ได้รับ", "recevoir"]] },

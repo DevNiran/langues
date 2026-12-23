@@ -4,7 +4,7 @@ Cours.lecon("thai", {
   objectifs: ["Participer à une réunion", "Écrire un courriel", "Demander un congé"],
   vocabulaire: [
     { id: "th.pra-chum", en: "ประชุม", rom: "prà-chum", fr: "réunion, se réunir", exemple: { en: "พรุ่งนี้เรามีประชุมเก้าโมง", rom: "phrûng-níi rao mii prà-chum kâao moong", fr: "Demain, nous avons une réunion à neuf heures." } },
-    { id: "th.huua-naa", en: "หัวหน้า", rom: "hǔua-nâa", fr: "chef", exemple: { en: "หัวหน้าขอให้แก้รายงาน", rom: "hǔua-nâa khǎaw hâi kâae raai-ngaan", fr: "Le chef demande de corriger le rapport." } },
+    { id: "th.huua-naa", en: "หัวหน้า", rom: "hǔa-nâa", fr: "chef", exemple: { en: "หัวหน้าขอให้แก้รายงาน", rom: "hǔa-nâa khǎaw hâi kâae raai-ngaan", fr: "Le chef demande de corriger le rapport." } },
     { id: "th.rian", en: "เรียน", rom: "rian", fr: "à l'attention de, cher (courriel)", exemple: { en: "เรียนคุณสมชายที่นับถือ", rom: "rian khun sǒm-chaai thîi náp-thǔue", fr: "Cher Monsieur Somchai," } },
     { id: "th.naaep-fai", en: "แนบไฟล์", rom: "nâaep fai", fr: "joindre un fichier", exemple: { en: "ผมแนบไฟล์มาด้วยครับ", rom: "phǒm nâaep fai maa dûai khráp", fr: "Je joins aussi le fichier." } },
     { id: "th.khaaw-laa", en: "ขอลา", rom: "khǎaw laa", fr: "demander un congé", exemple: { en: "ดิฉันขอลาพักร้อนสามวัน", rom: "dì-chǎn khǎaw laa phák-ráawn sǎam wan", fr: "Je demande trois jours de vacances." } },

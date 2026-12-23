@@ -6,14 +6,14 @@ Cours.lecon("thai", {
     { id: "th.phraw", en: "เพราะ", rom: "phráw", fr: "parce que", exemple: { en: "ฉันไม่ไปเพราะฝนตก", rom: "chǎn mâi pai phráw fǒn tòk", fr: "Je n'y vais pas parce qu'il pleut." } },
     { id: "th.taae", en: "แต่", rom: "tàae", fr: "mais", exemple: { en: "แพงแต่อร่อย", rom: "phaaeng tàae à-ràauy", fr: "C'est cher, mais c'est bon." } },
     { id: "th.thaa", en: "ถ้า", rom: "thâa", fr: "si", exemple: { en: "ถ้าว่างมาหาผมนะ", rom: "thâa wâang maa hǎa phǒm ná", fr: "Si tu es libre, viens me voir." } },
-    { id: "th.gaaw-looei", en: "ก็เลย", rom: "gâaw looei", fr: "du coup / alors", exemple: { en: "รถติดก็เลยมาสาย", rom: "rót tìt gâaw looei maa sǎai", fr: "Il y avait des bouchons, du coup je suis en retard." } },
-    { id: "th.ruue", en: "หรือ", rom: "rǔue", fr: "ou", exemple: { en: "ชาหรือกาแฟคะ", rom: "chaa rǔue gaa-faae khá", fr: "Thé ou café ?" } },
-    { id: "th.gap", en: "กับ", rom: "gàp", fr: "avec / et", exemple: { en: "ไปเที่ยวกับเพื่อน", rom: "pai thîao gàp phûean", fr: "Sortir avec des amis." } },
+    { id: "th.gaaw-looei", en: "ก็เลย", rom: "kâaw looei", fr: "du coup / alors", exemple: { en: "รถติดก็เลยมาสาย", rom: "rót tìt kâaw looei maa sǎai", fr: "Il y avait des bouchons, du coup je suis en retard." } },
+    { id: "th.ruue", en: "หรือ", rom: "rǔue", fr: "ou", exemple: { en: "ชาหรือกาแฟคะ", rom: "chaa rǔue kaa-faae khá", fr: "Thé ou café ?" } },
+    { id: "th.gap", en: "กับ", rom: "kàp", fr: "avec / et", exemple: { en: "ไปเที่ยวกับเพื่อน", rom: "pai thîao kàp phûean", fr: "Sortir avec des amis." } },
   ],
   grammaire: `## Relier
 | Sens | Mot |
 |---|---|
-| et (noms) | *กับ* gàp, *และ* láe (écrit) |
+| et (noms) | *กับ* kàp, *และ* láe (écrit) |
 | et puis | *แล้วก็* |
 | ou | *หรือ* |
 | mais | *แต่* |
@@ -25,7 +25,7 @@ Cours.lecon("thai", {
 
 ## ก็ : le petit mot invisible
 Dans la seconde partie, **avant le verbe**, après le sujet :
-*ถ้าฝนตก ผม**ก็**ไม่ไป* (thâa fǒn tòk phǒm gâaw mâi pai) — S'il pleut, (alors) je n'y vais pas.
+*ถ้าฝนตก ผม**ก็**ไม่ไป* (thâa fǒn tòk phǒm kâaw mâi pai) — S'il pleut, (alors) je n'y vais pas.
 
 Il veut aussi dire « aussi » : *ผม**ก็**ชอบ* — Moi **aussi**, j'aime.
 
@@ -37,7 +37,7 @@ Il veut aussi dire « aussi » : *ผม**ก็**ชอบ* — Moi **aussi**, 
 | *เวลา* wee-laa | chaque fois que |
 
 ***ตอน**เด็ก* (taawn dèk) — quand j'étais enfant`,
-  romanisation: {"เพราะ":"phráw","เพราะว่า":"phráw-wâa","แต่":"tàae","ก็":"gâaw","ชาหรือกาแฟ":"chaa rǔue gaa-faae","ชาหรือกาแฟคะ":"chaa rǔue gaa-faae khá","ชาหรือกาแฟครับ":"chaa rǔue gaa-faae khráp"},
+  romanisation: {"เพราะ":"phráw","เพราะว่า":"phráw-wâa","แต่":"tàae","ก็":"kâaw","ชาหรือกาแฟ":"chaa rǔue kaa-faae","ชาหรือกาแฟคะ":"chaa rǔue kaa-faae khá","ชาหรือกาแฟครับ":"chaa rǔue kaa-faae khráp"},
   exercices: [
     { type: "trous", question: "ฉันไม่ไป___ฝนตก", indice: "parce que", reponses: ["เพราะ / เพราะว่า"] },
     { type: "paires", paires: [["เพราะ", "parce que"], ["แต่", "mais"], ["ถ้า", "si"], ["ก็เลย", "du coup / alors"], ["หรือ", "ou"]] },

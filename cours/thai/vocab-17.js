@@ -31,7 +31,7 @@ Cours.lecon("thai", {
     { id: "th.d.phaw-khrua-maae-khrua", en: "พ่อครัว / แม่ครัว", fr: "cuisinier / cuisinière", rom: "phâw-khrua / mâae-khrua" },
     { id: "th.d.pha-nak-ngaan-sooep", en: "พนักงานเสิร์ฟ", fr: "serveur / serveuse", rom: "phá-nák-ngaan sòoep" },
     { id: "th.d.pha-nak-ngaan-khaai", en: "พนักงานขาย", fr: "vendeur / vendeuse", rom: "phá-nák-ngaan khǎai" },
-    { id: "th.d.wit-sa-wa-gaawn", en: "วิศวกร", fr: "ingénieur", rom: "wít-sà-wá-gaawn" },
+    { id: "th.d.wit-sa-wa-gaawn", en: "วิศวกร", fr: "ingénieur", rom: "wít-sà-wá-kaawn" },
     { id: "th.d.tha-naai-khwaam", en: "ทนายความ", fr: "avocat / avocate", rom: "thá-naai-khwaam" },
     { id: "th.d.khon-khap-rot", en: "คนขับรถ", fr: "chauffeur", rom: "khon-khàp-rót" },
     { id: "th.d.chaao-naa", en: "ชาวนา", fr: "agriculteur", rom: "chaao-naa" },

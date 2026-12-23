@@ -6,8 +6,8 @@ Cours.lecon("thai", {
   auto: true,
   objectifs: ["Apprendre 11 mots : กทม., สหรัฐฯ / อเมริกา, ยูเอ็น / สหประชาชาติ…"],
   vocabulaire: [
-    { id: "th.d.gaaw-thaaw-maaw", en: "กทม.", fr: "Bangkok (Krung Thep Maha Nakhon)", rom: "gaaw-thaaw-maaw", note: "Abréviations." },
-    { id: "th.d.sa-ha-rat-a-mee-ri-gaa-2", en: "สหรัฐฯ / อเมริกา", fr: "États-Unis", rom: "sà-hà-rát / à-mee-rí-gaa" },
+    { id: "th.d.gaaw-thaaw-maaw", en: "กทม.", fr: "Bangkok (Krung Thep Maha Nakhon)", rom: "kaaw-thaaw-maaw", note: "Abréviations." },
+    { id: "th.d.sa-ha-rat-a-mee-ri-gaa-2", en: "สหรัฐฯ / อเมริกา", fr: "États-Unis", rom: "sà-hà-rát / à-mee-rí-kaa" },
     { id: "th.d.yuu-en-sa-ha-pra-chaa-chaat", en: "ยูเอ็น / สหประชาชาติ", fr: "ONU", rom: "yuu-en / sà-hà-prà-chaa-châat" },
     { id: "th.d.bts", en: "BTS", fr: "métro aérien de Bangkok (Skytrain)", rom: "bii-thii-ées", note: "Sigles." },
     { id: "th.d.mrt", en: "MRT", fr: "métro souterrain de Bangkok", rom: "em-aa-thii", note: "Sigles." },

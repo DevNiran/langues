@@ -12,7 +12,7 @@ Cours.lecon("thai", {
     { id: "th.d.muea-rai", en: "เมื่อไร", fr: "quand", rom: "mûea-rai" },
     { id: "th.d.tham-mai", en: "ทำไม", fr: "pourquoi", rom: "tham-mai" },
     { id: "th.d.yaang-rai-yang-ngai", en: "อย่างไร / ยังไง", fr: "comment", rom: "yàang-rai / yang-ngai" },
-    { id: "th.d.thao-rai-gii", en: "เท่าไร / กี่", fr: "combien (prix / nombre)", rom: "thâo-rai / gìi" },
+    { id: "th.d.thao-rai-gii", en: "เท่าไร / กี่", fr: "combien (prix / nombre)", rom: "thâo-rai / kìi" },
     { id: "th.d.nai", en: "ไหน", fr: "quel / lequel", rom: "nǎi" },
   ],
 });

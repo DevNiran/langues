@@ -6,7 +6,7 @@ Cours.lecon("thai", {
     { id: "th.puat-hua", en: "ปวดหัว", rom: "pùat hǔa", fr: "avoir mal à la tête", exemple: { en: "ผมปวดหัวมาก", rom: "phǒm pùat hǔa mâak", fr: "J'ai très mal à la tête." } },
     { id: "th.mai-sa-baai", en: "ไม่สบาย", rom: "mâi sà-baai", fr: "être malade", exemple: { en: "วันนี้ฉันไม่สบาย", rom: "wan-níi chǎn mâi sà-baai", fr: "Je suis malade aujourd'hui." } },
     { id: "th.pen-khai", en: "เป็นไข้", rom: "pen khâi", fr: "avoir de la fièvre", exemple: { en: "ลูกเป็นไข้สองวันแล้ว", rom: "lûuk pen khâi sǎawng wan láew", fr: "Mon enfant a de la fièvre depuis deux jours." } },
-    { id: "th.yaa", en: "ยา", rom: "yaa", fr: "médicament", exemple: { en: "กินยาหลังอาหาร", rom: "gin yaa lǎng aa-hǎan", fr: "Prenez le médicament après le repas." } },
+    { id: "th.yaa", en: "ยา", rom: "yaa", fr: "médicament", exemple: { en: "กินยาหลังอาหาร", rom: "kin yaa lǎng aa-hǎan", fr: "Prenez le médicament après le repas." } },
     { id: "th.thaawng-sia", en: "ท้องเสีย", rom: "tháawng sǐa", fr: "avoir la diarrhée", exemple: { en: "ผมท้องเสียตั้งแต่เช้า", rom: "phǒm tháawng sǐa tâng-tàae cháao", fr: "J'ai la diarrhée depuis ce matin." } },
     { id: "th.chuai-duai", en: "ช่วยด้วย", rom: "chûai dûai", fr: "au secours", exemple: { en: "ช่วยด้วยโทรเรียกรถพยาบาล", rom: "chûai dûai thoo rîak rót-phá-yaa-baan", fr: "Au secours, appelez une ambulance !" } },
   ],

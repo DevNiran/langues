@@ -6,9 +6,9 @@ Cours.lecon("thai", {
     { id: "th.pen", en: "เป็น", rom: "pen", fr: "être (rôle, nationalité)", exemple: { en: "เขาเป็นหมอ", rom: "khǎo pen mǎaw", fr: "Il est médecin." } },
     { id: "th.khuue", en: "คือ", rom: "khuue", fr: "être (c'est, définition)", exemple: { en: "นี่คือแม่ของฉัน", rom: "nîi khuue mâae khǎawng chǎn", fr: "Voici ma mère." } },
     { id: "th.yuu", en: "อยู่", rom: "yùu", fr: "être (quelque part) / habiter", exemple: { en: "ห้องน้ำอยู่ที่นี่", rom: "hâawng-náam yùu thîi-nîi", fr: "Les toilettes sont ici." } },
-    { id: "th.mai-chai", en: "ไม่ใช่", rom: "mâi châi", fr: "ne pas être", exemple: { en: "ผมไม่ใช่คนอังกฤษ", rom: "phǒm mâi châi khon ang-grìt", fr: "Je ne suis pas anglais." } },
+    { id: "th.mai-chai", en: "ไม่ใช่", rom: "mâi châi", fr: "ne pas être", exemple: { en: "ผมไม่ใช่คนอังกฤษ", rom: "phǒm mâi châi khon ang-krìt", fr: "Je ne suis pas anglais." } },
     { id: "th.khon-fa-rang-seet", en: "คนฝรั่งเศส", rom: "khon fà-ràng-sèet", fr: "Français(e)", exemple: { en: "ผมเป็นคนฝรั่งเศส", rom: "phǒm pen khon fà-ràng-sèet", fr: "Je suis français." } },
-    { id: "th.khaawng", en: "ของ", rom: "khǎawng", fr: "de (possession)", exemple: { en: "นี่กระเป๋าของใคร", rom: "nîi grà-pǎo khǎawng khrai", fr: "À qui est ce sac ?" } },
+    { id: "th.khaawng", en: "ของ", rom: "khǎawng", fr: "de (possession)", exemple: { en: "นี่กระเป๋าของใคร", rom: "nîi krà-pǎo khǎawng khrai", fr: "À qui est ce sac ?" } },
   ],
   grammaire: `## Trois verbes « être »
 | Verbe | Emploi | Exemple |

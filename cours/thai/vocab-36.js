@@ -13,7 +13,7 @@ Cours.lecon("thai", {
     { id: "th.d.phaa-faai-faai", en: "ผ้าฝ้าย / ฝ้าย", fr: "coton", rom: "phâa-fâai / fâai" },
     { id: "th.d.nang-2", en: "หนัง", fr: "cuir (et film)", rom: "nǎng" },
     { id: "th.d.ruup-raang-ruup-song", en: "รูปร่าง / รูปทรง", fr: "forme", rom: "rûup-râang / rûup-song" },
-    { id: "th.d.glom", en: "กลม", fr: "rond", rom: "glom" },
+    { id: "th.d.glom", en: "กลม", fr: "rond", rom: "klom" },
   ],
 });
 Cours.lecon("thai", {
@@ -28,8 +28,8 @@ Cours.lecon("thai", {
     { id: "th.d.nam-nak", en: "น้ำหนัก", fr: "poids", rom: "nám-nàk" },
     { id: "th.d.khwaam-yaao", en: "ความยาว", fr: "longueur", rom: "khwaam-yaao" },
     { id: "th.d.meet", en: "เมตร", fr: "mètre", rom: "méet" },
-    { id: "th.d.gi-loo-meet-gi-loo", en: "กิโลเมตร / กิโล", fr: "kilomètre", rom: "gì-loo-méet / gì-loo" },
-    { id: "th.d.gi-loo-gram-gi-loo", en: "กิโลกรัม / กิโล", fr: "kilo", rom: "gì-loo-gram / gì-loo" },
+    { id: "th.d.gi-loo-meet-gi-loo", en: "กิโลเมตร / กิโล", fr: "kilomètre", rom: "kì-loo-méet / kì-loo" },
+    { id: "th.d.gi-loo-gram-gi-loo", en: "กิโลกรัม / กิโล", fr: "kilo", rom: "kì-loo-kram / kì-loo" },
     { id: "th.d.lit", en: "ลิตร", fr: "litre", rom: "lít" },
   ],
 });

@@ -8,7 +8,7 @@ Cours.lecon("thai", {
     { id: "th.nang-sue-thii", en: "หนังสือที่", rom: "nǎng-sǔe thîi", fr: "le livre que", exemple: { en: "หนังสือที่ผมซื้อสนุกมาก", rom: "nǎng-sǔe thîi phǒm súue sà-nùk mâak", fr: "Le livre que j'ai acheté est passionnant." } },
     { id: "th.rueang", en: "เรื่อง", rom: "rûeang", fr: "histoire / affaire", exemple: { en: "เรื่องที่เขาเล่าจริงไหม", rom: "rûeang thîi khǎo lâo jing mái", fr: "L'histoire qu'il raconte est-elle vraie ?" } },
     { id: "th.dii-jai-thii", en: "ดีใจที่", rom: "dii-jai thîi", fr: "content de / que", exemple: { en: "ดีใจที่ได้เจอคุณ", rom: "dii-jai thîi dâi jooe khun", fr: "Je suis content de te rencontrer." } },
-    { id: "th.sa-thaan-thii", en: "สถานที่", rom: "sà-thǎan-thîi", fr: "endroit", exemple: { en: "นี่คือสถานที่ที่เราพบกัน", rom: "nîi khuue sà-thǎan-thîi thîi rao phóp gan", fr: "C'est l'endroit où nous nous sommes rencontrés." } },
+    { id: "th.sa-thaan-thii", en: "สถานที่", rom: "sà-thǎan-thîi", fr: "endroit", exemple: { en: "นี่คือสถานที่ที่เราพบกัน", rom: "nîi khuue sà-thǎan-thîi thîi rao phóp kan", fr: "C'est l'endroit où nous nous sommes rencontrés." } },
   ],
   grammaire: `## Un mot pour qui, que, où, dont
 **nom + (classificateur) + ที่ + phrase**

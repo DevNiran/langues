@@ -5,7 +5,7 @@ Cours.lecon("thai", {
   vocabulaire: [
     { id: "th.na", en: "นะ", rom: "ná", fr: "(adoucit) hein / d'accord ?", exemple: { en: "โชคดีนะ", rom: "chôok-dii ná", fr: "Bonne chance, hein !" } },
     { id: "th.si", en: "สิ", rom: "sì", fr: "(insiste) donc", exemple: { en: "เข้ามาสิ", rom: "khâo maa sì", fr: "Entre donc !" } },
-    { id: "th.thoe", en: "เถอะ", rom: "thòe", fr: "(incite) allons", exemple: { en: "ไปกันเถอะ", rom: "pai gan thòe", fr: "Allons-y !" } },
+    { id: "th.thoe", en: "เถอะ", rom: "thòe", fr: "(incite) allons", exemple: { en: "ไปกันเถอะ", rom: "pai kan thòe", fr: "Allons-y !" } },
     { id: "th.kha-a2-u05-l01", en: "คะ / ค่ะ", rom: "khá / khâ", fr: "(politesse, femme : question / affirmation)", exemple: { en: "ไปไหนคะ", rom: "pai nǎi khá", fr: "Où allez-vous ?" } },
     { id: "th.noi", en: "หน่อย", rom: "nòi", fr: "un peu (demande)", exemple: { en: "ช่วยหน่อยครับ", rom: "chûai nòi khráp", fr: "Aidez-moi un peu, s'il vous plaît." } },
     { id: "th.ja-a2-u05-l01", en: "จ้ะ", rom: "jâ", fr: "(tendre, familier)", exemple: { en: "ไม่เป็นไรจ้ะ", rom: "mâi pen rai jâ", fr: "Ce n'est rien, va." } },
@@ -33,7 +33,7 @@ Avec *นะ*, une femme dit *นะ**คะ***. À l'oral, *ครับ* devie
 
 ## À éviter
 *วะ, โว้ย, แม่ง* : grossiers, seulement compris entre amis très proches.`,
-  romanisation: {"คะ":"khá","ค่ะ":"khâ","ครับ":"khráp","เถอะ":"thòe","หน่อย":"nòi","ไปกันเถอะ":"pai gan thòe","ไปกัน":"pai gan","ไปกันเลย":"pai gan looei"},
+  romanisation: {"คะ":"khá","ค่ะ":"khâ","ครับ":"khráp","เถอะ":"thòe","หน่อย":"nòi","ไปกันเถอะ":"pai kan thòe","ไปกัน":"pai kan","ไปกันเลย":"pai kan looei"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Une femme pose une question :", options: ["คะ", "ค่ะ", "ครับ"], reponse: "คะ" },
     { type: "paires", paires: [["นะ", "(adoucit) hein / d'accord ?"], ["สิ", "(insiste) donc"], ["เถอะ", "(incite) allons"], ["คะ / ค่ะ", "(politesse, femme : question / affirmation)"], ["หน่อย", "un peu (demande)"]] },

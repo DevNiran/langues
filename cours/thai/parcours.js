@@ -13,11 +13,12 @@ Cours.parcours("thai", {
         { id: "a1-u00", titre: "0. Lire et écrire le thaï", description: "À faire en premier : les 44 consonnes, les voyelles, les tons, comment lire une syllabe, tracer et taper.", lecons: [
           L("a1-u00-l01", "L'alphabet thaï complet", true),
         ] },
-        { id: "a1-u01", titre: "1. Saluer, lire et les tons", description: "Les salutations, l'alphabet thaï en deux étapes, les tons et la politesse.", lecons: [
+        { id: "a1-u01", titre: "1. L'alphabet et les saluts", description: "Saluer, lire, entendre les tons, être poli.", lecons: [
           L("a1-u01-l01", "Sawatdii : saluer", true),
           L("a1-u01-l02", "L'alphabet 1 : consonnes moyennes", true),
           L("a1-u01-l03", "L'alphabet 2 : consonnes hautes et basses", true),
-          L("a1-u01-l04", "Les tons et la politesse", true),
+          L("a1-u01-l04", "Les 5 tons", true),
+          L("a1-u01-l05", "Merci, pardon : la politesse", true),
         ] },
         { id: "a1-u02", titre: "2. Lire couramment", description: "Les règles de ton et les consonnes finales.", lecons: [
           L("a1-u02-l01", "Syllabes vivantes et mortes", true),
@@ -48,20 +49,21 @@ Cours.parcours("thai", {
         { id: "a1-u09", titre: "9. Se déplacer", description: "ไป, มา, gauche, droite.", lecons: [
           L("a1-u09-l01", "Demander son chemin", true),
         ] },
-        { id: "a1-u10", titre: "10. Décrire et comparer", description: "Les adjectifs, กว่า, ที่สุด.", lecons: [
+        { id: "a1-u10", titre: "10. Décrire et comparer", description: "Les adjectifs, puis plus, moins et aussi.", lecons: [
           L("a1-u10-l01", "Les adjectifs", true),
+          L("a1-u10-l02", "กว่า, ที่สุด : comparer", true),
         ] },
       ],
     },
     {
       id: "A2", titre: "Élémentaire",
       unites: [
-        { id: "a2-u01", titre: "1. Raconter", description: "เคย, แล้ว, จะ.", lecons: [L("a2-u01-l01", "Le passé et le futur", true)] },
+        { id: "a2-u01", titre: "1. Raconter", description: "เคย, แล้ว, จะ.", lecons: [L("a2-u01-l01", "เคย, เพิ่ง, ไม่ได้ : raconter le passé", true)] },
         { id: "a2-u02", titre: "2. Vouloir, pouvoir, devoir", description: "อยาก, ได้, ต้อง.", lecons: [L("a2-u02-l01", "Les modaux", true)] },
         { id: "a2-u03", titre: "3. Les verbes en série", description: "ไปซื้อ, เดินมา.", lecons: [L("a2-u03-l01", "Enchaîner les verbes", true)] },
         { id: "a2-u04", titre: "4. Relier les idées", description: "เพราะ, แต่, ถ้า.", lecons: [L("a2-u04-l01", "Les connecteurs", true)] },
         { id: "a2-u05", titre: "5. Le ton de la phrase", description: "นะ, สิ, เถอะ.", lecons: [L("a2-u05-l01", "Les particules", true)] },
-        { id: "a2-u06", titre: "6. En Thaïlande", description: "Voyage, santé, logement.", lecons: [L("a2-u06-l01", "En voyage", true), L("a2-u06-l02", "Chez le médecin", true)] },
+        { id: "a2-u06", titre: "6. Se débrouiller", description: "À l'hôtel, chez le médecin, dans les transports et au temple.", lecons: [L("a2-u06-l01", "À l'hôtel", true), L("a2-u06-l02", "Chez le médecin", true)] },
       ],
     },
     {
@@ -69,6 +71,7 @@ Cours.parcours("thai", {
       unites: [
         { id: "b1-u01", titre: "1. Passif et causatif", description: "ถูก, โดน, ให้.", lecons: [
           L("b1-u01-l01", "Subir et faire faire : ถูก, โดน, ให้", true),
+          L("a2-u06-l03", "Trains, bateaux et temples", true),
         ] },
         { id: "b1-u02", titre: "2. Les relatives", description: "ที่, ซึ่ง.", lecons: [
           L("b1-u02-l01", "Les relatives : ที่ et ซึ่ง", true),
@@ -145,8 +148,9 @@ Cours.parcours("thai", {
     {
       id: "C2", titre: "Maîtrise",
       unites: [
-        { id: "c2-u01", titre: "1. L'implicite", description: "Humour, jeux de mots sur les tons.", lecons: [
-          L("c2-u01-l01", "L'implicite et les jeux de sons", true),
+        { id: "c2-u01", titre: "1. Implicite et jeux de sons", description: "Lire un sourire, puis jouer avec la langue.", lecons: [
+          L("c2-u01-l01", "L'implicite : lire entre les lignes", true),
+          L("c2-u01-l02", "คำผวน : jouer avec les sons", true),
         ] },
         { id: "c2-u02", titre: "2. Littérature", description: "Lire sans aide.", lecons: [
           L("c2-u02-l01", "Lire la littérature", true),

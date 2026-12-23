@@ -6,8 +6,8 @@ Cours.lecon("thai", {
     { id: "th.rot", en: "รถ", rom: "rót", fr: "voiture / véhicule", note: "ถ final se dit « t ».", exemple: { en: "รถคันนี้สวยมาก", rom: "rót khan níi sǔay mâak", fr: "Cette voiture est très belle." } },
     { id: "th.aa-haan", en: "อาหาร", rom: "aa-hǎan", fr: "nourriture / plat", note: "ร final se dit « n ».", exemple: { en: "อาหารไทยอร่อย", rom: "aa-hǎan thai à-ràauy", fr: "La cuisine thaïlandaise est bonne." } },
     { id: "th.roong-rian", en: "โรงเรียน", rom: "roong-rian", fr: "école", exemple: { en: "ลูกไปโรงเรียน", rom: "lûuk pai roong-rian", fr: "L'enfant va à l'école." } },
-    { id: "th.gaa-faae", en: "กาแฟ", rom: "gaa-faae", fr: "café", exemple: { en: "ผมดื่มกาแฟทุกวัน", rom: "phǒm dùuem gaa-faae thúk wan", fr: "Je bois du café tous les jours." } },
-    { id: "th.grung-theep", en: "กรุงเทพ", rom: "grung-thêep", fr: "Bangkok", exemple: { en: "ฉันอยู่กรุงเทพ", rom: "chǎn yùu grung-thêep", fr: "J'habite à Bangkok." } },
+    { id: "th.gaa-faae", en: "กาแฟ", rom: "kaa-faae", fr: "café", exemple: { en: "ผมดื่มกาแฟทุกวัน", rom: "phǒm dùuem kaa-faae thúk wan", fr: "Je bois du café tous les jours." } },
+    { id: "th.grung-theep", en: "กรุงเทพ", rom: "krung-thêep", fr: "Bangkok", exemple: { en: "ฉันอยู่กรุงเทพ", rom: "chǎn yùu krung-thêep", fr: "J'habite à Bangkok." } },
     { id: "th.jing", en: "จริง", rom: "jing", fr: "vrai", note: "Le ร ne se prononce pas.", exemple: { en: "จริงหรือเปล่า", rom: "jing rǔue plào", fr: "C'est vrai ou pas ?" } },
   ],
   grammaire: `## Huit sons seulement à la fin
@@ -25,14 +25,14 @@ Cours.lecon("thai", {
 Les **-k, -t, -p** finaux ne s'entendent pas éclater : la bouche se place, le son s'arrête.
 
 ## La lettre muette : ์
-*การัน* (gaa-ran) rend une consonne **muette** : *เสาร์* (sǎo) samedi, *เบียร์* (bia) bière.
+*การัน* (kaa-ran) rend une consonne **muette** : *เสาร์* (sǎo) samedi, *เบียร์* (bia) bière.
 
 ## La voyelle cachée
 Deux consonnes sans voyelle : on ajoute **o** (*คน* khon, personne) ou **a** (*ถนน* thà-nǒn, rue).
 
 ## Pas d'espace entre les mots
 Les espaces séparent les **phrases**. Repérez les voyelles placées **avant** (*เ แ โ ไ ใ*) : elles ouvrent toujours une syllabe.`,
-  romanisation: {"กาแฟ":"gaa-faae","อาหารไทยอร่อย":"aa-hǎan thai à-ràauy","อาหารไทยอร่อยครับ":"aa-hǎan thai à-ràauy khráp","อาหารไทยอร่อยค่ะ":"aa-hǎan thai à-ràauy khâ"},
+  romanisation: {"กาแฟ":"kaa-faae","อาหารไทยอร่อย":"aa-hǎan thai à-ràauy","อาหารไทยอร่อยครับ":"aa-hǎan thai à-ràauy khráp","อาหารไทยอร่อยค่ะ":"aa-hǎan thai à-ràauy khâ"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "ร à la fin d'une syllabe se dit", options: ["n", "r", "l"], reponse: "n" },
     { type: "paires", paires: [["รถ", "voiture / véhicule"], ["อาหาร", "nourriture / plat"], ["โรงเรียน", "école"], ["กาแฟ", "café"], ["กรุงเทพ", "Bangkok"]] },

@@ -36,7 +36,7 @@ On répond en **reprenant** le mot : *หิว* (oui) / *ไม่หิว* (n
 Avec eux, **pas de ไหม**.
 
 ## La question de politesse
-***กินข้าวหรือยัง*** (gin khâao rǔue yang) — « As-tu déjà mangé ? » veut dire « Comment vas-tu ? »`,
+***กินข้าวหรือยัง*** (kin khâao rǔue yang) — « As-tu déjà mangé ? » veut dire « Comment vas-tu ? »`,
   romanisation: {"ไหม":"mái","มั้ย":"mái","ที่ไหน":"thîi-nǎi","หิว":"hǐw","ใคร":"khrai","นี่อะไร":"nîi à-rai","นี่คืออะไร":"nîi khuue à-rai","นี่อะไรครับ":"nîi à-rai khráp","นี่อะไรคะ":"nîi à-rai khá"},
   exercices: [
     { type: "trous", question: "คุณชอบอาหารไทย___", indice: "(question)", reponses: ["ไหม / มั้ย"] },

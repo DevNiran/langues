@@ -5,8 +5,8 @@ Cours.lecon("thai", {
   vocabulaire: [
     { id: "th.naam-khuen-hai-riip-tak", en: "น้ำขึ้นให้รีบตัก", rom: "náam khûen hâi rîip tàk", fr: "il faut battre le fer quand il est chaud", note: "« quand l'eau monte, dépêche-toi d'en puiser ».", exemple: { en: "น้ำขึ้นให้รีบตักนะ", rom: "náam khûen hâi rîip tàk ná", fr: "Il faut saisir l'occasion." } },
     { id: "th.chaa-chaa-dai-phraa-lem-ngaam", en: "ช้าๆ ได้พร้าเล่มงาม", rom: "cháa-cháa dâi phráa lêm ngaam", fr: "qui va lentement va sûrement", note: "« lentement, on obtient un beau couteau ».", exemple: { en: "ใจเย็นๆช้าๆได้พร้าเล่มงาม", rom: "jai-yen-yen cháa-cháa dâi phráa lêm ngaam", fr: "Du calme : qui va lentement va sûrement." } },
-    { id: "th.khii-chaang-jap-tak-ga-taaen", en: "ขี่ช้างจับตั๊กแตน", rom: "khìi cháang jàp ták-gà-taaen", fr: "sortir l'artillerie lourde pour rien", note: "« monter un éléphant pour attraper une sauterelle ».", exemple: { en: "อย่าขี่ช้างจับตั๊กแตน", rom: "yàa khìi cháang jàp ták-gà-taaen", fr: "N'emploie pas les grands moyens pour si peu." } },
-    { id: "th.greeng-jai", en: "เกรงใจ", rom: "greeng-jai", fr: "ne pas vouloir déranger", exemple: { en: "ไม่ต้องเกรงใจนะ", rom: "mâi tâawng greeng-jai ná", fr: "Ne vous gênez pas." } },
+    { id: "th.khii-chaang-jap-tak-ga-taaen", en: "ขี่ช้างจับตั๊กแตน", rom: "khìi cháang jàp ták-kà-taaen", fr: "sortir l'artillerie lourde pour rien", note: "« monter un éléphant pour attraper une sauterelle ».", exemple: { en: "อย่าขี่ช้างจับตั๊กแตน", rom: "yàa khìi cháang jàp ták-kà-taaen", fr: "N'emploie pas les grands moyens pour si peu." } },
+    { id: "th.greeng-jai", en: "เกรงใจ", rom: "kreeng-jai", fr: "ne pas vouloir déranger", exemple: { en: "ไม่ต้องเกรงใจนะ", rom: "mâi tâawng kreeng-jai ná", fr: "Ne vous gênez pas." } },
     { id: "th.naam-jai", en: "น้ำใจ", rom: "náam-jai", fr: "générosité / gentillesse", note: "« l'eau du cœur ».", exemple: { en: "คนไทยมีน้ำใจ", rom: "khon thai mii náam-jai", fr: "Les Thaïlandais sont généreux." } },
     { id: "th.su-phaa-sit", en: "สุภาษิต", rom: "sù-phaa-sìt", fr: "proverbe", exemple: { en: "ครูสอนสุภาษิตไทย", rom: "khruu sǎawn sù-phaa-sìt thai", fr: "Le professeur enseigne des proverbes thaïs." } },
   ],
@@ -29,7 +29,7 @@ Cours.lecon("thai", {
 
 ## Le goût des mots doublés
 *สวยงาม* sǔay-ngaam, *ร้อนรน, เก็บข้าวเก็บของ* : on double pour le rythme.`,
-  romanisation: {"น้ำใจ":"náam-jai","ไม่ต้องเกรงใจ":"mâi tâawng greeng-jai","ไม่ต้องเกรงใจนะ":"mâi tâawng greeng-jai ná","ไม่ต้องเกรงใจครับ":"mâi tâawng greeng-jai khráp","ไม่ต้องเกรงใจค่ะ":"mâi tâawng greeng-jai khâ"},
+  romanisation: {"น้ำใจ":"náam-jai","ไม่ต้องเกรงใจ":"mâi tâawng kreeng-jai","ไม่ต้องเกรงใจนะ":"mâi tâawng kreeng-jai ná","ไม่ต้องเกรงใจครับ":"mâi tâawng kreeng-jai khráp","ไม่ต้องเกรงใจค่ะ":"mâi tâawng kreeng-jai khâ"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« จับปลาสองมือ »", options: ["courir deux lièvres à la fois", "pêcher avec talent", "s'entraider"], reponse: "courir deux lièvres à la fois" },
     { type: "paires", paires: [["น้ำขึ้นให้รีบตัก", "il faut battre le fer quand il est chaud"], ["ช้าๆ ได้พร้าเล่มงาม", "qui va lentement va sûrement"], ["ขี่ช้างจับตั๊กแตน", "sortir l'artillerie lourde pour rien"], ["เกรงใจ", "ne pas vouloir déranger"], ["น้ำใจ", "générosité / gentillesse"]] },

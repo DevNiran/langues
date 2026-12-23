@@ -16,7 +16,7 @@ Cours.lecon("thai", {
 | 0 *ศูนย์* sǔun | 1 *หนึ่ง* nùeng | 2 *สอง* sǎawng |
 | 3 *สาม* sǎam | 4 *สี่* sìi | 5 *ห้า* hâa |
 | 6 *หก* hòk | 7 *เจ็ด* jèt | 8 *แปด* pàaet |
-| 9 *เก้า* gâo | 10 *สิบ* sìp | |
+| 9 *เก้า* kâo | 10 *สิบ* sìp | |
 
 ## Deux irrégularités, et c'est tout
 | | |

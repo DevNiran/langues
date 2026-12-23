@@ -25,7 +25,7 @@ Cours.lecon("thai", {
   vocabulaire: [
     { id: "th.d.phiu", en: "ผิว", fr: "peau", rom: "phǐu" },
     { id: "th.d.lueat", en: "เลือด", fr: "sang", rom: "lûeat" },
-    { id: "th.d.raang-gaai", en: "ร่างกาย", fr: "corps", rom: "râang-gaai" },
+    { id: "th.d.raang-gaai", en: "ร่างกาย", fr: "corps", rom: "râang-kaai" },
     { id: "th.d.khwaam-jep-puat-jep", en: "ความเจ็บปวด / เจ็บ", fr: "douleur", rom: "khwaam jèp-pùat / jèp" },
     { id: "th.d.khai-2", en: "ไข้", fr: "fièvre", rom: "khâi" },
     { id: "th.d.wat", en: "หวัด", fr: "rhume", rom: "wàt" },

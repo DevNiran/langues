@@ -24,14 +24,14 @@ Cours.lecon("thai", {
   auto: true,
   objectifs: ["Apprendre 9 mots : แก้ม, หน้าผาก, เล็บ…"],
   vocabulaire: [
-    { id: "th.d.gaaem", en: "แก้ม", fr: "joue", rom: "gâaem" },
+    { id: "th.d.gaaem", en: "แก้ม", fr: "joue", rom: "kâaem" },
     { id: "th.d.naa-phaak", en: "หน้าผาก", fr: "front", rom: "nâa-phàak" },
     { id: "th.d.lep", en: "เล็บ", fr: "ongle", rom: "lép" },
     { id: "th.d.khaaw-saawk", en: "ข้อศอก", fr: "coude", rom: "khâaw-sàawk" },
     { id: "th.d.niu-thao", en: "นิ้วเท้า", fr: "orteil", rom: "níu-tháo" },
     { id: "th.d.paawt", en: "ปอด", fr: "poumon", rom: "pàawt" },
-    { id: "th.d.glaam-nuea", en: "กล้ามเนื้อ", fr: "muscle", rom: "glâam-núea" },
-    { id: "th.d.gra-duuk", en: "กระดูก", fr: "os", rom: "grà-dùuk" },
+    { id: "th.d.glaam-nuea", en: "กล้ามเนื้อ", fr: "muscle", rom: "klâam-núea" },
+    { id: "th.d.gra-duuk", en: "กระดูก", fr: "os", rom: "krà-dùuk" },
     { id: "th.d.nuat-khrao", en: "หนวด / เครา", fr: "barbe", rom: "nùat / khrao" },
   ],
 });

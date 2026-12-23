@@ -1,16 +1,16 @@
 Cours.lecon("thai", {
   id: "a2-u06-l01",
-  titre: "En voyage",
-  objectifs: ["Réserver un hôtel", "Acheter un billet", "Signaler un problème"],
+  titre: "À l'hôtel",
+  objectifs: ["Réserver une chambre", "Demander le prix et les services", "Signaler un problème"],
   vocabulaire: [
     { id: "th.haawng-waang", en: "ห้องว่าง", rom: "hâawng wâang", fr: "chambre libre", exemple: { en: "คืนนี้มีห้องว่างไหม", rom: "khuuen níi mii hâawng wâang mái", fr: "Avez-vous une chambre libre pour ce soir ?" } },
     { id: "th.jaawng", en: "จอง", rom: "jaawng", fr: "réserver", exemple: { en: "ผมจองห้องไว้แล้ว", rom: "phǒm jaawng hâawng wái láew", fr: "J'ai réservé une chambre." } },
-    { id: "th.tua-a2-u06-l01", en: "ตั๋ว", rom: "tǔa", fr: "billet", exemple: { en: "ตั๋วไปอยุธยาสองใบ", rom: "tǔa pai à-yút-thá-yaa sǎawng bai", fr: "Deux billets pour Ayutthaya." } },
     { id: "th.sia", en: "เสีย", rom: "sǐa", fr: "en panne / cassé", exemple: { en: "แอร์เสียครับ", rom: "aae sǐa khráp", fr: "La climatisation est en panne." } },
     { id: "th.nang-sue-dooen-thaang", en: "หนังสือเดินทาง", rom: "nǎng-sǔe dooen-thaang", fr: "passeport", exemple: { en: "ขอดูหนังสือเดินทางครับ", rom: "khǎaw duu nǎng-sǔe dooen-thaang khráp", fr: "Votre passeport, s'il vous plaît." } },
-    { id: "th.thiao", en: "เที่ยว", rom: "thîao", fr: "se promener / visiter", exemple: { en: "วันนี้ไปเที่ยวไหนดี", rom: "wan-níi pai thîao nǎi dii", fr: "Où va-t-on se promener aujourd'hui ?" } },
+    { id: "th.kun-jaae", en: "กุญแจ", rom: "kun-jaae", fr: "clé", exemple: { en: "กุญแจห้องอยู่ไหนคะ", rom: "kun-jaae hâawng yùu nǎi khá", fr: "Où est la clé de la chambre ?" } },
+    { id: "th.phaa-chet-tua", en: "ผ้าเช็ดตัว", rom: "phâa chét tua", fr: "serviette de bain", exemple: { en: "ขอผ้าเช็ดตัวอีกผืนครับ", rom: "khǎaw phâa chét tua ìik phǔuen khráp", fr: "Une autre serviette, s'il vous plaît." } },
   ],
-  grammaire: `## À l'hôtel
+  grammaire: `## À la réception
 | Thaï | Français |
 |---|---|
 | *คืนละเท่าไร* khuuen lá thâo-rai | combien la nuit ? |
@@ -21,28 +21,28 @@ Cours.lecon("thai", {
 ## Le mot ละ : par
 *วัน**ละ**ร้อยบาท* (wan lá ráauy bàat) — cent bahts **par** jour
 
-## Transports
-*รถไฟ* train, *รถทัวร์* (rót-thua) car longue distance, *เรือ* (ruea) bateau, *สองแถว* (sǎawng-thǎaew) camionnette à deux bancs
-- *ออกกี่โมง* (àawk gìi moong) — Départ à quelle heure ?
-- *ถึงกี่โมง* (thǔeng gìi moong) — Arrivée ?
+## Signaler un problème : chose + problème
+| | |
+|---|---|
+| *…เสีย* sǐa | en panne |
+| *…หาย* hǎai | perdu : *กุญแจหาย* |
+| *…ไม่ไหล* mâi lǎi | ne coule pas : *น้ำไม่ไหล* |
+| *…เสียงดัง* sǐang dang | bruyant : *ห้องข้างๆเสียงดัง* |
 
-## Au temple
-Épaules et genoux **couverts**, chaussures **enlevées**, ne pointez pas les pieds vers le Bouddha. Une femme ne touche pas un moine.
-
-## Problèmes
-*…หาย* (hǎai) perdu : *กระเป๋าหาย* ; *…เสีย* en panne. Police touristique : **1155**.`,
+## Demander un service
+***ช่วย**…**หน่อย*** : *ช่วยเรียกแท็กซี่หน่อย* (chûai rîak tháek-sîi nòi) — Pouvez-vous appeler un taxi ?`,
   romanisation: {"เสีย":"sǐa","จอง":"jaawng","มีห้องว่างไหม":"mii hâawng wâang mái","มีห้องว่างไหมครับ":"mii hâawng wâang mái khráp","มีห้องว่างไหมคะ":"mii hâawng wâang mái khá"},
   exercices: [
     { type: "trous", question: "แอร์___ครับ", indice: "en panne", reponses: ["เสีย"] },
-    { type: "paires", paires: [["ห้องว่าง", "chambre libre"], ["จอง", "réserver"], ["ตั๋ว", "billet"], ["เสีย", "en panne / cassé"], ["หนังสือเดินทาง", "passeport"]] },
+    { type: "paires", paires: [["ห้องว่าง", "chambre libre"], ["จอง", "réserver"], ["เสีย", "en panne / cassé"], ["หนังสือเดินทาง", "passeport"], ["กุญแจ", "clé"]] },
     { type: "trous", question: "ผม___ห้องไว้แล้ว", indice: "ai réservé", reponses: ["จอง"] },
     { type: "ordre", question: "Avez-vous une chambre libre pour ce soir ?", mots: ["คืนนี้", "มี", "ห้องว่าง", "ไหม"], reponses: ["คืนนี้ มี ห้องว่าง ไหม"] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« คืนละเท่าไร »", options: ["combien la nuit ?", "combien de nuits ?", "quelle nuit ?"], reponse: "combien la nuit ?" },
     { type: "dictee", audio: "ผมจองห้องไว้แล้ว", traduction: "J'ai réservé une chambre.", reponses: ["ผมจองห้องไว้แล้ว"] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« กุญแจหาย »", options: ["la clé est perdue", "la clé est cassée", "la clé est ici"], reponse: "la clé est perdue" },
+    { type: "ecoute", audio: "แอร์เสียครับ", traduction: "La climatisation est en panne.", options: ["แอร์เสียครับ", "ขอดูหนังสือเดินทางครับ", "กุญแจห้องอยู่ไหนคะ"], reponse: "แอร์เสียครับ" },
     { type: "traduction", sens: "fr-en", question: "Avez-vous une chambre libre ?", reponses: ["มีห้องว่างไหม / มีห้องว่างไหมครับ / มีห้องว่างไหมคะ"] },
-    { type: "ecoute", audio: "ตั๋วไปอยุธยาสองใบ", traduction: "Deux billets pour Ayutthaya.", options: ["ตั๋วไปอยุธยาสองใบ", "แอร์เสียครับ", "ขอดูหนังสือเดินทางครับ"], reponse: "ตั๋วไปอยุธยาสองใบ" },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Au temple, il faut", options: ["se déchausser", "garder son chapeau", "parler fort"], reponse: "se déchausser" },
-    { type: "ordre", question: "Où va-t-on se promener aujourd'hui ?", mots: ["วันนี้", "ไป", "เที่ยว", "ไหน", "ดี"], reponses: ["วันนี้ ไป เที่ยว ไหน ดี"] },
-    { type: "dictee", audio: "ขอดูหนังสือเดินทางครับ", traduction: "Votre passeport, s'il vous plaît.", reponses: ["ขอดูหนังสือเดินทางครับ"] },
+    { type: "ordre", question: "Une autre serviette, s'il vous plaît.", mots: ["ขอ", "ผ้าเช็ดตัว", "อีก", "ผืน", "ครับ"], reponses: ["ขอ ผ้าเช็ดตัว อีก ผืน ครับ"] },
+    { type: "dictee", audio: "กุญแจห้องอยู่ไหนคะ", traduction: "Où est la clé de la chambre ?", reponses: ["กุญแจห้องอยู่ไหนคะ"] },
   ],
 });

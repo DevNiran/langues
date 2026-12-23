@@ -10,15 +10,15 @@ Cours.lecon("thai", {
     { id: "th.chan", en: "ฉัน", rom: "chǎn", fr: "je (femme)", note: "Les femmes disent aussi ดิฉัน (dì-chǎn), plus formel.", exemple: { en: "ฉันชื่อแอนนาค่ะ", rom: "chǎn chûue Anna khâ", fr: "Je m'appelle Anna." } },
     { id: "th.chue", en: "ชื่อ", rom: "chûue", fr: "s'appeler / nom" },
     { id: "th.khun", en: "คุณ", rom: "khun", fr: "vous / tu ; M. / Mme (devant le prénom)", note: "On s'adresse aux gens par leur prénom : คุณต้น (M. Ton)." },
-    { id: "th.sabaidiimai", en: "สบายดีไหม", rom: "sà-baai dii mǎi", fr: "ça va ?", note: "ไหม en fin de phrase = question oui / non." },
+    { id: "th.sabaidiimai", en: "สบายดีไหม", rom: "sà-baai dii mái", fr: "ça va ?", note: "ไหม en fin de phrase = question oui / non." },
     { id: "th.sabaidii", en: "สบายดี", rom: "sà-baai dii", fr: "ça va bien" },
-    { id: "th.laeokhunla", en: "แล้วคุณล่ะ", rom: "láeo khun lâ", fr: "et vous ?" },
+    { id: "th.laeokhunla", en: "แล้วคุณล่ะ", rom: "láew khun lâ", fr: "et vous ?" },
     { id: "th.yindii", en: "ยินดีที่ได้รู้จัก", rom: "yin-dii thîi dâi rúu-jàk", fr: "enchanté(e)", note: "Mot à mot : « content d'avoir fait connaissance »." },
-    { id: "th.laakon", en: "ลาก่อน", rom: "laa-kòn", fr: "adieu / au revoir (longue séparation)", note: "Au quotidien, on dit plutôt « สวัสดี » ou « แล้วเจอกัน » (à plus tard)." },
+    { id: "th.laakon", en: "ลาก่อน", rom: "laa-kàawn", fr: "adieu / au revoir (longue séparation)", note: "Au quotidien, on dit plutôt « สวัสดี » ou « แล้วเจอกัน » (à plus tard)." },
   ],
   romanisation: {
-    "ไหม": "mǎi", "สวัสดีค่ะ": "sà-wàt-dii khâ", "ต้น": "Tôn", "แอนนา": "Anna", "ฉัน": "chǎn", "ชื่อ": "chûue", "แอนนา ค่ะ": "Anna khâ",
-    "ฉัน ชื่อ แอนนา ค่ะ": "chǎn chûue Anna khâ", "ค่ะ": "khâ", "สบายดีไหมคะ": "sà-baai dii mǎi khá", "สบายดีครับ แล้วคุณล่ะ": "sà-baai dii khráp, láeo khun lâ",
+    "ไหม": "mái", "สวัสดีค่ะ": "sà-wàt-dii khâ", "ต้น": "Tôn", "แอนนา": "Anna", "ฉัน": "chǎn", "ชื่อ": "chûue", "แอนนา ค่ะ": "Anna khâ",
+    "ฉัน ชื่อ แอนนา ค่ะ": "chǎn chûue Anna khâ", "ค่ะ": "khâ", "สบายดีไหมคะ": "sà-baai dii mái khá", "สบายดีครับ แล้วคุณล่ะ": "sà-baai dii khráp, láew khun lâ",
     "สวัสดีครับ คุณต้น": "sà-wàt-dii khráp, khun Tôn", "ผมชื่อต้นครับ ยินดีที่ได้รู้จัก": "phǒm chûue Tôn khráp, yin-dii thîi dâi rúu-jàk",
   },
   grammaire: `## Un seul mot pour bonjour et au revoir
@@ -44,7 +44,7 @@ Les oublier paraît sec. Seul, **ครับ** / **ค่ะ** veut aussi dire 
 *ผมชื่อต้นครับ* — Je m'appelle Ton. / *ฉันชื่อแอนนาค่ะ* — Je m'appelle Anna.
 
 ## Poser une question oui / non
-On ajoute **ไหม** (mǎi) à la fin : *สบายดีไหม* — ça va ? La réponse reprend le mot : *สบายดี* — ça va bien.
+On ajoute **ไหม** (mái) à la fin : *สบายดีไหม* — ça va ? La réponse reprend le mot : *สบายดี* — ça va bien.
 
 ## Comment lire le thaï ?
 Le thaï a son propre alphabet et **n'écrit pas d'espaces entre les mots**. Sous chaque mot, vous voyez sa lecture en lettres latines ; les accents indiquent le **ton** (à bas, â descendant, á haut, ǎ montant, sans accent : moyen). Vous pouvez **répondre en lettres latines**, avec ou sans accents. L'alphabet commence à la leçon suivante.`,

@@ -3,12 +3,12 @@ Cours.lecon("thai", {
   titre: "Quelle heure est-il ?",
   objectifs: ["Demander l'heure", "Dire l'heure à la thaïe", "Connaître l'heure officielle"],
   vocabulaire: [
-    { id: "th.gii-moong", en: "กี่โมง", rom: "gìi moong", fr: "quelle heure", exemple: { en: "ตอนนี้กี่โมงแล้ว", rom: "taawn-níi gìi moong láew", fr: "Quelle heure est-il ?" } },
+    { id: "th.gii-moong", en: "กี่โมง", rom: "kìi moong", fr: "quelle heure", exemple: { en: "ตอนนี้กี่โมงแล้ว", rom: "taawn-níi kìi moong láew", fr: "Quelle heure est-il ?" } },
     { id: "th.moong-chaao", en: "โมงเช้า", rom: "moong cháao", fr: "heure(s) du matin", exemple: { en: "ผมตื่นเจ็ดโมงเช้า", rom: "phǒm tùuen jèt moong cháao", fr: "Je me réveille à sept heures du matin." } },
-    { id: "th.thiang", en: "เที่ยง", rom: "thîang", fr: "midi", exemple: { en: "เจอกันตอนเที่ยง", rom: "jooe gan taawn thîang", fr: "On se voit à midi." } },
+    { id: "th.thiang", en: "เที่ยง", rom: "thîang", fr: "midi", exemple: { en: "เจอกันตอนเที่ยง", rom: "jooe kan taawn thîang", fr: "On se voit à midi." } },
     { id: "th.baai", en: "บ่าย", rom: "bàai", fr: "après-midi", exemple: { en: "ประชุมบ่ายสองโมง", rom: "prà-chum bàai sǎawng moong", fr: "Réunion à deux heures de l'après-midi." } },
     { id: "th.thum", en: "ทุ่ม", rom: "thûm", fr: "(heures du soir, de 19 h à 23 h)", note: "2 thûm = 20 h.", exemple: { en: "หนังเริ่มสองทุ่ม", rom: "nǎng rôoem sǎawng thûm", fr: "Le film commence à vingt heures." } },
-    { id: "th.khrueng", en: "ครึ่ง", rom: "khrûeng", fr: "demie", exemple: { en: "หกโมงครึ่งเจอกัน", rom: "hòk moong khrûeng jooe gan", fr: "On se voit à six heures et demie." } },
+    { id: "th.khrueng", en: "ครึ่ง", rom: "khrûeng", fr: "demie", exemple: { en: "หกโมงครึ่งเจอกัน", rom: "hòk moong khrûeng jooe kan", fr: "On se voit à six heures et demie." } },
   ],
   grammaire: `## La journée en morceaux de six heures
 | Moment | Modèle | Exemple |
@@ -25,11 +25,11 @@ Cours.lecon("thai", {
 Le soir, on **repart de 1** : 19 h = *หนึ่งทุ่ม*. Autrefois, on frappait un tambour (*ทุ่ม*) la nuit et un gong (*โมง*) le jour.
 
 ## L'heure officielle, plus simple
-nombre sur 24 + *นาฬิกา* (naa-lí-gaa) : 20 h = *ยี่สิบนาฬิกา* — gares, radio.
+nombre sur 24 + *นาฬิกา* (naa-lí-kaa) : 20 h = *ยี่สิบนาฬิกา* — gares, radio.
 
 ## Et les minutes
 *สองทุ่ม**ยี่สิบนาที*** (sǎawng thûm yîi-sìp naa-thii) — 20 h 20`,
-  romanisation: {"บ่ายสองโมง":"bàai sǎawng moong","สองทุ่ม":"sǎawng thûm","ตีสอง":"tii sǎawng","กี่โมงแล้ว":"gìi moong láew","ตอนนี้กี่โมง":"taawn-níi gìi moong","ตอนนี้กี่โมงแล้ว":"taawn-níi gìi moong láew","กี่โมง":"gìi moong","เที่ยง":"thîang"},
+  romanisation: {"บ่ายสองโมง":"bàai sǎawng moong","สองทุ่ม":"sǎawng thûm","ตีสอง":"tii sǎawng","กี่โมงแล้ว":"kìi moong láew","ตอนนี้กี่โมง":"taawn-níi kìi moong","ตอนนี้กี่โมงแล้ว":"taawn-níi kìi moong láew","กี่โมง":"kìi moong","เที่ยง":"thîang"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« สองทุ่ม »", options: ["20 h", "14 h", "2 h"], reponse: "20 h" },
     { type: "paires", paires: [["กี่โมง", "quelle heure"], ["โมงเช้า", "heure(s) du matin"], ["เที่ยง", "midi"], ["บ่าย", "après-midi"], ["ทุ่ม", "(heures du soir, de 19 h à 23 h)"]] },

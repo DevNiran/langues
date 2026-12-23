@@ -3,7 +3,7 @@ Cours.lecon("thai", {
   titre: "Syllabes vivantes et mortes",
   objectifs: ["Reconnaître une syllabe vivante ou morte", "Trouver le ton sans accent écrit", "Employer les marques de ton"],
   vocabulaire: [
-    { id: "th.maa", en: "มา", rom: "maa", fr: "venir", note: "Syllabe vivante, ton moyen.", exemple: { en: "คุณมากับใคร", rom: "khun maa gàp khrai", fr: "Avec qui viens-tu ?" } },
+    { id: "th.maa", en: "มา", rom: "maa", fr: "venir", note: "Syllabe vivante, ton moyen.", exemple: { en: "คุณมากับใคร", rom: "khun maa kàp khrai", fr: "Avec qui viens-tu ?" } },
     { id: "th.rak", en: "รัก", rom: "rák", fr: "aimer", note: "Syllabe morte, voyelle courte : ton haut.", exemple: { en: "ผมรักคุณ", rom: "phǒm rák khun", fr: "Je t'aime." } },
     { id: "th.maak", en: "มาก", rom: "mâak", fr: "beaucoup / très", note: "Syllabe morte, voyelle longue : ton descendant.", exemple: { en: "วันนี้ร้อนมาก", rom: "wan-níi ráawn mâak", fr: "Il fait très chaud aujourd'hui." } },
     { id: "th.paak", en: "ปาก", rom: "pàak", fr: "bouche", note: "Classe moyenne + morte : ton bas.", exemple: { en: "อ้าปากหน่อยครับ", rom: "âa pàak nòi khráp", fr: "Ouvrez un peu la bouche." } },
@@ -33,7 +33,7 @@ Cours.lecon("thai", {
 *๊* (haut) et *๋* (montant) ne vont que sur la classe **moyenne**.
 
 ## Un mot sur la romanisation
-Il n'existe pas d'orthographe unique : *ก* s'écrit **g** ou **k**, le « o ouvert » **o** ou **aaw**. Le site accepte les façons courantes.`,
+Il n'existe pas d'orthographe unique. Ce site écrit toujours *ก* avec **k** et le « o ouvert » long avec **aaw** ; ailleurs, vous verrez aussi **g** et **o**. Vos réponses sont acceptées des deux façons.`,
   romanisation: {"ผมรักคุณ":"phǒm rák khun","ผมรักคุณครับ":"phǒm rák khun khráp","มาก":"mâak"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« รัก » est une syllabe", options: ["morte", "vivante", "muette"], reponse: "morte" },

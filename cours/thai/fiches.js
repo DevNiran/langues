@@ -15,7 +15,7 @@ Pour compter, l'ordre est : **nom + nombre + classificateur**.
 
 En cas de doute pour un petit objet : *อัน* (an).`,
 pluriel: `# L'ordre des mots
-La phrase suit le français : sujet, verbe, objet. *ผมกินข้าว* (phǒm gin khâao) — Je mange du riz, je mange.
+La phrase suit le français : sujet, verbe, objet. *ผมกินข้าว* (phǒm kin khâao) — Je mange du riz, je mange.
 
 ## Tout ce qui précise se place après le nom
 - *บ้านใหญ่* (bâan yài) — grande maison
@@ -26,7 +26,7 @@ La phrase suit le français : sujet, verbe, objet. *ผมกินข้าว*
 - *ผมมีแมว* (phǒm mii maaeo) — J'ai un chat.
 - *ไม่มี* (mâi mii) — il n'y en a pas
 
-*และ* (láe) = et, *กับ* (gàp) = avec, et à l'oral aussi « et ».
+*และ* (láe) = et, *กับ* (kàp) = avec, et à l'oral aussi « et ».
 
 Pas d'espace entre les mots : l'espace sépare plutôt les phrases.`,
 adjectifs: `# Les adjectifs et la comparaison
@@ -37,19 +37,19 @@ L'adjectif se place **après le nom** et sert aussi de verbe : pas besoin de « 
 | Sens | Thaï | Exemple |
 |---|---|---|
 | très | มาก (mâak) | *สวยมาก* (sǔay mâak) très beau |
-| plus… que | กว่า (gwàa) | *ใหญ่กว่า* (yài gwàa) plus grand |
+| plus… que | กว่า (kwàa) | *ใหญ่กว่า* (yài kwàa) plus grand |
 | le plus… | ที่สุด (thîi-sùt) | *ใหญ่ที่สุด* (yài thîi-sùt) le plus grand |
-| trop | เกินไป (gooen-pai) | *แพงเกินไป* (phaaeng gooen-pai) trop cher |
+| trop | เกินไป (kooen-pai) | *แพงเกินไป* (phaaeng kooen-pai) trop cher |
 
 N'utilisez pas *เป็น* (pen, être) devant un adjectif.`,
 present: `# Les verbes ne se conjuguent pas
-*ผมกิน* (phǒm gin) je mange, *เขากิน* (khǎo gin) il mange : le verbe ne change jamais.
+*ผมกิน* (phǒm kin) je mange, *เขากิน* (khǎo kin) il mange : le verbe ne change jamais.
 
 ## Négation : ไม่ (mâi) devant le verbe
-*ไม่กิน* (mâi gin) — ne pas manger
+*ไม่กิน* (mâi kin) — ne pas manger
 
-## En train de : กำลัง (gam-lang)
-*เขากำลังกิน* (khǎo gam-lang gin) — Il est en train de manger.
+## En train de : กำลัง (kam-lang)
+*เขากำลังกิน* (khǎo kam-lang kin) — Il est en train de manger.
 
 ## Trois verbes « être »
 | Verbe | Emploi | Exemple |
@@ -62,9 +62,9 @@ Le verbe ne change pas. On ajoute un petit mot si c'est utile :
 
 | Mot | Sens | Exemple |
 |---|---|---|
-| แล้ว (láew), à la fin | c'est fait, déjà | *กินแล้ว* (gin láew) j'ai déjà mangé |
+| แล้ว (láew), à la fin | c'est fait, déjà | *กินแล้ว* (kin láew) j'ai déjà mangé |
 | เคย (khooei), avant | avoir déjà vécu | *เคยไปเมืองไทย* (khooei pai mueang-thai) être déjà allé en Thaïlande |
-| ยังไม่ (yang mâi) | pas encore | *ยังไม่กิน* (yang mâi gin) pas encore mangé |
+| ยังไม่ (yang mâi) | pas encore | *ยังไม่กิน* (yang mâi kin) pas encore mangé |
 
 Un mot de temps suffit souvent : *เมื่อวานผมไปตลาด* (mûea-waan phǒm pai tà-làat) — Hier, je suis allé au marché.
 
@@ -76,11 +76,11 @@ On met **จะ** (jà) devant le verbe :
 
 | Mot | Sens | Exemple |
 |---|---|---|
-| อยาก (yàak) | avoir envie de | *อยากกิน* (yàak gin) avoir envie de manger |
+| อยาก (yàak) | avoir envie de | *อยากกิน* (yàak kin) avoir envie de manger |
 | ต้อง (tâawng) | devoir | *ต้องไป* (tâawng pai) il faut y aller |
-| กำลังจะ (gam-lang jà) | être sur le point de | *กำลังจะไป* (gam-lang jà pai) |
+| กำลังจะ (kam-lang jà) | être sur le point de | *กำลังจะไป* (kam-lang jà pai) |
 
-Avec un nom, « vouloir » se dit *อยากได้* (yàak dâi) ou, plus poli, *ต้องการ* (tâawng-gaan).
+Avec un nom, « vouloir » se dit *อยากได้* (yàak dâi) ou, plus poli, *ต้องการ* (tâawng-kaan).
 
 Pouvoir : *ได้* (dâi) **après** le verbe. *ไปได้* (pai dâi) — je peux y aller.`,
 questions: `# Poser une question
@@ -93,7 +93,7 @@ On répond en répétant le verbe : *ไป* (pai) oui, *ไม่ไป* (mâi 
 | *อะไร* (à-rai) | quoi | *เมื่อไหร่* (mûea-rài) | quand |
 | *ใคร* (khrai) | qui | *ทำไม* (tham-mai) | pourquoi |
 | *ที่ไหน* (thîi-nǎi) | où | *ยังไง* (yang-ngai) | comment |
-| *เท่าไร* (thâo-rai) | combien (prix) | *กี่* (gìi) | combien (nombre) |
+| *เท่าไร* (thâo-rai) | combien (prix) | *กี่* (kìi) | combien (nombre) |
 
 Le mot se place **à la fin** : *ห้องน้ำอยู่ที่ไหน* (hâawng-náam yùu thîi-nǎi) — Où sont les toilettes ?`,
 pronoms: `# Les pronoms
@@ -133,7 +133,7 @@ Premier, deuxième : *ที่* (thîi) + nombre. *ที่หนึ่ง* (t
 
 Astuce : 555 se lit « hâa hâa hâa » et veut dire « mdr ».`,
 temps: `# L'heure et les dates
-Sur les horaires, on compte sur 24 h avec *นาฬิกา* (naa-lí-gaa). À l'oral, la journée est découpée :
+Sur les horaires, on compte sur 24 h avec *นาฬิกา* (naa-lí-kaa). À l'oral, la journée est découpée :
 
 | Moment | Thaï |
 |---|---|
@@ -159,11 +159,11 @@ lieux: `# Dire où
 | *ที่* (thîi) | à | *ข้างหน้า* (khâang-nâa) | devant |
 | *ใน* (nai) | dans | *ข้างหลัง* (khâang-lǎng) | derrière |
 | *บน* (bon) | sur | *ข้างๆ* (khâang-khâang) | à côté |
-| *ใต้* (tâi) | sous | *ใกล้* (glâi) | près |
+| *ใต้* (tâi) | sous | *ใกล้* (klâi) | près |
 
 *แมวอยู่ใต้โต๊ะ* (maaeo yùu tâi tó) — Le chat est sous la table.
 
-Attention : *ใกล้* (glâi, ton descendant) = **près**, *ไกล* (glai, ton moyen) = **loin** !
+Attention : *ใกล้* (klâi, ton descendant) = **près**, *ไกล* (klai, ton moyen) = **loin** !
 
 ## Aller
 *ไปตลาด* (pai tà-làat) — aller au marché, sans préposition.`,
@@ -173,7 +173,7 @@ Terminez vos phrases par *ครับ* (khráp) si vous êtes un homme, *ค่
 ## Entre amis
 - *จ้ะ* (jâ), *นะ* (ná) — adoucissent la phrase
 - *เจ๋ง* (jěng) — cool
-- *กู, มึง* (guu, mueng) — je, tu : très grossier avec un inconnu, normal entre amis très proches
+- *กู, มึง* (kuu, mueng) — je, tu : très grossier avec un inconnu, normal entre amis très proches
 
 ## À ne jamais prendre à la légère
 Critiquer la **famille royale** est un crime en Thaïlande. Évitez aussi d'élever la voix ou de toucher la tête de quelqu'un.`,

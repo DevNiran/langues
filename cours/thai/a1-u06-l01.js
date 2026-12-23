@@ -3,9 +3,9 @@ Cours.lecon("thai", {
   titre: "Passé, présent, futur",
   objectifs: ["Dire qu'une action est faite", "Annoncer le futur", "Dire qu'on est en train de faire"],
   vocabulaire: [
-    { id: "th.laew", en: "แล้ว", rom: "láew", fr: "déjà / (action faite)", exemple: { en: "ผมกินข้าวแล้ว", rom: "phǒm gin khâao láew", fr: "J'ai déjà mangé." } },
+    { id: "th.laew", en: "แล้ว", rom: "láew", fr: "déjà / (action faite)", exemple: { en: "ผมกินข้าวแล้ว", rom: "phǒm kin khâao láew", fr: "J'ai déjà mangé." } },
     { id: "th.ja", en: "จะ", rom: "jà", fr: "(futur)", exemple: { en: "พรุ่งนี้ฉันจะไปทะเล", rom: "phrûng-níi chǎn jà pai thá-lee", fr: "Demain, j'irai à la mer." } },
-    { id: "th.gam-lang", en: "กำลัง", rom: "gam-lang", fr: "être en train de", exemple: { en: "เขากำลังนอนอยู่", rom: "khǎo gam-lang naawn yùu", fr: "Il est en train de dormir." } },
+    { id: "th.gam-lang", en: "กำลัง", rom: "kam-lang", fr: "être en train de", exemple: { en: "เขากำลังนอนอยู่", rom: "khǎo kam-lang naawn yùu", fr: "Il est en train de dormir." } },
     { id: "th.yang-mai", en: "ยังไม่", rom: "yang mâi", fr: "pas encore", exemple: { en: "ผมยังไม่หิว", rom: "phǒm yang mâi hǐw", fr: "Je n'ai pas encore faim." } },
     { id: "th.muea-waan", en: "เมื่อวาน", rom: "mûea-waan", fr: "hier", exemple: { en: "เมื่อวานฝนตก", rom: "mûea-waan fǒn tòk", fr: "Hier, il a plu." } },
     { id: "th.tham-ngaan", en: "ทำงาน", rom: "tham-ngaan", fr: "travailler", exemple: { en: "วันนี้ไม่ทำงาน", rom: "wan-níi mâi tham-ngaan", fr: "Je ne travaille pas aujourd'hui." } },
@@ -35,7 +35,7 @@ Cours.lecon("thai", {
 
 ## Hier soir, ce soir
 *เมื่อคืน* (mûea-khuuen) hier soir, *คืนนี้* (khuuen níi) ce soir`,
-  romanisation: {"แล้ว":"láew","จะ":"jà","กำลัง":"gam-lang","เมื่อวานฝนตก":"mûea-waan fǒn tòk","เมื่อวานนี้ฝนตก":"mûea-waan níi fǒn tòk"},
+  romanisation: {"แล้ว":"láew","จะ":"jà","กำลัง":"kam-lang","เมื่อวานฝนตก":"mûea-waan fǒn tòk","เมื่อวานนี้ฝนตก":"mûea-waan níi fǒn tòk"},
   exercices: [
     { type: "trous", question: "ผมกินข้าว___", indice: "déjà", reponses: ["แล้ว"] },
     { type: "paires", paires: [["แล้ว", "déjà / (action faite)"], ["จะ", "(futur)"], ["กำลัง", "être en train de"], ["ยังไม่", "pas encore"], ["เมื่อวาน", "hier"]] },

@@ -7,14 +7,14 @@ Cours.lecon("thai", {
     { id: "th.thaan", en: "ทาน", rom: "thaan", fr: "manger (poli)", exemple: { en: "ทานข้าวหรือยังคะ", rom: "thaan khâao rǔue yang khá", fr: "Avez-vous mangé ?" } },
     { id: "th.thaan-c1-u01-l01", en: "ท่าน", rom: "thâan", fr: "vous (très respectueux)", exemple: { en: "ท่านผู้โดยสารโปรดทราบ", rom: "thâan phûu-dooi-sǎan pròot sâap", fr: "Mesdames et Messieurs les passagers, votre attention." } },
     { id: "th.saap", en: "ทราบ", rom: "sâap", fr: "savoir (poli)", exemple: { en: "ขอโทษผมไม่ทราบครับ", rom: "khǎaw-thôot phǒm mâi sâap khráp", fr: "Excusez-moi, je ne sais pas." } },
-    { id: "th.phra", en: "พระ", rom: "phrá", fr: "moine", note: "Pour un moine, « manger » se dit ฉัน.", exemple: { en: "พระกำลังฉันอาหาร", rom: "phrá gam-lang chǎn aa-hǎan", fr: "Le moine est en train de manger." } },
+    { id: "th.phra", en: "พระ", rom: "phrá", fr: "moine", note: "Pour un moine, « manger » se dit ฉัน.", exemple: { en: "พระกำลังฉันอาหาร", rom: "phrá kam-lang chǎn aa-hǎan", fr: "Le moine est en train de manger." } },
     { id: "th.raa-chaa-sap", en: "ราชาศัพท์", rom: "raa-chaa-sàp", fr: "langue royale", exemple: { en: "ข่าวในพระราชสำนักใช้ราชาศัพท์", rom: "khàao nai phrá-râat-chá-sǎm-nák chái raa-chaa-sàp", fr: "Les nouvelles de la Cour emploient la langue royale." } },
   ],
   grammaire: `## « Manger », du plus familier au plus élevé
 | Niveau | Mot |
 |---|---|
 | grossier | *แดก* dàaek |
-| courant | *กิน* gin |
+| courant | *กิน* kin |
 | poli | *ทาน* thaan |
 | formel | *รับประทาน* |
 | pour un moine | *ฉัน* chǎn |
@@ -36,7 +36,7 @@ On l'appelle *หลวงพ่อ* (lǔang phâaw) ou *พระอาจา�
 3. des mots khmers et sanskrits
 
 On la **comprend** (télévision, musées) ; on ne l'emploie presque jamais. Respect de rigueur : l'offense à la famille royale est punie par la loi.`,
-  romanisation: {"ฉัน":"chǎn","กิน":"gin","เสวย":"sà-wǒoei","ทราบ":"sâap","ตาย":"taai","ทาน":"thaan","ทานข้าวหรือยังคะ":"thaan khâao rǔue yang khá","กินข้าวหรือยังคะ":"gin khâao rǔue yang khá"},
+  romanisation: {"ฉัน":"chǎn","กิน":"kin","เสวย":"sà-wǒoei","ทราบ":"sâap","ตาย":"taai","ทาน":"thaan","ทานข้าวหรือยังคะ":"thaan khâao rǔue yang khá","กินข้าวหรือยังคะ":"kin khâao rǔue yang khá"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Pour un moine, « manger » se dit", options: ["ฉัน", "กิน", "เสวย"], reponse: "ฉัน" },
     { type: "paires", paires: [["รับประทาน", "manger (formel)"], ["ทาน", "manger (poli)"], ["ท่าน", "vous (très respectueux)"], ["ทราบ", "savoir (poli)"], ["พระ", "moine"]] },

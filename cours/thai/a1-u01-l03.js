@@ -11,7 +11,7 @@ Cours.lecon("thai", {
     { id: "th.fai", en: "ไฟ", rom: "fai", fr: "feu / lumière" },
     { id: "th.rao", en: "เรา", rom: "rao", fr: "nous" },
     { id: "th.khao", en: "เขา", rom: "khǎo", fr: "il / elle" },
-    { id: "th.maeo", en: "แมว", rom: "maeo", fr: "chat" },
+    { id: "th.maaew", en: "แมว", rom: "maaew", fr: "chat" },
     { id: "th.chaa", en: "ชา", rom: "chaa", fr: "thé" },
     { id: "th.thai", en: "ไทย", rom: "thai", fr: "thaï / Thaïlande", note: "ท = t avec un souffle ; le ย final ne se prononce pas ici.", exemple: { en: "เมืองไทย", rom: "mueang thai", fr: "la Thaïlande" } },
     { id: "th.thalee", en: "ทะเล", rom: "thá-lee", fr: "mer" },
@@ -47,7 +47,7 @@ Astuce : **ห** muet devant une consonne basse (ม, น, ง, ย, ร, ล, �
 ## Les voyelles écrites devant
 Ces voyelles **s'écrivent avant** la consonne mais **se prononcent après** :
 - **เ-** = e : *เล* (lee)
-- **แ-** = ae (è ouvert) : *แมว* (maeo, chat)
+- **แ-** = ae (è ouvert) : *แมว* (maaew, chat)
 - **โ-** = o long
 - **ไ-** / **ใ-** = ai : *ไป* (pai)
 - **เ-า** = ao : *เรา* (rao)`,

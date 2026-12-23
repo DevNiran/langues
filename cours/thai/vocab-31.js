@@ -17,7 +17,7 @@ Cours.lecon("thai", {
     { id: "th.d.wai-fai", en: "ไวไฟ", fr: "wifi", rom: "wai-fai" },
     { id: "th.d.baet-tooe-rii", en: "แบตเตอรี่", fr: "batterie", rom: "bàet-tooe-rîi" },
     { id: "th.d.thii-chaat", en: "ที่ชาร์จ", fr: "chargeur", rom: "thîi-cháat" },
-    { id: "th.d.glaawng-thaai-ruup", en: "กล้องถ่ายรูป", fr: "appareil photo", rom: "glâawng thàai-rûup" },
+    { id: "th.d.glaawng-thaai-ruup", en: "กล้องถ่ายรูป", fr: "appareil photo", rom: "klâawng thàai-rûup" },
   ],
 });
 Cours.lecon("thai", {

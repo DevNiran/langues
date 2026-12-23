@@ -9,7 +9,7 @@ Cours.lecon("thai", {
     { id: "th.dii", en: "ดี", rom: "dii", fr: "bon / bien", note: "ด (d) + ◌ี (ii), placé au-dessus." },
     { id: "th.d.nguu", en: "งู", rom: "nguu", fr: "serpent", note: "ง (ng) + ◌ู (uu), placé en dessous." },
     { id: "th.d.plaa", en: "ปลา", rom: "plaa", fr: "poisson", note: "ป (p) + ล (l) + า (aa)." },
-    { id: "th.maeo", en: "แมว", rom: "maeo", fr: "chat", note: "แ (ae) s'écrit avant ม (m), mais se lit après." },
+    { id: "th.maaew", en: "แมว", rom: "maaew", fr: "chat", note: "แ (ae) s'écrit avant ม (m), mais se lit après." },
     { id: "th.kai", en: "ไก่", rom: "kài", fr: "poulet", note: "ไ (ai) s'écrit avant ก (k). Le petit signe ◌่ donne un ton bas." },
     { id: "th.baan", en: "บ้าน", rom: "bâan", fr: "maison", note: "บ (b) + า (aa) + น (n), avec le signe de ton ◌้." },
   ],
@@ -185,7 +185,7 @@ Le ton dépend du signe **et** de la classe de la consonne. **Ne l'apprenez pas 
 |---|---|---|
 | *ตา* | ต t + า aa | taa, œil |
 | *บ้าน* | บ b + า aa + น n | bâan, maison |
-| *แมว* | ม m + แ ae + ว w | maeo, chat |
+| *แมว* | ม m + แ ae + ว w | maaew, chat |
 | *ปลา* | ป p + ล l + า aa | plaa, poisson |
 
 À la fin d'une syllabe, il ne reste que **8 sons consonnes** : k, t, p, n, ng, m, y, w. Une lettre peut donc changer : **ร** et **ล** se lisent alors **n**, **ส** et **จ** se lisent **t**.

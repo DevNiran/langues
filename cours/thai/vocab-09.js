@@ -6,7 +6,7 @@ Cours.lecon("thai", {
   auto: true,
   objectifs: ["Apprendre 8 mots : กาแฟ, นม, ขนมปัง…"],
   vocabulaire: [
-    { id: "th.d.gaa-faae", en: "กาแฟ", fr: "café", rom: "gaa-faae" },
+    { id: "th.d.gaa-faae", en: "กาแฟ", fr: "café", rom: "kaa-faae" },
     { id: "th.d.nom", en: "นม", fr: "lait", rom: "nom" },
     { id: "th.d.kha-nom-pang", en: "ขนมปัง", fr: "pain", rom: "khà-nǒm-pang" },
     { id: "th.d.nuea", en: "เนื้อ", fr: "viande", rom: "núea" },
@@ -24,7 +24,7 @@ Cours.lecon("thai", {
   vocabulaire: [
     { id: "th.d.phak", en: "ผัก", fr: "légume", rom: "phàk" },
     { id: "th.d.nam-taan", en: "น้ำตาล", fr: "sucre", rom: "nám-taan" },
-    { id: "th.d.gluea", en: "เกลือ", fr: "sel", rom: "gluea" },
+    { id: "th.d.gluea", en: "เกลือ", fr: "sel", rom: "kluea" },
     { id: "th.d.bia", en: "เบียร์", fr: "bière", rom: "bia" },
     { id: "th.d.wai", en: "ไวน์", fr: "vin", rom: "wai" },
     { id: "th.d.mue-aa-haan-aa-haan", en: "มื้ออาหาร / อาหาร", fr: "repas / nourriture", rom: "múe aa-hǎan / aa-hǎan" },

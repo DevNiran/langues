@@ -7,14 +7,14 @@ Cours.lecon("thai", {
     { id: "th.liao-saai", en: "เลี้ยวซ้าย", rom: "líao sáai", fr: "tourner à gauche", exemple: { en: "เลี้ยวซ้ายที่ไฟแดง", rom: "líao sáai thîi fai-daaeng", fr: "Tournez à gauche au feu rouge." } },
     { id: "th.liao-khwaa", en: "เลี้ยวขวา", rom: "líao khwǎa", fr: "tourner à droite", exemple: { en: "แล้วเลี้ยวขวานะครับ", rom: "láew líao khwǎa ná khráp", fr: "Puis tournez à droite." } },
     { id: "th.trong-pai", en: "ตรงไป", rom: "trong pai", fr: "tout droit", exemple: { en: "เดินตรงไปสองร้อยเมตร", rom: "dooen trong pai sǎawng ráauy méet", fr: "Marchez tout droit sur deux cents mètres." } },
-    { id: "th.glai", en: "ใกล้", rom: "glâi", fr: "près", note: "Attention : ไกล (glai), ton moyen, veut dire « loin » !", exemple: { en: "โรงแรมอยู่ใกล้ทะเล", rom: "roong-raaem yùu glâi thá-lee", fr: "L'hôtel est près de la mer." } },
+    { id: "th.glai", en: "ใกล้", rom: "klâi", fr: "près", note: "Attention : ไกล (glai), ton moyen, veut dire « loin » !", exemple: { en: "โรงแรมอยู่ใกล้ทะเล", rom: "roong-raaem yùu klâi thá-lee", fr: "L'hôtel est près de la mer." } },
     { id: "th.jaawt-thii-nii", en: "จอดที่นี่", rom: "jàawt thîi-nîi", fr: "arrêtez-vous ici", exemple: { en: "จอดที่นี่ได้เลยครับ", rom: "jàawt thîi-nîi dâi looei khráp", fr: "Vous pouvez vous arrêter ici." } },
   ],
   grammaire: `## Près ou loin ? Tout est dans le ton
 | | Ton | Sens |
 |---|---|---|
-| *ใกล้* **glâi** | descendant | **près** |
-| *ไกล* **glai** | moyen | **loin** |
+| *ใกล้* **klâi** | descendant | **près** |
+| *ไกล* **klai** | moyen | **loin** |
 
 ## Se déplacer
 | Thaï | Français |
@@ -34,7 +34,7 @@ Cours.lecon("thai", {
 
 ## En : นั่ง
 ***นั่ง**รถไฟไป* (nâng rót-fai pai) — y aller en train (« assis »)`,
-  romanisation: {"เลี้ยวขวา":"líao khwǎa","เลี้ยวซ้าย":"líao sáai","ตรงไป":"trong pai","ไปสนามบินครับ":"pai sà-nǎam-bin khráp","ไปสนามบินค่ะ":"pai sà-nǎam-bin khâ","ไปสนามบิน":"pai sà-nǎam-bin","โรงแรมอยู่ใกล้ทะเล":"roong-raaem yùu glâi thá-lee"},
+  romanisation: {"เลี้ยวขวา":"líao khwǎa","เลี้ยวซ้าย":"líao sáai","ตรงไป":"trong pai","ไปสนามบินครับ":"pai sà-nǎam-bin khráp","ไปสนามบินค่ะ":"pai sà-nǎam-bin khâ","ไปสนามบิน":"pai sà-nǎam-bin","โรงแรมอยู่ใกล้ทะเล":"roong-raaem yùu klâi thá-lee"},
   exercices: [
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« ใกล้ » (glâi)", options: ["près", "loin", "à gauche"], reponse: "près" },
     { type: "paires", paires: [["ไปทางไหน", "par où va-t-on"], ["เลี้ยวซ้าย", "tourner à gauche"], ["เลี้ยวขวา", "tourner à droite"], ["ตรงไป", "tout droit"], ["ใกล้", "près"]] },

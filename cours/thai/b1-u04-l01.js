@@ -6,9 +6,9 @@ Cours.lecon("thai", {
     { id: "th.phaa-saa", en: "ภาษา", rom: "phaa-sǎa", fr: "langue", note: "ษ, lettre rare, se lit « s ».", exemple: { en: "ภาษาไทยมีห้าเสียง", rom: "phaa-sǎa thai mii hâa sǐang", fr: "La langue thaïe a cinq tons." } },
     { id: "th.pra-theet", en: "ประเทศ", rom: "prà-thêet", fr: "pays", note: "ศ final se dit « t ».", exemple: { en: "ประเทศไทยสวยมาก", rom: "prà-thêet thai sǔay mâak", fr: "La Thaïlande est très belle." } },
     { id: "th.dek-dek", en: "เด็กๆ", rom: "dèk-dèk", fr: "les enfants", note: "ๆ répète le mot.", exemple: { en: "เด็กๆเล่นในสวน", rom: "dèk-dèk lên nai sǔan", fr: "Les enfants jouent dans le jardin." } },
-    { id: "th.grung-theep-b1-u04-l01", en: "กรุงเทพฯ", rom: "grung-thêep", fr: "Bangkok (abrégé)", note: "ฯ : le nom complet est bien plus long !", exemple: { en: "กรุงเทพฯเป็นเมืองหลวง", rom: "grung-thêep pen mueang-lǔang", fr: "Bangkok est la capitale." } },
+    { id: "th.grung-theep-b1-u04-l01", en: "กรุงเทพฯ", rom: "krung-thêep", fr: "Bangkok (abrégé)", note: "ฯ : le nom complet est bien plus long !", exemple: { en: "กรุงเทพฯเป็นเมืองหลวง", rom: "krung-thêep pen mueang-lǔang", fr: "Bangkok est la capitale." } },
     { id: "th.rue-duu", en: "ฤดู", rom: "rúe-duu", fr: "saison", note: "ฤ se lit « rue ».", exemple: { en: "ฤดูฝนเริ่มเดือนมิถุนา", rom: "rúe-duu fǒn rôoem duean mí-thù-naa", fr: "La saison des pluies commence en juin." } },
-    { id: "th.sat", en: "สัตว์", rom: "sàt", fr: "animal", note: "ว์ est muet.", exemple: { en: "สวนสัตว์อยู่ไกลไหม", rom: "sǔan sàt yùu glai mái", fr: "Le zoo est-il loin ?" } },
+    { id: "th.sat", en: "สัตว์", rom: "sàt", fr: "animal", note: "ว์ est muet.", exemple: { en: "สวนสัตว์อยู่ไกลไหม", rom: "sǔan sàt yùu klai mái", fr: "Le zoo est-il loin ?" } },
   ],
   grammaire: `## 44 consonnes, 21 sons
 Les doublons viennent du **pali** et du **sanskrit** :
@@ -34,7 +34,7 @@ Les doublons viennent du **pali** et du **sanskrit** :
 
 ## Trois pièges de lecture
 - *ทร* se dit souvent **s** : *ทราย* (saai) sable, *ทราบ* (sâap) savoir
-- *รร* se dit **an** ou **a** : *ธรรม* (tham), *กรรไกร* (gan-grai) ciseaux
+- *รร* se dit **an** ou **a** : *ธรรม* (tham), *กรรไกร* (kan-krai) ciseaux
 - *ห* muet devant une basse, pour changer le ton : ***ห**มา, **ห**นู*
 
 ## Les chiffres

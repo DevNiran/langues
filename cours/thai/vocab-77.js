@@ -27,11 +27,11 @@ Cours.lecon("thai", {
   vocabulaire: [
     { id: "th.d.chang-man", en: "ช่างมัน", fr: "laisse tomber, tant pis", rom: "châng man", note: "Familier." },
     { id: "th.d.buea.marre-s-ennuyer", en: "เบื่อ", fr: "marre, s'ennuyer", rom: "bùea", note: "Familier." },
-    { id: "th.d.khii-giat.flemmard-la-flemme", en: "ขี้เกียจ", fr: "flemmard ; la flemme", rom: "khîi-gìat", note: "Familier." },
+    { id: "th.d.khii-giat.flemmard-la-flemme", en: "ขี้เกียจ", fr: "flemmard ; la flemme", rom: "khîi-kìat", note: "Familier." },
     { id: "th.d.ngong", en: "งง", fr: "paumé, confus", rom: "ngong", note: "Familier." },
     { id: "th.d.phuean.ami-pote", en: "เพื่อน", fr: "ami, pote", rom: "phûean" },
-    { id: "th.d.gaae", en: "แก", fr: "toi (entre amis)", rom: "gaae", note: "Familier." },
-    { id: "th.d.guu", en: "กู", fr: "moi (très familier, grossier)", rom: "guu", note: "Gros mots." },
+    { id: "th.d.gaae", en: "แก", fr: "toi (entre amis)", rom: "kaae", note: "Familier." },
+    { id: "th.d.guu", en: "กู", fr: "moi (très familier, grossier)", rom: "kuu", note: "Gros mots." },
     { id: "th.d.mueng", en: "มึง", fr: "toi (très familier, grossier)", rom: "mueng", note: "Gros mots." },
     { id: "th.d.phii", en: "พี่", fr: "grand frère / sœur ; toi (plus âgé)", rom: "phîi" },
     { id: "th.d.naawng-2", en: "น้อง", fr: "petit frère / sœur ; toi (plus jeune)", rom: "náawng" },
@@ -45,7 +45,7 @@ Cours.lecon("thai", {
   auto: true,
   objectifs: ["Apprendre 11 mots : กิ๊ก, ตังค์, หมดตัว…"],
   vocabulaire: [
-    { id: "th.d.gik", en: "กิ๊ก", fr: "amant(e), flirt", rom: "gík", note: "Familier." },
+    { id: "th.d.gik", en: "กิ๊ก", fr: "amant(e), flirt", rom: "kík", note: "Familier." },
     { id: "th.d.tang", en: "ตังค์", fr: "fric, thune", rom: "tang", note: "Familier." },
     { id: "th.d.mot-tua", en: "หมดตัว", fr: "fauché, à sec", rom: "mòt tua", note: "Familier." },
     { id: "th.d.mao-2", en: "เมา", fr: "bourré", rom: "mao", note: "Familier." },

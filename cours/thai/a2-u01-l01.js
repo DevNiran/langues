@@ -1,13 +1,13 @@
 Cours.lecon("thai", {
   id: "a2-u01-l01",
-  titre: "Le passé et le futur",
+  titre: "เคย, เพิ่ง, ไม่ได้ : raconter le passé",
   objectifs: ["Parler de ses expériences", "Raconter dans l'ordre", "Dire depuis combien de temps"],
   vocabulaire: [
-    { id: "th.khooei", en: "เคย", rom: "khooei", fr: "avoir déjà (fait)", exemple: { en: "คุณเคยไปภูเก็ตไหม", rom: "khun khooei pai phuu-gèt mái", fr: "Es-tu déjà allé à Phuket ?" } },
-    { id: "th.mai-khooei", en: "ไม่เคย", rom: "mâi khooei", fr: "ne jamais avoir", exemple: { en: "ผมไม่เคยกินทุเรียน", rom: "phǒm mâi khooei gin thú-rian", fr: "Je n'ai jamais mangé de durian." } },
+    { id: "th.khooei", en: "เคย", rom: "khooei", fr: "avoir déjà (fait)", exemple: { en: "คุณเคยไปภูเก็ตไหม", rom: "khun khooei pai phuu-kèt mái", fr: "Es-tu déjà allé à Phuket ?" } },
+    { id: "th.mai-khooei", en: "ไม่เคย", rom: "mâi khooei", fr: "ne jamais avoir", exemple: { en: "ผมไม่เคยกินทุเรียน", rom: "phǒm mâi khooei kin thú-rian", fr: "Je n'ai jamais mangé de durian." } },
     { id: "th.mai-dai", en: "ไม่ได้", rom: "mâi dâi", fr: "ne pas avoir (fait)", exemple: { en: "เมื่อวานฉันไม่ได้ไป", rom: "mûea-waan chǎn mâi dâi pai", fr: "Hier, je n'y suis pas allée." } },
     { id: "th.phooeng", en: "เพิ่ง", rom: "phôoeng", fr: "venir de", exemple: { en: "ผมเพิ่งมาถึง", rom: "phǒm phôoeng maa thǔeng", fr: "Je viens d'arriver." } },
-    { id: "th.laew-gaaw", en: "แล้วก็", rom: "láew gâaw", fr: "et puis", exemple: { en: "กินข้าวแล้วก็นอน", rom: "gin khâao láew gâaw naawn", fr: "On mange, et puis on dort." } },
+    { id: "th.laew-gaaw", en: "แล้วก็", rom: "láew kâaw", fr: "et puis", exemple: { en: "กินข้าวแล้วก็นอน", rom: "kin khâao láew kâaw naawn", fr: "On mange, et puis on dort." } },
     { id: "th.maa-laew", en: "มา…แล้ว", rom: "maa láew", fr: "depuis (durée)", exemple: { en: "ฉันเรียนมาสองปีแล้ว", rom: "chǎn rian maa sǎawng pii láew", fr: "J'étudie depuis deux ans." } },
   ],
   grammaire: `## Trois passés
@@ -30,11 +30,11 @@ Cours.lecon("thai", {
 *เคย* — oui / *ไม่เคย* — jamais
 
 ## Raconter dans l'ordre
-*ก่อน* (gàawn) d'abord, *แล้วก็* puis, *หลังจากนั้น* (lǎng-jàak nán) ensuite, *สุดท้าย* (sùt-tháai) enfin
+*ก่อน* (kàawn) d'abord, *แล้วก็* puis, *หลังจากนั้น* (lǎng-jàak nán) ensuite, *สุดท้าย* (sùt-tháai) enfin
 
 ## Bientôt
 ***จะ**ไป**แล้ว*** (jà pai láew) — Je suis sur le point de partir.`,
-  romanisation: {"เคย":"khooei","เพิ่ง":"phôoeng","เมื่อวานผมไม่ได้ไป":"mûea-waan phǒm mâi dâi pai","เมื่อวานผมไม่ไปแล้ว":"mûea-waan phǒm mâi pai láew","เมื่อวานผมจะไป":"mûea-waan phǒm jà pai","ผมไม่เคยกินทุเรียน":"phǒm mâi khooei gin thú-rian","ผมไม่เคยกินทุเรียนครับ":"phǒm mâi khooei gin thú-rian khráp"},
+  romanisation: {"เคย":"khooei","เพิ่ง":"phôoeng","เมื่อวานผมไม่ได้ไป":"mûea-waan phǒm mâi dâi pai","เมื่อวานผมไม่ไปแล้ว":"mûea-waan phǒm mâi pai láew","เมื่อวานผมจะไป":"mûea-waan phǒm jà pai","ผมไม่เคยกินทุเรียน":"phǒm mâi khooei kin thú-rian","ผมไม่เคยกินทุเรียนครับ":"phǒm mâi khooei kin thú-rian khráp"},
   exercices: [
     { type: "trous", question: "คุณ___ไปภูเก็ตไหม", indice: "déjà (expérience)", reponses: ["เคย"] },
     { type: "paires", paires: [["เคย", "avoir déjà (fait)"], ["ไม่เคย", "ne jamais avoir"], ["ไม่ได้", "ne pas avoir (fait)"], ["เพิ่ง", "venir de"], ["แล้วก็", "et puis"]] },

@@ -17,7 +17,7 @@ Cours.lecon("thai", {
     { id: "th.d.khon-plaaek-naa", en: "คนแปลกหน้า", fr: "inconnu", rom: "khon plàaek-nâa" },
     { id: "th.d.wai-dek", en: "วัยเด็ก", fr: "enfance", rom: "wai-dèk" },
     { id: "th.d.wai-num-saao", en: "วัยหนุ่มสาว", fr: "jeunesse", rom: "wai nùm-sǎao" },
-    { id: "th.d.gaan-gooet", en: "การเกิด", fr: "naissance", rom: "gaan gòoet" },
-    { id: "th.d.gaan-yaa-yaa", en: "การหย่า / หย่า", fr: "divorce", rom: "gaan yàa / yàa" },
+    { id: "th.d.gaan-gooet", en: "การเกิด", fr: "naissance", rom: "kaan kòoet" },
+    { id: "th.d.gaan-yaa-yaa", en: "การหย่า / หย่า", fr: "divorce", rom: "kaan yàa / yàa" },
   ],
 });
