@@ -1,0 +1,60 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Nature, plantes et animaux : niveau 4) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u113-l01",
+  titre: "Nature, plantes et animaux : niveau 4 1",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : ປຸ່ງ, ປາທູ, ໄກ່ປ່າ…"],
+  vocabulaire: [
+    { id: "lo.d.pung-2", en: "ປຸ່ງ", fr: "marécage", rom: "pung" },
+    { id: "lo.d.paa-thuu", en: "ປາທູ", fr: "maquereau", rom: "pàa-thúu" },
+    { id: "lo.d.kai-paa", en: "ໄກ່ປ່າ", fr: "poule sauvage", rom: "kai-paa" },
+    { id: "lo.d.huang", en: "ຮວງ", fr: "épi (de riz)", rom: "húang" },
+    { id: "lo.d.tok-taat", en: "ຕົກຕາດ", fr: "chute d'eau", rom: "tók-tȁat" },
+    { id: "lo.d.haae-lek", en: "ແຮ່ເຫຼັກ", fr: "minerai de fer", rom: "haae-lék" },
+    { id: "lo.d.saa-laai", en: "ສາຫຼ່າຍ", fr: "algue", rom: "sǎa-laai" },
+    { id: "lo.d.kee-saawn", en: "ເກສອນ", fr: "pollen / étamine", rom: "kèe-sǎawn" },
+    { id: "lo.d.ma-nii-van", en: "ມະນີວັນ", fr: "diamant (littéraire)", rom: "ma-níi-ván" },
+    { id: "lo.d.saaeng-pha-jan", en: "ແສງພະຈັນ", fr: "clair de lune (écrit)", rom: "sǎaeng-pha-jàn" },
+    { id: "lo.d.daao-phet", en: "ດາວເພັດ", fr: "Vénus (étoile du matin)", rom: "dàao-phet" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u113-l02",
+  titre: "Nature, plantes et animaux : niveau 4 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ຂາມ, ນ້ຳໄຫຼ, ສາຍຟ້າ…"],
+  vocabulaire: [
+    { id: "lo.d.khaam-2", en: "ຂາມ", fr: "tamarin", rom: "khǎam" },
+    { id: "lo.d.nam-lai", en: "ນ້ຳໄຫຼ", fr: "eau courante / l'eau coule", rom: "nâm-lǎi" },
+    { id: "lo.d.saai-faa", en: "ສາຍຟ້າ", fr: "éclair", rom: "sǎai-fâa" },
+    { id: "lo.d.nam-un", en: "ນ້ຳອຸ່ນ", fr: "eau tiède", rom: "nâm-un" },
+    { id: "lo.d.nam-fon", en: "ນ້ຳຝົນ", fr: "eau de pluie", rom: "nâm-fǒn" },
+    { id: "lo.d.naa-phaa", en: "ໜ້າຜາ", fr: "falaise", rom: "nȁa-phǎa" },
+    { id: "lo.d.khaaem-nam", en: "ແຄມນ້ຳ", fr: "bord de l'eau", rom: "kháaem-nâm" },
+    { id: "lo.d.kaaep", en: "ແກບ", fr: "balle (de riz)", rom: "kȁaep" },
+    { id: "lo.d.tua-maae", en: "ຕົວແມ່", fr: "femelle", rom: "tùa-maae" },
+    { id: "lo.d.taa-fang", en: "ຕາຝັ່ງ", fr: "rive / rivage", rom: "tàa-fang" },
+    { id: "lo.d.soo-diam", en: "ໂຊດຽມ", fr: "sodium", rom: "sóo-dìam" },
+    { id: "lo.d.naawk-fang", en: "ນອກຝັ່ງ", fr: "au large", rom: "nâawk-fang" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u113-l03",
+  titre: "Nature, plantes et animaux : niveau 4 3",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : ດິນໜຽວ, ຕຸ່ນ, ດາວສະເດັດ…"],
+  vocabulaire: [
+    { id: "lo.d.din-niau", en: "ດິນໜຽວ", fr: "argile", rom: "dìn-nǐau" },
+    { id: "lo.d.tun", en: "ຕຸ່ນ", fr: "taupe / rat des bambous", rom: "tun" },
+    { id: "lo.d.daao-sa-det", en: "ດາວສະເດັດ", fr: "étoile filante", rom: "dàao-sá-dét" },
+    { id: "lo.d.sing-too", en: "ສິງໂຕ", fr: "lion (dans les contes)", rom: "sǐng-tòo" },
+    { id: "lo.d.daawk-ngiu", en: "ດອກງິ້ວ", fr: "fleur de kapokier", rom: "dȁawk-ngîu" },
+    { id: "lo.d.khon-sat", en: "ຂົນສັດ", fr: "poil d'animal", rom: "khǒn-sát" },
+    { id: "lo.d.khaang-3", en: "ຄ່າງ", fr: "singe langur", rom: "khaang" },
+    { id: "lo.d.saak-sat", en: "ຊາກສັດ", fr: "carcasse d'animal", rom: "sâak-sát" },
+    { id: "lo.d.kaawn-meek", en: "ກ້ອນເມກ", fr: "nuage (masse)", rom: "kâawn-mêek" },
+    { id: "lo.d.ka-thing", en: "ກະທິງ", fr: "gaur (bœuf sauvage)", rom: "ká-thíng" },
+    { id: "lo.d.saang-paa", en: "ຊ້າງປ່າ", fr: "éléphant sauvage", rom: "sâang-paa" },
+  ],
+});

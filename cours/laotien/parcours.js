@@ -778,6 +778,90 @@ Cours.parcours("laotien", {
         { id: "voc-u108", titre: "108. Expressions utiles : niveau 3", description: "5 mots, 1 leçon. Accès libre, dans l'ordre qui vous plaît.", lecons: [
           { id: "voc-u108-l01", titre: "ໂຕນັ້ນ, ພໍໄດ້, ບໍ່ຕ້ອງເຮັດ…", fichier: "vocab-108.js", libre: true },
         ] },
+        { id: "voc-u109", titre: "109. Mots de liaison : niveau 4", description: "24 mots, 2 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u109-l01", titre: "ບໍ່ຕ່ຳກວ່າ, ບາງຄັ້ງບາງຄາວ, ພໍແຕ່…", fichier: "vocab-109.js", libre: true },
+          { id: "voc-u109-l02", titre: "ຊູ່, ຈຳເພາະ, ໂດຍກົດໝາຍ…", fichier: "vocab-109.js", libre: true },
+        ] },
+        { id: "voc-u110", titre: "110. Temps, quantités, mesures : niveau 4", description: "13 mots, 1 leçon. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u110-l01", titre: "ຕອນເດິກ, ປະຈຳສັບປະດາ, ຄືນກ່ອນ…", fichier: "vocab-110.js", libre: true },
+        ] },
+        { id: "voc-u111", titre: "111. Métiers, famille et société : niveau 4", description: "35 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u111-l01", titre: "ນາຍແພດ, ພັກພວກ, ເລືອດເນື້ອ…", fichier: "vocab-111.js", libre: true },
+          { id: "voc-u111-l02", titre: "ເພື່ອນມະນຸດ, ຕົວການ, ກັມມະກອນ…", fichier: "vocab-111.js", libre: true },
+          { id: "voc-u111-l03", titre: "ນາຍພານ, ນັກແຕ່ງ, ຜູ້ມີກຽດ…", fichier: "vocab-111.js", libre: true },
+        ] },
+        { id: "voc-u112", titre: "112. Corps, maladies et soins : niveau 4", description: "26 mots, 2 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u112-l01", titre: "ເລືອດຈາງ, ຢາຂ້າແມງໄມ້, ເຂັມສັກຢາ…", fichier: "vocab-112.js", libre: true },
+          { id: "voc-u112-l02", titre: "ພິບຕາ, ຮູ້ຕົວ, ໂຊເຊ…", fichier: "vocab-112.js", libre: true },
+        ] },
+        { id: "voc-u113", titre: "113. Nature, plantes et animaux : niveau 4", description: "34 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u113-l01", titre: "ປຸ່ງ, ປາທູ, ໄກ່ປ່າ…", fichier: "vocab-113.js", libre: true },
+          { id: "voc-u113-l02", titre: "ຂາມ, ນ້ຳໄຫຼ, ສາຍຟ້າ…", fichier: "vocab-113.js", libre: true },
+          { id: "voc-u113-l03", titre: "ດິນໜຽວ, ຕຸ່ນ, ດາວສະເດັດ…", fichier: "vocab-113.js", libre: true },
+        ] },
+        { id: "voc-u114", titre: "114. Objets, outils et matières : niveau 4", description: "40 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u114-l01", titre: "ຝ້າ, ເຄື່ອງກຳເນີດໄຟຟ້າ, ຜ້າຄຸມ…", fichier: "vocab-114.js", libre: true },
+          { id: "voc-u114-l02", titre: "ກະບອງ, ເຂັມທິດ, ຈັກກະ…", fichier: "vocab-114.js", libre: true },
+          { id: "voc-u114-l03", titre: "ເຄື່ອງເອ້, ບ່ວງກາເຟ, ເຄື່ອງຕັດຫຍ້າ…", fichier: "vocab-114.js", libre: true },
+        ] },
+        { id: "voc-u115", titre: "115. Cuisine, plats et ingrédients : niveau 4", description: "19 mots, 2 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u115-l01", titre: "ມັນງາ, ກ້ອຍ, ໂຊດາ…", fichier: "vocab-115.js", libre: true },
+          { id: "voc-u115-l02", titre: "ກ້ວຍຫອມ, ກະທິ, ນົມສົດ…", fichier: "vocab-115.js", libre: true },
+        ] },
+        { id: "voc-u116", titre: "116. Gestes et actions : niveau 4", description: "50 mots, 4 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u116-l01", titre: "ຈູງ, ກິ້ງ, ສີດພົ່ນ…", fichier: "vocab-116.js", libre: true },
+          { id: "voc-u116-l02", titre: "ຝາກໄວ້, ໄລ່ຕາມ, ຈົມລົງ…", fichier: "vocab-116.js", libre: true },
+          { id: "voc-u116-l03", titre: "ບິນຜ່ານ, ຮ້ອງໂຮ, ກ່ອມ…", fichier: "vocab-116.js", libre: true },
+          { id: "voc-u116-l04", titre: "ຖົມດິນ, ຢຽດ, ຂົນຂອງ…", fichier: "vocab-116.js", libre: true },
+        ] },
+        { id: "voc-u117", titre: "117. Verbes d'idées et de parole : niveau 4", description: "36 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u117-l01", titre: "ກ່າຍ, ຄິດຫຼາຍ, ລະລຶກ…", fichier: "vocab-117.js", libre: true },
+          { id: "voc-u117-l02", titre: "ສວດມົນ, ຂໍຮັບ, ສະຫຼຸບຂ່າວ…", fichier: "vocab-117.js", libre: true },
+          { id: "voc-u117-l03", titre: "ຖາມຫາ, ຮູ້ຄຸນ, ສະເໜີຂ່າວ…", fichier: "vocab-117.js", libre: true },
+        ] },
+        { id: "voc-u118", titre: "118. Verbes du travail et de la société : niveau 4", description: "70 mots, 5 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u118-l01", titre: "ຕ້ານຢັນ, ເກີນກຳນົດ, ຍຶດອຳນາດ…", fichier: "vocab-118.js", libre: true },
+          { id: "voc-u118-l02", titre: "ສະແດງຄວາມເຄົາລົບ, ສ້າງວັດ, ສະໝັກຮັບເລືອກຕັ້ງ…", fichier: "vocab-118.js", libre: true },
+          { id: "voc-u118-l03", titre: "ນອກໃຈ, ປູກຢາ, ກໍ່ກວນ…", fichier: "vocab-118.js", libre: true },
+          { id: "voc-u118-l04", titre: "ລົງລາຍເຊັນ, ເຂົ້າຂ້າງ, ເຂົ້າພັນສາ…", fichier: "vocab-118.js", libre: true },
+          { id: "voc-u118-l05", titre: "ນັ່ງສະມາທິ, ຮັບສິນ, ຊົດໃຊ້…", fichier: "vocab-118.js", libre: true },
+        ] },
+        { id: "voc-u119", titre: "119. État, loi et justice : niveau 4", description: "22 mots, 2 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u119-l01", titre: "ປະຊາສັງຄົມ, ເມືອງຂຶ້ນ, ສະຫງວນລິຂະສິດ…", fichier: "vocab-119.js", libre: true },
+          { id: "voc-u119-l02", titre: "ກົມປູກຝັງ, ສັນຍາເຊົ່າ, ຄະນະກຳມະທິການ…", fichier: "vocab-119.js", libre: true },
+        ] },
+        { id: "voc-u120", titre: "120. Commerce, argent et entreprise : niveau 4", description: "10 mots, 1 leçon. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u120-l01", titre: "ຄ່າຕອບແທນ, ຄ່າຂອງເງິນ, ຜະລິດຜົນ…", fichier: "vocab-120.js", libre: true },
+        ] },
+        { id: "voc-u121", titre: "121. Science, technique et informatique : niveau 4", description: "7 mots, 1 leçon. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u121-l01", titre: "ສານລະລາຍ, ຕົວບົດ, ການສ່ອງແສງ…", fichier: "vocab-121.js", libre: true },
+        ] },
+        { id: "voc-u122", titre: "122. Études, langue et écriture : niveau 4", description: "16 mots, 2 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u122-l01", titre: "ຄຳຊົມເຊີຍ, ບົດສຳພາດ, ບົດລະຄອນ…", fichier: "vocab-122.js", libre: true },
+          { id: "voc-u122-l02", titre: "ໂຕໜັງສື, ບັນຫາຍາກ, ເນື້ອເລື່ອງ…", fichier: "vocab-122.js", libre: true },
+        ] },
+        { id: "voc-u123", titre: "123. Arts, médias et sport : niveau 4", description: "6 mots, 1 leçon. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u123-l01", titre: "ປີ່, ໂຮງລະຄອນ, ວີນາ…", fichier: "vocab-123.js", libre: true },
+        ] },
+        { id: "voc-u124", titre: "124. Religion et traditions : niveau 4", description: "19 mots, 2 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u124-l01", titre: "ຄາຖາ, ສັດຈະ, ພະເຍຊູ…", fichier: "vocab-124.js", libre: true },
+          { id: "voc-u124-l02", titre: "ວັດທະນາຖາວອນ, ໄມຕີ, ເຄື່ອງບູຊາ…", fichier: "vocab-124.js", libre: true },
+        ] },
+        { id: "voc-u125", titre: "125. Villes, lieux et transports : niveau 4", description: "23 mots, 2 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u125-l01", titre: "ສະຖານທີ່ພັກຜ່ອນ, ຊັ້ນນອກ, ດ້ານຊ້າຍ…", fichier: "vocab-125.js", libre: true },
+          { id: "voc-u125-l02", titre: "ຂ້າງໃນ, ເຄິ່ງທາງ, ກາງທາງ…", fichier: "vocab-125.js", libre: true },
+        ] },
+        { id: "voc-u126", titre: "126. Qualités et défauts : niveau 4", description: "43 mots, 3 leçons. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u126-l01", titre: "ແຈ່ມແຈ້ງ, ທ່ຽງທຳ, ມີເງີນ…", fichier: "vocab-126.js", libre: true },
+          { id: "voc-u126-l02", titre: "ທຸກຈົນ, ຂົມຂື່ນ, ປອດໂປ່ງ…", fichier: "vocab-126.js", libre: true },
+          { id: "voc-u126-l03", titre: "ສະຫຼັບຊັບຊ້ອນ, ຈຸໃຈ, ຂັດສົນ…", fichier: "vocab-126.js", libre: true },
+        ] },
+        { id: "voc-u127", titre: "127. Sentiments et caractère : niveau 4", description: "7 mots, 1 leçon. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u127-l01", titre: "ຄວາມອັບອາຍ, ສ່ວນສຳຄັນ, ຄວາມຄຽດແຄ້ນ…", fichier: "vocab-127.js", libre: true },
+        ] },
+        { id: "voc-u128", titre: "128. Expressions utiles : niveau 4", description: "6 mots, 1 leçon. Accès libre, dans l'ordre qui vous plaît.", lecons: [
+          { id: "voc-u128-l01", titre: "ຂະໜາດໃດ, ຕາມເຈົ້າ, ນຳເຈົ້າ…", fichier: "vocab-128.js", libre: true },
+        ] },
       ],
     },
     // </vocab>

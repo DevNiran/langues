@@ -1,0 +1,62 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Verbes d'idées et de parole : niveau 4) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u117-l01",
+  titre: "Verbes d'idées et de parole : niveau 4 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ກ່າຍ, ຄິດຫຼາຍ, ລະລຶກ…"],
+  vocabulaire: [
+    { id: "lo.d.kaai", en: "ກ່າຍ", fr: "copier (recopier un texte)", rom: "kaai" },
+    { id: "lo.d.khit-laai", en: "ຄິດຫຼາຍ", fr: "trop réfléchir / se faire du souci", rom: "khit-lǎai" },
+    { id: "lo.d.la-luek", en: "ລະລຶກ", fr: "se souvenir / commémorer", rom: "la-luek" },
+    { id: "lo.d.jot-ban-thuek", en: "ຈົດບັນທຶກ", fr: "prendre des notes", rom: "jót-bàn-thuek" },
+    { id: "lo.d.kaao-thoot", en: "ກ່າວໂທດ", fr: "accuser (d'une faute)", rom: "kaao-thôot" },
+    { id: "lo.d.khaaw-phaawn", en: "ຂໍພອນ", fr: "demander une bénédiction", rom: "khǎaw-pháawn" },
+    { id: "lo.d.nuek-thoeng", en: "ນຶກເຖິງ", fr: "penser à", rom: "nuek-thǒeng" },
+    { id: "lo.d.thuun", en: "ທູນ", fr: "informer (un supérieur)", rom: "thúun" },
+    { id: "lo.d.kap-jai", en: "ກັບໃຈ", fr: "changer d'avis / se repentir", rom: "káp-jài" },
+    { id: "lo.d.saawk-vi-thii", en: "ຊອກວິທີ", fr: "chercher un moyen", rom: "sâawk-vi-thíi" },
+    { id: "lo.d.kham-nueng", en: "ຄຳນຶງ", fr: "tenir compte de", rom: "khám-núeng" },
+    { id: "lo.d.vao-jaa", en: "ເວົ້າຈາ", fr: "parler / converser", rom: "vâo-jàa" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u117-l02",
+  titre: "Verbes d'idées et de parole : niveau 4 2",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ສວດມົນ, ຂໍຮັບ, ສະຫຼຸບຂ່າວ…"],
+  vocabulaire: [
+    { id: "lo.d.suat-mon", en: "ສວດມົນ", fr: "réciter des prières", rom: "sȕat-món" },
+    { id: "lo.d.khaaw-hap", en: "ຂໍຮັບ", fr: "avouer / accepter", rom: "khǎaw-hap" },
+    { id: "lo.d.sa-lup-khaao", en: "ສະຫຼຸບຂ່າວ", fr: "résumer les nouvelles", rom: "sá-lúp-khaao" },
+    { id: "lo.d.khaaw-kha-maa", en: "ຂໍຂະມາ", fr: "demander pardon (solennel)", rom: "khǎaw-khá-máa" },
+    { id: "lo.d.thuang-3", en: "ທ້ວງ", fr: "objecter / réclamer", rom: "thûang" },
+    { id: "lo.d.vao-pai", en: "ເວົ້າໄປ", fr: "continuer de dire", rom: "vâo-pài" },
+    { id: "lo.d.khao-ok-khao-jai", en: "ເຂົ້າອົກເຂົ້າໃຈ", fr: "bien se comprendre / être compréhensif", rom: "khȁo-ók-khȁo-jài" },
+    { id: "lo.d.baawk-hai-huu", en: "ບອກໃຫ້ຮູ້", fr: "faire savoir", rom: "bȁawk-hȁi-hûu" },
+    { id: "lo.d.loom", en: "ໂລມ", fr: "flatter / caresser", rom: "lóom" },
+    { id: "lo.d.fang-khwaam", en: "ຟັງຄວາມ", fr: "être obéissant", rom: "fáng-khwáam" },
+    { id: "lo.d.huu-laai", en: "ຮູ້ຫຼາຍ", fr: "savoir beaucoup de choses", rom: "hûu-lǎai" },
+    { id: "lo.d.tuu-2", en: "ຕູ່", fr: "accuser à tort", rom: "tuu" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u117-l03",
+  titre: "Verbes d'idées et de parole : niveau 4 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ຖາມຫາ, ຮູ້ຄຸນ, ສະເໜີຂ່າວ…"],
+  vocabulaire: [
+    { id: "lo.d.thaam-haa", en: "ຖາມຫາ", fr: "demander après (quelqu'un)", rom: "thǎam-hǎa" },
+    { id: "lo.d.huu-khun", en: "ຮູ້ຄຸນ", fr: "être reconnaissant (d'un bienfait)", rom: "hûu-khún" },
+    { id: "lo.d.sa-nooe-khaao", en: "ສະເໜີຂ່າວ", fr: "annoncer une nouvelle", rom: "sá-nǒoe-khaao" },
+    { id: "lo.d.baawk-suue", en: "ບອກຊື່", fr: "donner son nom", rom: "bȁawk-suue" },
+    { id: "lo.d.long-khwaam-hen", en: "ລົງຄວາມເຫັນ", fr: "conclure / être d'avis", rom: "lóng-khwáam-hěn" },
+    { id: "lo.d.vaa-dii", en: "ວ່າດີ", fr: "dire du bien", rom: "vaa-dìi" },
+    { id: "lo.d.tuean-jai", en: "ເຕືອນໃຈ", fr: "rappeler / mettre en garde", rom: "tùean-jài" },
+    { id: "lo.d.nyu-nyong", en: "ຍຸຍົງ", fr: "pousser à la faute / inciter", rom: "nyu-nyóng" },
+    { id: "lo.d.paak-siang", en: "ປາກສຽງ", fr: "se disputer (en paroles)", rom: "pȁak-sǐang" },
+    { id: "lo.d.jap-phit", en: "ຈັບຜິດ", fr: "chercher la petite bête", rom: "jáp-phít" },
+    { id: "lo.d.khit-pai", en: "ຄິດໄປ", fr: "réfléchir longuement", rom: "khit-pài" },
+    { id: "lo.d.nyu-nyaae", en: "ຍຸແຍ່", fr: "monter les gens les uns contre les autres", rom: "nyu-nyaae" },
+  ],
+});

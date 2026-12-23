@@ -1,0 +1,61 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Métiers, famille et société : niveau 4) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u111-l01",
+  titre: "Métiers, famille et société : niveau 4 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ນາຍແພດ, ພັກພວກ, ເລືອດເນື້ອ…"],
+  vocabulaire: [
+    { id: "lo.d.naai-phaaet", en: "ນາຍແພດ", fr: "médecin (écrit)", rom: "náai-phâaet" },
+    { id: "lo.d.phak-phuak", en: "ພັກພວກ", fr: "les siens / l'entourage", rom: "phak-phûak" },
+    { id: "lo.d.lueat-nuea", en: "ເລືອດເນື້ອ", fr: "chair et sang / parenté", rom: "lûeat-nûea" },
+    { id: "lo.d.phuu-saao", en: "ຜູ້ສາວ", fr: "jeune fille (célibataire)", rom: "phȕu-sǎao" },
+    { id: "lo.d.kha-na-baaw-dii", en: "ຄະນະບໍດີ", fr: "doyen (de faculté)", rom: "kha-na-bàaw-dìi" },
+    { id: "lo.d.maae-thap", en: "ແມ່ທັບ", fr: "général en chef", rom: "maae-thap" },
+    { id: "lo.d.saai-sa-maawn", en: "ສາຍສະໝອນ", fr: "bien-aimé (poétique)", rom: "sǎai-sá-mǎawn" },
+    { id: "lo.d.dek-kooet-mai", en: "ເດັກເກີດໃໝ່", fr: "nouveau-né", rom: "dék-kȍoet-mai" },
+    { id: "lo.d.phuu-haai", en: "ຜູ້ຮ້າຍ", fr: "malfaiteur", rom: "phȕu-hâai" },
+    { id: "lo.d.buk-khon-sam-khan", en: "ບຸກຄົນສຳຄັນ", fr: "personnalité importante", rom: "búk-khón-sǎm-khán" },
+    { id: "lo.d.maae-maan", en: "ແມ່ມານ", fr: "femme enceinte", rom: "maae-máan" },
+    { id: "lo.d.khun-phaaw", en: "ຄຸນພໍ່", fr: "père (prêtre) / monsieur votre père", rom: "khún-phaaw" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u111-l02",
+  titre: "Métiers, famille et société : niveau 4 2",
+  auto: true,
+  objectifs: ["Apprendre 11 mots : ເພື່ອນມະນຸດ, ຕົວການ, ກັມມະກອນ…"],
+  vocabulaire: [
+    { id: "lo.d.phuean-ma-nut", en: "ເພື່ອນມະນຸດ", fr: "prochain (son semblable)", rom: "phuean-ma-nut" },
+    { id: "lo.d.tua-kaan", en: "ຕົວການ", fr: "principal coupable", rom: "tùa-kàan" },
+    { id: "lo.d.kam-ma-kaawn-2", en: "ກັມມະກອນ", fr: "ouvrier / travailleur", rom: "kàm-ma-kàawn" },
+    { id: "lo.d.mueng", en: "ມຶງ", fr: "tu (très familier, grossier)", rom: "múeng" },
+    { id: "lo.d.pa-muk", en: "ປະມຸກ", fr: "dirigeant / chef", rom: "pá-muk" },
+    { id: "lo.d.saat-thai", en: "ຊາດໄທ", fr: "la nation thaïe", rom: "sâat-thái" },
+    { id: "lo.d.phuu-huu", en: "ຜູ້ຮູ້", fr: "sage / personne instruite", rom: "phȕu-hûu" },
+    { id: "lo.d.tha-haan-aa-saa", en: "ທະຫານອາສາ", fr: "volontaire (soldat)", rom: "tha-hǎan-àa-sǎa" },
+    { id: "lo.d.nak-thaai-huup", en: "ນັກຖ່າຍຮູບ", fr: "photographe (professionnel)", rom: "nak-thaai-hûup" },
+    { id: "lo.d.phuu-khaaeng-khan", en: "ຜູ້ແຂ່ງຂັນ", fr: "concurrent / participant", rom: "phȕu-khaaeng-khǎn" },
+    { id: "lo.d.pha-nak-ngaan-pa-jam", en: "ພະນັກງານປະຈຳ", fr: "employé permanent", rom: "pha-nak-ngáan-pá-jàm" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u111-l03",
+  titre: "Métiers, famille et société : niveau 4 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ນາຍພານ, ນັກແຕ່ງ, ຜູ້ມີກຽດ…"],
+  vocabulaire: [
+    { id: "lo.d.naai-phaan", en: "ນາຍພານ", fr: "chasseur (de métier)", rom: "náai-pháan" },
+    { id: "lo.d.nak-taaeng", en: "ນັກແຕ່ງ", fr: "auteur (compositeur)", rom: "nak-taaeng" },
+    { id: "lo.d.phuu-mii-kiat", en: "ຜູ້ມີກຽດ", fr: "invité d'honneur", rom: "phȕu-míi-kȉat" },
+    { id: "lo.d.phuu-hap-mao-kaaw-saang", en: "ຜູ້ຮັບເໝົາກໍ່ສ້າງ", fr: "entrepreneur en bâtiment", rom: "phȕu-hap-mǎo-kaaw-sȁang" },
+    { id: "lo.d.phuu-jam-naai", en: "ຜູ້ຈຳໜ່າຍ", fr: "vendeur / distributeur", rom: "phȕu-jàm-naai" },
+    { id: "lo.d.saa-man-son", en: "ສາມັນຊົນ", fr: "homme du peuple", rom: "sǎa-mán-són" },
+    { id: "lo.d.thaa-nyaat", en: "ທາຍາດ", fr: "héritier", rom: "tháa-nyâat" },
+    { id: "lo.d.maae-khua", en: "ແມ່ຄົວ", fr: "cuisinière (femme)", rom: "maae-khúa" },
+    { id: "lo.d.nak-kot-maai", en: "ນັກກົດໝາຍ", fr: "juriste", rom: "nak-kót-mǎai" },
+    { id: "lo.d.maae-luuk-aawn", en: "ແມ່ລູກອ່ອນ", fr: "mère d'un nourrisson", rom: "maae-lûuk-aawn" },
+    { id: "lo.d.ta-lok-2", en: "ຕະລົກ", fr: "clown / comique", rom: "tá-lok" },
+    { id: "lo.d.jao-faa", en: "ເຈົ້າຟ້າ", fr: "prince", rom: "jâo-fâa" },
+  ],
+});
