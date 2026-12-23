@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "357d068681";
+const VERSION = "988af54adf";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -2400,7 +2400,7 @@ const FICHIERS = {
 "cours/japonais/audio/deec1d863a055a.m4a": "a4767ea6c028",
 "cours/japonais/audio/df7b4cefbe58d6.m4a": "5ab9cf5455cd",
 "cours/japonais/audio/dfb964ddd7a5c0.m4a": "0bdab66ad43b",
-"cours/japonais/audio/dico.js": "0f8e25ce1e92",
+"cours/japonais/audio/dico.js": "8cae3335164c",
 "cours/japonais/audio/e2f82d20595e60.m4a": "c6f4cb95edca",
 "cours/japonais/audio/e52aba19177e82.m4a": "9b42fa868ad8",
 "cours/japonais/audio/e702b4da2b9bdc.m4a": "f19236c7b015",
@@ -2566,7 +2566,7 @@ const FICHIERS = {
 "cours/laotien/a2-u07-l01.js": "0debeb82ec8e",
 "cours/laotien/a2-u07-l02.js": "b1bf30674afd",
 "cours/laotien/a2-u08-l01.js": "53fa57461627",
-"cours/laotien/audio/dico.js": "0b5bef1d5179",
+"cours/laotien/audio/dico.js": "d13f4e682315",
 "cours/laotien/b1-u01-l01.js": "a56482da5b30",
 "cours/laotien/b1-u02-l01.js": "361b470ff50f",
 "cours/laotien/b1-u03-l01.js": "eefc505f1c8a",
