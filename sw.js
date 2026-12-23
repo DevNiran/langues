@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "aae6618ac2";
+const VERSION = "0617391d0c";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -1431,7 +1431,7 @@ const FICHIERS = {
 "cours/coreen/audio/d0017be0c18f9b.m4a": "1deebaeee280",
 "cours/coreen/audio/d02cef709c5c7a.m4a": "e7f0df756016",
 "cours/coreen/audio/de0a1823242cec.m4a": "44314fe6bc8d",
-"cours/coreen/audio/dico.js": "477f68b1c903",
+"cours/coreen/audio/dico.js": "d08445457153",
 "cours/coreen/audio/e2a6d7862d5736.m4a": "ad31788a1707",
 "cours/coreen/audio/e3386c7556410a.m4a": "3e19ded22a56",
 "cours/coreen/audio/e3f14313e2abe4.m4a": "8e1eb082aa76",
@@ -2566,7 +2566,7 @@ const FICHIERS = {
 "cours/laotien/a2-u07-l01.js": "0debeb82ec8e",
 "cours/laotien/a2-u07-l02.js": "b1bf30674afd",
 "cours/laotien/a2-u08-l01.js": "53fa57461627",
-"cours/laotien/audio/dico.js": "c59f216c7336",
+"cours/laotien/audio/dico.js": "24925216589e",
 "cours/laotien/b1-u01-l01.js": "a56482da5b30",
 "cours/laotien/b1-u02-l01.js": "361b470ff50f",
 "cours/laotien/b1-u03-l01.js": "eefc505f1c8a",
