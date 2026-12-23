@@ -1,7 +1,7 @@
 Cours.lecon("allemand", {
   id: "b1-u07-l01",
-  titre: "Le récit au prétérit",
-  objectifs: ["Reconnaître le prétérit", "Raconter à l'écrit", "Employer le plus-que-parfait"],
+  titre: "Er ging, sie sagte : le prétérit",
+  objectifs: ["Reconnaître le prétérit", "Raconter à l'écrit", "Retenir les verbes forts"],
   vocabulaire: [
     { id: "de.er-ging", en: "er ging", fr: "il alla", exemple: { en: "Er ging langsam nach Hause.", fr: "Il rentra lentement chez lui." } },
     { id: "de.sie-sagte", en: "sie sagte", fr: "elle dit", exemple: { en: "Sie sagte kein Wort.", fr: "Elle ne dit pas un mot." } },
@@ -25,11 +25,13 @@ Cours.lecon("allemand", {
 | *fahren* | ***fuhr*** | *gefahren* |
 | *bringen* | ***brachte*** | *gebracht* |
 
-## Où ?
-Livres, contes, journaux. À l'oral, surtout au nord et avec *war, hatte*, modaux.
+*ich ging, du ging**st**, er ging, wir ging**en**, ihr ging**t**, sie ging**en***
 
-## Plus-que-parfait
-*hatte / war* + participe : *Er **war** schon **gegangen**.*`,
+## Où ?
+Livres, contes, journaux. À l'oral, surtout *war, hatte*, les modaux, et davantage dans le nord.
+
+## Un seul temps pour deux
+*Er ging* = il alla **et** il allait.`,
   exercices: [
     { type: "trous", question: "Er ___ (gehen) nach Hause.", indice: "alla", reponses: ["ging"] },
     { type: "paires", paires: [["er ging", "il alla"], ["sie sagte", "elle dit"], ["es kam", "il vint"], ["er sah", "il vit"], ["plötzlich", "soudain"]] },
@@ -39,7 +41,7 @@ Livres, contes, journaux. À l'oral, surtout au nord et avec *war, hatte*, modau
     { type: "dictee", audio: "Sie sagte kein Wort.", traduction: "Elle ne dit pas un mot.", reponses: ["Sie sagte kein Wort."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Es war einmal… »", options: ["Il était une fois…", "C'était encore une fois…", "Une fois par an…"], reponse: "Il était une fois…" },
     { type: "ecoute", audio: "Dann kam ein starker Wind.", traduction: "Puis vint un vent fort.", options: ["Dann kam ein starker Wind.", "Er sah ein Licht im Wald.", "Plötzlich klopfte es an der Tür."], reponse: "Dann kam ein starker Wind." },
-    { type: "traduction", sens: "fr-en", question: "Le train était déjà parti. (abfahren)", reponses: ["Der Zug war schon abgefahren."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "prétérit de « schreiben »", options: ["schrieb", "schreibte", "geschrieben"], reponse: "schrieb" },
     { type: "ordre", question: "Il était une fois un roi.", mots: ["Es", "war", "einmal", "ein", "König."], reponses: ["Es war einmal ein König."] },
     { type: "dictee", audio: "Plötzlich klopfte es an der Tür.", traduction: "Soudain, on frappa à la porte.", reponses: ["Plötzlich klopfte es an der Tür."] },
   ],

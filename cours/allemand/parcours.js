@@ -88,32 +88,38 @@ Cours.parcours("allemand", {
     {
       id: "B1", titre: "Intermédiaire",
       unites: [
-        { id: "b1-u01", titre: "1. Les adjectifs déclinés", description: "Der gute Mann, ein guter Mann.", lecons: [
-          L("b1-u01-l01", "Les adjectifs déclinés", true),
+        { id: "b1-u01", titre: "1. Décliner l'adjectif", description: "Après der, après ein, sans article.", lecons: [
+          L("b1-u01-l01", "Der gute Mann : l'adjectif après der", true),
           L("a2-u02-l02", "Konnte, musste : les modaux au passé", true),
           L("a2-u03-l02", "Legen ou liegen ? : poser, être posé", true),
           L("a2-u04-l03", "Ich glaube, dass… : rapporter une idée", true),
           L("a2-u04-l04", "Weißt du, wo sie wohnt?", true),
           L("a2-u05-l02", "Mir, dir, ihm : le datif", true),
           L("a2-u07-l02", "Am schnellsten : le superlatif", true),
+          L("b1-u01-l02", "Ein guter Mann : l'adjectif après ein", true),
+          L("b1-u01-l03", "Kaltes Wasser : l'adjectif sans article", true),
         ] },
-        { id: "b1-u02", titre: "2. Le génitif", description: "Des Mannes, wegen, trotz.", lecons: [
-          L("b1-u02-l01", "Le génitif", true),
+        { id: "b1-u02", titre: "2. Le génitif", description: "Dire à qui, puis malgré, pendant, à cause de.", lecons: [
+          L("b1-u02-l01", "Das Auto des Mannes : le génitif", true),
+          L("b1-u02-l02", "Wegen, trotz, während", true),
         ] },
-        { id: "b1-u03", titre: "3. Les subordonnées", description: "Obwohl, damit, als, nachdem.", lecons: [
-          L("b1-u03-l01", "Les subordonnées", true),
+        { id: "b1-u03", titre: "3. Les subordonnées", description: "Concession, but, temps, et les trois « quand ».", lecons: [
+          L("b1-u03-l01", "Obwohl, damit, bis", true),
+          L("b1-u03-l02", "Als, wenn, wann : les trois « quand »", true),
         ] },
         { id: "b1-u04", titre: "4. Les relatives", description: "Der Mann, der… / den… / dem…", lecons: [
           L("b1-u04-l01", "Les relatives", true),
         ] },
-        { id: "b1-u05", titre: "5. Würde, hätte, wäre", description: "Le Konjunktiv II.", lecons: [
+        { id: "b1-u05", titre: "5. Le conditionnel", description: "Souhaiter, demander poliment, puis imaginer avec wenn.", lecons: [
           L("b1-u05-l01", "Würde, hätte, wäre", true),
+          L("b1-u05-l02", "Wenn ich reich wäre…", true),
         ] },
         { id: "b1-u06", titre: "6. Warten auf", description: "Verbes à préposition, darauf, worauf.", lecons: [
           L("b1-u06-l01", "Warten auf", true),
         ] },
-        { id: "b1-u07", titre: "7. Le récit au prétérit", description: "Les verbes courants au prétérit.", lecons: [
-          L("b1-u07-l01", "Le récit au prétérit", true),
+        { id: "b1-u07", titre: "7. Raconter à l'écrit", description: "Le prétérit, puis le plus-que-parfait.", lecons: [
+          L("b1-u07-l01", "Er ging, sie sagte : le prétérit", true),
+          L("b1-u07-l02", "Er war gegangen : le plus-que-parfait", true),
         ] },
         { id: "b1-u08", titre: "8. Um… zu", description: "Zu + infinitif.", lecons: [
           L("b1-u08-l01", "Um… zu", true),
@@ -121,8 +127,9 @@ Cours.parcours("allemand", {
         { id: "b1-u09", titre: "9. L'allemand de tous les jours", description: "Expressions et registre familier.", lecons: [
           L("b1-u09-l01", "L'allemand de tous les jours", true),
         ] },
-        { id: "b1-u10", titre: "10. Lassen, brauchen, sollen", description: "Faire faire, laisser, n'avoir qu'à, être censé.", lecons: [
-          L("b1-u10-l01", "Ich lasse mir die Haare schneiden", true),
+        { id: "b1-u10", titre: "10. Faire faire, devoir", description: "Lassen, puis les nuances de l'obligation.", lecons: [
+          L("b1-u10-l01", "Ich lasse mein Auto reparieren : lassen", true),
+          L("b1-u10-l02", "Müssen, sollen, nicht brauchen", true),
         ] },
         { id: "b1-u11", titre: "11. Lire et écouter : perdu à Hambourg", description: "Un vrai récit à écouter phrase par phrase.", lecons: [
           L("b1-u11-l01", "Texte : perdu à Hambourg", true),
@@ -141,11 +148,13 @@ Cours.parcours("allemand", {
         { id: "b2-u03", titre: "3. Hätte gemacht", description: "Le Konjunktiv II passé.", lecons: [
           L("b2-u03-l01", "Hätte gemacht", true),
         ] },
-        { id: "b2-u04", titre: "4. Les mots composés", description: "Formation des mots.", lecons: [
-          L("b2-u04-l01", "Les mots composés", true),
+        { id: "b2-u04", titre: "4. Construire les mots", description: "Les mots composés, puis préfixes et suffixes.", lecons: [
+          L("b2-u04-l01", "Handschuh, Kühlschrank : les mots composés", true),
+          L("b2-u04-l02", "-heit, -los, -bar, un- : préfixes et suffixes", true),
         ] },
-        { id: "b2-u05", titre: "5. Argumenter", description: "Deshalb, trotzdem, je… desto.", lecons: [
-          L("b2-u05-l01", "Argumenter", true),
+        { id: "b2-u05", titre: "5. Argumenter", description: "Les connecteurs simples, puis les connecteurs doubles.", lecons: [
+          L("b2-u05-l01", "Trotzdem, außerdem, sondern", true),
+          L("b2-u05-l02", "Je… desto, weder… noch : les doubles", true),
         ] },
         { id: "b2-u06", titre: "6. Le participe adjectivé", description: "Das gekaufte Buch.", lecons: [
           L("b2-u06-l01", "Le participe adjectivé", true),
@@ -153,8 +162,9 @@ Cours.parcours("allemand", {
         { id: "b2-u07", titre: "7. L'oral rapide", description: "Réductions et débit réel.", lecons: [
           L("b2-u07-l01", "L'oral rapide", true),
         ] },
-        { id: "b2-u08", titre: "8. Eine Entscheidung treffen", description: "Les couples nom + verbe de la langue soignée.", lecons: [
-          L("b2-u08-l01", "Eine Entscheidung treffen", true),
+        { id: "b2-u08", titre: "8. Le style soigné", description: "Les couples nom + verbe, puis le style nominal.", lecons: [
+          L("b2-u08-l01", "Eine Entscheidung treffen : nom + verbe", true),
+          L("b2-u08-l02", "Nach seiner Ankunft : le style nominal", true),
         ] },
         { id: "b2-u09", titre: "9. Lire et écouter : quitter Berlin", description: "Un texte d'opinion, avec ses connecteurs.", lecons: [
           L("b2-u09-l01", "Texte : quitter Berlin", true),
@@ -173,11 +183,13 @@ Cours.parcours("allemand", {
         { id: "c1-u03", titre: "3. Doch, mal, ja, halt", description: "Les particules modales.", lecons: [
           L("c1-u03-l01", "Doch, mal, ja, halt", true),
         ] },
-        { id: "c1-u04", titre: "4. La mise en relief", description: "Ordre des mots expressif.", lecons: [
-          L("c1-u04-l01", "La mise en relief", true),
+        { id: "c1-u04", titre: "4. Mettre en valeur", description: "La première position, puis nur, erst, sogar.", lecons: [
+          L("c1-u04-l01", "Diesen Mann kenne ich nicht : l'ordre des mots", true),
+          L("c1-u04-l02", "Nur, erst, sogar, ausgerechnet", true),
         ] },
-        { id: "c1-u05", titre: "5. L'écrit formel", description: "Courriers et rapports.", lecons: [
-          L("c1-u05-l01", "L'écrit formel", true),
+        { id: "c1-u05", titre: "5. L'écrit formel", description: "La lettre, puis le rapport.", lecons: [
+          L("c1-u05-l01", "La lettre formelle", true),
+          L("c1-u05-l02", "Le rapport : chiffres et synthèse", true),
         ] },
         { id: "c1-u06", titre: "6. Ver-, be-, er-, zer-", description: "Les préfixes qui fabriquent la moitié du vocabulaire.", lecons: [
           L("c1-u06-l01", "Ver-, be-, er-, zer-, ent-", true),
@@ -193,14 +205,17 @@ Cours.parcours("allemand", {
         { id: "c2-u01", titre: "1. Humour et ironie", description: "Références culturelles.", lecons: [
           L("c2-u01-l01", "Humour et ironie", true),
         ] },
-        { id: "c2-u02", titre: "2. Littérature et presse", description: "Lire dans le texte.", lecons: [
-          L("c2-u02-l01", "Littérature et presse", true),
+        { id: "c2-u02", titre: "2. Littérature, presse", description: "Kafka et les formes anciennes, puis les titres.", lecons: [
+          L("c2-u02-l01", "La littérature", true),
+          L("c2-u02-l02", "La presse", true),
         ] },
         { id: "c2-u03", titre: "3. Les dialectes", description: "Bavarois, souabe, suisse allemand : l'essentiel.", lecons: [
           L("c2-u03-l01", "Les dialectes", true),
         ] },
-        { id: "c2-u04", titre: "4. Les derniers détails", description: "Génitif littéraire, nuances des particules.", lecons: [
-          L("c2-u04-l01", "Les derniers détails", true),
+        { id: "c2-u04", titre: "4. Les derniers détails", description: "Le génitif soutenu, les particules, les faux jumeaux.", lecons: [
+          L("c2-u04-l01", "Wir gedenken der Opfer : le génitif soutenu", true),
+          L("c2-u04-l02", "Doch wohl, ja wohl : combiner les particules", true),
+          L("c2-u04-l03", "Dass ou das, anscheinend ou scheinbar", true),
         ] },
       ],
     },

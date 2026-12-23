@@ -1,7 +1,7 @@
 Cours.lecon("allemand", {
   id: "c1-u05-l01",
-  titre: "L'écrit formel",
-  objectifs: ["Écrire une lettre formelle", "Rédiger une demande", "Structurer un rapport"],
+  titre: "La lettre formelle",
+  objectifs: ["Ouvrir et fermer une lettre", "Rédiger une demande", "Postuler"],
   vocabulaire: [
     { id: "de.sehr-geehrte", en: "sehr geehrte", fr: "chère (formel)", exemple: { en: "Sehr geehrte Frau Doktor Klein,", fr: "Chère Madame Klein," } },
     { id: "de.bezuglich", en: "bezüglich", fr: "concernant", exemple: { en: "Bezüglich Ihrer Anfrage teilen wir mit:", fr: "Concernant votre demande, nous vous informons :" } },
@@ -18,15 +18,17 @@ Cours.lecon("allemand", {
 | première phrase | **minuscule** après la virgule : ***ich** schreibe Ihnen…* |
 | demande | *Könnten Sie mir bitte mitteilen, …?* |
 | fin | *Für Rückfragen stehe ich gern zur Verfügung.* |
-| salut | *Mit freundlichen Grüßen* (**sans** virgule après) |
+| salut | *Mit freundlichen Grüßen* (**sans** virgule, signature à la ligne) |
 
 Pas de longues formules à la française.
 
-## Le rapport
-- *Die Zahlen zeigen, dass…* — Les chiffres montrent que…
-- *Im Vergleich zum Vorjahr…* — Par rapport à l'année précédente…
-- *um 5 Prozent steigen / sinken* — augmenter / baisser **de** 5 %
-- *Zusammenfassend lässt sich sagen, …* — En résumé…`,
+## La candidature
+- *hiermit bewerbe ich mich um die Stelle als…* — je postule au poste de…
+- *Ich verfüge über Erfahrung in…* — J'ai de l'expérience en…
+- *Über eine Einladung zu einem Gespräch freue ich mich.* — Je serais heureux d'être reçu en entretien.
+
+## Un degré plus simple
+À un collègue : *Liebe Frau Klein, … Viele Grüße*`,
   exercices: [
     { type: "trous", question: "Sehr ___ Damen und Herren,", indice: "chers", reponses: ["geehrte"] },
     { type: "paires", paires: [["sehr geehrte", "chère (formel)"], ["bezüglich", "concernant"], ["im Anhang", "en pièce jointe"], ["mit freundlichen Grüßen", "cordialement"], ["sich bewerben", "postuler"]] },
@@ -36,7 +38,7 @@ Pas de longues formules à la française.
     { type: "dictee", audio: "Bezüglich Ihrer Anfrage teilen wir mit:", traduction: "Concernant votre demande, nous vous informons :", reponses: ["Bezüglich Ihrer Anfrage teilen wir mit:"] },
     { type: "traduction", sens: "fr-en", question: "Vous trouverez la facture en pièce jointe.", reponses: ["Im Anhang finden Sie die Rechnung. / Sie finden die Rechnung im Anhang."] },
     { type: "ecoute", audio: "Im Anhang finden Sie die Rechnung.", traduction: "Vous trouverez la facture en pièce jointe.", options: ["Im Anhang finden Sie die Rechnung.", "Mit freundlichen Grüßen, Max Braun", "Ich bewerbe mich um diese Stelle."], reponse: "Im Anhang finden Sie die Rechnung." },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« um 5 Prozent steigen »", options: ["augmenter de 5 %", "augmenter à 5 %", "monter vers 5 heures"], reponse: "augmenter de 5 %" },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Je postule à ce poste. »", options: ["Ich bewerbe mich um diese Stelle.", "Ich bewerbe diese Stelle.", "Ich postuliere diese Stelle."], reponse: "Ich bewerbe mich um diese Stelle." },
     { type: "ordre", question: "Dans l'attente de votre retour.", mots: ["Ich", "freue", "mich", "auf", "Ihre", "Rückmeldung."], reponses: ["Ich freue mich auf Ihre Rückmeldung."] },
     { type: "dictee", audio: "Ich bewerbe mich um diese Stelle.", traduction: "Je postule à ce poste.", reponses: ["Ich bewerbe mich um diese Stelle."] },
   ],

@@ -1,7 +1,7 @@
 Cours.lecon("allemand", {
   id: "b2-u08-l01",
-  titre: "Eine Entscheidung treffen",
-  objectifs: ["Employer les couples nom + verbe", "Passer du verbe au nom", "Lire un texte administratif"],
+  titre: "Eine Entscheidung treffen : nom + verbe",
+  objectifs: ["Employer les couples nom + verbe", "Choisir le bon verbe", "Garder le naturel"],
   vocabulaire: [
     { id: "de.eine-entscheidung-treffen", en: "eine Entscheidung treffen", fr: "prendre une décision", exemple: { en: "Wir müssen eine Entscheidung treffen.", fr: "Nous devons prendre une décision." } },
     { id: "de.eine-frage-stellen", en: "eine Frage stellen", fr: "poser une question", exemple: { en: "Darf ich eine Frage stellen?", fr: "Puis-je poser une question ?" } },
@@ -23,16 +23,8 @@ Cours.lecon("allemand", {
 | faire des progrès | *Fortschritte **machen*** |
 | tenir un discours | *eine Rede **halten*** |
 
-## Le style nominal
-| Phrase | Nom |
-|---|---|
-| *weil es regnet* | ***wegen** des Regens* |
-| *obwohl er krank war* | ***trotz** seiner Krankheit* |
-| *während wir essen* | ***während** des Essens* |
-| *nachdem er angekommen war* | ***nach** seiner Ankunft* |
-| *um das Problem zu lösen* | ***zur** Lösung des Problems* |
-
-Tout infinitif peut devenir un nom, neutre : *das Lesen, beim Kochen* (en cuisinant).
+## Avec une préposition
+*in Ordnung **bringen*** (arranger), *zum Ausdruck **bringen*** (exprimer), *in Kraft **treten*** (entrer en vigueur)
 
 ## À l'oral, restez au verbe
 *Wir haben entschieden* sonne plus naturel que *Wir haben eine Entscheidung getroffen*.`,
@@ -43,7 +35,7 @@ Tout infinitif peut devenir un nom, neutre : *das Lesen, beim Kochen* (en cuisin
     { type: "ordre", question: "Nous devons prendre une décision.", mots: ["Wir", "müssen", "eine", "Entscheidung", "treffen."], reponses: ["Wir müssen eine Entscheidung treffen."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« C'est hors de question ! »", options: ["Das kommt nicht in Frage!", "Das ist keine Frage!", "Das stellt keine Frage!"], reponse: "Das kommt nicht in Frage!" },
     { type: "dictee", audio: "Darf ich eine Frage stellen?", traduction: "Puis-je poser une question ?", reponses: ["Darf ich eine Frage stellen?"] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« obwohl er krank war » →", options: ["trotz seiner Krankheit", "wegen seiner Krankheit", "nach seiner Krankheit"], reponse: "trotz seiner Krankheit" },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« faire une demande »", options: ["einen Antrag stellen", "einen Antrag machen", "einen Antrag treffen"], reponse: "einen Antrag stellen" },
     { type: "ecoute", audio: "Das kommt nicht in Frage!", traduction: "C'est hors de question !", options: ["Das kommt nicht in Frage!", "Nehmen Sie Rücksicht auf die Nachbarn!", "Das Zimmer steht Ihnen zur Verfügung."], reponse: "Das kommt nicht in Frage!" },
     { type: "traduction", sens: "fr-en", question: "Préviens-moi, s'il te plaît !", reponses: ["Sag mir bitte Bescheid! / Bitte sag mir Bescheid! / Sag mir Bescheid, bitte!"] },
     { type: "ordre", question: "Il se donne beaucoup de mal.", mots: ["Er", "gibt", "sich", "viel", "Mühe."], reponses: ["Er gibt sich viel Mühe."] },

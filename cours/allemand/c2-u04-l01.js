@@ -1,46 +1,44 @@
 Cours.lecon("allemand", {
   id: "c2-u04-l01",
-  titre: "Les derniers détails",
-  objectifs: ["Goûter le génitif littéraire", "Combiner les particules", "Soigner les derniers détails"],
+  titre: "Wir gedenken der Opfer : le génitif soutenu",
+  objectifs: ["Reconnaître les verbes à génitif", "Employer les génitifs figés", "Élever le registre"],
   vocabulaire: [
     { id: "de.gedenken", en: "gedenken", fr: "commémorer (+ génitif)", exemple: { en: "Wir gedenken der Opfer.", fr: "Nous rendons hommage aux victimes." } },
     { id: "de.sich-erfreuen", en: "sich erfreuen", fr: "jouir de (+ génitif)", exemple: { en: "Er erfreut sich bester Gesundheit.", fr: "Il jouit d'une excellente santé." } },
     { id: "de.eines-tages", en: "eines Tages", fr: "un jour", exemple: { en: "Eines Tages kommt sie zurück.", fr: "Un jour, elle reviendra." } },
     { id: "de.meines-wissens", en: "meines Wissens", fr: "à ma connaissance", exemple: { en: "Meines Wissens ist das richtig.", fr: "À ma connaissance, c'est exact." } },
-    { id: "de.anscheinend", en: "anscheinend", fr: "apparemment", exemple: { en: "Anscheinend hat er es vergessen.", fr: "Apparemment, il l'a oublié." } },
-    { id: "de.scheinbar", en: "scheinbar", fr: "en apparence (seulement)", exemple: { en: "Das Problem ist nur scheinbar einfach.", fr: "Le problème n'est simple qu'en apparence." } },
+    { id: "de.letzten-endes", en: "letzten Endes", fr: "en fin de compte", exemple: { en: "Letzten Endes hat er recht.", fr: "En fin de compte, il a raison." } },
+    { id: "de.bedurfen", en: "bedürfen", fr: "nécessiter (+ génitif)", exemple: { en: "Das bedarf einer Erklärung.", fr: "Cela demande une explication." } },
   ],
   grammaire: `## Verbes à génitif
-*gedenken, sich erfreuen, bedürfen, sich bedienen* : *Das bedarf **einer Erklärung**.* — Cela demande une explication.
+| Verbe | Exemple |
+|---|---|
+| *gedenken* | *der Toten gedenken* |
+| *bedürfen* | *Das bedarf **einer Erklärung**.* |
+| *sich erfreuen* | *sich großer Beliebtheit erfreuen* (être très apprécié) |
+| *sich bedienen* | *sich **eines Tricks** bedienen* (recourir à une ruse) |
+
+Dans la langue courante : *Das **braucht** eine Erklärung.*
+
+## Au tribunal
+*jemanden **des Mordes** anklagen* (accuser de meurtre), *beschuldigen, verdächtigen*
 
 ## Génitifs figés
-*eines Tages, meines Wissens, guten Mutes* (confiant), *letzten Endes* (en fin de compte)
+*eines Tages, eines Nachts, meines Wissens, meines Erachtens* (à mon sens), *guten Mutes* (confiant), *letzten Endes, schweren Herzens* (le cœur lourd)
 
-## Combiner les particules
-| Phrase | Effet |
-|---|---|
-| *Komm **doch mal** vorbei!* | invitation chaleureuse |
-| *Das ist **ja wohl** ein Witz!* | indignation |
-| *Das ist **doch wohl** klar.* | évidence appuyée |
-| *Er wird **schon noch** kommen.* | on rassure |
-
-## Fines distinctions
-- *anscheinend* (c'est probable) / *scheinbar* (c'est faux)
-- *dasselbe* (le même objet) / *das gleiche* (un objet identique)
-- *seit* (depuis) / *seid* (vous êtes)
-- *das* (article, pronom) / *dass* (conjonction) : si l'on peut dire *dieses, welches*, un seul **s**`,
+## Un adjectif + génitif
+*sich **einer Sache bewusst** sein* — être conscient de quelque chose ; *der Mühe **wert*** — qui en vaut la peine`,
   exercices: [
-    { type: "trous", question: "Ich weiß, ___ er kommt. (das / dass)", indice: "que", reponses: ["dass"] },
-    { type: "paires", paires: [["gedenken", "commémorer (+ génitif)"], ["sich erfreuen", "jouir de (+ génitif)"], ["eines Tages", "un jour"], ["meines Wissens", "à ma connaissance"], ["anscheinend", "apparemment"]] },
-    { type: "trous", question: "Das Buch, ___ ich lese (das / dass)", indice: "que", reponses: ["das"] },
-    { type: "ordre", question: "Nous rendons hommage aux victimes.", mots: ["Wir", "gedenken", "der", "Opfer."], reponses: ["Wir gedenken der Opfer."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Das ist ja wohl ein Witz! » exprime", options: ["l'indignation", "l'amusement", "la tristesse"], reponse: "l'indignation" },
-    { type: "dictee", audio: "Er erfreut sich bester Gesundheit.", traduction: "Il jouit d'une excellente santé.", reponses: ["Er erfreut sich bester Gesundheit."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Il semble malade, et il l'est sans doute :", options: ["Er ist anscheinend krank.", "Er ist scheinbar krank.", "Er ist schön krank."], reponse: "Er ist anscheinend krank." },
-    { type: "ecoute", audio: "Eines Tages kommt sie zurück.", traduction: "Un jour, elle reviendra.", options: ["Eines Tages kommt sie zurück.", "Meines Wissens ist das richtig.", "Anscheinend hat er es vergessen."], reponse: "Eines Tages kommt sie zurück." },
     { type: "trous", question: "Wir gedenken ___ Opfer.", indice: "des (pluriel)", reponses: ["der"] },
-    { type: "ordre", question: "Le problème n'est simple qu'en apparence.", mots: ["Das", "Problem", "ist", "nur", "scheinbar", "einfach."], reponses: ["Das Problem ist nur scheinbar einfach."] },
+    { type: "paires", paires: [["gedenken", "commémorer (+ génitif)"], ["sich erfreuen", "jouir de (+ génitif)"], ["eines Tages", "un jour"], ["meines Wissens", "à ma connaissance"], ["letzten Endes", "en fin de compte"]] },
     { type: "traduction", sens: "fr-en", question: "Un jour, elle reviendra.", reponses: ["Eines Tages kommt sie zurück. / Eines Tages wird sie zurückkommen."] },
-    { type: "dictee", audio: "Anscheinend hat er es vergessen.", traduction: "Apparemment, il l'a oublié.", reponses: ["Anscheinend hat er es vergessen."] },
+    { type: "ordre", question: "Nous rendons hommage aux victimes.", mots: ["Wir", "gedenken", "der", "Opfer."], reponses: ["Wir gedenken der Opfer."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« meines Wissens »", options: ["à ma connaissance", "malgré moi", "par ma faute"], reponse: "à ma connaissance" },
+    { type: "dictee", audio: "Er erfreut sich bester Gesundheit.", traduction: "Il jouit d'une excellente santé.", reponses: ["Er erfreut sich bester Gesundheit."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« schweren Herzens »", options: ["le cœur lourd", "avec un gros cœur malade", "de tout cœur"], reponse: "le cœur lourd" },
+    { type: "ecoute", audio: "Eines Tages kommt sie zurück.", traduction: "Un jour, elle reviendra.", options: ["Eines Tages kommt sie zurück.", "Meines Wissens ist das richtig.", "Letzten Endes hat er recht."], reponse: "Eines Tages kommt sie zurück." },
+    { type: "trous", question: "Das bedarf ___ Erklärung.", indice: "d'une", reponses: ["einer"] },
+    { type: "ordre", question: "Cela demande une explication.", mots: ["Das", "bedarf", "einer", "Erklärung."], reponses: ["Das bedarf einer Erklärung."] },
+    { type: "dictee", audio: "Letzten Endes hat er recht.", traduction: "En fin de compte, il a raison.", reponses: ["Letzten Endes hat er recht."] },
   ],
 });
