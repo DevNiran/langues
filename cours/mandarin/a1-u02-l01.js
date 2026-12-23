@@ -16,7 +16,7 @@ Cours.lecon("mandarin", {
 | *人* | deux jambes | rén |
 | *口* | une bouche ouverte | kǒu |
 | *大* | une personne bras écartés | dà |
-| *小* | un petit point entre deux traits | xiǎo |
+| *小* | un trait entre deux petits points | xiǎo |
 | *中* | un trait au milieu d'une boîte | zhōng |
 
 ## On les assemble

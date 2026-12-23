@@ -29,10 +29,11 @@ Cours.parcours("mandarin", {
           L("a1-u03-l02", "Questions en 吗 et 呢", true),
           L("a1-u03-l03", "Pays, langues, nationalités", true),
         ] },
-        { id: "a1-u04", titre: "4. Les nombres", description: "Nombres, âge, argent, classificateurs.", lecons: [
+        { id: "a1-u04", titre: "4. Les nombres", description: "Nombres, âge, prix, classificateurs.", lecons: [
           L("a1-u04-l01", "De 1 à 100", true),
-          L("a1-u04-l02", "L'âge et l'argent", true),
+          L("a1-u04-l02", "L'âge", true),
           L("a1-u04-l03", "Les classificateurs", true),
+          L("a1-u04-l04", "L'argent et les prix", true),
         ] },
         { id: "a1-u05", titre: "5. La famille", description: "Parents, frères et sœurs, 有 / 没有.", lecons: [
           L("a1-u05-l01", "Ma famille", true),
@@ -58,9 +59,10 @@ Cours.parcours("mandarin", {
           L("a1-u10-l01", "Les adjectifs avec 很", true),
           L("a1-u10-l02", "Comparer avec 比", true),
         ] },
-        { id: "a1-u11", titre: "11. Passé, expérience, en cours", description: "了, 过, 在.", lecons: [
-          L("a1-u11-l01", "了 et 过", true),
+        { id: "a1-u11", titre: "11. Fait, déjà vécu, en cours", description: "了, puis 过, puis 在.", lecons: [
+          L("a1-u11-l01", "了 : c'est fait", true),
           L("a1-u11-l02", "正在 : en train de", true),
+          L("a1-u11-l03", "过 : je l'ai déjà vécu", true),
         ] },
         { id: "a1-u12", titre: "12. Se déplacer", description: "去, 来, 坐, les directions.", lecons: [
           L("a1-u12-l01", "Les transports", true),
@@ -75,7 +77,7 @@ Cours.parcours("mandarin", {
         { id: "a2-u02", titre: "2. Résultat et direction", description: "看完, 听懂, 进来, 出去.", lecons: [L("a2-u02-l01", "Compléments de résultat", true), L("a2-u02-l02", "Compléments de direction", true)] },
         { id: "a2-u03", titre: "3. Bien, mal, vite", description: "Le complément de degré 得.", lecons: [L("a2-u03-l01", "说得很好", true)] },
         { id: "a2-u04", titre: "4. Relier les idées", description: "因为…所以, 虽然…但是, 如果…就.", lecons: [L("a2-u04-l01", "Les connecteurs", true)] },
-        { id: "a2-u05", titre: "5. 把 et 被", description: "Première approche.", lecons: [L("a2-u05-l01", "把 et 被", true)] },
+        { id: "a2-u05", titre: "5. 把, puis 被", description: "Agir sur l'objet, puis le subir : première approche.", lecons: [L("a2-u05-l01", "把 : que fait-on à l'objet ?", true)] },
         { id: "a2-u06", titre: "6. Projets", description: "要…了, 打算.", lecons: [L("a2-u06-l01", "Parler de l'avenir", true)] },
         { id: "a2-u07", titre: "7. En Chine", description: "Voyage, santé, logement.", lecons: [L("a2-u07-l01", "En voyage", true), L("a2-u07-l02", "Chez le médecin", true)] },
       ],
@@ -83,8 +85,10 @@ Cours.parcours("mandarin", {
     {
       id: "B1", titre: "Intermédiaire (≈ HSK 4)",
       unites: [
-        { id: "b1-u01", titre: "1. 把 et 被 en détail", description: "Manipuler et subir.", lecons: [
-          L("b1-u01-l01", "把 et 被 en détail", true),
+        { id: "b1-u01", titre: "1. 把 et le passif en détail", description: "Tout ce qui peut suivre 把, puis le passif de l'oral et 让.", lecons: [
+          L("b1-u01-l01", "把 en détail", true),
+          L("a2-u05-l02", "被 : l'objet subit", true),
+          L("b1-u01-l02", "被, 叫, 让 : subir et faire faire", true),
         ] },
         { id: "b1-u02", titre: "2. Pouvoir ou pas", description: "听得懂 / 听不懂.", lecons: [
           L("b1-u02-l01", "Pouvoir ou pas : le complément potentiel", true),
@@ -124,8 +128,9 @@ Cours.parcours("mandarin", {
         { id: "b2-u03", titre: "3. L'oral réel", description: "Débit rapide, accents du Nord et du Sud.", lecons: [
           L("b2-u03-l01", "L'oral réel", true),
         ] },
-        { id: "b2-u04", titre: "4. Actualité et travail", description: "Le vocabulaire des médias.", lecons: [
-          L("b2-u04-l01", "Actualité et travail", true),
+        { id: "b2-u04", titre: "4. Actualité, travail", description: "Le vocabulaire des médias, puis celui du bureau.", lecons: [
+          L("b2-u04-l01", "L'actualité", true),
+          L("b2-u04-l02", "Le travail", true),
         ] },
         { id: "b2-u05", titre: "5. Relier ses idées", description: "不但…而且, 尽管, 因此, 与其…不如.", lecons: [
           L("b2-u05-l01", "尽管, 因此, 与其, 不但", true),
@@ -144,14 +149,16 @@ Cours.parcours("mandarin", {
         { id: "c1-u01", titre: "1. 3 500 caractères", description: "Lire la presse sans aide.", lecons: [
           L("c1-u01-l01", "Vers 3 500 caractères", true),
         ] },
-        { id: "c1-u02", titre: "2. Les registres", description: "Soutenu, familier, internet.", lecons: [
-          L("c1-u02-l01", "Les registres", true),
+        { id: "c1-u02", titre: "2. Registres, argot", description: "Le mot juste selon la personne, puis la langue familière.", lecons: [
+          L("c1-u02-l01", "Les registres : familier, neutre, soutenu", true),
+          L("c1-u02-l02", "La langue familière", true),
         ] },
         { id: "c1-u03", titre: "3. Les caractères traditionnels", description: "Taïwan, Hong Kong.", lecons: [
           L("c1-u03-l01", "Les caractères traditionnels", true),
         ] },
-        { id: "c1-u04", titre: "4. Chengyu et xiehouyu", description: "Les expressions imagées.", lecons: [
-          L("c1-u04-l01", "Chengyu et xiehouyu", true),
+        { id: "c1-u04", titre: "4. Expressions, proverbes", description: "Les expressions imagées, puis les proverbes et les xiehouyu.", lecons: [
+          L("c1-u04-l01", "Les expressions imagées", true),
+          L("c1-u04-l02", "Proverbes et xiehouyu", true),
         ] },
         { id: "c1-u05", titre: "5. Argumenter à l'écrit", description: "Exposer, nuancer, conclure, comme au HSK 6.", lecons: [
           L("c1-u05-l01", "Rédiger un essai", true),
@@ -167,11 +174,13 @@ Cours.parcours("mandarin", {
         { id: "c2-u01", titre: "1. L'implicite", description: "Humour, références culturelles.", lecons: [
           L("c2-u01-l01", "L'implicite", true),
         ] },
-        { id: "c2-u02", titre: "2. Littérature", description: "Moderne, puis classique.", lecons: [
-          L("c2-u02-l01", "Littérature, moderne et classique", true),
+        { id: "c2-u02", titre: "2. Littérature, chinois classique", description: "Un poème et les grands auteurs, puis la langue classique.", lecons: [
+          L("c2-u02-l01", "La littérature", true),
+          L("c2-u02-l02", "Le chinois classique", true),
         ] },
-        { id: "c2-u03", titre: "3. Accents régionaux", description: "Et notions de cantonais.", lecons: [
-          L("c2-u03-l01", "Accents régionaux et notions de cantonais", true),
+        { id: "c2-u03", titre: "3. Accents, cantonais", description: "Les langues et accents de Chine, puis premiers pas en cantonais.", lecons: [
+          L("c2-u03-l01", "Langues et accents de Chine", true),
+          L("c2-u03-l02", "Premiers pas en cantonais", true),
         ] },
         { id: "c2-u04", titre: "4. L'humour et la langue d'Internet", description: "Homophones, chiffres, ironie.", lecons: [
           L("c2-u04-l01", "666, 哈哈, 呵呵", true),

@@ -1,52 +1,49 @@
 Cours.lecon("mandarin", {
   id: "c1-u02-l01",
-  titre: "Les registres",
-  objectifs: ["Passer du familier au soutenu", "Comprendre l'argot d'internet", "Choisir un mot selon la situation"],
+  titre: "Les registres : familier, neutre, soutenu",
+  objectifs: ["Passer du familier au soutenu", "Choisir un mot selon la situation", "Écrire une lettre d'affaires"],
   vocabulaire: [
-    { id: "zh.niu", en: "牛", rom: "niú", fr: "trop fort (familier)", note: "Littéralement « bœuf ».", exemple: { en: "你太牛了！", rom: "nǐ tài niú le!", fr: "Tu es trop fort !" } },
-    { id: "zh.kaopu", en: "靠谱", rom: "kàopǔ", fr: "fiable (familier)", exemple: { en: "这个人很靠谱。", rom: "zhège rén hěn kàopǔ.", fr: "On peut compter sur cette personne." } },
     { id: "zh.gui-gongsi", en: "贵公司", rom: "guì gōngsī", fr: "votre société (respectueux)", exemple: { en: "感谢贵公司的支持。", rom: "gǎnxiè guì gōngsī de zhīchí.", fr: "Nous remercions votre société de son soutien." } },
-    { id: "zh.dianzan", en: "点赞", rom: "diǎnzàn", fr: "liker", exemple: { en: "请给我点赞！", rom: "qǐng gěi wǒ diǎnzàn!", fr: "Mettez-moi un like !" } },
-    { id: "zh.tucao", en: "吐槽", rom: "tǔcáo", fr: "râler avec humour", exemple: { en: "大家都在吐槽这部电影。", rom: "dàjiā dōu zài tǔcáo zhè bù diànyǐng.", fr: "Tout le monde se moque de ce film." } },
     { id: "zh.qushi", en: "去世", rom: "qùshì", fr: "décéder", exemple: { en: "他的祖父去年去世了。", rom: "tā de zǔfù qùnián qùshì le.", fr: "Son grand-père est décédé l'an dernier." } },
+    { id: "zh.yongcan", en: "用餐", rom: "yòngcān", fr: "prendre son repas (soutenu)", exemple: { en: "请各位贵宾用餐。", rom: "qǐng gèwèi guìbīn yòngcān.", fr: "Nous invitons nos hôtes à passer à table." } },
+    { id: "zh.fuqin", en: "父亲", rom: "fùqin", fr: "père (soutenu)", exemple: { en: "我的父亲是一名医生。", rom: "wǒ de fùqin shì yì míng yīshēng.", fr: "Mon père est médecin." } },
+    { id: "zh.furen", en: "夫人", rom: "fūrén", fr: "épouse (d'un autre, respectueux)", exemple: { en: "您夫人最近好吗？", rom: "nín fūrén zuìjìn hǎo ma?", fr: "Comment va votre épouse ?" } },
+    { id: "zh.guanglin", en: "光临", rom: "guānglín", fr: "venue (d'un hôte, respectueux)", exemple: { en: "欢迎您的光临！", rom: "huānyíng nín de guānglín!", fr: "Soyez le bienvenu !" } },
   ],
   grammaire: `## Trois niveaux
 | Familier | Neutre | Soutenu |
 |---|---|---|
-| *老爸* | *爸爸* | *父亲* fùqīn ; le vôtre : *令尊* lìngzūn |
+| *老爸* | *爸爸* | *父亲* ; le vôtre : *令尊* lìngzūn |
 | *死了* | *去世* | *逝世* shìshì |
-| *吃饭* | *吃饭* | *用餐* yòngcān |
-| *老婆* | *妻子* | *夫人* fūrén (d'un autre) |
+| *吃饭* | *吃饭* | *用餐* |
+| *老婆* | *妻子* | *夫人* (d'un autre) |
 | *啥* shá | *什么* | *何* hé |
 
 Dire *死了* d'un proche est **brutal**.
 
-## Internet : des chiffres et des lettres
-| | Se lit | Sens |
-|---|---|---|
-| *666* | liù liù liù | trop fort |
-| *520* | wǔ èr líng ≈ *我爱你* | je t'aime |
-| *88* | bābā ≈ bye bye | salut |
-| *233* | | mdr |
-| *yyds* | *永远的神* yǒngyuǎn de shén | légende |
-
-## Attention à 呵呵
-*哈哈* (hāhā) rit franchement ; *呵呵* (hēhē) est souvent **ironique**, froid.
+## Élever l'autre, s'abaisser
+| Pour l'autre | Pour soi |
+|---|---|
+| *贵姓* votre nom | *免贵姓…* (miǎn guì xìng) |
+| *贵公司* | *我司, 敝公司* bì gōngsī |
+| *高见* gāojiàn votre avis éclairé | *拙见* zhuōjiàn mon humble avis |
 
 ## En affaires
-*您好, 贵公司, 请多多关照* (qǐng duōduō guānzhào), *此致敬礼* (cǐzhì jìnglǐ) en fin de lettre`,
-  romanisation: {"去世":"qùshì","死了":"sǐ le","走路":"zǒulù","靠谱":"kàopǔ","可靠":"kěkào","你太牛了！":"nǐ tài niú le","你真牛！":"nǐ zhēn niú","你太厉害了！":"nǐ tài lìhai le"},
+- ouvrir : *尊敬的王先生：* (zūnjìng de) — Cher Monsieur Wang,
+- demander : *请多多关照* (qǐng duōduō guānzhào) — je compte sur votre bienveillance
+- finir une lettre : *此致敬礼* (cǐzhì jìnglǐ)`,
+  romanisation: {"去世":"qùshì","死了":"sǐ le","走路":"zǒulù","用餐":"yòngcān","点菜":"diǎn cài","做饭":"zuòfàn","妻子":"qīzi","夫人":"fūrén","贵妻":"guì qī","贵":"guì","他的祖父去年去世了。":"tā de zǔfù qùnián qùshì le.","他爷爷去年去世了。":"tā yéye qùnián qùshì le.","他的爷爷去年去世了。":"tā de yéye qùnián qùshì le."},
   exercices: [
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 520 »", options: ["je t'aime", "au revoir", "bravo"], reponse: "je t'aime" },
-    { type: "paires", paires: [["牛", "trop fort (familier)"], ["靠谱", "fiable (familier)"], ["贵公司", "votre société (respectueux)"], ["点赞", "liker"], ["吐槽", "râler avec humour"]] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 呵呵 » dans un message est souvent", options: ["ironique", "très joyeux", "triste"], reponse: "ironique" },
-    { type: "ordre", question: "On peut compter sur cette personne.", mots: ["这个人", "很", "靠谱。"], reponses: ["这个人 很 靠谱。"] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Pour annoncer un décès avec tact :", options: ["去世", "死了", "走路"], reponse: "去世" },
-    { type: "dictee", audio: "感谢贵公司的支持。", traduction: "Nous remercions votre société de son soutien.", reponses: ["感谢贵公司的支持。"] },
-    { type: "trous", question: "这个人很___。", indice: "fiable", reponses: ["靠谱 / 可靠"] },
-    { type: "ecoute", audio: "请给我点赞！", traduction: "Mettez-moi un like !", options: ["请给我点赞！", "大家都在吐槽这部电影。", "他的祖父去年去世了。"], reponse: "请给我点赞！" },
-    { type: "traduction", sens: "fr-en", question: "Tu es trop fort !", reponses: ["你太牛了！ / 你真牛！ / 你太厉害了！"] },
-    { type: "ordre", question: "Son grand-père est décédé l'an dernier.", mots: ["他的", "祖父", "去年", "去世了。"], reponses: ["他的 祖父 去年 去世了。"] },
-    { type: "dictee", audio: "大家都在吐槽这部电影。", traduction: "Tout le monde se moque de ce film.", reponses: ["大家都在吐槽这部电影。"] },
+    { type: "paires", paires: [["贵公司", "votre société (respectueux)"], ["去世", "décéder"], ["用餐", "prendre son repas (soutenu)"], ["父亲", "père (soutenu)"], ["夫人", "épouse (d'un autre, respectueux)"]] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "soutenu de « 吃饭 »", options: ["用餐", "点菜", "做饭"], reponse: "用餐" },
+    { type: "ordre", question: "Nous remercions votre société de son soutien.", mots: ["感谢", "贵", "公司", "的", "支持。"], reponses: ["感谢 贵 公司 的 支持。"] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Votre propre épouse, vous l'appelez plutôt", options: ["妻子", "夫人", "贵妻"], reponse: "妻子" },
+    { type: "dictee", audio: "他的祖父去年去世了。", traduction: "Son grand-père est décédé l'an dernier.", reponses: ["他的祖父去年去世了。"] },
+    { type: "trous", question: "感谢___公司的支持。", indice: "votre (respect)", reponses: ["贵"] },
+    { type: "ecoute", audio: "请各位贵宾用餐。", traduction: "Nous invitons nos hôtes à passer à table.", options: ["请各位贵宾用餐。", "我的父亲是一名医生。", "您夫人最近好吗？"], reponse: "请各位贵宾用餐。" },
+    { type: "traduction", sens: "fr-en", question: "Son grand-père est décédé l'an dernier.", reponses: ["他的祖父去年去世了。 / 他爷爷去年去世了。 / 他的爷爷去年去世了。"] },
+    { type: "ordre", question: "Soyez le bienvenu !", mots: ["欢迎", "您", "的", "光临！"], reponses: ["欢迎 您 的 光临！"] },
+    { type: "dictee", audio: "您夫人最近好吗？", traduction: "Comment va votre épouse ?", reponses: ["您夫人最近好吗？"] },
   ],
 });

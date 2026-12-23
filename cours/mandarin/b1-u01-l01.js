@@ -1,16 +1,16 @@
 Cours.lecon("mandarin", {
   id: "b1-u01-l01",
-  titre: "把 et 被 en détail",
-  objectifs: ["Maîtriser les compléments après 把", "Employer 给, 叫, 让 au passif", "Éviter les erreurs courantes"],
+  titre: "把 en détail",
+  objectifs: ["Choisir ce qui suit le verbe", "Reconnaître les cas où 把 est obligatoire", "Dire « prendre pour » et « traduire en »"],
   vocabulaire: [
     { id: "zh.dang-cheng", en: "当成", rom: "dàng chéng", fr: "prendre pour", exemple: { en: "我把他当成老师了。", rom: "wǒ bǎ tā dàng chéng lǎoshī le.", fr: "Je l'ai pris pour un professeur." } },
     { id: "zh.fanyi-cheng", en: "翻译成", rom: "fānyì chéng", fr: "traduire en", exemple: { en: "请把这句话翻译成中文。", rom: "qǐng bǎ zhè jù huà fānyì chéng Zhōngwén.", fr: "Traduisez cette phrase en chinois." } },
     { id: "zh.jiao-gei", en: "交给", rom: "jiāo gěi", fr: "remettre à", exemple: { en: "把作业交给老师。", rom: "bǎ zuòyè jiāo gěi lǎoshī.", fr: "Remets tes devoirs au professeur." } },
-    { id: "zh.piping", en: "批评", rom: "pīpíng", fr: "critiquer / réprimander", exemple: { en: "他被老板批评了。", rom: "tā bèi lǎobǎn pīpíng le.", fr: "Il s'est fait réprimander par le patron." } },
-    { id: "zh.jiao-b1-u01-l01", en: "叫 / 让", rom: "jiào / ràng", fr: "(passif oral) / faire faire", exemple: { en: "我的伞让人拿走了。", rom: "wǒ de sǎn ràng rén ná zǒu le.", fr: "Quelqu'un a pris mon parapluie." } },
     { id: "zh.ban-b1-u01-l01", en: "搬", rom: "bān", fr: "déplacer / déménager", exemple: { en: "我们把沙发搬出去了。", rom: "wǒmen bǎ shāfā bān chūqù le.", fr: "Nous avons sorti le canapé." } },
+    { id: "zh.ting", en: "停", rom: "tíng", fr: "garer / s'arrêter", exemple: { en: "他把车停在门口。", rom: "tā bǎ chē tíng zài ménkǒu.", fr: "Il a garé la voiture devant la porte." } },
+    { id: "zh.shoushi", en: "收拾", rom: "shōushi", fr: "ranger", exemple: { en: "你把房间收拾一下。", rom: "nǐ bǎ fángjiān shōushi yíxià.", fr: "Range un peu ta chambre." } },
   ],
-  grammaire: `## Ce qui peut suivre le verbe après 把
+  grammaire: `## Ce qui peut suivre le verbe
 | Type | Exemple |
 |---|---|
 | résultat | *把衣服洗**干净*** |
@@ -21,28 +21,26 @@ Cours.lecon("mandarin", {
 | durée, fois | *把课文读**一遍*** (dú yí biàn) |
 | redoublement | *把房间打扫**打扫*** |
 
-Avec un **lieu**, un **destinataire** ou une **transformation**, *把* est quasi obligatoire.
+## Quand 把 est obligatoire
+Avec un **lieu**, un **destinataire** ou une **transformation**, on n'a presque pas le choix :
+*我放书在桌子上* ✘ → *我**把**书放在桌子上* ✔
 
-## Le passif à l'oral
-*被* → *叫, 让, 给* : *钱包**让**小偷偷了。* Avec *叫* et *让*, l'auteur est **obligatoire** (au besoin *人*).
+## Les verbes en 成
+*当成* prendre pour, *看成* (kàn chéng) lire de travers, *变成* (biàn chéng) devenir, *翻译成* traduire en : *我把「大」看**成**了「太」。* — J'ai lu « 太 » au lieu de « 大 ».
 
-## 被 n'est plus toujours négatif
-*他**被选为**主席。* (bèi xuǎn wéi zhǔxí) — Il a été élu président.
-
-## 让 : faire faire
-*妈妈**让**我洗碗。* (māma ràng wǒ xǐ wǎn) — Maman me fait faire la vaisselle.`,
-  romanisation: {"成":"chéng","给":"gěi","我把他当成老师了。":"wǒ bǎ tā dàng chéng lǎoshī le","我把他当成了老师。":"wǒ bǎ tā dàng chéng le lǎoshī"},
+## L'ordre de tous les éléments
+qui + moment + négation + **把** + objet + verbe + complément : *我昨天没**把**钥匙放在包里。*`,
+  romanisation: {"成":"chéng","给":"gěi","他把车停在门口。":"tā bǎ chē tíng zài ménkǒu.","他停把车门口。":"tā tíng bǎ chē ménkǒu.","他把车门口停。":"tā bǎ chē ménkǒu tíng.","我把他当成老师了。":"wǒ bǎ tā dàng chéng lǎoshī le.","我把他当成了老师。":"wǒ bǎ tā dàng chéng le lǎoshī."},
   exercices: [
     { type: "trous", question: "请把这句话翻译___中文。", indice: "en", reponses: ["成"] },
-    { type: "paires", paires: [["当成", "prendre pour"], ["翻译成", "traduire en"], ["交给", "remettre à"], ["批评", "critiquer / réprimander"], ["叫 / 让", "(passif oral) / faire faire"]] },
+    { type: "paires", paires: [["当成", "prendre pour"], ["翻译成", "traduire en"], ["交给", "remettre à"], ["搬", "déplacer / déménager"], ["停", "garer / s'arrêter"]] },
     { type: "trous", question: "把作业交___老师。", indice: "à", reponses: ["给"] },
-    { type: "ordre", question: "Je l'ai pris pour un professeur.", mots: ["我", "把他", "当成", "老师了。"], reponses: ["我 把他 当成 老师了。"] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« 妈妈让我洗碗 »", options: ["Maman me fait faire la vaisselle.", "Maman fait la vaisselle à ma place.", "J'ai cassé le bol de maman."], reponse: "Maman me fait faire la vaisselle." },
+    { type: "ordre", question: "Je l'ai pris pour un professeur.", mots: ["我", "把", "他", "当成", "老师", "了。"], reponses: ["我 把 他 当成 老师 了。"] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Phrase correcte :", options: ["他把车停在门口。", "他停把车门口。", "他把车门口停。"], reponse: "他把车停在门口。" },
     { type: "dictee", audio: "请把这句话翻译成中文。", traduction: "Traduisez cette phrase en chinois.", reponses: ["请把这句话翻译成中文。"] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Avec le passif 让, l'auteur est", options: ["obligatoire", "interdit", "facultatif"], reponse: "obligatoire" },
-    { type: "ecoute", audio: "把作业交给老师。", traduction: "Remets tes devoirs au professeur.", options: ["把作业交给老师。", "他被老板批评了。", "我的伞让人拿走了。"], reponse: "把作业交给老师。" },
     { type: "traduction", sens: "fr-en", question: "Je l'ai pris pour un professeur.", reponses: ["我把他当成老师了。 / 我把他当成了老师。"] },
-    { type: "ordre", question: "Nous avons sorti le canapé.", mots: ["我们", "把", "沙发", "搬", "出去了。"], reponses: ["我们 把 沙发 搬 出去了。"] },
-    { type: "dictee", audio: "我的伞让人拿走了。", traduction: "Quelqu'un a pris mon parapluie.", reponses: ["我的伞让人拿走了。"] },
+    { type: "ecoute", audio: "把作业交给老师。", traduction: "Remets tes devoirs au professeur.", options: ["把作业交给老师。", "我们把沙发搬出去了。", "他把车停在门口。"], reponse: "把作业交给老师。" },
+    { type: "ordre", question: "Range un peu ta chambre.", mots: ["你", "把", "房间", "收拾", "一下。"], reponses: ["你 把 房间 收拾 一下。"] },
+    { type: "dictee", audio: "他把车停在门口。", traduction: "Il a garé la voiture devant la porte.", reponses: ["他把车停在门口。"] },
   ],
 });
