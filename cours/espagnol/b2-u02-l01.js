@@ -8,7 +8,7 @@ Cours.lecon("espagnol", {
     { id: "es.con-tal-de-que", en: "con tal de que", fr: "pourvu que", exemple: { en: "Te ayudo con tal de que trabajes.", fr: "Je t'aide pourvu que tu travailles." } },
     { id: "es.a-no-ser-que", en: "a no ser que", fr: "à moins que", exemple: { en: "Iré a no ser que llueva.", fr: "J'irai à moins qu'il ne pleuve." } },
     { id: "es.siempre-que", en: "siempre que", fr: "à condition que / chaque fois que", exemple: { en: "Puedes salir siempre que avises.", fr: "Tu peux sortir à condition de prévenir." } },
-    { id: "es.de-haberlo-sabido", en: "de haberlo sabido", fr: "si je l'avais su", exemple: { en: "De haberlo sabido, no voy.", fr: "Si je l'avais su, je n'y serais pas allé." } },
+    { id: "es.de-haberlo-sabido", en: "de haberlo sabido", fr: "si je l'avais su", exemple: { en: "De haberlo sabido, no habría ido.", fr: "Si je l'avais su, je n'y serais pas allé." } },
   ],
   grammaire: `## Les trois niveaux
 | Type | Si… | Résultat |
@@ -35,7 +35,7 @@ Après *si*, ni futur, ni conditionnel, ni subjonctif **présent** : « si venga
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Quelle phrase est correcte ?", options: ["Si viene, se lo digo.", "Si venga, se lo digo.", "Si vendrá, se lo digo."], reponse: "Si viene, se lo digo." },
     { type: "ecoute", audio: "Te ayudo con tal de que trabajes.", traduction: "Je t'aide pourvu que tu travailles.", options: ["Te ayudo con tal de que trabajes.", "Iré a no ser que llueva.", "Puedes salir siempre que avises."], reponse: "Te ayudo con tal de que trabajes." },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« de haberlo sabido » =", options: ["si je l'avais su", "pour le savoir", "sans le savoir"], reponse: "si je l'avais su" },
-    { type: "ordre", question: "Si je l'avais su, je n'y serais pas allé.", mots: ["De", "haberlo", "sabido,", "no", "voy."], reponses: ["De haberlo sabido, no voy."] },
+    { type: "ordre", question: "Si je l'avais su, je n'y serais pas allé.", mots: ["De", "haberlo", "sabido,", "no", "habría", "ido."], reponses: ["De haberlo sabido, no habría ido."] },
     { type: "dictee", audio: "Puedes salir siempre que avises.", traduction: "Tu peux sortir à condition de prévenir.", reponses: ["Puedes salir siempre que avises."] },
   ],
 });

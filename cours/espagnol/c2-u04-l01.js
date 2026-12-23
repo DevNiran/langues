@@ -1,44 +1,46 @@
 Cours.lecon("espagnol", {
   id: "c2-u04-l01",
-  titre: "Les derniers détails",
-  objectifs: ["Comprendre le leísmo", "Jouer avec les diminutifs", "Soigner la ponctuation"],
+  titre: "Leísmo, laísmo : le vi, lo vi",
+  objectifs: ["Comprendre le leísmo", "Repérer le laísmo", "Choisir une norme et s'y tenir"],
   vocabulaire: [
-    { id: "es.un-poquito", en: "un poquito", fr: "un petit peu", exemple: { en: "Espera un poquito, por favor.", fr: "Attends un petit peu, s'il te plaît." } },
-    { id: "es.el-cafecito", en: "el cafecito", fr: "le petit café", exemple: { en: "¿Nos tomamos un cafecito?", fr: "On se prend un petit café ?" } },
-    { id: "es.la-palabrota", en: "la palabrota", fr: "le gros mot", exemple: { en: "No digas palabrotas.", fr: "Ne dis pas de gros mots." } },
-    { id: "es.las-comillas", en: "las comillas", fr: "les guillemets", exemple: { en: "Pon la frase entre comillas.", fr: "Mets la phrase entre guillemets." } },
-    { id: "es.la-coma", en: "la coma", fr: "la virgule", exemple: { en: "Falta una coma aquí.", fr: "Il manque une virgule ici." } },
-    { id: "es.la-tilde", en: "la tilde", fr: "l'accent écrit", exemple: { en: "Esta palabra lleva tilde.", fr: "Ce mot porte un accent." } },
+    { id: "es.le-vi", en: "le vi", fr: "je l'ai vu (un homme, Espagne)", note: "Ailleurs : lo vi.", exemple: { en: "A Pablo le vi ayer.", fr: "Pablo, je l'ai vu hier." } },
+    { id: "es.ayudar", en: "ayudar", fr: "aider", exemple: { en: "La ayudé a subir las maletas.", fr: "Je l'ai aidée à monter les valises." } },
+    { id: "es.la-norma", en: "la norma", fr: "la norme", exemple: { en: "La norma admite dos formas.", fr: "La norme admet deux formes." } },
+    { id: "es.el-uso", en: "el uso", fr: "l'usage", exemple: { en: "El uso cambia según el país.", fr: "L'usage change selon le pays." } },
+    { id: "es.criticar", en: "criticar", fr: "critiquer", exemple: { en: "Muchos critican el laísmo.", fr: "Beaucoup critiquent le laïsme." } },
+    { id: "es.le-dije-que-si", en: "le dije que sí", fr: "je lui ai dit oui", exemple: { en: "A Marta le dije que sí.", fr: "À Marta, j'ai dit oui." } },
   ],
-  grammaire: `## Leísmo, laísmo
-- *Le vi ayer* (= *lo vi*, un homme) : **leísmo**, admis en Espagne
-- « La dije que sí » (= *le dije*) : **laísmo**, critiqué
-- En Amérique : *lo vi*, partout
-
-## Les suffixes de sentiment
-| Suffixe | Effet | Exemple |
+  grammaire: `## Le système de base
+| | Direct | Indirect |
 |---|---|---|
-| -ito, -ita | petit, tendre, poli | *cafecito, ahorita* |
-| -illo | petit, léger | *mentirijilla* |
-| -ón, -azo | grand | *cochazo* (belle voiture) |
-| -ucho, -ote | péjoratif | *casucha* (bicoque) |
+| lui | *lo* : *lo vi* | *le* : *le dije* |
+| elle | *la* : *la vi* | *le* : *le dije* |
 
-## Ponctuation
-- **¿ ¡** s'ouvrent là où commence la question : *Si vienes, **¿**qué hacemos?*
-- pas d'espace avant : ; ? !
-- pas de majuscule aux jours, mois, langues
-- *solo* et *este* s'écrivent aujourd'hui sans accent`,
+## Les écarts
+| Nom | Exemple | Statut |
+|---|---|---|
+| **leísmo** | *A Pablo **le** vi* (= *lo*) | admis pour **un homme**, au singulier |
+| **laísmo** | « **La** dije que sí » (= *le*) | fautif, courant à Madrid |
+| **loísmo** | « **Lo** dije que no » (= *le*) | fautif |
+
+En Amérique : *lo vi*, partout.
+
+## Le leísmo de politesse
+Avec **usted**, *le* est accepté presque partout : *¿**Le** acompaño, señor?* — Je vous accompagne ?
+
+## Que choisir ?
+Le système de base (*lo, la, le*) est correct dans **tous** les pays : gardez-le.`,
   exercices: [
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« cochazo »", options: ["une superbe voiture", "une petite voiture", "un cochon"], reponse: "une superbe voiture" },
-    { type: "paires", paires: [["un poquito", "un petit peu"], ["el cafecito", "le petit café"], ["la palabrota", "le gros mot"], ["las comillas", "les guillemets"], ["la coma", "la virgule"]] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Quelle ponctuation est correcte ?", options: ["Si vienes, ¿qué hacemos?", "¿Si vienes qué hacemos.", "Si vienes, qué hacemos?"], reponse: "Si vienes, ¿qué hacemos?" },
-    { type: "ordre", question: "Attends un petit peu, s'il te plaît.", mots: ["Espera", "un", "poquito,", "por", "favor."], reponses: ["Espera un poquito, por favor."] },
-    { type: "trous", question: "Un ___ (poco + -ito), por favor.", indice: "petit peu", reponses: ["poquito"] },
-    { type: "dictee", audio: "¿Nos tomamos un cafecito?", traduction: "On se prend un petit café ?", reponses: ["¿Nos tomamos un cafecito?"] },
-    { type: "trous", question: "Falta una ___ aquí.", indice: "virgule", reponses: ["coma"] },
-    { type: "ecoute", audio: "No digas palabrotas.", traduction: "Ne dis pas de gros mots.", options: ["No digas palabrotas.", "Pon la frase entre comillas.", "Falta una coma aquí."], reponse: "No digas palabrotas." },
-    { type: "traduction", sens: "fr-en", question: "Ne dis pas de gros mots.", reponses: ["No digas palabrotas."] },
-    { type: "ordre", question: "Ce mot porte un accent.", mots: ["Esta", "palabra", "lleva", "tilde."], reponses: ["Esta palabra lleva tilde."] },
-    { type: "dictee", audio: "Falta una coma aquí.", traduction: "Il manque une virgule ici.", reponses: ["Falta una coma aquí."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« A Pablo le vi » : c'est du", options: ["leísmo", "laísmo", "seseo"], reponse: "leísmo" },
+    { type: "paires", paires: [["le vi", "je l'ai vu (un homme, Espagne)"], ["ayudar", "aider"], ["la norma", "la norme"], ["el uso", "l'usage"], ["criticar", "critiquer"]] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« La dije que sí » est", options: ["critiqué", "obligatoire", "mexicain"], reponse: "critiqué" },
+    { type: "ordre", question: "Pablo, je l'ai vu hier.", mots: ["A", "Pablo", "le", "vi", "ayer."], reponses: ["A Pablo le vi ayer."] },
+    { type: "trous", question: "A Marta ___ dije la verdad. (norme)", indice: "lui", reponses: ["le"] },
+    { type: "dictee", audio: "La ayudé a subir las maletas.", traduction: "Je l'ai aidée à monter les valises.", reponses: ["La ayudé a subir las maletas."] },
+    { type: "trous", question: "A Marta ___ vi ayer.", indice: "la", reponses: ["la"] },
+    { type: "ecoute", audio: "La norma admite dos formas.", traduction: "La norme admet deux formes.", options: ["La norma admite dos formas.", "El uso cambia según el país.", "Muchos critican el laísmo."], reponse: "La norma admite dos formas." },
+    { type: "traduction", sens: "fr-en", question: "Pablo, je l'ai vu hier.", reponses: ["A Pablo lo vi ayer. / A Pablo le vi ayer."] },
+    { type: "ordre", question: "À Marta, j'ai dit oui.", mots: ["A", "Marta", "le", "dije", "que", "sí."], reponses: ["A Marta le dije que sí."] },
+    { type: "dictee", audio: "Muchos critican el laísmo.", traduction: "Beaucoup critiquent le laïsme.", reponses: ["Muchos critican el laísmo."] },
   ],
 });

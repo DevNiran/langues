@@ -17,6 +17,7 @@ Cours.lecon("espagnol", {
 | tú | *habl**abas*** | *com**ías*** |
 | él, ella | *habl**aba*** | *com**ía*** |
 | nosotros | *habl**ábamos*** | *com**íamos*** |
+| vosotros | *habl**abais*** | *com**íais*** |
 | ellos | *habl**aban*** | *com**ían*** |
 
 ## Trois irréguliers seulement

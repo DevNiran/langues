@@ -1,7 +1,7 @@
 Cours.lecon("espagnol", {
   id: "a1-u02-l03",
-  titre: "Masculin, féminin, pluriel",
-  objectifs: ["Reconnaître le genre", "Former le pluriel", "Accorder l'adjectif"],
+  titre: "Masculin, féminin, pluriel des noms",
+  objectifs: ["Reconnaître le genre", "Choisir l'article", "Former le pluriel"],
   vocabulaire: [
     { id: "es.el-libro", en: "el libro", fr: "le livre", exemple: { en: "El libro es rojo.", fr: "Le livre est rouge." } },
     { id: "es.la-casa", en: "la casa", fr: "la maison", exemple: { en: "La casa es muy grande.", fr: "La maison est très grande." } },
@@ -22,18 +22,23 @@ Cours.lecon("espagnol", {
 | le, la | *el* | *la* |
 | les | *los* | *las* |
 | un, une | *un* | *una* |
+| des, quelques | *unos* | *unas* |
+
+« Des » ne se traduit souvent pas : *Compro libros.* — J'achète **des** livres.
 
 ## Le pluriel
-- voyelle + **s** : *libro → libros*
-- consonne + **es** : *ciudad → ciudades*
-
-L'adjectif s'accorde : *las casas blanc**as***.`,
+| Fin du mot | On ajoute | Exemple |
+|---|---|---|
+| voyelle | **-s** | *libro → libros* |
+| consonne | **-es** | *ciudad → ciudades* |
+| -z | **-ces** | *vez → veces* |
+| -ión | **-iones** (sans accent) | *canción → canciones* |`,
   exercices: [
     { type: "trous", question: "___ casa es grande.", indice: "la", reponses: ["La"] },
     { type: "paires", paires: [["el libro", "le livre"], ["la casa", "la maison"], ["los", "les (masculin)"], ["las", "les (féminin)"], ["el problema", "le problème"]] },
     { type: "trous", question: "Dos ciudad___", indice: "terminaison du pluriel", reponses: ["es"] },
     { type: "ordre", question: "Le livre est rouge.", mots: ["El", "libro", "es", "rojo."], reponses: ["El libro es rojo."] },
-    { type: "traduction", sens: "fr-en", question: "Les livres sont rouges.", reponses: ["Los libros son rojos."] },
+    { type: "traduction", sens: "fr-en", question: "Les livres sont chers.", reponses: ["Los libros son caros."] },
     { type: "dictee", audio: "La casa es muy grande.", traduction: "La maison est très grande.", reponses: ["La casa es muy grande."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« le problème »", options: ["el problema", "la problema", "lo problema"], reponse: "el problema" },
     { type: "ecoute", audio: "Los libros son caros.", traduction: "Les livres sont chers.", options: ["Los libros son caros.", "Las casas son blancas.", "Es un problema pequeño."], reponse: "Los libros son caros." },

@@ -1,7 +1,7 @@
 Cours.lecon("espagnol", {
   id: "a1-u09-l02",
-  titre: "¿Cuánto cuesta?",
-  objectifs: ["Demander un prix", "Parler de quantités", "Faire un achat"],
+  titre: "¿Cuánto cuesta? : les prix",
+  objectifs: ["Demander un prix", "Parler de quantités", "Payer"],
   vocabulaire: [
     { id: "es.cuanto-cuesta", en: "¿cuánto cuesta?", fr: "combien ça coûte ?", exemple: { en: "¿Cuánto cuesta esta camisa?", fr: "Combien coûte cette chemise ?" } },
     { id: "es.caro", en: "caro", fr: "cher", exemple: { en: "Es demasiado caro.", fr: "C'est trop cher." } },
@@ -18,13 +18,16 @@ Cours.lecon("espagnol", {
 | au marché | *¿A cuánto están los tomates?* |
 | au total | *¿Cuánto es?* |
 
-## Ceci, cela
-| | Près | Moins près | Loin |
-|---|---|---|---|
-| masculin | *este* | *ese* | *aquel* |
-| féminin | *esta* | *esa* | *aquella* |
+2,50 € = *dos **con** cincuenta*.
 
-*¿Puedo probarme **esta** falda?* — Puis-je essayer cette jupe ?
+## Les quantités
+*un kilo de manzanas*, *medio kilo* (une livre), *cien gramos de queso*, *una botella de agua*, *una barra de pan* (une baguette)
+
+## Au magasin
+- *¿En qué puedo ayudarle?* — Que puis-je pour vous ?
+- *Solo estoy mirando.* — Je regarde seulement.
+- *¿Dónde están los probadores?* — Où sont les cabines ?
+- *¿Algo más? — No, nada más.* — Autre chose ? — Non, c'est tout.
 
 ## Décider
 *Me lo llevo.* — Je le prends.`,

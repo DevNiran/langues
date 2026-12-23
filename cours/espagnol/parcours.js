@@ -16,16 +16,18 @@ Cours.parcours("espagnol", {
           L("a1-u01-l03", "Les sons de l'espagnol", true),
           L("a1-u01-l04", "La politesse", true),
         ] },
-        { id: "a1-u02", titre: "2. Se présenter", description: "Le verbe ser, les pronoms (souvent omis), pays et nationalités.", lecons: [
+        { id: "a1-u02", titre: "2. Être et présenter", description: "Ser, le genre, le pluriel, les adjectifs, les pays, l'accent écrit.", lecons: [
           L("a1-u02-l01", "Soy, eres, es", true),
           L("a1-u02-l02", "Nosotros, vosotros, ellos", true),
-          L("a1-u02-l03", "Masculin, féminin, pluriel", true),
+          L("a1-u02-l03", "Masculin, féminin, pluriel des noms", true),
           L("a1-u02-l04", "Pays et nationalités", true),
           L("a1-u02-l05", "L'alphabet et l'accent écrit", true),
+          L("a1-u02-l06", "Les adjectifs : rojo, grande, azul", true),
         ] },
-        { id: "a1-u03", titre: "3. Nombres et âge", description: "Compter jusqu'à 100 et dire son âge avec tener.", lecons: [
+        { id: "a1-u03", titre: "3. Les nombres et l'âge", description: "Compter jusqu'à mille, puis dire son âge.", lecons: [
           L("a1-u03-l01", "Les nombres de 0 à 20", true),
-          L("a1-u03-l02", "De 20 à 100 et l'âge", true),
+          L("a1-u03-l02", "Les nombres de 20 à 1000", true),
+          L("a1-u03-l03", "Tengo veinte años : l'âge", true),
         ] },
         { id: "a1-u04", titre: "4. Être quelque part : estar", description: "Estar, ser ou estar, hay et está.", lecons: [
           L("a1-u04-l01", "Estoy bien, estoy en casa", true),
@@ -53,9 +55,10 @@ Cours.parcours("espagnol", {
           L("a1-u08-l02", "Voy a… : le futur proche", true),
           L("a1-u08-l03", "Tener que, hay que", true),
         ] },
-        { id: "a1-u09", titre: "9. Manger et acheter", description: "Commander au restaurant, faire des courses, les prix.", lecons: [
+        { id: "a1-u09", titre: "9. Manger, acheter", description: "Au restaurant, les prix, este, ese, aquel.", lecons: [
           L("a1-u09-l01", "Au restaurant", true),
-          L("a1-u09-l02", "¿Cuánto cuesta?", true),
+          L("a1-u09-l02", "¿Cuánto cuesta? : les prix", true),
+          L("a1-u09-l03", "Este, ese, aquel : montrer", true),
         ] },
         { id: "a1-u10", titre: "10. En ville", description: "Demander son chemin, prépositions de lieu, transports.", lecons: [
           L("a1-u10-l01", "¿Dónde está…?", true),
@@ -64,9 +67,9 @@ Cours.parcours("espagnol", {
         { id: "a1-u11", titre: "11. En ce moment", description: "Estar + gérondif.", lecons: [
           L("a1-u11-l01", "Estoy comiendo", true),
         ] },
-        { id: "a1-u12", titre: "12. Lo, la, le", description: "Les pronoms compléments et leur place.", lecons: [
+        { id: "a1-u12", titre: "12. Les pronoms", description: "Le, la, les, puis lui et leur.", lecons: [
           L("a1-u12-l01", "Lo, la, los, las", true),
-          L("a1-u12-l02", "Me, te, le, nos", true),
+          L("a1-u12-l02", "Me, te, le, nos : à qui ?", true),
         ] },
       ],
     },
@@ -82,11 +85,11 @@ Cours.parcours("espagnol", {
         { id: "a2-u03", titre: "3. Comment c'était", description: "L'imparfait, et l'imparfait face à l'indefinido.", lecons: [
           L("a2-u03-l01", "Comía, era, iba", true), L("a2-u03-l02", "L'action et le décor", true),
         ] },
-        { id: "a2-u04", titre: "4. Comparer", description: "Comparatifs et superlatifs.", lecons: [L("a2-u04-l01", "Más que, menos que, tan como", true)] },
+        { id: "a2-u04", titre: "4. Comparer, préciser", description: "Plus que, aussi que, puis les adverbes.", lecons: [L("a2-u04-l01", "Más que, menos que, tan como", true)] },
         { id: "a2-u05", titre: "5. Por et para", description: "Les usages les plus fréquents.", lecons: [L("a2-u05-l01", "Por ou para ?", true)] },
         { id: "a2-u06", titre: "6. Donner des consignes", description: "L'impératif et les pronoms collés.", lecons: [L("a2-u06-l01", "Ven, dime, hazlo", true)] },
         { id: "a2-u07", titre: "7. Demain et si…", description: "Le futur simple et le conditionnel.", lecons: [L("a2-u07-l01", "Iré, haré", true), L("a2-u07-l02", "Me gustaría", true)] },
-        { id: "a2-u08", titre: "8. Nunca, nada, nadie", description: "La négation et les petits mots essentiels.", lecons: [L("a2-u08-l01", "La double négation", true), L("a2-u08-l02", "Ya, todavía, también, tampoco", true)] },
+        { id: "a2-u08", titre: "8. Nier et nuancer", description: "La double négation, ya et todavía, también et tampoco.", lecons: [L("a2-u08-l01", "La double négation", true), L("a2-u08-l02", "Ya, todavía : déjà, encore", true)] },
         { id: "a2-u09", titre: "9. En voyage", description: "Hôtel, santé, logement, imprévus.", lecons: [L("a2-u09-l01", "À l'hôtel", true), L("a2-u09-l02", "Chez le médecin", true)] },
         { id: "a2-u10", titre: "10. Les faux amis", description: "Embarazada, constipado, salir… les pièges qui changent tout.", lecons: [L("a2-u10-l01", "Les faux amis", true)] },
       ],
@@ -96,6 +99,8 @@ Cours.parcours("espagnol", {
       unites: [
         { id: "b1-u01", titre: "1. Le subjonctif présent", description: "Quiero que, cuando llegue, para que, ojalá.", lecons: [
           L("b1-u01-l01", "Le subjonctif présent", true),
+          L("a2-u04-l02", "Muy, mucho, lentamente : les adverbes", true),
+          L("a2-u08-l03", "También, tampoco, solo", true),
         ] },
         { id: "b1-u02", titre: "2. L'impératif négatif", description: "No lo hagas.", lecons: [
           L("b1-u02-l01", "L'impératif négatif", true),
@@ -135,17 +140,21 @@ Cours.parcours("espagnol", {
     {
       id: "B2", titre: "Intermédiaire avancé",
       unites: [
-        { id: "b2-u01", titre: "1. Si tuviera…", description: "Subjonctif imparfait et conditionnel passé.", lecons: [
-          L("b2-u01-l01", "Si tuviera…", true),
+        { id: "b2-u01", titre: "1. Imaginer, regretter", description: "Le subjonctif imparfait, puis le conditionnel passé.", lecons: [
+          L("b2-u01-l01", "Si tuviera… : le subjonctif imparfait", true),
+          L("b2-u01-l02", "Habría sido mejor : le conditionnel passé", true),
         ] },
         { id: "b2-u02", titre: "2. Les hypothèses", description: "Toutes les phrases avec si.", lecons: [
           L("b2-u02-l01", "Les hypothèses", true),
         ] },
-        { id: "b2-u03", titre: "3. La concordance des temps", description: "Au subjonctif.", lecons: [
+        { id: "b2-u03", titre: "3. Accorder les temps", description: "Le subjonctif passé, la concordance, le futur antérieur.", lecons: [
           L("b2-u03-l01", "La concordance des temps", true),
+          L("b2-u03-l02", "Haya venido : le subjonctif passé", true),
+          L("b2-u03-l03", "Habré terminado : le futur antérieur", true),
         ] },
-        { id: "b2-u04", titre: "4. Se vende", description: "Passif et se impersonnel.", lecons: [
-          L("b2-u04-l01", "Se vende", true),
+        { id: "b2-u04", titre: "4. On et le passif", description: "Se vende, dicen, uno, puis fue construido.", lecons: [
+          L("b2-u04-l01", "Se vende, dicen, uno : dire « on »", true),
+          L("b2-u04-l02", "Fue construido : le passif", true),
         ] },
         { id: "b2-u05", titre: "5. Les périphrases", description: "Llevar, acabar de, volver a, seguir, dejar de.", lecons: [
           L("b2-u05-l01", "Les périphrases", true),
@@ -156,8 +165,9 @@ Cours.parcours("espagnol", {
         { id: "b2-u07", titre: "7. L'oral rapide", description: "Comprendre à pleine vitesse.", lecons: [
           L("b2-u07-l01", "L'oral rapide", true),
         ] },
-        { id: "b2-u08", titre: "8. Actualité et travail", description: "Vocabulaire spécialisé courant.", lecons: [
-          L("b2-u08-l01", "Actualité et travail", true),
+        { id: "b2-u08", titre: "8. Actualité, travail", description: "Le vocabulaire du bureau, puis celui des journaux.", lecons: [
+          L("b2-u08-l01", "Le travail", true),
+          L("b2-u08-l02", "L'actualité", true),
         ] },
         { id: "b2-u09", titre: "9. Cuando llegues, aunque llueva", description: "Subjonctif ou indicatif, selon ce qu'on veut dire.", lecons: [
           L("b2-u09-l01", "Cuando llegues, para que sepas", true),
@@ -179,8 +189,9 @@ Cours.parcours("espagnol", {
         { id: "c1-u03", titre: "3. La mise en relief", description: "Ordre des mots expressif.", lecons: [
           L("c1-u03-l01", "La mise en relief", true),
         ] },
-        { id: "c1-u04", titre: "4. Expressions et proverbes", description: "Parler comme un natif.", lecons: [
-          L("c1-u04-l01", "Expressions et proverbes", true),
+        { id: "c1-u04", titre: "4. Expressions, proverbes", description: "Les expressions imagées, puis la sagesse populaire.", lecons: [
+          L("c1-u04-l01", "Les expressions imagées", true),
+          L("c1-u04-l02", "Les proverbes", true),
         ] },
         { id: "c1-u05", titre: "5. L'écrit formel", description: "Courriers, rapports, argumentation.", lecons: [
           L("c1-u05-l01", "L'écrit formel", true),
@@ -199,14 +210,17 @@ Cours.parcours("espagnol", {
         { id: "c2-u01", titre: "1. Humour et ironie", description: "Jeux de mots et références culturelles.", lecons: [
           L("c2-u01-l01", "Humour et ironie", true),
         ] },
-        { id: "c2-u02", titre: "2. Littérature et presse", description: "Lire dans le texte.", lecons: [
-          L("c2-u02-l01", "Littérature et presse", true),
+        { id: "c2-u02", titre: "2. Littérature, presse", description: "Cervantes et les formes rares, puis les titres des journaux.", lecons: [
+          L("c2-u02-l01", "La littérature", true),
+          L("c2-u02-l02", "La presse", true),
         ] },
         { id: "c2-u03", titre: "3. Les accents régionaux", description: "Andalou, caribéen, rioplatense à pleine vitesse.", lecons: [
           L("c2-u03-l01", "Les accents régionaux", true),
         ] },
-        { id: "c2-u04", titre: "4. Les derniers détails", description: "Leísmo, diminutifs, ponctuation.", lecons: [
-          L("c2-u04-l01", "Les derniers détails", true),
+        { id: "c2-u04", titre: "4. Les derniers détails", description: "Le leísmo, la ponctuation, la politesse des diminutifs.", lecons: [
+          L("c2-u04-l01", "Leísmo, laísmo : le vi, lo vi", true),
+          L("c2-u04-l02", "Ponctuation et accents écrits", true),
+          L("c2-u04-l03", "¿Un cafecito? : adoucir avec un diminutif", true),
         ] },
       ],
     },

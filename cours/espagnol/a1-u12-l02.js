@@ -1,7 +1,7 @@
 Cours.lecon("espagnol", {
   id: "a1-u12-l02",
-  titre: "Me, te, le, nos",
-  objectifs: ["Utiliser les pronoms indirects", "Dire à qui on donne", "Combiner deux pronoms"],
+  titre: "Me, te, le, nos : à qui ?",
+  objectifs: ["Utiliser les pronoms indirects", "Dire à qui on donne", "Répéter la personne"],
   vocabulaire: [
     { id: "es.me", en: "me", fr: "me / à moi", exemple: { en: "¿Me das tu número?", fr: "Tu me donnes ton numéro ?" } },
     { id: "es.te", en: "te", fr: "te / à toi", exemple: { en: "Te escribo mañana.", fr: "Je t'écris demain." } },
@@ -15,17 +15,28 @@ Cours.lecon("espagnol", {
 |---|---|
 | *me* | me, à moi |
 | *te* | te, à toi |
-| *le* | lui |
+| *le* | lui ; à vous (usted) |
 | *nos* | nous |
 | *os* | vous |
-| *les* | leur |
+| *les* | leur ; à vous (ustedes) |
+
+## La place
+Comme *lo, la* : **avant** le verbe (*Te escribo*), ou **collé** à l'infinitif (*Quiero escribir**te***).
 
 ## Le doublon normal
 On répète souvent la personne : ***Le** doy el libro **a Ana**.* Ce n'est pas une faute, c'est l'usage.
 
-## Deux pronoms : indirect d'abord
-- *¿**Me lo** das?* — Tu me le donnes ?
-- *le + lo* devient ***se lo*** : ***Se lo** doy.* — Je le lui donne.`,
+## Dar et decir
+| | dar | decir |
+|---|---|---|
+| yo | *doy* | *digo* |
+| tú | *das* | *dices* |
+| él, ella | *da* | *dice* |
+| nosotros | *damos* | *decimos* |
+| vosotros | *dais* | *decís* |
+| ellos | *dan* | *dicen* |
+
+Deux pronoms ensemble (*Se lo doy*) : une leçon y est consacrée en B1.`,
   exercices: [
     { type: "trous", question: "___ escribo a mi madre.", indice: "lui", reponses: ["Le"] },
     { type: "paires", paires: [["me", "me / à moi"], ["te", "te / à toi"], ["le", "lui / à lui / à elle"], ["nos", "nous / à nous"], ["les", "leur / à eux"]] },
@@ -35,7 +46,7 @@ On répète souvent la personne : ***Le** doy el libro **a Ana**.* Ce n'est pas 
     { type: "dictee", audio: "Te escribo mañana.", traduction: "Je t'écris demain.", reponses: ["Te escribo mañana."] },
     { type: "traduction", sens: "fr-en", question: "Je leur achète un cadeau.", reponses: ["Les compro un regalo."] },
     { type: "ecoute", audio: "Le digo la verdad.", traduction: "Je lui dis la vérité.", options: ["Le digo la verdad.", "Nos manda una foto.", "Les compro un regalo."], reponse: "Le digo la verdad." },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Je le lui donne. »", options: ["Se lo doy.", "Le lo doy.", "Lo le doy."], reponse: "Se lo doy." },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Je veux t'écrire. »", options: ["Quiero escribirte.", "Quiero te escribir.", "Quiero escribir te."], reponse: "Quiero escribirte." },
     { type: "ordre", question: "Je le remercie.", mots: ["Le", "doy", "las", "gracias."], reponses: ["Le doy las gracias."] },
     { type: "dictee", audio: "Les compro un regalo.", traduction: "Je leur achète un cadeau.", reponses: ["Les compro un regalo."] },
   ],
