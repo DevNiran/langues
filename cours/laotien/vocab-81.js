@@ -1,0 +1,63 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Religion et traditions : niveau 2) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u81-l01",
+  titre: "Religion et traditions : niveau 2 1",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ສາລາ, ພະບາດ, ໂລກນີ້…"],
+  vocabulaire: [
+    { id: "lo.d.saa-laa", en: "ສາລາ", fr: "pavillon (de temple) / salle", rom: "sǎa-láa" },
+    { id: "lo.d.pha-baat", en: "ພະບາດ", fr: "empreinte de pied du Bouddha", rom: "pha-bȁat" },
+    { id: "lo.d.look-nii", en: "ໂລກນີ້", fr: "ce monde-ci", rom: "lôok-nîi" },
+    { id: "lo.d.sa-taa-kam", en: "ຊະຕາກຳ", fr: "destin", rom: "sa-tàa-kàm" },
+    { id: "lo.d.ku-son", en: "ກຸສົນ", fr: "mérite / bonne action", rom: "kú-sǒn" },
+    { id: "lo.d.saa-thu", en: "ສາທຸ", fr: "amen / ainsi soit-il", rom: "sǎa-thu" },
+    { id: "lo.d.phoo-sii", en: "ໂພສີ", fr: "arbre de la Bodhi", rom: "phóo-sǐi" },
+    { id: "lo.d.vai-aa-lai", en: "ໄວ້ອາໄລ", fr: "deuil / porter le deuil", rom: "vâi-àa-lái" },
+    { id: "lo.d.mong-kut", en: "ມົງກຸດ", fr: "couronne", rom: "móng-kút" },
+    { id: "lo.d.ni-kaai", en: "ນິກາຍ", fr: "école bouddhique / secte", rom: "ni-kàai" },
+    { id: "lo.d.naang-faa", en: "ນາງຟ້າ", fr: "fée / ange", rom: "náang-fâa" },
+    { id: "lo.d.ka-ti", en: "ກະຕິ", fr: "logement des moines", rom: "ká-tí" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u81-l02",
+  titre: "Religion et traditions : niveau 2 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : ວິຫານ, ບຸນຊ່ວງເຮືອ, ກຸດຈີນ…"],
+  vocabulaire: [
+    { id: "lo.d.vi-haan", en: "ວິຫານ", fr: "temple / sanctuaire", rom: "vi-hǎan" },
+    { id: "lo.d.bun-suang-huea", en: "ບຸນຊ່ວງເຮືອ", fr: "fête des pirogues", rom: "bùn-suang-húea" },
+    { id: "lo.d.kut-jiin", en: "ກຸດຈີນ", fr: "Nouvel An chinois", rom: "kút-jìin" },
+    { id: "lo.d.kaa-too-lik", en: "ກາໂຕລິກ", fr: "catholique", rom: "kàa-tòo-lik" },
+    { id: "lo.d.saa-ma-neen", en: "ສາມະເນນ", fr: "petit novice bouddhiste", rom: "sǎa-ma-néen" },
+    { id: "lo.d.phoo-thi", en: "ໂພທິ", fr: "éveil (bouddhisme)", rom: "phóo-thi" },
+    { id: "lo.d.vat-vaa-aa-haam", en: "ວັດວາອາຮາມ", fr: "temples et monastères", rom: "vat-váa-àa-háam" },
+    { id: "lo.d.song-sa-kaan", en: "ສົ່ງສະການ", fr: "funérailles", rom: "song-sá-kàan" },
+    { id: "lo.d.su-saan", en: "ສຸສານ", fr: "cimetière", rom: "sú-sǎan" },
+    { id: "lo.d.meet-taa", en: "ເມດຕາ", fr: "bonté / compassion", rom: "mêet-tàa" },
+    { id: "lo.d.phik-khu", en: "ພິກຂຸ", fr: "moine (bouddhiste)", rom: "phik-khú" },
+    { id: "lo.d.phaa-saat", en: "ຜາສາດ", fr: "palais / château", rom: "phǎa-sȁat" },
+    { id: "lo.d.phaa-va-naa", en: "ພາວະນາ", fr: "méditer / prier", rom: "pháa-va-náa" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u81-l03",
+  titre: "Religion et traditions : niveau 2 3",
+  auto: true,
+  objectifs: ["Apprendre 12 mots : ສັງຂານ, ສົງການ, ບັນລັງ…"],
+  vocabulaire: [
+    { id: "lo.d.sang-khaan", en: "ສັງຂານ", fr: "corps / être vivant", rom: "sǎng-khǎan" },
+    { id: "lo.d.song-kaan", en: "ສົງການ", fr: "Nouvel An traditionnel (rituel)", rom: "sǒng-kàan" },
+    { id: "lo.d.ban-lang", en: "ບັນລັງ", fr: "trône", rom: "bàn-láng" },
+    { id: "lo.d.pii-saat", en: "ປີສາດ", fr: "démon / diable", rom: "pìi-sȁat" },
+    { id: "lo.d.ka-thin", en: "ກະຖິນ", fr: "fête du Kathin (robes offertes)", rom: "ká-thǐn" },
+    { id: "lo.d.at-sa-jan", en: "ອັດສະຈັນ", fr: "miracle / étonnant", rom: "át-sá-jàn" },
+    { id: "lo.d.sa-taa", en: "ຊະຕາ", fr: "destin (forme courte)", rom: "sa-tàa" },
+    { id: "lo.d.khuu-baa", en: "ຄູບາ", fr: "moine enseignant", rom: "khúu-bàa" },
+    { id: "lo.d.pha-nyaa-naak", en: "ພະຍານາກ", fr: "naga (serpent mythique)", rom: "pha-nyáa-nâak" },
+    { id: "lo.d.hin-duu", en: "ຮິນດູ", fr: "hindou", rom: "hín-dùu" },
+    { id: "lo.d.khut-2", en: "ຄຸດ", fr: "garuda (oiseau mythique)", rom: "khut" },
+    { id: "lo.d.na-mat-sa-kaan", en: "ນະມັດສະການ", fr: "se prosterner / vénérer", rom: "na-mat-sá-kàan" },
+  ],
+});

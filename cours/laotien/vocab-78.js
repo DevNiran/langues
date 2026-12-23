@@ -1,0 +1,45 @@
+// Généré par outils/vocab.py à partir du dictionnaire : ne pas modifier à la main.
+// Leçons de vocabulaire (Science, technique et informatique : niveau 2) : les exercices sont créés par l'application.
+Cours.lecon("laotien", {
+  id: "voc-u78-l01",
+  titre: "Science, technique et informatique : niveau 2 1",
+  auto: true,
+  objectifs: ["Apprendre 14 mots : ສັງເຄາະ, ສະຖາປັດຕະຍະກຳ, ວິວັດທະນາການ…"],
+  vocabulaire: [
+    { id: "lo.d.sang-khaw", en: "ສັງເຄາະ", fr: "synthèse", rom: "sǎng-khaw" },
+    { id: "lo.d.sa-thaa-pat-ta-nya-kam", en: "ສະຖາປັດຕະຍະກຳ", fr: "architecture", rom: "sá-thǎa-pát-tá-nya-kàm" },
+    { id: "lo.d.vi-vat-tha-naa-kaan", en: "ວິວັດທະນາການ", fr: "évolution", rom: "vi-vat-tha-náa-kàan" },
+    { id: "lo.d.thoo-la-that", en: "ໂທລະທັດ", fr: "télévision", rom: "thóo-la-that" },
+    { id: "lo.d.hoong-fai-faa", en: "ໂຮງໄຟຟ້າ", fr: "centrale électrique", rom: "hóong-fái-fâa" },
+    { id: "lo.d.saa-khaa-vi-saa", en: "ສາຂາວິຊາ", fr: "spécialité / branche", rom: "sǎa-khǎa-vi-sáa" },
+    { id: "lo.d.jit-ta-vi-tha-nyaa", en: "ຈິດຕະວິທະຍາ", fr: "psychologie", rom: "jít-tá-vi-tha-nyáa" },
+    { id: "lo.d.baaep-jam-laawng", en: "ແບບຈຳລອງ", fr: "maquette / simulation", rom: "bȁaep-jàm-láawng" },
+    { id: "lo.d.vong-khoo-jaawn", en: "ວົງໂຄຈອນ", fr: "orbite (révolution)", rom: "vóng-khóo-jàawn" },
+    { id: "lo.d.jit-ta-saat", en: "ຈິດຕະສາດ", fr: "psychologie (science)", rom: "jít-tá-sȁat" },
+    { id: "lo.d.vi-tha-nyu-ka-jaai-siang", en: "ວິທະຍຸກະຈາຍສຽງ", fr: "radiodiffusion", rom: "vi-tha-nyu-ká-jàai-sǐang" },
+    { id: "lo.d.paa-kot-kaan", en: "ປາກົດການ", fr: "phénomène", rom: "pàa-kót-kàan" },
+    { id: "lo.d.seet-tha-saat", en: "ເສດຖະສາດ", fr: "économie (science)", rom: "sȅet-thá-sȁat" },
+    { id: "lo.d.sak-ka-nya-phaap", en: "ສັກກະຍະພາບ", fr: "potentiel", rom: "sák-ká-nya-phâap" },
+  ],
+});
+Cours.lecon("laotien", {
+  id: "voc-u78-l02",
+  titre: "Science, technique et informatique : niveau 2 2",
+  auto: true,
+  objectifs: ["Apprendre 13 mots : ສະຖານີວິທະຍຸ, ຕາລາງ, ຂໍ້ຕໍ່…"],
+  vocabulaire: [
+    { id: "lo.d.sa-thaa-nii-vi-tha-nyu", en: "ສະຖານີວິທະຍຸ", fr: "station de radio", rom: "sá-thǎa-níi-vi-tha-nyu" },
+    { id: "lo.d.taa-laang", en: "ຕາລາງ", fr: "tableau (de données)", rom: "tàa-láang" },
+    { id: "lo.d.khaaw-taaw", en: "ຂໍ້ຕໍ່", fr: "articulation / raccord", rom: "khȁaw-taaw" },
+    { id: "lo.d.pa-dit-sa-thaan", en: "ປະດິດສະຖານ", fr: "invention / innovation", rom: "pá-dít-sá-thǎan" },
+    { id: "lo.d.suun-nyaa-kaat", en: "ສູນຍາກາດ", fr: "vide (espace sans air)", rom: "sǔun-nyáa-kȁat" },
+    { id: "lo.d.vong-mon", en: "ວົງມົນ", fr: "cercle", rom: "vóng-món" },
+    { id: "lo.d.phuu-mii-phaak", en: "ພູມີພາກ", fr: "région (géographique)", rom: "phúu-míi-phâak" },
+    { id: "lo.d.khoo-jaawn", en: "ໂຄຈອນ", fr: "orbite", rom: "khóo-jàawn" },
+    { id: "lo.d.vong-lep", en: "ວົງເລັບ", fr: "parenthèses", rom: "vóng-lep" },
+    { id: "lo.d.tua-khuun", en: "ຕົວຄູນ", fr: "multiplicateur", rom: "tùa-khúun" },
+    { id: "lo.d.vi-sa-va", en: "ວິສະວະ", fr: "ingénieur (préfixe) / génie", rom: "vi-sá-va" },
+    { id: "lo.d.sii-liam", en: "ສີ່ຫຼ່ຽມ", fr: "quadrilatère", rom: "sii-liam" },
+    { id: "lo.d.sap-pha-khun", en: "ສັບພະຄຸນ", fr: "propriétés / vertus", rom: "sáp-pha-khún" },
+  ],
+});
