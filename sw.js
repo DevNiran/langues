@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "8c5b6550cc";
+const VERSION = "77770f2655";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -2601,9 +2601,9 @@ const FICHIERS = {
 "cours/laotien/c2-u02-l02.js": "1806b8100d88",
 "cours/laotien/c2-u03-l01.js": "24ed7cce4ba4",
 "cours/laotien/c2-u03-l02.js": "f5fbb9a0b37d",
-"cours/laotien/dictionnaire.js": "85f16ecd1aa7",
+"cours/laotien/dictionnaire.js": "bb2022ce94fa",
 "cours/laotien/fiches.js": "a260d246480e",
-"cours/laotien/parcours.js": "578981dc33ef",
+"cours/laotien/parcours.js": "00b348720afb",
 "cours/laotien/vocab-01.js": "75cfd68009ac",
 "cours/laotien/vocab-02.js": "23b919e1f4f5",
 "cours/laotien/vocab-03.js": "061ef6684904",
@@ -2647,6 +2647,27 @@ const FICHIERS = {
 "cours/laotien/vocab-41.js": "562bb017807b",
 "cours/laotien/vocab-42.js": "e1bb2bc96f7a",
 "cours/laotien/vocab-43.js": "04876ede817b",
+"cours/laotien/vocab-44.js": "c913ac4dce23",
+"cours/laotien/vocab-45.js": "b21da3f66278",
+"cours/laotien/vocab-46.js": "f4c0cc9fad1b",
+"cours/laotien/vocab-47.js": "f8a57532e7f3",
+"cours/laotien/vocab-48.js": "248992dc07af",
+"cours/laotien/vocab-49.js": "3eec5af522d0",
+"cours/laotien/vocab-50.js": "305819956d5f",
+"cours/laotien/vocab-51.js": "5c2b5a5d211f",
+"cours/laotien/vocab-52.js": "a90441596c38",
+"cours/laotien/vocab-53.js": "997dcb357b8e",
+"cours/laotien/vocab-54.js": "a7c912195140",
+"cours/laotien/vocab-55.js": "64b8d1696b52",
+"cours/laotien/vocab-56.js": "70f552ef912b",
+"cours/laotien/vocab-57.js": "e804f2316e92",
+"cours/laotien/vocab-58.js": "73db84bcb516",
+"cours/laotien/vocab-59.js": "671f4a135a98",
+"cours/laotien/vocab-60.js": "84a2f6051dee",
+"cours/laotien/vocab-61.js": "9202ab7d695c",
+"cours/laotien/vocab-62.js": "daa0c8fc442e",
+"cours/laotien/vocab-63.js": "998a33e9d248",
+"cours/laotien/vocab-64.js": "d162036420cb",
 "cours/mandarin/a1-u00-l01.js": "910ce0bd105e",
 "cours/mandarin/a1-u00-l02.js": "ab9e549389c3",
 "cours/mandarin/a1-u01-l01.js": "d336cbf041c4",
