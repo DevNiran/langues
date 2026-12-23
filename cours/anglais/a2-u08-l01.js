@@ -1,49 +1,49 @@
 Cours.lecon("anglais", {
   id: "a2-u08-l01",
-  titre: "Because, so, but, although",
-  objectifs: ["Expliquer une cause et une conséquence", "Opposer deux idées", "Varier ses connecteurs"],
+  titre: "Because, so, to : la cause et le but",
+  objectifs: ["Expliquer une cause", "Donner une conséquence", "Exprimer un but"],
   vocabulaire: [
     { id: "en.because-of", en: "because of", fr: "à cause de", note: "+ nom ; because + phrase.", exemple: { en: "We stayed home because of the rain.", fr: "Nous sommes restés à cause de la pluie." } },
     { id: "en.so", en: "so", fr: "donc / alors", exemple: { en: "I was tired, so I left.", fr: "J'étais fatigué, alors je suis parti." } },
-    { id: "en.although", en: "although", fr: "bien que", note: "Se prononce « olzo », avec th.", exemple: { en: "Although it was late, we went out.", fr: "Bien qu'il soit tard, nous sommes sortis." } },
-    { id: "en.however", en: "however", fr: "cependant", exemple: { en: "It's small. However, it's comfortable.", fr: "C'est petit. Cependant, c'est confortable." } },
-    { id: "en.also", en: "also", fr: "aussi / également", exemple: { en: "She also speaks German.", fr: "Elle parle aussi allemand." } },
     { id: "en.so-that", en: "so that", fr: "pour que", exemple: { en: "Speak louder so that everyone can hear.", fr: "Parle plus fort pour que tout le monde entende." } },
-    { id: "en.instead-of", en: "instead of", fr: "au lieu de", note: "+ verbe en -ing.", exemple: { en: "Let's walk instead of driving.", fr: "Marchons au lieu de prendre la voiture." } },
-    { id: "en.for-example", en: "for example", fr: "par exemple", exemple: { en: "For example, you could read more.", fr: "Par exemple, tu pourrais lire plus." } },
+    { id: "en.in-order-to", en: "in order to", fr: "afin de", note: "Plus soutenu que « to » seul.", exemple: { en: "He left early in order to rest.", fr: "Il est parti tôt afin de se reposer." } },
+    { id: "en.the-reason", en: "the reason", fr: "la raison", exemple: { en: "What's the reason for this delay?", fr: "Quelle est la raison de ce retard ?" } },
+    { id: "en.that-s-why", en: "that's why", fr: "c'est pourquoi / voilà pourquoi", exemple: { en: "That's why I called you.", fr: "Voilà pourquoi je t'ai appelé." } },
   ],
-  grammaire: `## Cause et conséquence
+  grammaire: `## La cause
 - **because** + phrase : *because it was raining*
 - **because of** + nom : *because of the rain*
+- **thanks to** + nom : *thanks to you* — grâce à toi
+
+## La conséquence
 - **so** = donc : *It was raining, **so** we stayed.*
+- **that's why** : *It was raining. **That's why** we stayed.*
 
-## Opposition
-| Mot | Exemple |
+## Le but : to
+| Français | Anglais |
 |---|---|
-| but | *It's old but it works.* |
-| although | *Although it's old, it works.* |
-| however | *It's old. However, it works.* |
+| pour + verbe | ***to*** + verbe : *I called **to** ask you something.* |
+| afin de (soutenu) | ***in order to*** + verbe |
+| pour que | ***so that*** + phrase |
 
-*Although* et *but* ne vont **jamais ensemble**.
+Jamais « for to ask ». *For* + nom seulement : *It's **for** you.*
 
-## But : to
-*I called **to** ask you something.* — J'ai appelé **pour** te demander quelque chose. Jamais « for to ask ».
+## Pour ne pas
+*in order **not to** be late* ; *so that you **don't** forget*
 
-## Also, too, as well
-*She **also** sings.* = *She sings **too**.* = *She sings **as well**.*`,
+## So : deux métiers
+*so* = donc (*so I left*) ; *so* = tellement (*so tired*)`,
   exercices: [
-    { type: "trous", question: "We stayed home because ___ the rain.", indice: "préposition", reponses: ["of"] },
-    { type: "paires", paires: [["because of", "à cause de"], ["so", "donc / alors"], ["although", "bien que"], ["however", "cependant"], ["also", "aussi / également"]] },
-    { type: "trous", question: "___ it was late, we went out.", indice: "bien que", reponses: ["Although / Though / Even though"] },
-    { type: "ordre", question: "Nous sommes restés à cause de la pluie.", mots: ["We", "stayed", "home", "because", "of", "the", "rain."], reponses: ["We stayed home because of the rain."] },
+    { type: "trous", question: "We stayed home because ___ the rain.", indice: "(petit mot)", reponses: ["of"] },
+    { type: "paires", paires: [["because of", "à cause de"], ["so", "donc / alors"], ["so that", "pour que"], ["in order to", "afin de"], ["the reason", "la raison"]] },
     { type: "trous", question: "I was tired, ___ I left.", indice: "donc", reponses: ["so"] },
-    { type: "dictee", audio: "I was tired, so I left.", traduction: "J'étais fatigué, alors je suis parti.", reponses: ["I was tired, so I left."] },
+    { type: "ordre", question: "Nous sommes restés à cause de la pluie.", mots: ["We", "stayed", "home", "because", "of", "the", "rain."], reponses: ["We stayed home because of the rain."] },
     { type: "traduction", sens: "fr-en", question: "J'ai appelé pour te demander quelque chose.", reponses: ["I called to ask you something. / I called you to ask you something. / I phoned to ask you something."] },
-    { type: "ecoute", audio: "Although it was late, we went out.", traduction: "Bien qu'il soit tard, nous sommes sortis.", options: ["Although it was late, we went out.", "It's small. However, it's comfortable.", "She also speaks German."], reponse: "Although it was late, we went out." },
-    { type: "traduction", sens: "fr-en", question: "Elle parle aussi allemand.", reponses: ["She also speaks German. / She speaks German too. / She speaks German as well."] },
-    { type: "ordre", question: "Par exemple, tu pourrais lire plus.", mots: ["For", "example,", "you", "could", "read", "more."], reponses: ["For example, you could read more."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Bien qu'il soit riche, il est triste. »", options: ["Although he's rich, he's sad.", "Although he's rich, but he's sad.", "Because he's rich, he's sad."], reponse: "Although he's rich, he's sad." },
-    { type: "dictee", audio: "Let's walk instead of driving.", traduction: "Marchons au lieu de prendre la voiture.", reponses: ["Let's walk instead of driving."] },
-    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« au lieu de travailler »", options: ["instead of working", "instead of work", "instead to work"], reponse: "instead of working" },
+    { type: "dictee", audio: "I was tired, so I left.", traduction: "J'étais fatigué, alors je suis parti.", reponses: ["I was tired, so I left."] },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Parle plus fort pour que j'entende. »", options: ["Speak louder so that I can hear.", "Speak louder for I hear.", "Speak louder to I hear."], reponse: "Speak louder so that I can hear." },
+    { type: "ecoute", audio: "Speak louder so that everyone can hear.", traduction: "Parle plus fort pour que tout le monde entende.", options: ["Speak louder so that everyone can hear.", "He left early in order to rest.", "What's the reason for this delay?"], reponse: "Speak louder so that everyone can hear." },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« because » est suivi", options: ["d'une phrase", "d'un nom seul", "de of et d'une phrase"], reponse: "d'une phrase" },
+    { type: "ordre", question: "Voilà pourquoi je t'ai appelé.", mots: ["That's", "why", "I", "called", "you."], reponses: ["That's why I called you."] },
+    { type: "dictee", audio: "What's the reason for this delay?", traduction: "Quelle est la raison de ce retard ?", reponses: ["What's the reason for this delay? / What is the reason for this delay?"] },
   ],
 });

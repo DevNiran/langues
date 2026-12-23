@@ -1,7 +1,7 @@
 Cours.lecon("anglais", {
   id: "a2-u01-l01",
   titre: "Les verbes irréguliers (1)",
-  objectifs: ["Retenir 12 verbes irréguliers de plus", "Les classer par famille de sons", "Les utiliser dans un récit"],
+  objectifs: ["Retenir 10 verbes irréguliers de plus", "Les classer par famille de sons", "Les utiliser dans un récit"],
   vocabulaire: [
     { id: "en.began", en: "began", fr: "a commencé (begin)", exemple: { en: "The film began at nine.", fr: "Le film a commencé à neuf heures." } },
     { id: "en.drank", en: "drank", fr: "a bu (drink)", exemple: { en: "We drank coffee together.", fr: "Nous avons bu un café ensemble." } },

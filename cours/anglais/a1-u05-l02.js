@@ -35,7 +35,7 @@ Mais voyelle + y : simple -s, comme *plays*. Un seul verbe vraiment irrégulier 
     { type: "dictee", audio: "She lives near the station.", traduction: "Elle habite près de la gare.", reponses: ["She lives near the station."] },
     { type: "traduction", sens: "fr-en", question: "Il habite à Londres.", reponses: ["He lives in London."] },
     { type: "ecoute", audio: "He goes to school by bus.", traduction: "Il va à l'école en bus.", options: ["He goes to school by bus.", "She does her homework at night.", "My brother has a dog."], reponse: "He goes to school by bus." },
-    { type: "traduction", sens: "fr-en", question: "Elle va à l'école en bus.", reponses: ["She goes to school by bus. / She goes to school by the bus."] },
+    { type: "traduction", sens: "fr-en", question: "Elle va à l'école en bus.", reponses: ["She goes to school by bus."] },
     { type: "ordre", question: "Il pleut beaucoup en Angleterre.", mots: ["It", "rains", "a", "lot", "in", "England."], reponses: ["It rains a lot in England."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "She ___ television every evening.", options: ["watches", "watch", "watchs"], reponse: "watches", explication: "Après ch, on ajoute -es." },
     { type: "dictee", audio: "She watches television every evening.", traduction: "Elle regarde la télévision tous les soirs.", reponses: ["She watches television every evening."] },

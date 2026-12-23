@@ -39,7 +39,7 @@ On reprend encore l'auxiliaire :
     { type: "ordre", question: "Il fait beau, n'est-ce pas ?", mots: ["It's", "a", "nice", "day,", "isn't", "it?"], reponses: ["It's a nice day, isn't it?"] },
     { type: "trous", question: "« I'm hungry. » « So ___ I. »", indice: "moi aussi", reponses: ["am"] },
     { type: "dictee", audio: "You speak French, don't you?", traduction: "Tu parles français, n'est-ce pas ?", reponses: ["You speak French, don't you? / You speak French, do not you?"] },
-    { type: "traduction", sens: "fr-en", question: "Il fait froid, n'est-ce pas ?", reponses: ["It's cold, isn't it? / It is cold, is not it?"] },
+    { type: "traduction", sens: "fr-en", question: "Il fait froid, n'est-ce pas ?", reponses: ["It's cold, isn't it? / It is cold, isn't it?"] },
     { type: "ecoute", audio: "I love jazz. So do I!", traduction: "J'adore le jazz. Moi aussi !", options: ["I love jazz. So do I!", "I don't smoke. Neither do I.", "Me too, I love it!"], reponse: "I love jazz. So do I!" },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« I can't swim. » Vous non plus :", options: ["Neither can I.", "So can I.", "Neither do I."], reponse: "Neither can I." },
     { type: "ordre", question: "Tu déménages ? Ah bon, vraiment ?", mots: ["You're", "moving?", "Are", "you", "really?"], reponses: ["You're moving? Are you really?"] },

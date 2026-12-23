@@ -1,7 +1,7 @@
 Cours.lecon("anglais", {
   id: "a2-u07-l03",
   titre: "Les faux amis (1)",
-  objectifs: ["Repérer dix faux amis courants", "Trouver le vrai mot anglais", "Éviter les malentendus"],
+  objectifs: ["Repérer huit faux amis courants", "Trouver le vrai mot anglais", "Éviter les malentendus"],
   vocabulaire: [
     { id: "en.actually", en: "actually", fr: "en fait / en réalité", note: "« Actuellement » = currently.", exemple: { en: "Actually, I'm from Belgium.", fr: "En fait, je viens de Belgique." } },
     { id: "en.currently", en: "currently", fr: "actuellement", exemple: { en: "She's currently working in Rome.", fr: "Elle travaille actuellement à Rome." } },

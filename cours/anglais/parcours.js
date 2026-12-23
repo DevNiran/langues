@@ -24,9 +24,10 @@ Cours.parcours("anglais", {
           L("a1-u02-l03", "Négation et questions avec to be", true),
           L("a1-u02-l04", "Pays et nationalités", true),
         ] },
-        { id: "a1-u03", titre: "3. Nombres et âge", description: "Compter jusqu'à 100 et dire son âge (sans « have » !).", lecons: [
+        { id: "a1-u03", titre: "3. Nombres et âge", description: "Compter jusqu'à 100, puis dire son âge (sans « have » !).", lecons: [
           L("a1-u03-l01", "Les nombres de 0 à 20", true),
-          L("a1-u03-l02", "De 20 à 100 et l'âge", true),
+          L("a1-u03-l02", "Les nombres de 20 à 100", true),
+          L("a1-u03-l05", "Quel âge as-tu ? How old are you?", true),
         ] },
         { id: "a1-u04", titre: "4. La famille", description: "Les membres de la famille, les possessifs et le génitif 's.", lecons: [
           L("a1-u04-l01", "Les membres de la famille", true),
@@ -47,26 +48,31 @@ Cours.parcours("anglais", {
           L("a1-u03-l04", "Jours et mois", true),
           L("a1-u06-l02", "Ma journée : la routine", true),
           L("a1-u06-l03", "Always, usually, never : la fréquence", true),
+          L("a1-u06-l04", "First, second, third : les dates", true),
         ] },
         { id: "a1-u07", titre: "7. La maison et les objets", description: "There is / there are, le pluriel, this / that / these / those.", lecons: [
           L("a1-u07-l01", "There is / there are", true),
           L("a1-u07-l02", "Le pluriel (et ses irréguliers)", true),
           L("a1-u07-l03", "This, that, these, those", true),
+          L("a1-u07-l04", "In, on, under, next to : dire où c'est", true),
         ] },
         { id: "a1-u08", titre: "8. Manger, aimer, commander", description: "Some / any, dénombrable ou non, like + -ing, would like.", lecons: [
           L("a1-u08-l01", "Some / any, dénombrable ou non", true),
           L("a1-u08-l02", "Like, love, hate + -ing", true),
           L("a1-u08-l03", "Want / would like : commander", true),
+          L("a1-u08-l04", "How much is it? Les prix et les grands nombres", true),
         ] },
-        { id: "a1-u09", titre: "9. En ville", description: "Can, l'impératif, les prépositions de lieu, les pronoms compléments.", lecons: [
+        { id: "a1-u09", titre: "9. Pouvoir, demander son chemin, les pronoms", description: "Can, l'impératif, puis me/him/her et mine/yours.", lecons: [
           L("a1-u09-l01", "Can / can't", true),
-          L("a1-u09-l02", "Demander son chemin : impératif et prépositions", true),
+          L("a1-u09-l02", "Turn left! L'impératif et le chemin", true),
           L("a1-u09-l03", "Me, him, her, us, them", true),
+          L("a1-u09-l04", "Mine, yours, hers : c'est à moi", true),
         ] },
         { id: "a1-u10", titre: "10. En ce moment", description: "Le présent continu, et quand l'utiliser au lieu du présent simple.", lecons: [
           L("a1-u10-l01", "I'm working : le présent continu", true),
           L("a1-u10-l02", "Présent simple ou continu ?", true),
-          L("a1-u10-l03", "Les vêtements et la météo", true),
+          L("a1-u10-l03", "Les vêtements : I'm wearing…", true),
+          L("a1-u10-l04", "It's raining : la météo", true),
         ] },
         { id: "a1-u11", titre: "11. Le passé", description: "Was / were, les verbes en -ed (et leur prononciation), les irréguliers essentiels.", lecons: [
           L("a1-u11-l01", "Was / were", true),
@@ -95,10 +101,11 @@ Cours.parcours("anglais", {
           L("a2-u02-l03", "Rendez-vous : le présent continu", true),
           L("a2-u02-l04", "If it rains, I'll… : le premier conditionnel", true),
         ] },
-        { id: "a2-u03", titre: "3. Comparer", description: "Comparatifs, superlatifs, as … as.", lecons: [
+        { id: "a2-u03", titre: "3. Comparer et décrire", description: "Plus, le plus, aussi… que, puis la manière : slowly, well, hard.", lecons: [
           L("a2-u03-l01", "Bigger, more interesting : les comparatifs", true),
           L("a2-u03-l02", "The best : les superlatifs", true),
           L("a2-u03-l03", "As … as, not as … as", true),
+          L("a2-u03-l04", "Slowly, well, hard : les adverbes", true),
         ] },
         { id: "a2-u04", titre: "4. Expériences", description: "Première approche du present perfect : ever, never, been / gone.", lecons: [
           L("a2-u04-l01", "Have you ever…? : le present perfect", true),
@@ -110,28 +117,34 @@ Cours.parcours("anglais", {
           L("a2-u05-l02", "Should : donner un conseil", true),
           L("a2-u05-l03", "Mustn't ou don't have to ?", true),
         ] },
-        { id: "a2-u06", titre: "6. Les quantités", description: "Much, many, a lot of, a few, a little, too, enough.", lecons: [
+        { id: "a2-u06", titre: "6. Quantités et articles", description: "Much, few, enough, puis someone, nothing, et le bon article.", lecons: [
           L("a2-u06-l01", "Much, many, a lot of", true),
           L("a2-u06-l02", "A few, a little", true),
           L("a2-u06-l03", "Too much, enough", true),
+          L("a2-u06-l04", "Someone, anything, nobody", true),
+          L("a2-u06-l05", "A, the ou rien ? Les articles", true),
         ] },
-        { id: "a2-u07", titre: "7. Les pièges du français", description: "Make / do, say / tell, les faux amis les plus traîtres.", lecons: [
+        { id: "a2-u07", titre: "7. Les pièges du français", description: "Make ou do, say ou tell, les faux amis, et « se ».", lecons: [
           L("a2-u07-l01", "Make ou do ?", true),
-          L("a2-u07-l02", "Say ou tell ? Bring ou take ?", true),
+          L("a2-u07-l02", "Say ou tell ?", true),
           L("a2-u07-l03", "Les faux amis (1)", true),
           L("a2-u07-l04", "Les faux amis (2)", true),
+          L("a2-u07-l05", "Bring ou take ? Borrow ou lend ?", true),
+          L("a2-u07-l06", "Myself, each other : traduire « se »", true),
         ] },
-        { id: "a2-u08", titre: "8. Relier ses idées", description: "Connecteurs, verbes à particule essentiels, relatives.", lecons: [
-          L("a2-u08-l01", "Because, so, but, although", true),
+        { id: "a2-u08", titre: "8. Relier ses idées", description: "Cause, but, opposition, relatives et verbes à particule.", lecons: [
+          L("a2-u08-l01", "Because, so, to : la cause et le but", true),
           L("a2-u08-l02", "Les verbes à particule (1)", true),
           L("a2-u08-l03", "Les verbes à particule (2)", true),
           L("a2-u08-l04", "Who, which, that, where", true),
+          L("a2-u08-l05", "But, although, however : l'opposition", true),
         ] },
         { id: "a2-u09", titre: "9. Se débrouiller", description: "Voyage, achats, restaurant, médecin, téléphone, e-mail simple.", lecons: [
           L("a2-u09-l01", "En voyage", true),
           L("a2-u09-l02", "Faire des achats", true),
           L("a2-u09-l03", "Chez le médecin", true),
-          L("a2-u09-l04", "Au téléphone et par e-mail", true),
+          L("a2-u09-l04", "Au téléphone", true),
+          L("a2-u09-l05", "Écrire un e-mail simple", true),
         ] },
         { id: "a2-u10", titre: "10. Écouter vraiment", description: "Verbe + -ing ou to, et comprendre l'anglais parlé (formes faibles).", lecons: [
           L("a2-u10-l01", "Enjoy doing, decide to do", true),
