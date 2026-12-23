@@ -64,6 +64,23 @@ Cours.parcours("thai", {
         { id: "a2-u04", titre: "4. Relier les idées", description: "เพราะ, แต่, ถ้า.", lecons: [L("a2-u04-l01", "Les connecteurs", true)] },
         { id: "a2-u05", titre: "5. Le ton de la phrase", description: "นะ, สิ, เถอะ.", lecons: [L("a2-u05-l01", "Les particules", true)] },
         { id: "a2-u06", titre: "6. Se débrouiller", description: "À l'hôtel, chez le médecin, dans les transports et au temple.", lecons: [L("a2-u06-l01", "À l'hôtel", true), L("a2-u06-l02", "Chez le médecin", true)] },
+        { id: "a2-u07", titre: "7. Le quotidien", description: "À qui c'est, où c'est, le temps qu'il fait, la routine et les goûts.", lecons: [
+          L("a2-u07-l01", "ของใคร : à qui est-ce ?", true),
+          L("a2-u07-l02", "บน, ใต้, ใน : où est l'objet ?", true),
+          L("a2-u07-l03", "ฝนตก : la météo", true),
+          L("a2-u07-l04", "ตื่นนอน, อาบน้ำ : ma journée", true),
+          L("a2-u07-l05", "ชอบ, รัก, เกลียด : les goûts", true),
+          L("a2-u07-l06", "พี่, น้อง, เรา, เธอ : quel pronom ?", true),
+        ] },
+        { id: "a2-u08", titre: "8. Préciser et organiser", description: "Avant et après, demander, tout et rien, la manière, le téléphone.", lecons: [
+          L("a2-u08-l01", "ก่อน, หลังจาก, ตอนที่ : situer dans le temps", true),
+          L("a2-u08-l02", "ขอ, ช่วย, อย่า : demander et interdire", true),
+          L("a2-u08-l03", "ทุก, บาง, ไม่มีใคร : tous, certains, personne", true),
+          L("a2-u08-l04", "เร็วๆ, เกินไป, พอ : la manière et le degré", true),
+          L("a2-u08-l05", "ฮัลโหล : téléphoner et écrire", true),
+          L("a2-u08-l06", "เอง, ตัวเอง, กัน : soi-même et ensemble", true),
+          L("a2-u08-l07", "พัน, หมื่น, แสน, ล้าน : les grands nombres", true),
+        ] },
       ],
     },
     {

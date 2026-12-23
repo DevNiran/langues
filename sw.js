@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "bdc3e46c71";
+const VERSION = "d449c52a2a";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -3368,6 +3368,19 @@ const FICHIERS = {
 "cours/thai/a2-u06-l01.js": "609567b9aca2",
 "cours/thai/a2-u06-l02.js": "8645966d9ab2",
 "cours/thai/a2-u06-l03.js": "27d800bd720c",
+"cours/thai/a2-u07-l01.js": "a68ef8220dff",
+"cours/thai/a2-u07-l02.js": "1eea98f350c3",
+"cours/thai/a2-u07-l03.js": "569ad9c982cc",
+"cours/thai/a2-u07-l04.js": "776db7e3e5db",
+"cours/thai/a2-u07-l05.js": "02e4bd0e3acb",
+"cours/thai/a2-u07-l06.js": "7db338a22b83",
+"cours/thai/a2-u08-l01.js": "924be72f1ced",
+"cours/thai/a2-u08-l02.js": "d9ae585f54bf",
+"cours/thai/a2-u08-l03.js": "b551ceb3aafe",
+"cours/thai/a2-u08-l04.js": "1018878ef110",
+"cours/thai/a2-u08-l05.js": "1a002df262e7",
+"cours/thai/a2-u08-l06.js": "57a879d54007",
+"cours/thai/a2-u08-l07.js": "0fe0b0237611",
 "cours/thai/audio/00580476261e65.m4a": "33ca1b171bb2",
 "cours/thai/audio/03a7743beb3a5a.m4a": "a30e63ff5016",
 "cours/thai/audio/0426362fd800e3.m4a": "1fd480febf4e",
@@ -3476,7 +3489,7 @@ const FICHIERS = {
 "cours/thai/c2-u04-l01.js": "bbe344e11c02",
 "cours/thai/dictionnaire.js": "2918354b5107",
 "cours/thai/fiches.js": "3da67904978e",
-"cours/thai/parcours.js": "02d4abec6341",
+"cours/thai/parcours.js": "7677bd7c5e14",
 "cours/thai/vocab-01.js": "0f236c6ac77c",
 "cours/thai/vocab-02.js": "a6e81e1715c6",
 "cours/thai/vocab-03.js": "6eeeaf778520",
