@@ -1,43 +1,48 @@
 Cours.lecon("russe", {
   id: "a2-u06-l01",
-  titre: "В ресторане, в магазине",
-  objectifs: ["Commander", "Faire des achats", "Payer"],
+  titre: "В ресторане : au restaurant",
+  objectifs: ["Commander un repas", "Demander un conseil", "Régler l'addition"],
   vocabulaire: [
     { id: "ru.schyot", en: "счёт", fr: "addition", exemple: { en: "Счёт, пожалуйста.", fr: "L'addition, s'il vous plaît." } },
     { id: "ru.zakazat", en: "заказать", fr: "commander", exemple: { en: "Я хочу заказать борщ.", fr: "Je voudrais commander un bortsch." } },
     { id: "ru.vkusno", en: "вкусно", fr: "bon / délicieux", exemple: { en: "Спасибо, было очень вкусно!", fr: "Merci, c'était délicieux !" } },
-    { id: "ru.dorogo", en: "дорого", fr: "cher", exemple: { en: "Это слишком дорого.", fr: "C'est trop cher." } },
-    { id: "ru.kartoy", en: "картой", fr: "par carte", exemple: { en: "Можно платить картой?", fr: "On peut payer par carte ?" } },
-    { id: "ru.razmer", en: "размер", fr: "taille", exemple: { en: "Есть другой размер?", fr: "Y a-t-il une autre taille ?" } },
+    { id: "ru.stolik", en: "столик", fr: "table (au restaurant)", exemple: { en: "Столик на двоих, пожалуйста.", fr: "Une table pour deux, s'il vous plaît." } },
+    { id: "ru.posovetovat", en: "посоветовать", fr: "conseiller", exemple: { en: "Что вы посоветуете?", fr: "Que conseillez-vous ?" } },
+    { id: "ru.ofitsiant", en: "официант", fr: "serveur", exemple: { en: "Официант уже принёс меню.", fr: "Le serveur a déjà apporté le menu." } },
+    { id: "ru.bez-myasa", en: "без мяса", fr: "sans viande", exemple: { en: "У вас есть блюда без мяса?", fr: "Avez-vous des plats sans viande ?" } },
   ],
-  grammaire: `## Au restaurant
-- *Дайте, пожалуйста, меню.* — Le menu, s'il vous plaît.
-- *Мне борщ и чай.* — Pour moi, un bortsch et un thé.
-- *Что вы посоветуете?* — Que conseillez-vous ?
-- *Приятного аппетита!* — Bon appétit !
-
-## Au magasin
-| Russe | Français |
+  grammaire: `## Du début à la fin
+| Moment | Phrase |
 |---|---|
-| *Сколько это стоит?* | Combien ça coûte ? |
-| *Покажите, пожалуйста…* | Montrez-moi… |
-| *Можно примерить?* | Puis-je essayer ? |
-| *Я это возьму.* | Je le prends. |
-| *Я просто смотрю.* | Je regarde seulement. |
+| arriver | *Столик на двоих, пожалуйста.* |
+| demander la carte | *Дайте, пожалуйста, меню.* |
+| commander | *Мне борщ и чай.* |
+| demander conseil | *Что вы посоветуете?* |
+| payer | *Счёт, пожалуйста.* |
+
+## Мне… : la façon simple de commander
+*Мне* + ce qu'on veut, à l'accusatif : *Мне рыб**у** и салат.* — Pour moi, du poisson et une salade.
+
+## Avec ou sans
+- ***с*** + instrumental : *чай **с** лимон**ом***
+- ***без*** + génitif : *чай **без** сахар**а***
+
+## Les mots de la table
+*Приятного аппетита!* — Bon appétit ! *За ваше здоровье!* — À votre santé !
 
 ## À goûter
 *борщ* (soupe de betterave), *пельмени* (raviolis), *блины* (crêpes), *квас* (boisson de pain)`,
   exercices: [
     { type: "trous", question: "___, пожалуйста. (pour payer)", indice: "addition", reponses: ["Счёт"] },
-    { type: "paires", paires: [["счёт", "addition"], ["заказать", "commander"], ["вкусно", "bon / délicieux"], ["дорого", "cher"], ["картой", "par carte"]] },
-    { type: "trous", question: "Это слишком ___.", indice: "cher", reponses: ["дорого"] },
+    { type: "paires", paires: [["счёт", "addition"], ["заказать", "commander"], ["вкусно", "bon / délicieux"], ["столик", "table (au restaurant)"], ["посоветовать", "conseiller"]] },
+    { type: "trous", question: "Чай ___ сахара, пожалуйста.", indice: "sans", reponses: ["без"] },
     { type: "ordre", question: "Je voudrais commander un bortsch.", mots: ["Я", "хочу", "заказать", "борщ."], reponses: ["Я хочу заказать борщ."] },
     { type: "qcm", consigne: "Choisissez la bonne réponse", question: "« Приятного аппетита! »", options: ["Bon appétit !", "Enchanté !", "À votre santé !"], reponse: "Bon appétit !" },
     { type: "dictee", audio: "Спасибо, было очень вкусно!", traduction: "Merci, c'était délicieux !", reponses: ["Спасибо, было очень вкусно!"] },
-    { type: "traduction", sens: "fr-en", question: "On peut payer par carte ?", reponses: ["Можно платить картой? / Можно заплатить картой? / Можно картой?"] },
-    { type: "ecoute", audio: "Это слишком дорого.", traduction: "C'est trop cher.", options: ["Это слишком дорого.", "Можно платить картой?", "Есть другой размер?"], reponse: "Это слишком дорого." },
+    { type: "qcm", consigne: "Choisissez la bonne réponse", question: "Pour commander simplement :", options: ["Мне борщ, пожалуйста.", "Я борщ, пожалуйста.", "Меня борщ, пожалуйста."], reponse: "Мне борщ, пожалуйста." },
+    { type: "ecoute", audio: "Столик на двоих, пожалуйста.", traduction: "Une table pour deux, s'il vous plaît.", options: ["Столик на двоих, пожалуйста.", "Что вы посоветуете?", "Официант уже принёс меню."], reponse: "Столик на двоих, пожалуйста." },
     { type: "traduction", sens: "fr-en", question: "C'était très bon.", reponses: ["Было очень вкусно."] },
-    { type: "ordre", question: "Y a-t-il une autre taille ?", mots: ["Есть", "другой", "размер?"], reponses: ["Есть другой размер?"] },
-    { type: "dictee", audio: "Можно платить картой?", traduction: "On peut payer par carte ?", reponses: ["Можно платить картой?"] },
+    { type: "ordre", question: "Avez-vous des plats sans viande ?", mots: ["У", "вас", "есть", "блюда", "без", "мяса?"], reponses: ["У вас есть блюда без мяса?"] },
+    { type: "dictee", audio: "Официант уже принёс меню.", traduction: "Le serveur a déjà apporté le menu.", reponses: ["Официант уже принёс меню."] },
   ],
 });

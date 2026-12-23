@@ -81,9 +81,11 @@ Cours.parcours("russe", {
         { id: "a2-u05", titre: "5. Les verbes de mouvement", description: "Идти / ходить, ехать / ездить.", lecons: [
           L("a2-u05-l01", "Идти ou ходить ?", true),
         ] },
-        { id: "a2-u06", titre: "6. Se débrouiller", description: "Restaurant, magasin, transports, médecin.", lecons: [
-          L("a2-u06-l01", "В ресторане, в магазине", true),
-          L("a2-u06-l02", "Транспорт, врач", true),
+        { id: "a2-u06", titre: "6. Se débrouiller", description: "Restaurant, magasin, transports, médecin : une leçon pour chacun.", lecons: [
+          L("a2-u06-l01", "В ресторане : au restaurant", true),
+          L("a2-u06-l02", "Транспорт : se déplacer", true),
+          L("a2-u06-l03", "В магазине : faire des achats", true),
+          L("a2-u06-l04", "У врача : chez le médecin", true),
         ] },
       ],
     },
@@ -128,8 +130,9 @@ Cours.parcours("russe", {
         { id: "b2-u01", titre: "1. Nuances des aspects", description: "Les emplois subtils de l'imperfectif et du perfectif.", lecons: [
           L("b2-u01-l01", "Nuances des aspects", true),
         ] },
-        { id: "b2-u02", titre: "2. Registres et expressions", description: "Familier, soutenu, expressions idiomatiques.", lecons: [
-          L("b2-u02-l01", "Registres et expressions", true),
+        { id: "b2-u02", titre: "2. Registres, expressions imagées", description: "Adapter son niveau de langue, puis comprendre les images.", lecons: [
+          L("b2-u02-l01", "Familier, neutre, soutenu", true),
+          L("b2-u02-l02", "Ни пуха ни пера : premières expressions", true),
         ] },
         { id: "b2-u03", titre: "3. Построен, открыт, рад", description: "Les formes courtes et le passif.", lecons: [
           L("b2-u03-l01", "Был построен : formes courtes et passif", true),
@@ -177,8 +180,10 @@ Cours.parcours("russe", {
     {
       id: "C2", titre: "Maîtrise",
       unites: [
-        { id: "c2-u01", titre: "1. Finitions", description: "Argot, proverbes, prononciation fine.", lecons: [
-          L("c2-u01-l01", "Argot, proverbes, prononciation", true),
+        { id: "c2-u01", titre: "1. Argot, proverbes, prononciation", description: "Trois leçons pour parler et comprendre comme sur place.", lecons: [
+          L("c2-u01-l01", "L'argot courant", true),
+          L("c2-u01-l02", "Les proverbes", true),
+          L("c2-u01-l03", "La prononciation fine", true),
         ] },
         { id: "c2-u02", titre: "2. Lire entre les lignes", description: "Ironie, sous-entendus et références partagées.", lecons: [
           L("c2-u02-l01", "Ну да, конечно : ironie et références", true),
