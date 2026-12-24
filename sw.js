@@ -1,7 +1,7 @@
 // Service worker de la version web (iPhone, iPad, navigateur).
 // Ce fichier est un MODÈLE : outils/publier_web.py le recopie en sw.js en y inscrivant
 // la liste des fichiers et leur empreinte. Ne sert pas dans l'application Windows.
-const VERSION = "164627831f";
+const VERSION = "ab6a38549f";
 const FICHIERS = {
 "app/ambiance.js": "27ccf1183520",
 "app/audio.js": "cb1b2b2acc0c",
@@ -3158,7 +3158,7 @@ const FICHIERS = {
 "cours/neerlandais/audio/d8341e2776a57c.m4a": "e00447abfbf0",
 "cours/neerlandais/audio/de441241217b56.m4a": "2829f1cade4d",
 "cours/neerlandais/audio/dec229635aa2c3.m4a": "22d2e8974c71",
-"cours/neerlandais/audio/dico.js": "6c7b103ecb0e",
+"cours/neerlandais/audio/dico.js": "2fd583cd7bd4",
 "cours/neerlandais/audio/e5a1a829f69c98.m4a": "97d93d9d1b16",
 "cours/neerlandais/audio/e6c127ccca55f0.m4a": "69aeb1447322",
 "cours/neerlandais/audio/e6d353a756d4f3.m4a": "47b4ef649981",
@@ -3346,7 +3346,7 @@ const FICHIERS = {
 "cours/russe/a2-u07-l05.js": "1a21106c398c",
 "cours/russe/a2-u07-l06.js": "2ee2b509230f",
 "cours/russe/a2-u07-l07.js": "76f853d154cf",
-"cours/russe/audio/dico.js": "ad15545d63a8",
+"cours/russe/audio/dico.js": "f055594b80d9",
 "cours/russe/b1-u01-l01.js": "9c8003ea68b1",
 "cours/russe/b1-u02-l01.js": "68307bcc0e20",
 "cours/russe/b1-u03-l01.js": "cefae96a0436",
@@ -3572,7 +3572,7 @@ const FICHIERS = {
 "cours/thai/audio/d76bd705918813.m4a": "90a0b95bf0b2",
 "cours/thai/audio/d9a22571463a28.m4a": "7cddb02c00c6",
 "cours/thai/audio/de7b60ee880f5a.m4a": "5e2f8baba05f",
-"cours/thai/audio/dico.js": "1b1ffd5bfb8e",
+"cours/thai/audio/dico.js": "b2a0e5161a16",
 "cours/thai/audio/e3bf2f25feb42c.m4a": "e85831861d74",
 "cours/thai/audio/e5055ce5850fad.m4a": "3699dda0ce52",
 "cours/thai/audio/e8fb69c73718ba.m4a": "098020bb5ec7",
